@@ -925,7 +925,7 @@ export default {
     title: "عضویت پریمیوم",
     subtitle: "پشتیبانی و ابزارهای بیشتر برای حساب سلدان شما.",
     choose: "دورهٔ پرداخت را انتخاب کنید",
-    same_benefits: "تمام مزایای پریمیوم در هر دو دوره.",
+    same_benefits: "مزایای یکسان در هر دو دوره. اعتبار ماهانه هوش مصنوعی با پرداخت ماهانه ارائه می‌شود.",
     yearly: "سالانه",
     monthly: "ماهانه",
     yearly_description: "۱۲ ماه عضویت پریمیوم",
@@ -940,7 +940,7 @@ export default {
     payment_note:
       "جزئیات پرداخت را در مرحلهٔ بعد بررسی کنید. مالیات احتمالی هنگام پرداخت محاسبه می‌شود.",
     benefits_title: "مزایای عضویت پریمیوم",
-    benefits_subtitle: "یک عضویت، پنج مزیت بیشتر.",
+    benefits_subtitle: "یک عضویت، شش مزیت بیشتر.",
     feature: "مزایا",
     basic: "عادی",
     premium: "پریمیوم",
@@ -961,6 +961,10 @@ export default {
     included: "شامل می‌شود",
     excluded: "شامل نمی‌شود",
     features: {
+      ai_credits: {
+        title: "۸۰۰ اعتبار رایگان هوش مصنوعی در ماه",
+        description: "با پرداخت ماهانه. اعتبار مصرف‌نشده هر ماه از نو شروع می‌شود.",
+      },
       support: {
         title: "پشتیبانی در اولویت",
         description: "دریافت کمک اختصاصی در زمان نیاز.",
@@ -9585,6 +9589,8 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
     header: "چند زبانه",
     auto_action: "ترجمه خودکار",
     premium_user_only: "فقط کاربران ویژه",
+    target_language: "زبان مقصد",
+    auto_credit_hint: "ترجمه خودکار از اعتبار هوش مصنوعی کم می‌شود.",
   },
 
   /** {@see BProductProfileInclude} **/
@@ -12942,9 +12948,8 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
         product_name_placeholder: "مدل، عنوان محصول یا جزئیات شناسایی دیگر",
         select_product_image: "تصویر محصول را انتخاب کنید",
         image_guidance: "از محصول عکس بگیرید یا تصویر آن را اینجا رها کنید.",
-        tokens_guidance: "کاربران رایگان روزانه ۱۰ توکن و کاربران پریمیوم ۱۰۰ توکن دریافت می‌کنند. برای سهمیهٔ روزانهٔ بیشتر، حساب خود را به پریمیوم ارتقا دهید.",
-        premium_guidance: "پریمیوم شامل توکن‌های رایگان بیشتری برای حذف پس‌زمینه است.",
-        view_plan: "مشاهدهٔ طرح",
+        tokens_guidance: "ساخت محصول با هوش مصنوعی از اعتبار هوش مصنوعی کم می‌شود.",
+        add_personal_credits: "افزایش اعتبار شخصی هوش مصنوعی",
         type_inventory: "نوع و موجودی",
         type_inventory_guidance: "پیش از ذخیره، نوع و موجودی محصول را بررسی کنید.",
         view_product: "مشاهدهٔ محصول",
@@ -16179,7 +16184,7 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
       become_premium: "پریمیوم شوید",
       my_subscriptions: "اشتراک من",
       my_subscriptions_subtitle:
-        "دسترسی به ویژگی‌های پیشرفته AI و سفارشی‌سازی.",
+        "مشاهده مزایای عضویت، از جمله اعتبار هدیهٔ ماهانهٔ هوش مصنوعی.",
     },
   },
 

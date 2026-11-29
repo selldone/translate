@@ -928,7 +928,7 @@ export default {
     title: "Premium membership",
     subtitle: "More support and tools for your Selldone account.",
     choose: "Choose your billing period",
-    same_benefits: "All Premium benefits in either period.",
+    same_benefits: "The same benefits in either period. Monthly AI credits come with monthly billing.",
     yearly: "Yearly",
     monthly: "Monthly",
     yearly_description: "12 months of Premium",
@@ -943,7 +943,7 @@ export default {
     payment_note:
       "Review payment details in the next step. Taxes, if applicable, are calculated at checkout.",
     benefits_title: "Included with Premium",
-    benefits_subtitle: "One membership. Five added benefits.",
+    benefits_subtitle: "One membership. Six added benefits.",
     feature: "Benefits",
     basic: "Basic",
     premium: "Premium",
@@ -965,6 +965,10 @@ export default {
     included: "Included",
     excluded: "Not included",
     features: {
+      ai_credits: {
+        title: "800 free AI credits a month",
+        description: "With monthly billing. Unused credits reset each month.",
+      },
       support: {
         title: "Priority support",
         description: "Get dedicated help when you need it.",
@@ -9452,6 +9456,8 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     header: "Multi Language",
     auto_action: "Auto Translate",
     premium_user_only: "Premium Users",
+    target_language: "Target language",
+    auto_credit_hint: "Automatic translation uses AI credits.",
   },
 
   /** {@see BProductProfileInclude} **/
@@ -12800,9 +12806,8 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         product_name_placeholder: "Model, product title or other identifying details",
         select_product_image: "Select a product image",
         image_guidance: "Take a photo or drop a product image here.",
-        tokens_guidance: "Free users receive 10 tokens daily; Premium users receive 100. Upgrade to Premium for a larger daily allowance.",
-        premium_guidance: "Premium includes additional free background-removal tokens.",
-        view_plan: "View plan",
+        tokens_guidance: "Creating a product with AI uses AI credits.",
+        add_personal_credits: "Add personal AI credits",
         type_inventory: "Type & Inventory",
         type_inventory_guidance: "Review the product type and quantity before saving.",
         view_product: "View product",
@@ -15969,7 +15974,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       become_premium: "Become Premium",
       my_subscriptions: "My Subscription",
       my_subscriptions_subtitle:
-        "Access to premium AI and customization features.",
+        "See your membership benefits, including monthly AI credit bonuses.",
     },
   },
 
