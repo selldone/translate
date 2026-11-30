@@ -2514,6 +2514,7 @@ export default {
     email_login_step_3:
       "We have sent a code to your email. Please note that the code will expire in 10 minutes.",
 
+    captcha_unavailable: "The security check couldn't load. Turn off content blockers or refresh the page, then try again.",
   },
 
   /** {@see ShopBadges} **/

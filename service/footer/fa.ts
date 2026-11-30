@@ -24,6 +24,9 @@ export default {
     supported_countries_and_payments:"کشورها و روش های پرداخت پشتیبانی شده",
     sms_providers: "سرویس‌های پیامک",
     email_providers: "سرویس‌های ایمیل",
+    payment_gateways: "درگاه‌های پرداخت",
+    pod_dropshipping: "چاپ سفارشی و دراپ‌شیپینگ",
+    shipping_services: "سرویس‌های ارسال",
 
     affiliate_program: 'برنامه همکاری در فروش',
     business_idea: "ایده‌های کسب و کار",

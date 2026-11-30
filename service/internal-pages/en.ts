@@ -13,6 +13,184 @@
  */
 
 export default {
+  /** @see AvocadoHomePage (/avocado) **/
+  avocado_landing: {
+    breadcrumb: "Breadcrumb",
+    crumb: "Sales channels",
+    eyebrow: "Avocado",
+    title: "Sell in the chat,",
+    title_accent: "without listing a product first.",
+    lead: "Agree on a price with a customer and send a payment link, or share a request form and price what customers ask for. They pay in your store, and every Avocado becomes an order in your dashboard.",
+    create_action: "Create an Avocado",
+    how_action: "See how it works",
+    channels: {
+      label: "Share your link in",
+      instagram: "Instagram bio",
+      tiktok: "TikTok",
+      telegram: "Telegram",
+      messages: "Direct messages",
+    },
+    art: {
+      bio: "Custom cakes & gifts",
+      bio_link: "Order with Avocado",
+      chat_customer: "Can you bake a lemon cake for Friday?",
+      chat_seller: "Of course! Here is your invoice.",
+      invoice_title: "Lemon cake · Friday",
+      pay: "Pay now",
+      paid: "Paid",
+    },
+    flows: {
+      eyebrow: "Two ways to get paid",
+      title: "One tool,",
+      title_accent: "two ways to sell.",
+      lead: "Send an invoice when you have already agreed on a price, or open a request form and let customers tell you what they need.",
+    },
+    invoice: {
+      tag: "Invoice link",
+      title: "Agree in the chat. Get paid by link.",
+      text: "Give the invoice a title and a price, pick the currency and choose how tax applies. Add a delivery charge if the order ships. Avocado creates a payment link to send to your customer.",
+      points: {
+        details: "Title, price and currency in one short form",
+        tax: "No tax, tax included in the price, or tax added to it",
+        delivery: "An optional delivery charge for orders that ship",
+        link: "A payment link to paste into any conversation",
+      },
+      art: {
+        title: "New invoice",
+        label: "Invoice title",
+        item: "Lemon cake · Friday",
+        price: "Price",
+        currency: "Currency",
+        tax: "Tax",
+        tax_none: "No tax",
+        tax_included: "Included",
+        tax_add: "Add",
+        delivery: "Delivery charge",
+        total: "Total",
+        create: "Create invoice",
+        ready: "Payment link is ready",
+        copy: "Copy",
+      },
+    },
+    request: {
+      tag: "Request form",
+      title: "Customers ask. You set the price.",
+      text: "Turn on the request form and put its public link in your bio. Customers describe each item with a link, a description, a quantity and an optional photo, then send the list for review. You price the items, and the customer is notified to pay.",
+      points: {
+        form: "A public request form for your bio or any message",
+        items: "Product links, descriptions, quantities and photos",
+        address: "Optionally ask for a delivery address",
+        review: "Customers can pay only after you price the items",
+      },
+      art: {
+        title: "Request form",
+        item1: "Linen shirt, size M",
+        item2: "Ceramic mug",
+        link: "Product link",
+        submit: "Send for review",
+        sent: "Sent for review",
+        priced: "You set prices",
+        notified: "Customer notified",
+      },
+    },
+    after: {
+      eyebrow: "After payment",
+      title: "Every Avocado is an order",
+      title_accent: "in your dashboard.",
+      lead: "Paid Avocados join your other orders, so you process them the same way and your customer can follow along.",
+      items: {
+        orders: {
+          title: "Orders › Avocado",
+          text: "Confirm the order, prepare it for shipping and complete it from your store dashboard.",
+        },
+        buyer: {
+          title: "One link for the customer",
+          text: "The link your customer pays with also shows the order's progress afterwards.",
+        },
+        payments: {
+          title: "Paid in your store",
+          text: "Customers pay with the payment methods available in your store, like any other order.",
+        },
+        pause: {
+          title: "Pause requests anytime",
+          text: "Paused requests stop new submissions. You can still create invoices, and existing payment links keep working.",
+        },
+      },
+      art: {
+        order: "Avocado order",
+        paid: "Paid",
+        confirmed: "Confirmed",
+        preparing: "Preparing",
+        completed: "Completed",
+        buyer_view: "Your customer follows the same progress",
+      },
+    },
+    uses: {
+      eyebrow: "Made for",
+      title: "Orders that don't fit",
+      title_accent: "a product page.",
+      items: {
+        custom: {
+          title: "Made-to-order work",
+          text: "Cakes, prints, tailoring and gifts priced for each customer.",
+        },
+        services: {
+          title: "Services and projects",
+          text: "Design, repairs or lessons where you agree on the price first.",
+        },
+        sourcing: {
+          title: "Personal shopping",
+          text: "Customers send links to items they want, and you quote the price.",
+        },
+        social: {
+          title: "Selling in conversations",
+          text: "Take orders from Instagram, TikTok or Telegram chats without building a catalog first.",
+        },
+      },
+    },
+    create: {
+      eyebrow: "Try it now",
+      title: "Create your",
+      title_accent: "first Avocado.",
+      lead_guest: "Create a free Selldone account, choose your store and send your first payment link.",
+      lead_user: "Choose the store that receives the payment, then create an invoice and copy its link.",
+      open_form: "Open request form",
+      change_shop: "Choose another store",
+    },
+    faq: {
+      title: "Avocado questions",
+      description: "How invoices, request forms and payments work with Avocado.",
+      items: {
+        products: {
+          q: "Do I need to add products first?",
+          a: "No. An invoice needs only a title and a price, and customers describe the items on the request form. Your product catalog stays as it is.",
+        },
+        pay: {
+          q: "How do customers pay?",
+          a: "They open the payment link and pay in your store with an available payment method. The same link shows the order's progress afterwards.",
+        },
+        request: {
+          q: "How do I turn on the request form?",
+          a: "In your store dashboard, open Channels › Avocado, turn on “Accept customer requests” and copy the public request link. You can also choose to collect a delivery address.",
+        },
+        tax: {
+          q: "Can I add tax and a delivery charge?",
+          a: "Yes. Choose no tax, tax included in the price or tax added to it, and add a delivery charge when the order needs delivery.",
+        },
+        manage: {
+          q: "Where do I manage Avocado orders?",
+          a: "In your store dashboard under Orders › Avocado, where you confirm, prepare and complete each order.",
+        },
+      },
+    },
+    close: {
+      title: "Your next chat",
+      title_accent: "can end in a sale.",
+      text: "Create an Avocado, send the link and get paid in your store.",
+      action: "Create an Avocado",
+    },
+  },
+
   official_layouts: {
     eyebrow: "Official storefront layouts",
     title: "A new look. Your same store.",
@@ -721,6 +899,365 @@ export default {
   /**
    * @see Affiliate_LandingPage (/referral)
    */
+  /** {@see IntegrationConnectPage} {@see IntegrationConnectServicePage} **/
+  connect_services: {
+    breadcrumb: "Breadcrumb",
+    crumb_integrations: "Integrations",
+    eyebrow: "Connect OS",
+    title: "Print, dropship and migrate",
+    title_accent: "with the services you choose.",
+    lead: "Connect OS links your Selldone store to print-on-demand, dropshipping and store migration services. Products come in, paid orders go out for fulfillment, and tracking comes back to the order.",
+    browse: "Browse services",
+    request_service: "Request a service",
+    facts: {
+      services: "Connected services",
+      pod: "Print on demand",
+      dropshipping: "Dropshipping suppliers",
+    },
+    art: {
+      product: "Organic cotton tee",
+      order: "Order #2048",
+      paid: "Paid",
+      sent: "Sent to the print partner",
+      printing: "Printing",
+      shipped: "Shipped with tracking",
+      store: "Your store",
+      provider: "Print partner",
+      customer: "Customer",
+    },
+    how: {
+      eyebrow: "How it works",
+      title: "Connect once,",
+      title_accent: "fulfill automatically.",
+      lead: "Every service connects from the same place in your dashboard and works with your normal order processing.",
+      connect: {
+        title: "Connect in Channels › Connect OS",
+        text: "Pick the service, then sign in to your account there or enter its API keys. Each shop keeps its own connection.",
+      },
+      products: {
+        title: "Bring in your products",
+        text: "Import or link the products you sell. Prices, descriptions and images stay editable in Selldone.",
+      },
+      orders: {
+        title: "Orders go out on their own",
+        text: "When a customer pays, the order goes to the service for production or shipping. Services that support it quote shipping at checkout.",
+      },
+      tracking: {
+        title: "Tracking comes back",
+        text: "Fulfillment status and tracking numbers return to the order, so you and your customer can follow it.",
+      },
+    },
+    catalog: {
+      eyebrow: "Supported services",
+      title: "Pick the services",
+      title_accent: "behind your store.",
+      lead: "Every service below works with a Selldone store today. Filter by type or search by name, and open a service to see what it does.",
+      search: "Search a service",
+      clear: "Clear search",
+      filter_label: "Service type",
+      all: "All",
+      count: "{count} services",
+      count_filtered: "Services found: {count}",
+      failed: "The service list could not be loaded.",
+      retry: "Try again",
+      details: "View details",
+      website_new_tab: "opens the service's website in a new tab",
+      no_results: "No service matches “{query}”.",
+      missing: "Don't see the service you use?",
+      groups: {
+        pod: {
+          title: "Print on demand",
+          text: "Sell your designs on apparel, books, jewelry and more. The partner prints each item after it's ordered and ships it to your customer.",
+        },
+        dropshipping: {
+          title: "Dropshipping",
+          text: "Sell supplier products without holding stock. Paid orders go to the supplier, who ships them to your customer.",
+        },
+        migration: {
+          title: "Store migration",
+          text: "Moving to Selldone? Import your catalog from the platform you use today.",
+        },
+        marketplace: {
+          title: "Marketplaces",
+          text: "Connect your store to marketplace channels.",
+        },
+        accounting: {
+          title: "Accounting",
+          text: "Keep your books in step with your store.",
+        },
+        other: {
+          title: "More services",
+          text: "Other services built on Connect OS.",
+        },
+      },
+    },
+    capabilities: {
+      products: "Imports products",
+      categories: "Imports categories",
+      customers: "Imports customers",
+      orders_import: "Imports orders",
+      orders_fulfill: "Sends orders for fulfillment",
+      shipping_rates: "Shipping rates at checkout",
+    },
+    capability_text: {
+      products: "Bring the products you sell with {name} into your store, ready to edit and publish.",
+      categories: "Your {name} categories come over with the products.",
+      customers: "Customer records come over from {name}.",
+      orders_import: "Orders from {name} appear in your order processing center.",
+      orders_fulfill: "Paid orders go to {name} for production or shipping, and their status comes back to the order.",
+      shipping_rates: "Customers see the {name} shipping cost for their address at checkout.",
+    },
+    request: {
+      eyebrow: "Request a service",
+      title: "Need another POD or dropshipping service?",
+      title_accent: "We'll add it.",
+      lead: "Tell us which print-on-demand, dropshipping or other service you work with. If you need a service, we add it to Connect OS for you.",
+      ask: {
+        title: "Send a request",
+        text: "Anyone can ask for a service. Our support team reviews every request.",
+        action: "Contact support",
+      },
+      enterprise: {
+        badge: "Fastest way",
+        title: "Get it added quickly with Enterprise",
+        text: "Buy a one-month Enterprise plan, send your request, and our team adds the service to Connect OS for you as a priority.",
+        steps: {
+          buy: "Buy one month of the Enterprise plan.",
+          send: "Send support the service's name and its API documentation.",
+          added: "We add it and tell you when it's ready in Channels › Connect OS.",
+        },
+        action: "See the Enterprise plan",
+        note: "One month of Enterprise is enough to place the request.",
+      },
+      provider: {
+        text: "Run a print or supply service yourself?",
+        action: "Build a Connect OS provider",
+      },
+    },
+    faq: {
+      title: "Connect OS questions",
+      description: "How connected services work with your store, what you pay and what to do when a service isn't listed.",
+      items: {
+        what: {
+          q: "What is Connect OS?",
+          a: "Connect OS is how a Selldone store works with outside services. A print-on-demand partner or dropshipping supplier can bring products into your store and receive your paid orders, and a store platform you are leaving can hand over its catalog.",
+        },
+        where: {
+          q: "Where do I connect a service?",
+          a: "In your shop dashboard, open Channels › Connect OS and choose the service. Depending on the service, you sign in to your account there or enter its API keys. You can connect several services to the same shop.",
+        },
+        pay: {
+          q: "Do I pay the service directly?",
+          a: "Yes. You keep your own account with each service and pay its production, product and shipping costs under your agreement with it. Some services charge your account when an order is confirmed; others ask you to pay each order in their dashboard.",
+        },
+        products: {
+          q: "Can I still edit imported products?",
+          a: "Yes. Imported products are normal Selldone products, so you can change their prices, text and images and sell them next to your own products.",
+        },
+        request: {
+          q: "Can you add a service that isn't listed?",
+          a: "Yes. Send a request to support with the service's name and, if you can, its API documentation. With a one-month Enterprise plan, our team adds it as a priority.",
+        },
+        provider: {
+          q: "I run a service. Can I connect it myself?",
+          a: "Yes. In the developer dashboard you can create a Connect OS provider for your service. After our review, merchants can connect it from their dashboard.",
+        },
+      },
+    },
+    service: {
+      title_accent: "connected to your Selldone store.",
+      start: "Start your store",
+      dashboard: "Open your dashboard",
+      website: "Visit {name}",
+      features: {
+        eyebrow: "What it does",
+        title: "What {name} does",
+        title_accent: "in your store.",
+      },
+      setup: {
+        eyebrow: "Setup",
+        title: "Connect {name}",
+        title_accent: "in three steps.",
+        open: {
+          title: "Open Channels › Connect OS",
+          text: "In your shop dashboard, go to Channels › Connect OS and choose {name}.",
+        },
+        form: {
+          title: "Enter your {name} keys",
+          text: "Create API keys in your {name} account and enter them in the form. They are saved for this shop only.",
+        },
+        redirect: {
+          title: "Sign in to {name}",
+          text: "You go to {name} to approve access, then come back to your dashboard with the connection ready.",
+        },
+        ready: {
+          title: "Start selling",
+          text: "The connection appears in the shop's Connect OS list, where you can sync it and follow its activity.",
+        },
+      },
+      related: {
+        title: "More",
+        all: "All services",
+      },
+      request: {
+        title: "Need a different service? We'll add it.",
+        text: "Tell us which print-on-demand, dropshipping or other service you want. We add new services to Connect OS when merchants ask for them.",
+        enterprise: "Get it added quickly with Enterprise",
+      },
+      not_found: {
+        title: "This service isn't available",
+        text: "It may have been renamed or is no longer offered.",
+        action: "See all services",
+      },
+    },
+  },
+
+  /** {@see IntegrationShippingPage} **/
+  shipping_services: {
+    breadcrumb: "Breadcrumb",
+    crumb_integrations: "Integrations",
+    eyebrow: "Shipping services",
+    title: "Live rates, labels and tracking",
+    title_accent: "from the carriers you use.",
+    lead: "Connect a shipping service to a delivery method in your store. Customers see its rates at checkout, and you create shipments and follow tracking from the order.",
+    browse: "Browse shipping services",
+    request_service: "Request a carrier",
+    facts: {
+      services: "Shipping services",
+      types: "Delivery types",
+      own: "Your own rates",
+      own_value: "Built in",
+    },
+    art: {
+      express: "Express",
+      rate: "Live rate",
+      from: "From",
+      sender: "Bloom Studio",
+      to: "To",
+      receiver: "Customer",
+      in_transit: "In transit",
+      store: "Your store",
+      service: "Shipping service",
+      customer: "Customer",
+    },
+    how: {
+      eyebrow: "How it works",
+      title: "One connection,",
+      title_accent: "every order.",
+      lead: "A shipping service works inside the delivery methods you already offer.",
+      connect: {
+        title: "Connect in Logistic › Shipping",
+        text: "Open a delivery method, such as Post or Courier, and connect the service with your account.",
+      },
+      rates: {
+        title: "Live rates at checkout",
+        text: "Customers see the service's shipping cost for their address while they check out.",
+      },
+      ship: {
+        title: "Ship and track from the order",
+        text: "Create the shipment from the order, then follow its status and tracking. Cancel it if plans change.",
+      },
+    },
+    catalog: {
+      eyebrow: "Supported services",
+      title: "Pick the carrier",
+      title_accent: "that delivers for you.",
+      lead: "Every service below works with a Selldone store today. The icons show the delivery types each one can handle.",
+      search: "Search a shipping service",
+      clear: "Clear search",
+      count: "{count} shipping services",
+      count_filtered: "Services found: {count}",
+      failed: "The service list could not be loaded.",
+      retry: "Try again",
+      types: "Delivery types",
+      website: "Website",
+      website_new_tab: "opens the service's website in a new tab",
+      no_results: "No shipping service matches “{query}”.",
+      missing: "Don't see your carrier?",
+    },
+    own: {
+      eyebrow: "Built in",
+      title: "No carrier connection?",
+      title_accent: "Ship your own way.",
+      lead: "Every delivery method also works on its own, with your rates and your couriers.",
+      items: {
+        rates: {
+          title: "Your own rates",
+          text: "Price shipping by distance, weight and order amount, plus a fixed cost.",
+        },
+        free: {
+          title: "Free shipping",
+          text: "Offer free shipping above an order amount you choose.",
+        },
+        pickup: {
+          title: "In-store pickup",
+          text: "Let customers collect orders from your store or warehouse.",
+        },
+        cod: {
+          title: "Cash on delivery",
+          text: "Accept payment on delivery, or let customers pay only the shipping when it arrives.",
+        },
+        schedule: {
+          title: "Delivery days and times",
+          text: "Choose the days, time windows and holidays each delivery method works.",
+        },
+        vendors: {
+          title: "Marketplace vendors",
+          text: "In a marketplace, let vendors add their own couriers and shipping services.",
+        },
+      },
+    },
+    request: {
+      eyebrow: "Request a carrier",
+      title: "Need another shipping service?",
+      title_accent: "We'll add it.",
+      lead: "Tell us which carrier or delivery platform you use. If you need it, we add it to Selldone for you.",
+      ask: {
+        title: "Send a request",
+        text: "Anyone can ask for a shipping service. Our support team reviews every request.",
+        action: "Contact support",
+      },
+      enterprise: {
+        badge: "Fastest way",
+        title: "Get it added quickly with Enterprise",
+        text: "Buy a one-month Enterprise plan, send your request, and our team adds the shipping service to Selldone for you as a priority.",
+        steps: {
+          buy: "Buy one month of the Enterprise plan.",
+          send: "Send support the service's name and its API documentation.",
+          added: "We add it and tell you when it's ready in Logistic › Shipping.",
+        },
+        action: "See the Enterprise plan",
+        note: "One month of Enterprise is enough to place the request.",
+      },
+    },
+    faq: {
+      title: "Shipping service questions",
+      description: "When you need a shipping service, how rates work and what to do when your carrier isn't listed.",
+      items: {
+        need_service: {
+          q: "Do I need a shipping service?",
+          a: "No. Every delivery method works with your own rates and couriers. Connect a service when you want its live rates, shipments and tracking.",
+        },
+        where: {
+          q: "Where do I connect a shipping service?",
+          a: "In your shop dashboard, open Logistic › Shipping, choose a delivery method and connect the service to it.",
+        },
+        rates: {
+          q: "Which rate does my customer pay?",
+          a: "With a connected service, checkout shows the rate the service returns for the customer's address. Without one, your own rate settings for that delivery method apply.",
+        },
+        own_account: {
+          q: "Do I use my own carrier account?",
+          a: "Yes. You connect your own account with the service, and its prices and terms are those of your agreement with it.",
+        },
+        request: {
+          q: "Can you add a carrier that isn't listed?",
+          a: "Yes. Send a request to support with the carrier's name and, if you can, its API documentation. With a one-month Enterprise plan, our team adds it as a priority.",
+        },
+      },
+    },
+  },
+
   affiliate: {
     hero: {
       eyebrow: "Selldone Referral Program",

@@ -24,6 +24,9 @@ export default {
     supported_countries_and_payments:"Supported Countries and Payments",
     sms_providers: "SMS Providers",
     email_providers: "Email Providers",
+    payment_gateways: "Payment Gateways",
+    pod_dropshipping: "POD & Dropshipping",
+    shipping_services: "Shipping Services",
 
     affiliate_program:'Affiliate Program',
     business_idea:"Business Ideas",
