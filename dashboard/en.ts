@@ -51,16 +51,16 @@ export default {
   },
   shop_advanced: {
     title: "Advanced options",
-    subtitle: "Fine-tune how your store operates, connects and runs.",
-    admin_access: "Only team members with admin access can change these settings.",
-    independent_saves: "Save changes within each settings section.",
+    subtitle: "Order numbering, opening hours, support, developer connections and local data.",
+    write_access: "Each section saves on its own. Saving needs Settings write access.",
+    read_only: "You can view these settings. Saving needs Settings write access; ask the store owner to grant it.",
     groups: {
       operations: "Store operations",
-      development: "Development & connections",
+      development: "Developers",
       data: "Data tools",
     },
     orders: {
-      title: "Custom order IDs",
+      title: "Order numbers",
       inline_help: "Order IDs appear to customers and on receipts. Changes apply to new orders.",
       mode_titles: { default: "System ordering", "auto-increment": "Auto increment", hashed: "Hashed ID" },
       mode_descriptions: {
@@ -71,7 +71,6 @@ export default {
       reset_period: "Reset period",
       calendar: "Calendar",
       save_reset: "Save reset settings",
-      description: "Choose how order numbers appear to customers.",
       help: "Order IDs appear to customers and on receipts. Choose system, consecutive or hashed numbering.",
       numbering: "Order numbering",
       new_orders_only: "Changes apply only to newly created orders.",
@@ -138,27 +137,29 @@ export default {
     },
     working_days: {
       help: "Choose which days your store is open and set the hours for each day.",
+      title: "Opening hours",
       day_and_open: "Open / Day",
-      description: "Set your opening days and operating hours.",
       weekday: "Week day",
       open: "Open",
       open_day: "Open on {day}",
     },
     customer_service: {
       help: "Choose when your store provides customer support.",
+      title: "Customer support",
+      saved: "Customer support updated.",
       always_title: "24 hours, 7 days a week",
       always_description: "Customer support is available at any time.",
       normal_title: "Working hours support",
       normal_description: "Customer support is available during working hours.",
       none_title: "Support not offered",
       none_description: "This store does not provide customer support.",
-      description: "Define when customer support is available.",
     },
     layout: {
       title: "Custom layout",
       structure: "Layout structure",
-      description: "Manage custom storefront layouts.",
       help: "Use a layout built by you or another developer to customize your storefront. Manage your layouts in the Developer Panel.",
+      assigned: "Assigned layout",
+      standard: "Standard Selldone storefront",
       layer_layout: "Layout",
       layer_customization: "Landings & customization",
       layer_api: "Storefront APIs",
@@ -173,7 +174,6 @@ export default {
       private_link_help: "Open your account’s private layouts in a new tab.",
       source_link_help: "Open Selldone’s official storefront repository on GitHub in a new tab.",
       source_link: "Storefront source",
-      assigned_help: "Assigned custom storefront layout: {name}.",
       demo_summary: "Change the storefront’s appearance while Selldone continues to handle APIs, carts and orders.",
       demo_standard: "Standard storefront",
       demo_custom: "Your custom layout",
@@ -184,7 +184,6 @@ export default {
     },
     apps: {
       title: "Applications",
-      description: "Business-specific extensions and integrations.",
       help: "Applications add extensions tailored to a business or a specific workflow.",
       tags_help: "For tracking and client-side tags, use Theme settings → Custom code (head/body) or Google Tag Manager.",
       future_help: "Future Selldone extensions may combine dashboard workflows with public and private metadata.",
@@ -219,7 +218,6 @@ export default {
         store_locally: "Store locally",
       },
       setup_help: "Set up Clone Sheet on your computer to work with the data locally.",
-      description: "Use Desktop or build your own local data workflow.",
       help: "Use the free, open-source Clone Sheet to create a local SQL copy of your store data on your computer, accessible to your software and AI agents.",
       your_shop: "Your store",
       your_pc: "Your computer",
@@ -239,7 +237,6 @@ export default {
         serve: "Serve customers",
       },
       title: "Custom instances",
-      description: "Connect your own backend infrastructure.",
       count: "{count} instances",
       help: "Host your own backend and keep it updated with changes in your store. Create up to 5 distinct containers and deploy each one to as many servers as you need.",
       servers: "Your servers",
@@ -259,8 +256,7 @@ export default {
       deleted: "Container deleted successfully.",
     },
     verifications: {
-      title: "Domain verification records",
-      description: "Review verification files used by external services.",
+      title: "Domain verifications",
       help: "Verification codes and files used by Apple, Google and other external services.",
       open_file: "Open the public verification file in a new tab",
       domain: "Domain",
@@ -276,34 +272,52 @@ export default {
     new_owner_label: "New owner",
     staff_search_placeholder: "Search name or email",
     staff_load_error: "Could not load shop staff. Please try again.",
-    title: "Critical Zone",
-    subtitle: "Manage ownership and shop deletion with care.",
+    title: "Critical zone",
+    subtitle:
+      "Transfer ownership or delete this shop. Both need the shop owner and a final confirmation.",
     owner_only: "Shop owner only",
     navigation_tooltip: "Transfer ownership or delete this shop.",
+    nav: { ownership: "Ownership", removal: "Removal" },
     transfer_title: "Transfer ownership",
-    transfer_subtitle: "Hand over this shop to another member of your team.",
-    new_owner_requirements: "Recipient checks",
+    transfer_subtitle:
+      "Hand this shop to a member of your team. Nothing changes until they accept.",
+    availability: "Availability",
+    transfer_flow: "How a transfer works",
+    transfer_flow_shop: "Your shop",
+    transfer_flow_verify: "You pick a staff member",
+    transfer_flow_email: "Link valid for 60 minutes",
+    transfer_flow_accept: "They become the owner",
+    new_owner_requirements: "The new owner needs",
     registered: "A registered account",
     staff: "Shop staff membership",
     email_verified: "A verified email address",
-    phone_verified: "Phone number on account",
+    phone_verified: "Phone number on account · optional",
     kyc: "Completed identity verification",
     available: "Available",
     checking: "Checking eligibility…",
     unavailable: "Unavailable",
-    transfer_hint: "Review the recipient before sending a confirmation email.",
+    transfer_hint:
+      "Choose the recipient and review the checks before any email is sent.",
     review_transfer: "Review transfer",
     agency_contact: "Agency contact",
+    agency_title: "Your partner agency",
     recovery_title: "7-day recovery window",
     recovery_message:
       "Deleted by mistake? Contact Support within 7 days to request recovery.",
     delete_title: "Delete shop",
-    delete_subtitle: "Complete all pending orders before deleting your shop.",
-    delete_hint: "Review the consequences before you continue.",
-    review_deletion: "Review deletion",
-    before_delete: "Before deleting {title}",
-    delete_consequences:
-      "You are about to delete this shop. All pending orders must be completed. We retain shop data for a limited time to help prevent fraud.",
+    delete_subtitle:
+      "Remove this shop from your account. Paid orders must be delivered first.",
+    delete_card_title: "Delete {title}",
+    delete_card_subtitle:
+      "Recovery is possible only through Support within 7 days.",
+    review: "Review",
+    close_review: "Close",
+    delete_fact_orders_title: "Undelivered paid orders block deletion",
+    delete_fact_orders:
+      "Deliver every paid physical, virtual or service order before you delete the shop.",
+    delete_fact_data_title: "Some shop data is kept",
+    delete_fact_data:
+      "We retain shop data for a limited time to help prevent fraud.",
     delete_verify:
       "I understand this deletes my shop and recovery must be requested through Support within 7 days.",
     continue_confirmation: "Continue to confirmation",
@@ -387,6 +401,17 @@ export default {
     autosave: "Settings save automatically when changed.",
     gdpr_updated: "Cookie consent setting updated.",
     restriction_updated: "Store access setting updated.",
+    nav: {
+      visitors: "Visitors",
+      compliance: "Compliance",
+      store_access: "Store access",
+      on: "On",
+      off: "Off",
+      public: "Public",
+      restricted: "Restricted",
+      private: "Private",
+      soon: "Soon",
+    },
   },
   resource_metadata: {
     title: "Metadata",
@@ -3222,6 +3247,7 @@ export default {
     "overrides_title": "Custom home pages",
     "overrides_subtitle": "These domains keep their own home page.",
     "domain_home_title": "Home for this domain",
+    "nav": { "addresses": "Addresses", "storefront": "Storefront", "attention": "Needs attention: {count}" },
     "workspace": {
       "health": {
         "savedSetup": "Saved setup",
@@ -3689,6 +3715,7 @@ export default {
       "store_default": "Store default",
       "custom_home": "Custom page",
       "external": "Externally hosted",
+      "external_cdn": "External CDN",
       "attention": "Needs attention",
       "verified": "Verified",
       "pending": "Verification pending",
@@ -7226,7 +7253,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
           translation_title: "Create a language menu",
           translation_method: "How to start this language",
           translation_auto: "Auto translate",
-          translation_auto_description: "Translate the default menu labels. Keep its structure and link destinations.",
+          translation_auto_description: "Translate the default menu labels with AI credits. Keep its structure and link destinations.",
           translation_clone: "Clone default menu",
           translation_clone_description: "Copy the default menu unchanged, then edit this language separately.",
           translation_empty: "Create empty menu",
@@ -7333,6 +7360,17 @@ Show a working preview and prepare a static Cloudflare deployment following the 
           image_url: "Image URL",
           destination: "Destination",
           html_content: "HTML content",
+          nav_menus: "Menus",
+          nav_footer_details: "Footer details",
+          store_identity_hint: "Store title and description come from Store information.",
+          edit_store_information: "Edit store information",
+          social_description: "Profile links shown in your store's footer and side menu. Each account saves on its own.",
+          social_added: "Added",
+          social_not_added: "Not added",
+          social_add: "Add {name}",
+          social_edit: "Edit {name}",
+          badges_description: "Up to three seals or certificates in your footer, as an image link or HTML. Each badge saves on its own.",
+          badge_empty: "Empty",
         },
 
         footer: {
@@ -16466,51 +16504,75 @@ Show a working preview and prepare a static Cloudflare deployment following the 
   shop_locations: {
     title: "Service countries",
     sub_title: "Choose where customers can buy from your store.",
-    restrictions_title: "Location restrictions",
-    restrictions_subtitle: "Control country availability and regional tax settings.",
-    simple_mode: "Simple mode",
+    nav: {
+      availability: "Availability",
+      reference: "Reference",
+      selected_count: "{count} selected",
+    },
+    restrictions_title: "Selling mode",
+    restrictions_subtitle:
+      "Choose whether every country can buy or only the countries you select.",
+    simple_mode: "Worldwide",
     simple_description:
-      "Customers in every country can buy. Country and state tax rates are unavailable.",
-    advanced_mode: "Advanced mode",
+      "Customers in every country can check out. Tax rates by country and state aren't available.",
+    advanced_mode: "Selected countries",
     advanced_description:
-      "Only selected countries can buy. Configure tax rates by country and state.",
+      "Only shipping addresses in the countries you select can check out. Set tax rates by country and state.",
     current_mode: "Current",
-    restriction_enabled: "Restriction enabled",
-    worldwide_access: "Worldwide access",
     customers: "Customers",
-    restriction: "Restriction",
-    remove_consequence:
-      "Removing this restriction allows purchases from every country.",
-    enable_consequence:
-      "Enabling restrictions starts with no countries selected.",
+    restriction: "Selected countries",
+    remove_consequence: "Clears your selected countries ({count}).",
+    enable_consequence: "Starts with no countries selected.",
     product_restriction_help:
       "You can also restrict individual products by country, state, city and ZIP code.",
     countries_title: "Countries",
     selected_summary: "{selected} of {total} countries selected",
+    worldwide_countries_summary: "All {total} countries can buy.",
     worldwide_summary:
-      "All countries are available. Enable restrictions to edit availability.",
+      "Choose Selected countries in Selling mode to edit this list.",
+    change_mode: "Change selling mode",
+    choose_countries: "Choose countries",
     unsaved_changes: "Unsaved country changes",
-    only_available: "Only available",
+    filter_label: "Show countries",
+    filter_all: "All",
+    only_available: "Can buy",
     country_availability: "Purchases from {country}",
-    enable_country: "Enable purchases from {country}",
-    disable_country: "Disable purchases from {country}",
-    available_worldwide: "Available worldwide",
     no_countries_selected:
-      "No countries are selected, so customers cannot buy.",
+      "No countries selected yet. Until you select at least one, checkout and SMS sign-in accept every country.",
     flow_summary: "Customers in selected countries can buy from {shop}.",
     worldwide_flow_summary: "Customers worldwide can buy from {shop}.",
     no_results_title: "No matching countries",
-    no_results_description:
-      "Try another search or clear the availability filter.",
-    delete_restriction: "Remove restriction",
-    set_restriction: "Enable restriction",
+    no_results_description: "Try another search or show all countries.",
+    delete_restriction: "Switch to worldwide",
+    set_restriction: "Limit to selected countries",
+    applies: {
+      title: "Where it applies",
+      subtitle: "Your country list controls these parts of your store.",
+      checkout: "Checkout",
+      checkout_description:
+        "Shipping addresses offer only the selected countries. Orders to other countries get no shipping quote and can't be paid.",
+      tax: "Tax rates",
+      tax_description: "Set a rate for each selected country and its states.",
+      tax_action: "Open Tax",
+      sms: "SMS sign-in",
+      sms_description:
+        "Verification codes go only to phone numbers in the selected countries.",
+      products: "Product restrictions",
+      products_description:
+        "Limit a product further by country, state, city and ZIP code within this list.",
+      dropshipping: "Dropshipping",
+      dropshipping_description:
+        "Reselling products needs at least one selected country.",
+      worldwide:
+        "With Worldwide, checkout and SMS sign-in accept every country.",
+    },
     notifications: {
       locations_update: "Location updated successfully.",
     },
     table: {
       country: "Country",
       currency: "Currency",
-      available: "Available",
+      available: "Can buy",
     },
   },
 
@@ -25833,11 +25895,14 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     flow_modern: {
       "page_title": "Store flow",
       "page_subtitle": "Configure sign-in, checkout, and customer withdrawal settings.",
-      "tabs": {
-        "login": "Login methods",
-        "checkout": "Checkout flow",
-        "form": "Checkout form",
-        "refund": "Refund policy"
+      "nav": {
+        "account": "Customer account",
+        "checkout": "Checkout",
+        "after": "After purchase",
+        "login": "Sign-in methods",
+        "cart": "After adding to cart",
+        "shipping": "Shipping address",
+        "form_fields": "{count} fields in the default form"
       },
       "login": {
         "title": "Customer sign-in",
@@ -25883,8 +25948,8 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         "current_page": "Current page",
         "same_page": "Stay on this page",
         "automatic_redirect": "Automatic redirect",
-        "journey_title": "Customer checkout journey",
-        "journey_subtitle": "Set the point at which customers sign in.",
+        "journey_title": "Sign-in timing",
+        "journey_subtitle": "Choose when customers sign in during a purchase.",
         "journey_help_label": "About checkout login timing",
         "journey_help": "These options change the position of sign-in in the purchase journey. Optional login lets customers complete payment before choosing to sign in.",
         "autosave": "Changes save automatically",
@@ -26049,7 +26114,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         }
       },
       "refund": {
-        "title": "Customer withdrawal",
+        "title": "Refund policy",
         "subtitle": "Set the withdrawal window and the policy shown on the order page.",
         "help": "Automatic withdrawal is available only for paid orders within the configured window and with a payment gateway that supports automatic refunds. Saving these settings does not refund an order.",
         "help_label": "About customer withdrawal",
@@ -26191,6 +26256,31 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       types_selected: "{count} selected",
       tab_setup: "Business model setup",
       tab_types: "Merchandise types",
+      nav_caption: "How you sell",
+      types_products: "Product types",
+      types_tools: "Sales tools",
+      read_only:
+        "You can view these settings. Changing them needs Settings write access.",
+      change: {
+        title: "Switching from {from} to {to}",
+        leave_wholesaler:
+          "Reselling turns off for your products, and their copies in reseller stores are closed.",
+        leave_marketplace:
+          "Marketplace features turn off for this store. Your vendors and marketplace settings are kept.",
+        general:
+          "Saving updates the selling and fulfillment tools for the new model.",
+      },
+      save_bar: {
+        no_changes: "No unsaved changes",
+        unsaved: "Unsaved changes",
+        blocked: "Complete the requirements to switch",
+        empty_types: "Select at least one type",
+        discard: "Discard",
+      },
+      notifications: {
+        model_saved: "Business model updated.",
+        types_saved: "Merchandise types updated.",
+      },
       models: {
         normal: {
           title: "Normal Store",
