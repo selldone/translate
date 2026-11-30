@@ -7155,6 +7155,10 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         page_title: "Store information",
         page_subtitle: "Manage your store’s identity and public details.",
         seo_preview_subtitle: "How your store may appear in search results.",
+        nav: {
+          identity: "Identity",
+          details: "Public details",
+        },
         name_locked_help:
           "After changing this name, use Auto Fix or reconnect your payment services to update their webhook URLs.",
         title_input_message: "Your public business name, visible to customers.",
@@ -7750,7 +7754,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       add_help: "Add a specification at the end of the current list. Values are plain text.",
       replace: "Replace draft",
       replace_help: "This replaces all current specifications in the draft. Save & Continue applies them to the product.",
-      quota: "Generation uses your AI token allowance, even if you discard the result.",
+      quota: "Generation uses AI credits, even if you discard the result.",
       ai_help: "Use the product’s raw information. Review the result before replacing your draft.",
       auto_context: "Product name and description are included automatically.",
       source_empty: "This product has no specifications. Replacing will clear the current draft.",
@@ -7997,7 +8001,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       upscale_help: 'Improve the resolution and replace the main image immediately.',
       remove_bg_help: 'Remove the background and replace the main image after confirmation.',
       reimagine_help: 'Generate a new image and add it to the gallery. Your main image stays the same.',
-      ai_quota: 'AI tools use your shop’s background-removal allowance. A successful uncached result uses one request.',
+      ai_quota: 'AI image tools use AI credits for each new result. A result that was already generated is reused without using credits.',
       gallery_title: 'Product gallery',
       gallery_intro: 'Shared by all variants. Drag the handles to arrange images.',
       image_count: '{count} images',
@@ -9458,6 +9462,13 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     premium_user_only: "Premium Users",
     target_language: "Target language",
     auto_credit_hint: "Automatic translation uses AI credits.",
+    auto_all_action: "Translate all",
+    auto_all_hint: "Fills every empty language from the default text in one step.",
+    all_filled: "Every language has text. Clear a field to translate it again.",
+    translate_one: "Translate to {language}",
+    translated: "Translated",
+    progress: "{count} of {total} languages translated",
+    source: "Default text · {language}",
   },
 
   /** {@see BProductProfileInclude} **/
@@ -26472,7 +26483,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     },
     guide: {
       title: "Daily quota is different from your license limit",
-      body: "Most quotas increase only after a new item is successfully created. Edits, restores, failed actions, and deletes normally use nothing; deleting an item does not return capacity. Orders, product imports, and AI services follow the expanded rules below. Current-count limits in your license can still apply independently. If you need more daily capacity, upgrade the shop license or contact Selldone for a custom allowance.",
+      body: "Most quotas increase only after a new item is successfully created. Edits, restores, failed actions, and deletes normally use nothing; deleting an item does not return capacity. Orders and product imports follow the expanded rules below. Current-count limits in your license can still apply independently. If you need more daily capacity, upgrade the shop license or contact Selldone for a custom allowance.",
     },
     groups: {
       all: {
@@ -26498,10 +26509,6 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         title: "Orders & community",
         description:
           "Counted order events and activity in your shop community.",
-      },
-      ai: {
-        title: "AI services",
-        description: "Measured AI usage and image background removal.",
       },
       other: {
         title: "Other",
@@ -26535,10 +26542,6 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         "Standard, Avocado, and Hyper orders use one unit the first time an open order becomes Reserved or COD. A seller-created Avocado order that starts Reserved and a newly created Reserved subscription basket use one unit on creation. Retries and later status changes do not count again, and cancellation, expiry, or refund does not return the unit.",
       pos_order:
         "A POS order uses one unit the first time it moves from Open to Reserved or COD. Retries and later status changes do not count again, and cancellation does not return the unit.",
-      ai_tokens:
-        "This is an aggregate AI usage allowance. Supported provider calls are checked using an estimate and then add the actual returned tokens; legacy AI translation can add its character-by-language unit. Some speech-to-text paths are not currently included.",
-      bg_remove:
-        "A provider-backed background removal uses one unit when the result is not already cached. Reusing a cached result uses zero units.",
       unknown:
         "This quota exists in the shared registry, but its counting rule has not been documented in this version of the dashboard.",
     },
@@ -26636,16 +26639,6 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         title: "Blog post",
         description:
           "New blog posts, including onboarding clones. Editing an existing post does not count.",
-      },
-      AITokens: {
-        title: "AI tokens",
-        description:
-          "Aggregate AI usage: returned tokens for supported provider calls, plus the legacy unit used by AI translation.",
-      },
-      BgRemove: {
-        title: "AI background removal",
-        description:
-          "Provider-backed background removals. A cached result does not use quota.",
       },
       Vendor: {
         title: "Vendor",

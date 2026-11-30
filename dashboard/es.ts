@@ -9678,7 +9678,7 @@ export default {
     },
     guide: {
       title: "La cuota diaria es diferente del límite de tu licencia",
-      body: "La mayoría de las cuotas aumentan solo cuando se crea correctamente un nuevo elemento. Las ediciones, restauraciones, acciones fallidas y eliminaciones normalmente no consumen nada; eliminar un elemento no devuelve capacidad. Los pedidos, las importaciones de productos y los servicios de IA siguen las reglas ampliadas que se indican a continuación. Los límites de recuento actual de tu licencia pueden seguir aplicándose de forma independiente. Si necesitas más capacidad diaria, mejora la licencia de la tienda o contacta con Selldone para obtener una asignación personalizada.",
+      body: "La mayoría de las cuotas aumentan solo cuando se crea correctamente un nuevo elemento. Las ediciones, restauraciones, acciones fallidas y eliminaciones normalmente no consumen nada; eliminar un elemento no devuelve capacidad. Los pedidos y las importaciones de productos siguen las reglas ampliadas que se indican a continuación. Los límites de recuento actual de tu licencia pueden seguir aplicándose de forma independiente. Si necesitas más capacidad diaria, mejora la licencia de la tienda o contacta con Selldone para obtener una asignación personalizada.",
     },
     groups: {
       catalog: {
@@ -9701,10 +9701,6 @@ export default {
         title: "Pedidos y comunidad",
         description:
           "Eventos de pedido contabilizados y actividad en la comunidad de tu tienda.",
-      },
-      ai: {
-        title: "Servicios de IA",
-        description: "Uso medido de IA y eliminación de fondo de imágenes.",
       },
       other: {
         title: "Otros",
@@ -9738,10 +9734,6 @@ export default {
         "Los pedidos estándar, de Avocado y de Hyper consumen una unidad la primera vez que un pedido abierto pasa a Reservado o COD. Un pedido de Avocado creado por el vendedor que empieza como Reservado y un carrito de suscripción recién creado como Reservado consumen una unidad al crearse. Los reintentos y los cambios de estado posteriores no vuelven a contar, y la cancelación, la expiración o el reembolso no devuelven la unidad.",
       pos_order:
         "Un pedido de POS consume una unidad la primera vez que pasa de Abierto a Reservado o COD. Los reintentos y los cambios de estado posteriores no vuelven a contar, y la cancelación no devuelve la unidad.",
-      ai_tokens:
-        "Esta es una asignación agregada de uso de IA. Las llamadas a proveedores compatibles se comprueban con una estimación y luego se suman los tokens reales devueltos; la traducción con IA heredada puede sumar su unidad de caracteres por idioma. Algunas rutas de voz a texto no están incluidas actualmente.",
-      bg_remove:
-        "Una eliminación de fondo realizada por un proveedor consume una unidad cuando el resultado no está ya en caché. Reutilizar un resultado en caché consume cero unidades.",
       unknown:
         "Esta cuota existe en el registro compartido, pero su regla de recuento no se ha documentado en esta versión del panel.",
     },
@@ -9839,16 +9831,6 @@ export default {
         title: "Entrada del blog",
         description:
           "Nuevas entradas del blog, incluidas las clonadas durante la configuración inicial. Editar una entrada existente no cuenta.",
-      },
-      AITokens: {
-        title: "Tokens de IA",
-        description:
-          "Uso agregado de IA: tokens devueltos por las llamadas a proveedores compatibles, más la unidad heredada que usa la traducción con IA.",
-      },
-      BgRemove: {
-        title: "Eliminación de fondo con IA",
-        description:
-          "Eliminaciones de fondo realizadas por un proveedor. Un resultado en caché no consume cuota.",
       },
       Vendor: {
         title: "Vendedor",
