@@ -547,7 +547,7 @@ export default {
         approval_controls: "Approval controls for sensitive changes",
       },
       workflow: {
-        label: "Illustrative workflow",
+        label: "From request to approval",
         title: "Work from the AI you already use.",
         supported_agents_aria: "AI agent examples",
         prompt_label: "Example request",
@@ -558,6 +558,13 @@ export default {
           products: "Products",
           operations: "Operations",
         },
+        details: {
+          storefront: "Landing page",
+          products: "Summer collection",
+          operations: "Inventory update",
+        },
+        draft_tag: "Draft",
+        approve_action: "Approve",
         steps_aria: "Request workflow steps",
         steps: {
           understand: {

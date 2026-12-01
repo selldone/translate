@@ -547,7 +547,7 @@ export default {
         approval_controls: "Controles de aprobación para cambios sensibles",
       },
       workflow: {
-        label: "Flujo de trabajo ilustrativo",
+        label: "De la solicitud a la aprobación",
         title: "Trabaja desde la IA que ya usas.",
         supported_agents_aria: "Ejemplos de agentes de IA",
         prompt_label: "Solicitud de ejemplo",
@@ -558,6 +558,13 @@ export default {
           products: "Productos",
           operations: "Operaciones",
         },
+        details: {
+          storefront: "Página de destino",
+          products: "Colección de verano",
+          operations: "Actualización de inventario",
+        },
+        draft_tag: "Borrador",
+        approve_action: "Aprobar",
         steps_aria: "Pasos del flujo de trabajo de la solicitud",
         steps: {
           understand: {

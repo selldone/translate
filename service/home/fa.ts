@@ -543,7 +543,7 @@ export default {
         approval_controls: "تأیید شما برای تغییرات حساس",
       },
       workflow: {
-        label: "نمونه گردش کار",
+        label: "از درخواست تا تأیید شما",
         title:
           "با همان ابزار هوش مصنوعی‌ای کار کنید که همین حالا استفاده می‌کنید.",
         supported_agents_aria: "نمونه عامل‌های هوش مصنوعی قابل اتصال",
@@ -555,6 +555,13 @@ export default {
           products: "محصولات",
           operations: "عملیات",
         },
+        details: {
+          storefront: "صفحه فرود",
+          products: "کالکشن تابستان",
+          operations: "به‌روزرسانی موجودی",
+        },
+        draft_tag: "پیش‌نویس",
+        approve_action: "تأیید",
         steps_aria: "مراحل اجرای درخواست",
         steps: {
           understand: {
