@@ -22,11 +22,13 @@ export default {
     contact_us: "Contact us",
     about_us: "About Selldone",
     supported_countries_and_payments:"Supported Countries and Payments",
+    integrations: "Integrations",
     sms_providers: "SMS Providers",
     email_providers: "Email Providers",
     payment_gateways: "Payment Gateways",
     pod_dropshipping: "POD & Dropshipping",
     shipping_services: "Shipping Services",
+    apps_marketplace: "App Marketplace",
 
     affiliate_program:'Affiliate Program',
     business_idea:"Business Ideas",
@@ -56,7 +58,7 @@ export default {
           { title: "What is Selldone?", to: { name: "WhatIsSelldone" } },
           { title: "Selldone Community", to: { name: "CommunityHomePage" } },
 
-          { title: "Help", to: { name: "Helps" } },
+          { title: "Help Center", to: { name: "Helps" } },
           { title: "Blog", to: { name: "Blogs" } },
           { title: "FAQ", to: { name: "FAQ" } },
 
@@ -72,11 +74,11 @@ export default {
           { title: "Staff & Scale", to: { name: "Landing_Staffs" } },
           { title: "Marketing Tools", to: { name: "Landing_Marketing" } },
           {
-            title: "Processing Center",
+            title: "Order Processing",
             to: { name: "Landing_OrderProcessing" },
           },
           { title: "Incentives & Clubs", to: { name: "Landing_Incentives" } },
-          { title: "Payment Solution", to: { name: "Landing_Auditing" } },
+          { title: "Payments & Accounting", to: { name: "Landing_Auditing" } },
           { title: "Commerce AI", to: { name: "Landing_AI" } },
         ],
       },

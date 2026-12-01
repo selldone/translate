@@ -150,6 +150,12 @@ export default {
     zip_pin_input: "شهر / محله",
     zip_pin_not_available_msg: "در این مکان موجود نیست!",
     zip_pin_placeholder: "محل خود را انتخاب کنید...",
+    sales_location: "از کجا خرید می‌کنید؟",
+    sales_location_country: "کشور",
+    sales_location_state: "ایالت یا استان",
+    sales_location_postal: "کد پستی",
+    sales_location_use: "انتخاب این مکان",
+    sales_location_saved: "مکان انتخاب شد",
   },
 
   /** @see StorefrontPageProduct **/

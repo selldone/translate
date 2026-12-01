@@ -149,6 +149,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "Not available in this location!",
     zip_pin_placeholder: "Select ZIP/PIN Code...",
+    sales_location: "Where are you buying from?",
+    sales_location_country: "Country",
+    sales_location_state: "State or region",
+    sales_location_postal: "ZIP or postal code",
+    sales_location_use: "Use this location",
+    sales_location_saved: "Location selected",
   },
 
   /** @see StorefrontPageProduct **/

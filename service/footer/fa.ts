@@ -22,11 +22,13 @@ export default {
     about_us: "درباره سلدان",
 
     supported_countries_and_payments:"کشورها و روش های پرداخت پشتیبانی شده",
+    integrations: "یکپارچه‌سازی‌ها",
     sms_providers: "سرویس‌های پیامک",
     email_providers: "سرویس‌های ایمیل",
     payment_gateways: "درگاه‌های پرداخت",
     pod_dropshipping: "چاپ سفارشی و دراپ‌شیپینگ",
     shipping_services: "سرویس‌های ارسال",
+    apps_marketplace: "بازار اپلیکیشن‌ها",
 
     affiliate_program: 'برنامه همکاری در فروش',
     business_idea: "ایده‌های کسب و کار",
@@ -54,7 +56,7 @@ export default {
         items: [
           { title: "سلدان چیست؟", to: { name: "WhatIsSelldone" } },
           { title: "انجمن سلدان", to: { name: "CommunityHomePage" } },
-          { title: "راهنما سرویس", to: { name: "Helps" } },
+          { title: "مرکز راهنما", to: { name: "Helps" } },
           { title: "وبلاگ", to: { name: "Blogs" } },
           { title: "سوالات متداول", to: { name: "FAQ" } },
 
@@ -63,17 +65,17 @@ export default {
         ],
       },
       {
-        title: "ویژگی ها",
+        title: "ویژگی‌ها",
         items: [
-          { title: "ویژگی ها و مزایا", to: { name: "Landing_Features" } },
+          { title: "ویژگی‌ها و مزایا", to: { name: "Landing_Features" } },
           { title: "مدیریت کارمندان", to: { name: "Landing_Staffs" } },
-          { title: "ابزارهای مارکتینگ", to: { name: "Landing_Marketing" } },
-          { title: "مرکز پردازش", to: { name: "Landing_OrderProcessing" } },
+          { title: "ابزارهای بازاریابی", to: { name: "Landing_Marketing" } },
+          { title: "پردازش سفارش‌ها", to: { name: "Landing_OrderProcessing" } },
           {
-            title: "مشوق ها و باشگاه مشتریان",
+            title: "مشوق‌ها و باشگاه مشتریان",
             to: { name: "Landing_Incentives" },
           },
-          { title: "حسابرسی و مدیریت مالی", to: { name: "Landing_Auditing" } },
+          { title: "پرداخت و حسابداری", to: { name: "Landing_Auditing" } },
           { title: "هوش مصنوئی", to: { name: "Landing_AI" } },
         ],
       },
@@ -83,32 +85,34 @@ export default {
           { title: "NFT", to: { name: "Landing_NFT" } },
           { title: "آووکادو", to: { name: "AvocadoHomePage" } },
           { title: "موتور SEO", to: { name: "Landing_SEO" } },
-          { title: "گزارش دهی هوشمند", to: { name: "Landing_SmartReport" } },
-          { title: "هاست ابری", to: { name: "Landing_Cloud" } },
+          { title: "گزارش‌دهی هوشمند", to: { name: "Landing_SmartReport" } },
+          { title: "میزبانی ابری", to: { name: "Landing_Cloud" } },
           { title: "لجستیک و فروش", to: { name: "Landing_Logistic" } },
           { title: "مستندات API", to: { name: "DocHome" } },
         ],
       },
       {
-        title: "سرویس ها",
+        title: "سرویس‌ها",
         items: [
-          { title: "لیست قیمت", to: { name: "OPagePrice" } },
-          { title: "اپلیکیشن ها", to: { name: "AppStore_List" } },
-          { title: "اپلیکیشن ساز", to: { name: "Landing_AppBuilder" } },
-          { title: "صفحه لندینگ ساز", to: { name: "Landing_PageBuilder" } },
+          { title: "پلن‌ها و قیمت‌ها", to: { name: "OPagePrice" } },
+          { title: "اپلیکیشن‌ها", to: { name: "AppStore_List" } },
+          { title: "اپلیکیشن‌ساز", to: { name: "Landing_AppBuilder" } },
+          { title: "صفحه‌ساز", to: { name: "Landing_PageBuilder" } },
 
           {
             title: "اتوماسیون و اینترنت اشیا",
             to: { name: "Landing_Automation" },
           },
-          { title: "انجمن ساز", to: { name: "Landing_Community" } },
-          { title: "کتاب راهنمای فروش", to: { name: "Handbooks" } },
+          { title: "انجمن‌ساز", to: { name: "Landing_Community" } },
+          { title: "کتاب‌های راهنمای فروش", to: { name: "Handbooks" } },
 
         ],
       },
     ],
     copyright:
       "استفاده از مطالب سلدان فقط برای مقاصد غیرتجاری و با ذکر منبع (لینک به همراه نام) بلامانع است. کلیه حقوق این سایت متعلق به گروه سلدان می‌باشد.",
+
+    red_alert: "هشدار قرمز",
   },
 
   admin_footer: {
