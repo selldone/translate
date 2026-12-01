@@ -1530,6 +1530,7 @@ export default {
       sample_retry: "Retry loop",
       sample_parallel: "Parallel paths",
       sample_complex: "Order workflow",
+      sample_decision: "Decision tree",
       desktop: "Desktop",
       mobile: "Mobile",
       copy_ai_prompt: "Copy AI prompt",

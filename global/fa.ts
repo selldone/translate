@@ -1398,6 +1398,7 @@ export default {
       sample_retry: "چرخهٔ تلاش مجدد",
       sample_parallel: "مسیرهای موازی",
       sample_complex: "فرایند سفارش",
+      sample_decision: "درخت تصمیم",
       desktop: "دسکتاپ",
       mobile: "موبایل",
       copy_ai_prompt: "کپی پرامپت هوش مصنوعی",
