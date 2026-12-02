@@ -59,6 +59,28 @@ export default {
       refresh_error: "Connection status couldn’t be refreshed. Try again.",
       refresh: "Check connection",
       manage: "Manage AI connections & permissions",
+      layout_title: "Design your custom layout with AI",
+      layout_description: "Send this prompt to your connected agent. It asks about your business, designs a layout from the official Selldone storefront, then deploys it to Selldone and assigns it to this store.",
+      layout_prompt_label: "Prompt for your AI agent",
+      layout_prompt: `Connect to my Selldone shop {shop} through MCP using OAuth.
+
+I want you to create a custom storefront layout designed for my business. Before you start, ask me what my business is: what I sell, who my customers are and the style I want. Wait for my answers.
+
+Then clone the official Selldone storefront from https://github.com/selldone/storefront and read the repository’s AI agent instructions first. Design a polished, responsive and accessible layout for my business, using my real catalog and shop settings. Keep the cart, checkout, customer accounts and localization working.
+
+Test the shopping flows and show me a preview. After I approve it, deploy the layout to Selldone using the repository’s documented publishing workflow, then assign it to my shop {shop} in Selldone through the Selldone MCP, as the shop’s default storefront layout.`,
+      copy_prompt: "Copy prompt",
+      prompt_fallback: "Copy wasn’t available. The prompt is selected for manual copying.",
+      layout_repo: "Official storefront on GitHub",
+      offer_eyebrow: "Free for a limited time",
+      offer_badge: "Free",
+      offer_title: "Your custom layout is on us",
+      offer_body: "Create one custom layout and assign it to as many of your stores as you want, free of charge. This offer is available for a limited time.",
+      offer_layout: "1 custom layout",
+      offer_stores: "Unlimited stores",
+      offer_hosting: "Hosted by Selldone",
+      offer_more: "Need more layouts? Just subscribe to Premium for $8 a month.",
+      offer_premium: "See Premium",
     },
     step_customize: "Customize website",
     step_business: "Business model",
