@@ -29,6 +29,7 @@ export default {
     pod_dropshipping: "POD & Dropshipping",
     shipping_services: "Shipping Services",
     apps_marketplace: "App Marketplace",
+    tax_calculation: "Tax Calculation",
 
     affiliate_program:'Affiliate Program',
     business_idea:"Business Ideas",

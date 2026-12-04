@@ -644,6 +644,14 @@ Finally, ask me for my own domain. Add it to my shop {shop} through the Selldone
     },
   },
 
+  video_titles: {
+    working_with_selldone: "Getting started with Selldone (20 min)",
+    no_plugins: "Why Selldone works without plugins",
+    how_it_works: "What Selldone is and how it works",
+    overview: "A quick tour of Selldone",
+    printful: "Create a Printful store in 60 seconds",
+    printify: "Create a Printify store in 60 seconds",
+  },
   name: "Setup",
   overview: {
     title: "Overview",

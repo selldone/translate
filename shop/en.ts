@@ -262,6 +262,22 @@ export default {
   order_page: {
     title: "Order",
 
+    credit_notes: {
+      title: "Credit notes",
+      invoice: "Original invoice",
+      issued: "Issued {date}",
+      full: "Full refund",
+      partial: "Partial refund",
+      preview: "View PDF",
+      preview_named: "View PDF for credit note {number}",
+      download: "Download PDF",
+      download_named: "Download PDF for credit note {number}",
+      unavailable: "Credit notes could not be loaded.",
+      denied: "Credit notes are unavailable with this order access.",
+      pdf_unavailable: "This PDF could not be opened. Try again.",
+      retry: "Retry",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Payment",
@@ -456,6 +472,23 @@ export default {
 
     billing_business_desc: "It's a business account with a TAX number.",
     billing_personal_desc: "It's a personal account.",
+    business_vat: {
+      enter_details: "Enter billing details",
+      street_address: "Street address",
+      number_hint: "For EU VAT verification, include the country prefix.",
+      verification_details:
+        "Verifying sends your VAT number and business details to the EU VAT Information Exchange System (VIES).",
+      verify: "Verify VAT number",
+      complete_details: "Enter your registered business name and full billing address to verify.",
+      verified: "VAT number and business details verified. Standard tax rules apply to this order.",
+      reverse_charge: "VAT verified. Reverse charge applies to eligible items in this order.",
+      invalid: "The VAT number could not be validated. Check the number and country. Standard tax rules apply.",
+      unavailable: "VAT verification is temporarily unavailable. Standard tax rules apply.",
+      identity_unconfirmed: "VIES could not confirm these business details. Check your registered name and address. Standard tax rules apply.",
+      not_eligible: "This order does not qualify for EU VAT verification. Standard tax rules apply.",
+      save_failed: "Your billing changes could not be saved.",
+      retry_save: "Retry saving",
+    },
 
     no_billing_title: "No billing",
     no_billing_desc: "Leave billing address empty.",
@@ -769,6 +802,13 @@ export default {
     retrieve_dialog_title: "Retrieve external order",
     address_included: "Share basket items + Address",
     address_excluded: "Share only basket items",
+    shared_cart_title: "Your shared cart",
+    shared_cart_help: "Review these products and add them to your cart when you're ready.",
+    shared_cart_quantity: "Quantity: {count}",
+    shared_cart_action: "Add to my cart",
+    shared_cart_added: "Items added to your cart",
+    shared_cart_add_failed: "The items could not be added. Please try again.",
+    shared_cart_unavailable: "This cart link is unavailable. Ask the store to send you a new link.",
   },
 
   /** {@see ProductVariantsView} **/

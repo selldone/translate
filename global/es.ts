@@ -1461,6 +1461,16 @@ export default {
       "embed_caption_placeholder": "Introduce un título (opcional)",
       "images_caption_placeholder": "Introduce un título para esta imagen ..",
     },
+    "search_console": {
+      "title": "Google Search Console",
+      "retry": "Volver a intentar",
+      "details": "Detalles",
+      "page": "Página",
+      "impressions": "Impresiones",
+      "clicks": "Clics",
+      "ctr": "CTR",
+      "empty_dimension": "No hay resultados en esta vista.",
+    },
   },
   "article_report": {
     "inappropriate": "El contenido de este artículo es inapropiado.",

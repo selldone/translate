@@ -46,8 +46,8 @@ export default {
       loading: "در حال دریافت آدرس MCP…",
       unavailable: "آدرس MCP در دسترس نیست؛ دوباره بررسی کنید.",
       add_title: "سلدان را به {provider} اضافه کنید",
-      add_chatgpt: "در ChatGPT یک سرور MCP سفارشی اضافه کنید؛ آدرس را وارد کنید، OAuth را انتخاب و اتصال را نصب کنید.",
-      add_claude: "در Claude به Customize و سپس Connectors بروید؛ یک اتصال سفارشی اضافه و آدرس را وارد کنید.",
+      add_chatgpt: "در ChatGPT یک سرور MCP سفارشی اضافه کنید. نشانی را جای‌گذاری کنید، OAuth را انتخاب کنید و اتصال را نصب کنید.",
+      add_claude: "در Claude مسیر Customize → Connectors را باز کنید. یک کانکتور سفارشی اضافه کنید و نشانی را جای‌گذاری کنید.",
       add_custom: "در برنامه‌ای که از MCP پشتیبانی می‌کند، یک سرور راه دور با این آدرس اضافه و احراز هویت OAuth را انتخاب کنید.",
       provider_guide: "راهنمای اتصال {provider}",
       authorize_title: "ورود، تأیید دسترسی و شروع گفتگو",
@@ -639,6 +639,14 @@ export default {
     },
   },
 
+  video_titles: {
+    working_with_selldone: "شروع کار با سلدان (۲۰ دقیقه)",
+    no_plugins: "چرا سلدان به افزونه نیاز ندارد",
+    how_it_works: "سلدان چیست و چطور کار می‌کند؟",
+    overview: "آشنایی سریع با سلدان",
+    printful: "ساخت فروشگاه Printful در ۶۰ ثانیه",
+    printify: "ساخت فروشگاه Printify در ۶۰ ثانیه",
+  },
   name: "راه اندازی",
   overview: {
     title: "نمای کلی",

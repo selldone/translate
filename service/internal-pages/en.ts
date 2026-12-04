@@ -2462,4 +2462,347 @@ export default {
     },
   },
 
+  tax_page: {
+    meta_title: "Tax Calculation for Every Country — Sales Tax, VAT & GST",
+    hero: {
+      eyebrow: "Tax engine",
+      title: "The right tax on every order,",
+      title_accent: "in every country you sell to.",
+      lead: "Selldone works out sales tax, VAT and GST at checkout from the buyer's address, keeps consumer and business rates apart and follows the rules you set for each product. Start from built-in reference rates, then tune them to where you're registered.",
+      explore: "Look up a country",
+      how: "See how it's calculated",
+      facts: {
+        countries: "Countries & territories",
+        regions: "State & province rules",
+        eu: "EU VAT countries",
+        methods: "Ways to calculate",
+      },
+      art: {
+        checkout: "Checkout",
+        subtotal: "Subtotal",
+        total: "Total",
+        included: "Included in price",
+        added: "Added at checkout",
+        rule_country: "Matched: country rule",
+        rule_state: "Matched: state rule",
+        rule_province: "Matched: province rule",
+        items: {
+          shirt: "Linen shirt",
+          mug: "Ceramic mug",
+        },
+        places: {
+          ca: { city: "Toronto", region: "Ontario", label: "HST" },
+          de: { city: "Munich", region: "Bavaria", label: "VAT" },
+          us: { city: "San Diego", region: "California", label: "Sales tax" },
+          au: { city: "Sydney", region: "New South Wales", label: "GST" },
+        },
+      },
+    },
+    how: {
+      eyebrow: "How it's calculated",
+      title: "From cart to tax line,",
+      title_accent: "in the right order.",
+      lead: "Every item in the cart takes the same short path. The result is a tax line your buyer can read and a record you can stand behind.",
+      flow_label: "How Selldone calculates tax for one item",
+      steps: {
+        switch: {
+          title: "Tax is on for your store",
+          text: "Nothing is charged until you turn tax on in your store settings.",
+        },
+        rule: {
+          title: "The product's tax profile",
+          text: "Each item uses its own tax profile, or your store's default rule.",
+        },
+        method: {
+          title: "The profile's method",
+          text: "A fixed rate, a rate by location or a quote from Stripe Tax.",
+        },
+        location: {
+          title: "The buyer's location",
+          text: "The billing address, or the delivery address when there's no billing address. The most specific rule wins.",
+        },
+        line: {
+          title: "The tax line",
+          text: "Added on top or taken out of a tax-inclusive price, at the consumer or business rate.",
+        },
+      },
+      chips: {
+        fixed: "Fixed",
+        location: "By location",
+        external: "Stripe Tax",
+        country: "Canada",
+        region: "Ontario",
+        override: "Your override",
+        result: "HST 13%",
+        shipping: "+ Shipping tax",
+      },
+      points: {
+        snapshot: {
+          title: "A record on every line.",
+          text: "Each order item keeps the country, region, rate and rule it was taxed with, and your tax number prints on PDF invoices.",
+        },
+        mixed: {
+          title: "Mixed carts, handled.",
+          text: "Clothes, groceries and a digital course can each follow a different profile in one checkout.",
+        },
+        aliases: {
+          title: "Addresses as buyers write them.",
+          text: "Regions match by name, code or local spelling: Ontario or ON, Quebec or Québec, even state names in local scripts.",
+        },
+      },
+    },
+    systems: {
+      eyebrow: "Every tax system",
+      title: "Built for how each country",
+      title_accent: "actually taxes.",
+      lead: "Some countries tax by state, some by province, many once at the national level, and plenty treat business buyers differently. Selldone's rules follow the shape of each system instead of forcing one flat rate on all of them.",
+      view: "View rates",
+      view_aria: "View tax rates for {country}",
+      cards: {
+        us: {
+          tag: "Sales tax",
+          title: "United States",
+          text: "Sales tax is set state by state. Selldone matches the buyer's state by name or two-letter code, and you can override any state to match where you collect.",
+        },
+        ca: {
+          tag: "GST · HST · PST",
+          title: "Canada",
+          text: "Every province and territory has its own rule, so federal, harmonized and provincial rates follow the buyer's address.",
+        },
+        in: {
+          tag: "GST",
+          title: "India",
+          text: "A rule for every state and union territory, matched by name, code or the state's name in its own script.",
+        },
+        eu: {
+          tag: "VAT",
+          title: "European Union",
+          text: "Each member state has its own VAT rule, with consumer and business rates kept separate so B2B sales can follow their own rate.",
+        },
+        world: {
+          tag: "VAT · GST",
+          title: "Everywhere else",
+          text: "From the UK and Australia to Japan, Singapore and the UAE, national VAT, GST and consumption taxes are ready as country rules.",
+        },
+        fixed: {
+          tag: "Simple",
+          title: "One fixed rate",
+          text: "Selling in one market? Set one rate for items and one for shipping, and skip location rules altogether.",
+        },
+      },
+      chips: {
+        in_script: "తెలంగాణ",
+        in_match: "Telangana",
+        consumer_vat: "Consumer VAT",
+        business_vat: "Business VAT",
+        vat: "VAT",
+        gst: "GST",
+        consumption: "Consumption tax",
+        items: "Item rate",
+        shipping: "Shipping rate",
+      },
+      counts: {
+        us: "{count} state & district rules",
+        ca: "{count} province & territory rules",
+        in: "{count} state & territory rules",
+        eu: "{count} member states",
+        world: "{count} countries & territories",
+      },
+    },
+    rates: {
+      eyebrow: "Reference rates",
+      title: "Look up any country",
+      title_accent: "and every region in it.",
+      lead: "These are the reference rates a new store starts from. Pick a country to see its national rate, its consumer and business rates and every state or province rule.",
+      loading: "Loading tax rates",
+      country: "Country",
+      failed: "We couldn't load the rates for this country.",
+      retry: "Try again",
+      eu: "EU member",
+      regional_count: "{count} regional rules",
+      standard: "Standard rate",
+      standard_hint: "Same for consumers and businesses",
+      fallback: "Country default",
+      fallback_hint: "Used where no regional rule matches",
+      consumers: "Consumers",
+      businesses: "Businesses",
+      shipping: "Shipping",
+      by_region: "There's no national rate here. Tax follows the regional rules below.",
+      no_rate: "There's no standard rate for this country in the reference. Add your own in your store's tax settings.",
+      regional_title: "Regional rules",
+      filter: "Filter regions",
+      show_all: "Show all {count} regions",
+      show_less: "Show fewer",
+      business_short: "Business {rate}",
+      no_match: "No region matches “{query}”.",
+      note: "Reference rates for planning, not tax advice. Rates change and your obligations depend on where you're registered, so keep, override or replace any rate in your store's tax settings.",
+      types: {
+        State: "State",
+        Province: "Province",
+        Territory: "Territory",
+        Region: "Region",
+      },
+    },
+    rules: {
+      eyebrow: "Your rules",
+      title: "Start from the reference.",
+      title_accent: "Then make it yours.",
+      lead: "Reference rates get you selling on day one. Tax profiles, overrides and fixed rates let you match exactly what you're registered for.",
+      points: {
+        profiles: {
+          title: "Tax profiles for product groups.",
+          text: "Food, books or digital services can each have their own method and rates, and every product picks its profile.",
+        },
+        overrides: {
+          title: "Overrides by country and region.",
+          text: "Change the rate, business rate, shipping rate or label of any country or region, for your default rule or for one profile.",
+        },
+        fixed: {
+          title: "A fixed rate when that's all you need.",
+          text: "One rate for items and one for shipping, with prices shown tax-included or tax-added.",
+        },
+        pos: {
+          title: "Separate in-store rates.",
+          text: "Your POS has its own rate and its own included or added setting for counter sales.",
+        },
+      },
+      art: {
+        methods: {
+          location: "By location",
+          external: "Stripe Tax",
+        },
+        default: {
+          name: "Default",
+          meta: "Reference rates for every country",
+          product1: "Hoodies",
+          product2: "Sneakers",
+        },
+        food: {
+          name: "Food & beverages",
+          meta: "Reduced rates where they apply",
+          override: "Germany",
+          product1: "Coffee beans",
+          product2: "Olive oil",
+        },
+        digital: {
+          name: "Digital services",
+          meta: "Quoted per address by Stripe",
+          product1: "Online course",
+        },
+      },
+    },
+    calculator: {
+      title: "Added or included? Try it.",
+      lead: "See how the same price and rate become a tax line in each mode.",
+      price: "Price",
+      rate: "Tax rate",
+      mode: "How prices are shown",
+      modes: {
+        added: {
+          title: "Tax added",
+          text: "Tax goes on top at checkout.",
+        },
+        included: {
+          title: "Tax included",
+          text: "The price already contains the tax.",
+        },
+      },
+      net: "Before tax",
+      tax: "Tax",
+      total: "Buyer pays",
+      formula: {
+        added: "tax = price × rate",
+        included: "tax = price × rate ÷ (1 + rate)",
+      },
+      note: "One item, before shipping and discounts. When your default rule includes tax, every tax profile includes it too.",
+      price_invalid: "Enter a price of 0 or more.",
+      rate_invalid: "Enter a rate from 0 to 100.",
+    },
+    stripe: {
+      eyebrow: "External calculation",
+      title: "Need a specialist?",
+      title_accent: "Plug in Stripe Tax.",
+      lead: "Switch any tax profile to Stripe Tax and Stripe quotes its products at checkout, while the rest of the cart keeps your Selldone rules.",
+      docs: "Stripe Tax documentation",
+      new_tab: "opens in a new tab",
+      points: {
+        connect: {
+          title: "Runs on your Stripe gateway.",
+          text: "Turn on a Stripe payment gateway in your store, then choose Stripe Tax as a profile's method.",
+        },
+        code: {
+          title: "A tax code per profile.",
+          text: "Add a Stripe product tax code, such as txcd_10000000, so Stripe classifies those products correctly.",
+        },
+        cache: {
+          title: "Fast, repeatable quotes.",
+          text: "A quote is reused for 24 hours while the address and the cart stay the same.",
+        },
+        status: {
+          title: "Every line explains itself.",
+          text: "Each order line keeps how it was taxed, with a status message, so you can see where every amount came from.",
+        },
+      },
+      art: {
+        checkout: "Checkout",
+        address: "Ottawa, Ontario",
+        code: "Product tax code",
+        where: "Ship to",
+        cache: "Cached 24 h",
+        lines: {
+          shirt: "Cotton T-shirt",
+          oil: "Olive oil",
+          course: "Online course",
+        },
+        sources: {
+          selldone: "Default · HST 13%",
+          food: "Food · 0%",
+          stripe: "Quoted by Stripe Tax",
+        },
+      },
+    },
+    faq: {
+      title: "Tax questions, answered",
+      lead: "How rates, addresses and business buyers are handled at checkout.",
+      items: {
+        reference: {
+          q: "Where do the reference rates come from, and are they always current?",
+          a: "Selldone keeps a reference table of standard rates by country and region so your store starts with sensible defaults. Rates change and your obligations depend on where you're registered, so review them and override any rate in your store's tax settings. They're a starting point, not tax advice.",
+        },
+        address: {
+          q: "Which address decides the tax?",
+          a: "The buyer's billing address, or the delivery address when there's no billing address. Selldone matches the region by name, code or local spelling, and uses the country rule when no regional rule matches.",
+        },
+        business: {
+          q: "How are business buyers taxed?",
+          a: "Every rule has a consumer rate and a business rate. When a buyer checks out as a business, the business rate applies, and you can override it, for example to zero-rate B2B sales where the law allows it.",
+        },
+        included: {
+          q: "Should my prices include tax?",
+          a: "It depends on your market. With tax included, the price buyers see is final and Selldone works out the tax inside it. With tax added, tax appears as its own line at checkout. When your default rule includes tax, all your tax profiles include it too.",
+        },
+        shipping: {
+          q: "Is shipping taxed?",
+          a: "Only if you turn it on. Shipping then uses its own rate, from the country or region rule, your override or your fixed shipping rate.",
+        },
+        stripe: {
+          q: "When should I use Stripe Tax?",
+          a: "When you need product-level tax codes across many places. Stripe Tax needs an active Stripe gateway in your store and a product tax code on the profile. Stripe's own pricing for Stripe Tax applies to your Stripe account.",
+        },
+        pos: {
+          q: "Do in-store POS sales use the same rates?",
+          a: "POS has its own tax rate and its own included or added setting, so counter sales can follow local rules separately from online orders.",
+        },
+      },
+    },
+    closing: {
+      eyebrow: "Ready when you are",
+      title: "Sell across borders.",
+      title_accent: "Let the tax follow.",
+      lead: "Open your store, turn on tax and start from reference rates for every country. Change any of them whenever you need to.",
+      action: "Start free",
+      pricing: "See pricing",
+    },
+  },
+
 };

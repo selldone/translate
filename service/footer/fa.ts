@@ -29,6 +29,7 @@ export default {
     pod_dropshipping: "چاپ سفارشی و دراپ‌شیپینگ",
     shipping_services: "سرویس‌های ارسال",
     apps_marketplace: "بازار اپلیکیشن‌ها",
+    tax_calculation: "محاسبهٔ مالیات",
 
     affiliate_program: 'برنامه همکاری در فروش',
     business_idea: "ایده‌های کسب و کار",
