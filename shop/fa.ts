@@ -512,6 +512,7 @@ export default {
     items_unit: "عدد",
     lead_unit: "ساعت",
     count_input: "تعداد",
+    edit_add_ons: "ویرایش افزودنی‌ها",
     price_changed: "قیمت تغییر کرده است. قیمت جدید:",
     offer: "دریافت {count} عدد با {percent}% تخفیف",
     offer_free: "دریافت {count} عدد رایگان",

@@ -500,6 +500,7 @@ export default {
     items_unit: "x",
     lead_unit: "Hour",
     count_input: "Count",
+    edit_add_ons: "Edit add-ons",
 
     price_changed: "Price has changed. new price:",
     offer: "Get {count}x item by {percent}% off",
