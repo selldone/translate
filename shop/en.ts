@@ -188,6 +188,7 @@ export default {
       my_shops: "My Stores",
       go_to_admin: "Manage {shop_name}",
       exit_from: "Logout {shop_name}",
+      logout_failed: "Couldn’t log out. Please try again.",
       chips: "{chips} Chips",
     },
     login_to_shop: "Login to Store",
@@ -425,6 +426,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Order summary",
+    bill_unavailable: "We couldn’t calculate your total.",
+    retry_bill: "Try again",
     title: "Shopping Cart",
     total_price: "Total amount",
     shipping: "Shipping cost",
@@ -459,13 +463,15 @@ export default {
       select_billing_country: "Select your billing country",
       select_billing_state: "Select your tax region",
     },
-    same_billing_address: "Same for billing",
+    same_billing_address: "Use delivery address",
+    invoice_recipient: "Invoice recipient",
     same_billing_address_desc:
       "The billing address is the same as the shipping address.",
     custom_billing_info: "Different billing address",
     custom_billing_info_desc:
       "You can enter your TAX number and set a different address for billing.",
     basket_empty: "Basket is empty",
+    browse_products: "Continue shopping",
     extra_shipping_count: "You will receive {count} packages.",
     select_location_error:
       "Find the place of receipt of the shipment on the map and click on the indicator in the middle of the map to determine the exact address of the recipient.",
@@ -490,7 +496,7 @@ export default {
       retry_save: "Retry saving",
     },
 
-    no_billing_title: "No billing",
+    no_billing_title: "Skip billing details",
     no_billing_desc: "Leave billing address empty.",
 
     can_pay_cod_message:"You can pay for this order in cash upon delivery.",
@@ -670,6 +676,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Choose coupon",
     coupon_code: "Coupon code",
     add_coupon: "Add coupon",
   },

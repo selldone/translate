@@ -189,6 +189,7 @@ export default {
       my_shops: "فروشگاه های من",
       go_to_admin: "مدیریت {shop_name}",
       exit_from: "خروج از {shop_name}",
+      logout_failed: "خروج از حساب انجام نشد. دوباره تلاش کنید.",
       chips: "{chips} ژتون",
     },
     login_to_shop: "ورود به فروشگاه",
@@ -430,6 +431,10 @@ export default {
 
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    browse_products: "ادامهٔ خرید",
+    order_summary: "خلاصه سفارش",
+    bill_unavailable: "محاسبه مبلغ سفارش انجام نشد.",
+    retry_bill: "تلاش دوباره",
     title: "سبد خرید",
     total_price: "مبلغ کل",
     shipping: "هزینه ارسال",
@@ -465,7 +470,8 @@ export default {
       select_billing_country: "کشور  برای صدور صورتحساب خود را انتخاب کنید",
       select_billing_state: "منطقه مالیاتی خود را انتخاب کنید",
     },
-    same_billing_address: "آدرس مشابه برای صورت حساب",
+    same_billing_address: "استفاده از نشانی تحویل",
+    invoice_recipient: "صورتحساب به نام",
     same_billing_address_desc: "آدرس صورتحساب همان آدرس ارسال است.",
 
     custom_billing_info: "آدرس متفاوت برای صورت حساب",
@@ -499,7 +505,7 @@ export default {
       retry_save: "تلاش دوباره برای ذخیره",
     },
 
-    no_billing_title: "بدون صورتحساب",
+    no_billing_title: "ادامه بدون اطلاعات صورتحساب",
     no_billing_desc: "خالی رها کردن آدرس صورت حساب.",
 
     can_pay_cod_message: "شما می‌توانید هزینه این سفارش را هنگام تحویل به صورت نقدی پرداخت کنید.",
@@ -685,6 +691,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "انتخاب کوپن",
     coupon_code: "کد کوپن",
     add_coupon: "افزودن کوپن",
   },
