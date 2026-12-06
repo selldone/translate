@@ -4758,7 +4758,7 @@ export default {
       Product: "Products & inventory",
       Blog: "CMS & Blog",
       Order: "Orders & fulfillment",
-      Channel: "Channel integrations",
+      Channel: "Connect OS",
       Accounting: "Payments & wallet",
       Incentives: "Incentives",
       Marketing: "Marketing & affiliates",

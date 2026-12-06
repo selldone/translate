@@ -4727,7 +4727,7 @@ export default {
       Product: "محصولات و موجودی",
       Blog: "وبلاگ و مدیریت محتوا",
       Order: "سفارش‌ها و آماده‌سازی",
-      Channel: "اتصال کانال‌های فروش",
+      Channel: "Connect OS",
       Accounting: "پرداخت و کیف‌پول",
       Incentives: "مشوق ها",
       Marketing: "بازاریابی و همکاری در فروش",
