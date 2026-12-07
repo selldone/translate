@@ -2229,6 +2229,21 @@ export default {
     reject_by_admin_action: "Reject request",
     message_for_admin:
       "According to the agreement you have accepted by using the Selldone, you can contact the buyer and keep him/her informed of the process of returning his/her order. This must be done if the request is accepted or rejected and the buyer's full consent is obtained.",
+    review: {
+      title: "Return requests",
+      subtitle: "Review the item and customer evidence before deciding.",
+      reason: "Reason for return",
+      note: "Customer note",
+      details: "Request details",
+      quantity: "Return quantity",
+      quantity_value: "{count} item | {count} items",
+      requested: "Requested",
+      elapsed: "From delivery · {time}",
+      no_attachments: "No attachments provided.",
+      empty_title: "No return requests",
+      empty_description: "The customer hasn’t requested a return for this order.",
+      guidance: "Inform the buyer whether you accept or reject the request, and obtain their consent for the return process.",
+    },
     notifications: {
       update_status_success: "Request status updated.",
     },
@@ -2462,6 +2477,19 @@ export default {
 
     order_free_payment: "Congratulations, your order is free! ",
     order_free_payment_action: "Order Free Now",
+
+    cod_advance: {
+      title: "Cash on delivery with an online advance",
+      online_now: "Pay online now",
+      at_delivery: "Pay at delivery",
+      confirmation: "We’ll prepare your order after your online payment is confirmed.",
+      provider: "Pay online with",
+      gift_cards: "Remove the gift card to pay an advance, or choose another payment method.",
+      pending: "Awaiting online payment",
+      paid: "Paid online",
+      paid_at_delivery: "Paid at delivery",
+      advance: "Online advance",
+    },
 
     qr: {
       guide:"Scan the QR code with your wallet or copy the address and amount exactly as displayed to make your payment. Once the payment is complete, you can safely close this dialog. Your payment will be validated automatically.",

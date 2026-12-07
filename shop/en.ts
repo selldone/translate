@@ -263,6 +263,27 @@ export default {
   order_page: {
     title: "Order",
 
+    hero: {
+      placed: "Placed {date}",
+      items: "{count} item | {count} items",
+      track: "Track package",
+      cancel_countdown: "Time left before this order is canceled:",
+      pay: { title: "Complete your payment", lead: "Your order is saved. Pay now and we will send it to the seller." },
+      review: { title: "Order received", lead: "The seller is reviewing your order and will confirm it shortly." },
+      confirmed: { title: "Order confirmed", lead: "The seller confirmed your order and will start preparing it." },
+      preparing: { title: "Your order is being prepared", lead: "The seller is getting your order ready." },
+      sent: { title: "On its way to you", lead: "Your order has been shipped. Follow it with the tracking details below." },
+      pickup: { title: "Ready for pickup", lead: "Your order is waiting for you at the pickup point." },
+      pickup_action: "Pickup details",
+      delivered: {
+        title: "Delivered",
+        lead: "Your order is complete. Thank you for your purchase.",
+        lead_dated: "Your order was delivered on {date}.",
+        lead_return: "Eligible items can be returned until {date}.",
+      },
+      cancelled: { title: "Order canceled", lead: "This order was canceled." },
+    },
+
     credit_notes: {
       title: "Credit notes",
       invoice: "Original invoice",
@@ -305,14 +326,63 @@ export default {
       payment_is_in_require_capture_message:
         "We have received your payment, but it has not been captured yet.",
       settle_the_earlier_bill_first: "Settle the earlier bill first!",
+      total: "Total",
+      invoice_pdf: "Download invoice (PDF)",
+      details: "Payment details",
+      subscribed: "Subscription active",
+      unsubscribed: "Subscription canceled",
+      not_paid_yet: "Not paid yet",
+      by_subscription: "By subscription",
+      portal: "Manage subscription",
+      portal_note: "Billing history, current plans, and saved payment methods.",
+    },
+    billing: {
+      title: "Billing details",
+      tax_id: "Tax ID",
+    },
+    chat: {
+      empty: "Questions about this order? Message the seller here.",
+      placeholder: "Write a message to the seller",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Service progress",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Return requests",
+    },
+    files: {
+      scan_note: "Scan downloaded files with your antivirus before you open them.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Order withdrawal",
+      withdrawn: "This order has been withdrawn.",
+      until: "You can withdraw this order until {date}.",
+      expired: "The withdrawal period for this order has expired.",
+      expired_on: "The withdrawal period for this order ended on {date}.",
+      no_auto_refund:
+        "Automatic refund is not supported for this payment method. Please contact the seller.",
+      action: "Withdraw order",
+      confirm_title: "Confirm order withdrawal",
+      confirm_message:
+        "This action requests a full automatic refund for the paid amount. If the order has not been sent, it will be canceled automatically.",
+      confirm_check:
+        "I confirm that I want to withdraw this order and request a full refund.",
+      confirm_action: "Confirm withdrawal",
+      submitted: "Order withdrawal has been submitted.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
       title: "Delivery",
       subtitle: "Buyer information",
-      confirm_received_action: "Confirm Product Receipt",
+      confirm_received_action: "Confirm receipt",
       confirm_received_info:
-        "Click the confirmation button if you received the order. If needed, you will be able to submit a referral if you receive confirmation. ",
+        "Confirm receipt to complete the order. After that you can request a return if you need one.",
+      confirm_title: "Got your order?",
+      confirm_pickup_title: "Picked up your order?",
+      confirm_auto: "Otherwise it completes automatically {when}.",
       Recipient: "Recipient",
       bill: "Invoice",
       name: "Name",
@@ -330,6 +400,51 @@ export default {
       delivery_time: "Delivery Time",
       tracking_code: "Tracking code",
       tracking_url: "Tracking Url",
+      copy: "Copy",
+      copied: "Copied",
+      track_carrier: "Track on carrier site",
+      delivered_on: "Delivered {date}.",
+      picked_up_on: "Picked up {date}.",
+      cancelled_before_ship:
+        "This order was canceled before it shipped. Nothing will be delivered.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Shipment updates",
+        pickup_title: "Pickup updates",
+        carrier: "Shipped with",
+        service: "Shipping service",
+        courier: "Store courier",
+        store: "Store delivery",
+        call_courier: "Call courier",
+        waiting: "Tracking updates appear here once the order ships.",
+        waiting_pickup:
+          "You will see here when your order is ready for pickup.",
+        placed: "Order placed",
+        scheduled: "Carrier pickup scheduled",
+        sent_service: "Handed to {carrier}",
+        sent_courier: "Handed to the courier",
+        sent_store: "Shipped by {seller}",
+        ready: "Ready for pickup",
+        ready_note: "Your order is waiting for you at the pickup point.",
+        transit: "In transit",
+        transit_service:
+          "{carrier} is carrying your package. New carrier scans appear here.",
+        transit_courier: "{carrier} is on the way with your order.",
+        transit_store:
+          "{seller} delivers this order itself. This method has no live tracking.",
+        scan: "Carrier update",
+        cod_paid: "Payment collected on delivery",
+        delivered: "Delivered",
+        delivered_note: "Handed to the recipient",
+        picked_up: "Picked up",
+        picked_up_note: "Collected at the pickup point",
+        returned: "Returned to the seller",
+        returned_note: "The package was sent back and did not reach you.",
+        canceled: "Shipment canceled",
+        canceled_note: "The seller or the carrier canceled this shipment.",
+        next_delivery: "Delivery",
+        next_pickup: "Pickup",
+      },
 
       notifications: {
         confirm_delivery: "Your order is confirmed.",
@@ -339,6 +454,12 @@ export default {
     basket_items: {
       original_warranty: "Guarantee of originality of goods",
       return: "Return",
+      return_item: "Return item",
+      customized: "Customized",
+      waiting_confirm: "Waiting for the seller to confirm this item",
+      returnable_until: "Returnable until {date}",
+      return_requested: "Return requested",
+      view_request: "View request",
       table: {
         product: "Product Name",
         count: "Count",
