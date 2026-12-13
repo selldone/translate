@@ -129,6 +129,12 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Billed quantity · {count} {unit}",
+    estimated_total: "Estimated total",
+    minimum_size: "Billing minimum · {count} {unit}",
+    invalid_dimension: "Enter {range} {unit}",
+    size_unavailable: "This size is outside the available quantity. Check the dimensions.",
+    update_size: "Update size in cart",
     waiting_for_availability: "Waiting for availability",
     inform_me_when_available: "Waiting for this?",
     pay_buy: "Pay & Buy",

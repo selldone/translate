@@ -130,6 +130,12 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "مقدار قابل پرداخت · {count} {unit}",
+    estimated_total: "مبلغ تقریبی",
+    minimum_size: "حداقل مقدار برای محاسبهٔ قیمت {count} {unit} است",
+    invalid_dimension: "اندازه باید در این بازه باشد‌ {range} {unit}",
+    size_unavailable: "این اندازه خارج از محدودهٔ قابل سفارش است. ابعاد را بررسی کنید.",
+    update_size: "تغییر ابعاد در سبد خرید",
     waiting_for_availability: "منتظر این کالا هستم",
     inform_me_when_available: "منتظرید موجود بشه؟",
     pay_buy: "خرید و پرداخت",
