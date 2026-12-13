@@ -131,8 +131,13 @@ export default {
   buy_button: {
     measured: "Billed quantity · {count} {unit}",
     estimated_total: "Estimated total",
+    enter_area: "Enter width and length",
+    enter_volume: "Enter width, length and height",
+    check_dimensions: "Check the marked dimensions",
     minimum_size: "Billing minimum · {count} {unit}",
     invalid_dimension: "Enter {range} {unit}",
+    min_dimension: "At least {min} {unit}",
+    max_dimension: "At most {max} {unit}",
     size_unavailable: "This size is outside the available quantity. Check the dimensions.",
     update_size: "Update size in cart",
     waiting_for_availability: "Waiting for availability",

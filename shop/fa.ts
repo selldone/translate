@@ -130,10 +130,15 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
-    measured: "مقدار قابل پرداخت · {count} {unit}",
+    measured: "مبنای قیمت · \u2066{count} {unit}\u2069",
     estimated_total: "مبلغ تقریبی",
-    minimum_size: "حداقل مقدار برای محاسبهٔ قیمت {count} {unit} است",
-    invalid_dimension: "اندازه باید در این بازه باشد‌ {range} {unit}",
+    enter_area: "عرض و طول را وارد کنید",
+    enter_volume: "عرض، طول و ارتفاع را وارد کنید",
+    check_dimensions: "ابعاد مشخص‌شده را اصلاح کنید",
+    minimum_size: "حداقل مبنای قیمت · \u2066{count} {unit}\u2069",
+    invalid_dimension: "اندازهٔ مجاز \u2066{range} {unit}\u2069 است",
+    min_dimension: "حداقل \u2066{min} {unit}\u2069",
+    max_dimension: "حداکثر \u2066{max} {unit}\u2069",
     size_unavailable: "این اندازه خارج از محدودهٔ قابل سفارش است. ابعاد را بررسی کنید.",
     update_size: "تغییر ابعاد در سبد خرید",
     waiting_for_availability: "منتظر این کالا هستم",
