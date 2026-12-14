@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "کتنه",
   },
+  "shop_team": {
+    "finished": "ختم شو",
+    "optional": "اختیاري",
+    "overview": "کتنه",
+    "cancel": "لغوه کړئ",
+    "close": "تړل",
+    "save": "خوندي کړئ",
+    "retry": "بیا هڅه وکړئ",
+    "refresh": "تازه کړئ",
+    "loading": "Loading",
+    "not_available": "شتون نه لري",
+    "open": "خلاص",
+    "done": "ترسره شو",
+    "status": "حالت",
+    "page_resource": "پاڼه",
+    "time": "وخت",
+    "details": "جزیات",
+    "my_work": "زما دندې",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "معلومات نشته",
+      "operational": "فعال دی",
+      "degraded": "جزوي ستونزه",
+      "outage": "خدمت بند دی",
+      "maintenance": "تخنیکي ساتنه روانه ده",
+    },
+    "widget": {
+      "retry": "بیا هڅه وکړئ",
+      "title": "د Selldone خدمتونه",
+      "subtitle": "د هغې پلاتفورم ژوندی حالت چې ستاسو پلورنځی پرې چلېږي.",
+    },
+  },
 };

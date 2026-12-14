@@ -12650,4 +12650,34 @@ export default {
   "shop_crm_report": {
     "overview": "Oersicht",
   },
+  "shop_team": {
+    "optional": "Fakultatyf",
+    "overview": "Oersicht",
+    "cancel": "Ofbrekke",
+    "close": "Slute",
+    "save": "Rêde",
+    "retry": "Opnij besykje",
+    "refresh": "Opfrisse",
+    "loading": "Loading",
+    "not_available": "Net beskikber",
+    "open": "Iepen",
+    "done": "Dien",
+    "page_resource": "Side",
+    "time": "Tiid",
+    "my_work": "Myn taken",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Gjin gegevens",
+      "operational": "Yn bedriuw",
+      "degraded": "Dielde steuring",
+      "outage": "Tsjinstûnderbrekking",
+      "maintenance": "Yn ûnderhâld",
+    },
+    "widget": {
+      "retry": "Opnij besykje",
+      "title": "Selldone-tsjinsten",
+      "subtitle": "De live status fan it platfoarm dêr’t dyn winkel op draait.",
+    },
+  },
 };

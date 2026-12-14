@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Vështrim i përgjithshëm",
   },
+  "shop_team": {
+    "finished": "Përfunduar",
+    "optional": "Fakultative",
+    "overview": "Vështrim i përgjithshëm",
+    "cancel": "Anulo",
+    "close": "Mbylle",
+    "save": "Ruaj",
+    "retry": "Provo përsëri",
+    "refresh": "Rifresko",
+    "loading": "Loading",
+    "not_available": "Nuk ofrohet",
+    "open": "Hapur",
+    "done": "U krye",
+    "status": "Statusi",
+    "page_resource": "Faqe",
+    "time": "Koha",
+    "details": "Detajet",
+    "my_work": "Detyrat e mia",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nuk ka të dhëna",
+      "operational": "Në funksion",
+      "degraded": "Probleme të pjesshme",
+      "outage": "Ndërprerje",
+      "maintenance": "Mirëmbajtje",
+    },
+    "widget": {
+      "retry": "Provo përsëri",
+      "title": "Shërbimet e Selldone",
+      "subtitle": "Gjendja në kohë reale e platformës ku funksionon dyqani yt.",
+    },
+  },
 };

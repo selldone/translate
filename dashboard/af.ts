@@ -12651,4 +12651,36 @@ export default {
   "shop_crm_report": {
     "overview": "Oorsig",
   },
+  "shop_team": {
+    "finished": "Klaar",
+    "optional": "Opsioneel",
+    "overview": "Oorsig",
+    "cancel": "Kanselleer",
+    "close": "Sluit",
+    "save": "Stoor",
+    "retry": "Probeer weer",
+    "refresh": "Verfris",
+    "loading": "Loading",
+    "not_available": "Nie beskikbaar nie",
+    "open": "Maak oop",
+    "done": "Klaar",
+    "page_resource": "Bladsy",
+    "time": "Tyd",
+    "details": "Besonderhede",
+    "my_work": "My take",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Geen data nie",
+      "operational": "Werk normaal",
+      "degraded": "Gedeeltelike probleme",
+      "outage": "Diensonderbreking",
+      "maintenance": "Onderhoud",
+    },
+    "widget": {
+      "retry": "Probeer weer",
+      "title": "Selldone-dienste",
+      "subtitle": "Intydse status van die platform waarop jou winkel loop.",
+    },
+  },
 };

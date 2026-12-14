@@ -12657,4 +12657,37 @@ export default {
   "shop_crm_report": {
     "overview": "అవలోకనం",
   },
+  "shop_team": {
+    "finished": "పూర్తయింది",
+    "optional": "ఐచ్ఛికం",
+    "overview": "అవలోకనం",
+    "cancel": "రద్దు చేయండి",
+    "close": "దగ్గరగా",
+    "save": "సేవ్ చేయండి",
+    "retry": "మళ్లీ ప్రయత్నించండి",
+    "refresh": "రిఫ్రెష్ చేయండి",
+    "loading": "Loading",
+    "not_available": "అందుబాటులో లేదు",
+    "open": "తెరవండి",
+    "done": "పూర్తి",
+    "status": "స్థితి",
+    "page_resource": "పేజీ",
+    "time": "సమయం",
+    "details": "వివరాలు",
+    "my_work": "నా పనులు",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "డేటా లేదు",
+      "operational": "సాధారణంగా పనిచేస్తోంది",
+      "degraded": "పాక్షిక సమస్య",
+      "outage": "సేవకు అంతరాయం",
+      "maintenance": "నిర్వహణలో ఉంది",
+    },
+    "widget": {
+      "retry": "మళ్లీ ప్రయత్నించండి",
+      "title": "Selldone సేవలు",
+      "subtitle": "మీ స్టోర్ నడుస్తున్న ప్లాట్‌ఫారమ్ ప్రస్తుత స్థితి.",
+    },
+  },
 };

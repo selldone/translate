@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Pregled",
   },
+  "shop_team": {
+    "finished": "Dokončano",
+    "optional": "Neobvezno",
+    "overview": "Pregled",
+    "cancel": "Prekliči",
+    "close": "Zapri",
+    "save": "Shrani",
+    "retry": "Poskusi znova",
+    "refresh": "Osveži",
+    "loading": "Loading",
+    "not_available": "Ni na voljo",
+    "open": "Odprto",
+    "done": "Končano",
+    "status": "Stanje",
+    "page_resource": "stran",
+    "time": "Čas",
+    "details": "Podrobnosti",
+    "my_work": "Moje naloge",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ni podatkov",
+      "operational": "Deluje",
+      "degraded": "Delne motnje",
+      "outage": "Izpad",
+      "maintenance": "Vzdrževanje",
+    },
+    "widget": {
+      "retry": "Poskusi znova",
+      "title": "Storitve Selldone",
+      "subtitle": "Stanje platforme vaše trgovine v realnem času.",
+    },
+  },
 };

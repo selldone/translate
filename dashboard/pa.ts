@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "ਸੰਖੇਪ ਜਾਣਕਾਰੀ",
   },
+  "shop_team": {
+    "finished": "ਸਮਾਪਤ",
+    "optional": "ਵਿਕਲਪਿਕ",
+    "overview": "ਸੰਖੇਪ ਜਾਣਕਾਰੀ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "save": "ਸੇਵ ਕਰੋ",
+    "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    "refresh": "ਤਾਜ਼ਾ ਕਰੋ",
+    "loading": "Loading",
+    "not_available": "ਉਪਲਬਧ ਨਹੀਂ",
+    "open": "ਖੋਲ੍ਹੋ",
+    "done": "ਹੋ ਗਿਆ",
+    "status": "ਸਥਿਤੀ",
+    "page_resource": "ਪੰਨਾ",
+    "time": "ਸਮਾਂ",
+    "details": "ਵੇਰਵੇ",
+    "my_work": "ਮੇਰੇ ਕੰਮ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ਕੋਈ ਡਾਟਾ ਨਹੀਂ",
+      "operational": "ਆਮ ਵਾਂਗ ਚਾਲੂ",
+      "degraded": "ਅੰਸ਼ਕ ਸਮੱਸਿਆ",
+      "outage": "ਸੇਵਾ ਬੰਦ",
+      "maintenance": "ਰੱਖ-ਰਖਾਅ ਜਾਰੀ",
+    },
+    "widget": {
+      "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+      "title": "Selldone ਸੇਵਾਵਾਂ",
+      "subtitle": "ਉਸ ਪਲੇਟਫਾਰਮ ਦੀ ਮੌਜੂਦਾ ਹਾਲਤ ਜਿਸ 'ਤੇ ਤੁਹਾਡਾ ਸਟੋਰ ਚੱਲਦਾ ਹੈ।",
+    },
+  },
 };

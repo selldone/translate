@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Prehľad",
   },
+  "shop_team": {
+    "finished": "Dokončené",
+    "optional": "Voliteľné",
+    "overview": "Prehľad",
+    "cancel": "Zrušiť",
+    "close": "Zavrieť",
+    "save": "Uložiť",
+    "retry": "Skúsiť znova",
+    "refresh": "Obnoviť",
+    "loading": "Loading",
+    "not_available": "Nedostupné",
+    "open": "OTVORENÉ",
+    "done": "hotový",
+    "status": "Postavenie",
+    "page_resource": "Stránka",
+    "time": "čas",
+    "details": "Podrobnosti",
+    "my_work": "Moje úlohy",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Žiadne údaje",
+      "operational": "V prevádzke",
+      "degraded": "Čiastočné problémy",
+      "outage": "Výpadok",
+      "maintenance": "Údržba",
+    },
+    "widget": {
+      "retry": "Skúsiť znova",
+      "title": "Služby Selldone",
+      "subtitle": "Aktuálny stav platformy, na ktorej funguje váš obchod.",
+    },
+  },
 };

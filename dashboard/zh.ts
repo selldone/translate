@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "概览",
   },
+  "shop_team": {
+    "finished": "已完成",
+    "optional": "可选",
+    "overview": "概览",
+    "cancel": "取消",
+    "close": "关闭",
+    "save": "保存",
+    "retry": "重试",
+    "refresh": "刷新",
+    "loading": "加载中",
+    "not_available": "不可用",
+    "open": "开放",
+    "done": "完成",
+    "status": "状态",
+    "page_resource": "页面",
+    "time": "时间",
+    "details": "详情",
+    "my_work": "我的任务",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "暂无数据",
+      "operational": "运行正常",
+      "degraded": "部分异常",
+      "outage": "服务中断",
+      "maintenance": "维护中",
+    },
+    "widget": {
+      "retry": "重试",
+      "title": "Selldone 服务",
+      "subtitle": "查看支撑您的店铺运行的平台实时状态。",
+    },
+  },
 };

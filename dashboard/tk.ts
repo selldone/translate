@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Gysgaça syn",
   },
+  "shop_team": {
+    "finished": "Tamamlandy",
+    "optional": "Meýletin",
+    "overview": "Gysgaça syn",
+    "cancel": "Elatyr",
+    "close": ".Akyn",
+    "save": "Saklaň",
+    "retry": "Gaýtadan synanyş",
+    "refresh": "Täzele",
+    "loading": "Loading",
+    "not_available": "Elýeterli däl",
+    "open": "Açyň",
+    "done": "Boldy",
+    "status": ".Agdaýy",
+    "page_resource": "Sahypa",
+    "time": "Wagt",
+    "details": "Jikme-jiklikler",
+    "my_work": "Meniň ýumuşlarym",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Maglumat ýok",
+      "operational": "Kadaly işleýär",
+      "degraded": "Bölekleýin näsazlyk",
+      "outage": "Hyzmat kesildi",
+      "maintenance": "Tehniki hyzmat dowam edýär",
+    },
+    "widget": {
+      "retry": "Gaýtadan synanyş",
+      "title": "Selldone hyzmatlary",
+      "subtitle": "Dükanyňyzyň işleýän platformasynyň hakyky wagt ýagdaýy.",
+    },
+  },
 };

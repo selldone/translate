@@ -12652,4 +12652,37 @@ export default {
   "shop_crm_report": {
     "overview": "Тойм",
   },
+  "shop_team": {
+    "finished": "Дууслаа",
+    "optional": "Сонголттой",
+    "overview": "Тойм",
+    "cancel": "Цуцлах",
+    "close": "Хаах",
+    "save": "Хадгалах",
+    "retry": "Дахин оролдох",
+    "refresh": "Сэргээх",
+    "loading": "Loading",
+    "not_available": "Боломжгүй",
+    "open": "Нээлттэй",
+    "done": "Дууслаа",
+    "status": "Статус",
+    "page_resource": "Хуудас",
+    "time": "Цаг хугацаа",
+    "details": "Дэлгэрэнгүй мэдээлэл",
+    "my_work": "Миний даалгаврууд",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Мэдээлэл байхгүй",
+      "operational": "Хэвийн ажиллаж байна",
+      "degraded": "Хэсэгчилсэн доголдол",
+      "outage": "Үйлчилгээ тасалдсан",
+      "maintenance": "Засвар үйлчилгээ явагдаж байна",
+    },
+    "widget": {
+      "retry": "Дахин оролдох",
+      "title": "Selldone үйлчилгээ",
+      "subtitle": "Таны дэлгүүр ажилладаг платформын бодит цагийн төлөв.",
+    },
+  },
 };

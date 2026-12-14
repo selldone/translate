@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Yleiskatsaus",
   },
+  "shop_team": {
+    "finished": "Valmis",
+    "optional": "Valinnainen",
+    "overview": "Yleiskatsaus",
+    "cancel": "Peruuttaa",
+    "close": "kiinni",
+    "save": "Tallentaa",
+    "retry": "Yritä uudelleen",
+    "refresh": "virkistää",
+    "loading": "Loading",
+    "not_available": "Ei saatavilla",
+    "open": "Avata",
+    "done": "Tehty",
+    "status": "Tila",
+    "page_resource": "Sivu",
+    "time": "Aika",
+    "details": "Yksityiskohdat",
+    "my_work": "Omat tehtävät",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ei tietoja",
+      "operational": "Toiminnassa",
+      "degraded": "Osittainen häiriö",
+      "outage": "Palvelukatkos",
+      "maintenance": "Huolto käynnissä",
+    },
+    "widget": {
+      "retry": "Yritä uudelleen",
+      "title": "Selldone-palvelut",
+      "subtitle": "Kauppasi käyttämän alustan reaaliaikainen tila.",
+    },
+  },
 };

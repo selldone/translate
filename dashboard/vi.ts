@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Tổng quat",
   },
+  "shop_team": {
+    "finished": "Đã kết thúc",
+    "optional": "Không bắt buộc",
+    "overview": "Tổng quat",
+    "cancel": "Hủy bỏ",
+    "close": "Đóng",
+    "save": "Cứu",
+    "retry": "Thử lại",
+    "refresh": "Làm cho khỏe lại",
+    "loading": "Loading",
+    "not_available": "Không có sẵn",
+    "open": "Mở",
+    "done": "Xong",
+    "status": "Tình trạng",
+    "page_resource": "Trang",
+    "time": "Thời gian",
+    "details": "Thông tin chi tiết",
+    "my_work": "Nhiệm vụ của tôi",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Không có dữ liệu",
+      "operational": "Hoạt động bình thường",
+      "degraded": "Sự cố một phần",
+      "outage": "Gián đoạn dịch vụ",
+      "maintenance": "Đang bảo trì",
+    },
+    "widget": {
+      "retry": "Thử lại",
+      "title": "Dịch vụ Selldone",
+      "subtitle": "Trạng thái theo thời gian thực của nền tảng vận hành cửa hàng của bạn.",
+    },
+  },
 };

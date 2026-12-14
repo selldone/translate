@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ملخص",
   },
+  "shop_team": {
+    "finished": "تم الانتهاء من",
+    "optional": "اختياري",
+    "overview": "ملخص",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "save": "حفظ",
+    "retry": "إعادة المحاولة",
+    "refresh": "تحديث",
+    "loading": "Loading",
+    "not_available": "غير متاح",
+    "open": "يفتح",
+    "done": "منتهي",
+    "status": "حالة",
+    "page_resource": "صفحة",
+    "time": "وقت",
+    "details": "تفاصيل",
+    "my_work": "مهامي",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "لا توجد بيانات",
+      "operational": "يعمل بشكل طبيعي",
+      "degraded": "خلل جزئي",
+      "outage": "انقطاع الخدمة",
+      "maintenance": "صيانة",
+    },
+    "widget": {
+      "retry": "إعادة المحاولة",
+      "title": "خدمات Selldone",
+      "subtitle": "الحالة المباشرة للمنصة التي يعمل عليها متجرك.",
+    },
+  },
 };

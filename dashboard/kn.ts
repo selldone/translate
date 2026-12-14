@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ಅವಲೋಕನ",
   },
+  "shop_team": {
+    "finished": "ಮುಗಿದಿದೆ",
+    "optional": "ಐಚ್ಛಿಕ",
+    "overview": "ಅವಲೋಕನ",
+    "cancel": "ರದ್ದುಮಾಡು",
+    "close": "ಮುಚ್ಚಿ",
+    "save": "ಉಳಿಸಿ",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "refresh": "ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+    "loading": "Loading",
+    "not_available": "ಲಭ್ಯವಿಲ್ಲ",
+    "open": "ತೆರೆಯಿರಿ",
+    "done": "ಮುಗಿದಿದೆ",
+    "status": "ಸ್ಥಿತಿ",
+    "page_resource": "ಪುಟ",
+    "time": "ಸಮಯ",
+    "details": "ವಿವರಗಳು",
+    "my_work": "ನನ್ನ ಕಾರ್ಯಗಳು",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ಡೇಟಾ ಇಲ್ಲ",
+      "operational": "ಸಹಜವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ",
+      "degraded": "ಭಾಗಶಃ ಸಮಸ್ಯೆ",
+      "outage": "ಸೇವೆ ಸ್ಥಗಿತ",
+      "maintenance": "ನಿರ್ವಹಣೆ",
+    },
+    "widget": {
+      "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "title": "Selldone ಸೇವೆಗಳು",
+      "subtitle": "ನಿಮ್ಮ ಅಂಗಡಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ.",
+    },
+  },
 };

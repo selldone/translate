@@ -12648,4 +12648,36 @@ export default {
   "shop_crm_report": {
     "overview": "Ihtisar",
   },
+  "shop_team": {
+    "finished": "Réngsé",
+    "optional": "Pilihan",
+    "overview": "Ihtisar",
+    "cancel": "Ngabolaykeun",
+    "close": "Tutup",
+    "save": "Simpen",
+    "retry": "Cobian deui",
+    "refresh": "Nyegerkeun",
+    "loading": "Loading",
+    "not_available": "Teu sadia",
+    "open": "Muka",
+    "done": "Réngsé",
+    "page_resource": "Kaca",
+    "time": "Waktos",
+    "details": "Rincian",
+    "my_work": "Tugas kuring",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Teu aya data",
+      "operational": "Jalan normal",
+      "degraded": "Aya gangguan sabagian",
+      "outage": "Layanan teu jalan",
+      "maintenance": "Pangropéa",
+    },
+    "widget": {
+      "retry": "Cobian deui",
+      "title": "Layanan Selldone",
+      "subtitle": "Status ayeuna platform anu ngajalankeun toko anjeun.",
+    },
+  },
 };

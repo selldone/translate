@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Incamake",
   },
+  "shop_team": {
+    "finished": "Byarangiye",
+    "optional": "Bihitamo",
+    "overview": "Incamake",
+    "cancel": "Kureka",
+    "close": "Funga",
+    "save": "Bika",
+    "retry": "Ongera ugerageze",
+    "refresh": "Ongera",
+    "loading": "Loading",
+    "not_available": "Ntibiboneka",
+    "open": "Fungura",
+    "done": "Bikorewe",
+    "status": "Imiterere",
+    "page_resource": "Urupapuro",
+    "time": "Igihe",
+    "details": "Ibisobanuro",
+    "my_work": "Imirimo yanjye",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nta makuru",
+      "operational": "Irakora",
+      "degraded": "Hari ikibazo ku gice kimwe",
+      "outage": "Serivisi yahagaze",
+      "maintenance": "Kubungabunga",
+    },
+    "widget": {
+      "retry": "Ongera ugerageze",
+      "title": "Serivisi za Selldone",
+      "subtitle": "Uko urubuga iduka ryawe rikoreraho rumeze muri ako kanya.",
+    },
+  },
 };

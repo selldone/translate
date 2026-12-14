@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ພາບລວມ",
   },
+  "shop_team": {
+    "finished": "ສຳເລັດແລ້ວ",
+    "optional": "ທາງເລືອກ",
+    "overview": "ພາບລວມ",
+    "cancel": "ຍົກເລີກ",
+    "close": "ປິດ",
+    "save": "ບັນທຶກ",
+    "retry": "ລອງໃໝ່",
+    "refresh": "ໂຫຼດຂໍ້ມູນຄືນໃໝ່",
+    "loading": "Loading",
+    "not_available": "ບໍ່ພ້ອມໃຊ້ງານ",
+    "open": "ເປີດ",
+    "done": "ສຳເລັດແລ້ວ",
+    "status": "ສະຖານະ",
+    "page_resource": "ຫນ້າ",
+    "time": "ເວລາ",
+    "details": "ລາຍລະອຽດ",
+    "my_work": "ວຽກຂອງຂ້ອຍ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ບໍ່ມີຂໍ້ມູນ",
+      "operational": "ເຮັດວຽກຕາມປົກກະຕິ",
+      "degraded": "ມີບັນຫາບາງສ່ວນ",
+      "outage": "ບໍລິການຂັດຂ້ອງ",
+      "maintenance": "ກຳລັງບຳລຸງຮັກສາ",
+    },
+    "widget": {
+      "retry": "ລອງໃໝ່",
+      "title": "ບໍລິການ Selldone",
+      "subtitle": "ສະຖານະສົດຂອງແພລດຟອມທີ່ຮ້ານຂອງທ່ານໃຊ້ງານ.",
+    },
+  },
 };

@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Огляд",
   },
+  "shop_team": {
+    "finished": "Готово",
+    "optional": "За бажанням",
+    "overview": "Огляд",
+    "cancel": "Скасувати",
+    "close": "Закрити",
+    "save": "Зберегти",
+    "retry": "Спробувати ще раз",
+    "refresh": "Оновити",
+    "loading": "Loading",
+    "not_available": "Недоступно",
+    "open": "ВІДЧИНЕНО",
+    "done": "Готово",
+    "status": "Статус",
+    "page_resource": "Сторінка",
+    "time": "Час",
+    "details": "Деталі",
+    "my_work": "Мої завдання",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Даних немає",
+      "operational": "Працює",
+      "degraded": "Частковий збій",
+      "outage": "Недоступно",
+      "maintenance": "Технічне обслуговування",
+    },
+    "widget": {
+      "retry": "Спробувати ще раз",
+      "title": "Сервіси Selldone",
+      "subtitle": "Стан платформи вашого магазину в реальному часі.",
+    },
+  },
 };

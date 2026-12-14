@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "Akopọ",
   },
+  "shop_team": {
+    "finished": "Ti pari",
+    "optional": "iyan",
+    "overview": "Akopọ",
+    "cancel": "Fagilee",
+    "close": "Sunmọ",
+    "save": "Fipamọ",
+    "retry": "Tún gbìyànjú",
+    "refresh": "Tuntun",
+    "loading": "Loading",
+    "not_available": "Kò sí",
+    "open": "Ṣii",
+    "done": "Ti ṣe",
+    "status": "Ipo",
+    "page_resource": "Oju-iwe",
+    "time": "Aago",
+    "details": "Awọn alaye",
+    "my_work": "Àwọn iṣẹ́ mi",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Kò sí dátà",
+      "operational": "Ó ń ṣiṣẹ́",
+      "degraded": "Ìṣòro ní apá kan",
+      "outage": "Iṣẹ́ ti dá dúró",
+      "maintenance": "Ìtọ́jú ẹ̀rọ",
+    },
+    "widget": {
+      "retry": "Tún gbìyànjú",
+      "title": "Àwọn iṣẹ́ Selldone",
+      "subtitle": "Ipò lọ́wọ́lọ́wọ́ ti pẹpẹ tí ilé ìtajà rẹ ń ṣiṣẹ́ lórí rẹ̀.",
+    },
+  },
 };

@@ -12651,4 +12651,36 @@ export default {
   "shop_crm_report": {
     "overview": "Pregled",
   },
+  "shop_team": {
+    "finished": "Završeno",
+    "optional": "Opciono",
+    "overview": "Pregled",
+    "cancel": "Otkaži",
+    "close": "Zatvori",
+    "save": "Sačuvaj",
+    "retry": "Pokušaj ponovo",
+    "refresh": "Osvježiti",
+    "loading": "Loading",
+    "not_available": "Nije dostupno",
+    "open": "Otvori",
+    "done": "Gotovo",
+    "page_resource": "Stranica",
+    "time": "Vrijeme",
+    "details": "Detalji",
+    "my_work": "Moji zadaci",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nema podataka",
+      "operational": "Radi",
+      "degraded": "Djelimične smetnje",
+      "outage": "Prekid rada",
+      "maintenance": "Održavanje",
+    },
+    "widget": {
+      "retry": "Pokušaj ponovo",
+      "title": "Usluge Selldone",
+      "subtitle": "Stanje platforme na kojoj radi vaša prodavnica u stvarnom vremenu.",
+    },
+  },
 };

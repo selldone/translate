@@ -13,6 +13,99 @@
  */
 
 export default {
+  roadmap: {
+    categoryHeading: "{label} updates in",
+    title: "What's new in Selldone {'|'} Product updates",
+    categoryTitle: "{label} updates {'|'} Selldone",
+    description: "Explore Selldone product updates, integrations, payments, AI capabilities, logistics improvements and platform releases.",
+    categoryDescription: "Explore {label} updates in Selldone, including shipped features, improvements and upcoming releases.",
+    count: "{number} update | {number} updates",
+    home: "Home",
+    allUpdates: "All updates",
+    eyebrow: "Product updates",
+    heroPrefix: "What's new in",
+    heroAccent: "Selldone",
+    heroLead:
+      "Every integration, operational improvement, and AI capability we ship—organized by release date. New capabilities arrive automatically, with no plugin to install.",
+    statsLabel: "Selldone release summary",
+    stats: {
+      updates: "published updates",
+      thisYear: "shipped this year",
+      live: "live capabilities",
+      latest: "latest release",
+    },
+    included: "Included with every plan",
+    releaseLog: "Release log",
+    updatesTitle: "Everything we ship, in one place.",
+    filterLabel: "Filter product updates by category",
+    categories: {
+      all: "Everything",
+      integration: "Integrations",
+      payment: "Payments",
+      ai: "AI & Genesis",
+      logistics: "Logistics",
+      platform: "Platform",
+    },
+    status: {
+      released: "Released",
+      rolling: "Rolling out",
+      planned: "Planned",
+    },
+    shippingNow: "Shipping now",
+    exploreUpdate: "Explore update",
+    loading: "Loading Selldone product updates",
+    errorTitle: "We couldn't load the latest updates.",
+    errorMessage:
+      "Check your connection and try again. No information has been lost.",
+    retry: "Try again",
+    emptyTitle: "Nothing in this category yet.",
+    emptyMessage:
+      "Choose another category or return to the complete release log.",
+    showEverything: "Show everything",
+    showOlder: "Show older releases",
+    earlierUpdates: "Earlier updates",
+    dateUnavailable: "Date not available",
+    finalTitle: "Ready to put these capabilities to work?",
+    finalMessage:
+      "Bring your storefront, payments, customers, and daily operations together in one Business OS.",
+    startFree: "Start free",
+    requestFeature: "Request a feature",
+    quiz: "Not sure yet? Take the Selldone fit quiz.",
+    gallery: {
+      label: "Image gallery for {title}",
+      openImage: "Open image {current} of {total}: {alt}",
+      openAll: "Open the gallery with {total} images",
+      close: "Close image gallery",
+      previous: "Previous image",
+      next: "Next image",
+      counter: "Image {current} of {total}",
+      thumbnail: "Show image {current}",
+      thumbnails: "Gallery thumbnails",
+      fallbackAlt: "{title}, image {current}",
+      loading: "Loading image…",
+      loadError: "This image could not be loaded.",
+    },
+  },
+  reviews: {
+    title: "Selldone customer reviews",
+    intro:
+      "Read what merchants have shared about running their businesses with Selldone.",
+    viewAll: "View all reviews",
+    browse: "Browse reviews",
+    external: "Reviews on other platforms",
+    archive: "Customer review archive",
+    shown: "{count} shown",
+    newest: "Back to newest reviews",
+    loading: "Loading reviews…",
+    empty: "There are no reviews to display yet.",
+    failed: "We couldn’t load the reviews.",
+    retry: "Try again",
+    more: "Load more reviews",
+    linkedin: "LinkedIn profile",
+    video: "Watch the review",
+    opensNewTab: "{action} (opens in a new tab)",
+  },
+
   local_service: "Local service for {country_name}",
   local_service_message:
     "This service is designed exclusively for users who live in <u>{country_name}</u> and sell their services and products in this country." +
@@ -1622,6 +1715,484 @@ export default {
       title: "Dropshipping Integration",
       description:
         "Connect with POD services and manage dropshipping seamlessly.",
+    },
+  },
+  partner_program: {
+    heroEyebrow: "Selldone Partner Network",
+    heroLine1: "Build commerce businesses.",
+    heroAccent: "Turn the value you create into revenue.",
+    heroLead:
+      "Launch stores for clients, manage their operations, and deliver your own services and plans from one professional workspace.",
+    openPanel: "Open partner panel",
+    contactUs: "Contact us",
+    calculate: "Calculate my business",
+    onlyShare: "Only want to share a link? Explore Affiliate",
+    countries: "Supported countries",
+    yourWorkspaces: "Your workspaces",
+    partnerWorkspace: "Partner workspace",
+    programFacts: "Partner program facts",
+    modelsEyebrow: "Business models",
+    modelsTitle: "One platform. Multiple real revenue paths.",
+    modelsLead:
+      "Combine the model that fits your skills and clients. You own your service pricing and the customer relationship.",
+    aiBuildEyebrow: "AI-native delivery",
+    aiBuildTitle:
+      "Turn a client brief into a launch-ready commerce experience.",
+    aiBuildLead:
+      "Connect the AI workspace your team already uses to Selldone. Move from strategy to storefront, pages, product content, and a publish-ready calendar—with your team approving the result.",
+    aiAgentsLabel: "AI agents compatible with Selldone",
+    aiAnyAgent: "Any MCP-capable agent",
+    aiAnyAgentHint: "Use the workspace your team prefers",
+    aiMcpCta: "Explore the Selldone MCP layer",
+    aiGenesisCta: "See Genesis for custom experiences",
+    aiBuildVisual:
+      "Illustration of a client brief flowing through an AI agent and team approval into a launch-ready store",
+    aiBrief: "Client brief",
+    aiBriefTitle: "A new brand, ready to sell online",
+    aiBriefLead:
+      "Bring the brand, products, market, and campaign goal into one clear brief.",
+    aiBriefChipOne: "Custom storefront",
+    aiBriefChipTwo: "30-day calendar",
+    aiShopScoped: "Scoped to this client's shop",
+    aiApproved: "Approved by your team",
+    aiStorefront: "Genesis storefront",
+    aiCalendarReady: "Pages, products, and calendar ready for review",
+    aiScheduleTitle: "Delivery & growth calendar",
+    aiScheduleLead:
+      "Put approved client work on a clear, publish-ready timeline.",
+    aiScheduleCount: "3 scheduled tasks",
+    aiScheduled: "Scheduled after approval",
+    aiOperationsEyebrow: "AI operations studio",
+    aiOperationsTitle:
+      "Run more client stores without multiplying repetitive work.",
+    aiOperationsLead:
+      "Sell outcomes, not dashboard hours. AI moves repeatable commerce work forward while your agency owns strategy, approval, and the client relationship.",
+    aiApprovalCoreLabel: "Human control",
+    aiApprovalCoreTitle: "AI works inside the permission boundary.",
+    aiApprovalCoreLead:
+      "Each connection is scoped to one shop. Sensitive changes require confirmation, and access can be revoked at any time.",
+    aiSafetyNote:
+      "AI works only within the permissions you grant, and sensitive changes require confirmation. Tax and accounting decisions remain with the owner or adviser.",
+    aiDealCta: "Discuss a partner deal",
+    osEyebrow: "Partner OS",
+    osTitle: "From selling to support, one operating panel.",
+    osLead:
+      "Run client portfolios, plans, purchases, temporary access, wallet operations, and API delivery without building separate infrastructure.",
+    pathsEyebrow: "Choose your track",
+    pathsTitle: "Partner and Affiliate are not the same thing.",
+    pathsLead:
+      "If you build or operate for businesses, Partner is the main track. If you simply have an audience and share a link, Affiliate is the lighter option.",
+    primaryPath: "Primary track",
+    simplePath: "Lightweight track",
+    partnerPathTitle: "Partner for agencies and service teams",
+    partnerPathLead:
+      "Keep the client relationship, package your own services, and run the whole portfolio from the partner workspace.",
+    partnerPathItems: [
+      "Build and transfer stores for clients",
+      "Provision and manage plans and licenses",
+      "Price your own projects, retainers, and support",
+      "Deliver manually, by API, or with a custom deal page",
+    ],
+    affiliatePathTitle: "Affiliate for simple referrals",
+    affiliatePathLead:
+      "Share your unique link with an audience, then see qualified performance and commissions in the Referral panel.",
+    affiliatePathItems: [
+      "No client delivery or support required",
+      "Standard Referral program tiers",
+      "Link, analytics, wallets, and withdrawals in one panel",
+    ],
+    exploreAffiliate: "Explore the Affiliate program",
+    volumeEyebrow: "Partnership at scale",
+    volumeTitle:
+      "Growing a serious portfolio? Let's shape the right agreement.",
+    volumeLead:
+      "For consistent client volume, specialist markets, or unique delivery needs, talk with us about plans, support, and tailored terms. Custom terms are reviewed and confirmed in writing.",
+    bookCall: "Book a partner call",
+    processEyebrow: "How it starts",
+    processTitle: "From introduction to an active workspace.",
+    processLead:
+      "A short path to understand your model, align the program, and start delivering for clients.",
+    faqEyebrow: "Questions",
+    faqTitle: "Know the mechanics before you start.",
+    faqLead:
+      "The real economics, access model, and difference from simple referrals.",
+    faqAnswer: "Answer",
+    callEyebrow: "Talk directly",
+    callTitle: "Review your business model with Selldone.",
+    callLead:
+      "If you already have clients or a delivery plan, choose a time and we can discuss the right partnership structure.",
+    finalEyebrow: "Ready to build",
+    finalTitle: "The platform is ready. The business model is yours.",
+    finalLead:
+      "Start with a few clients, standardize delivery, and talk to us about tailored terms as your volume becomes consistent.",
+    proofFacts: [
+      { value: "30%", label: "Agency license advantage vs. public price" },
+      { value: "30 days", label: "No-charge period for manual/API plans" },
+      { value: "3 paths", label: "Manual, API, and affiliate-deal delivery" },
+    ],
+    aiBuildOutcomes: {
+      structure: {
+        title: "Store structure",
+        description: "Brand settings, catalog, and launch checklist",
+      },
+      pages: {
+        title: "Pages & product content",
+        description: "Build, review, and update the buying experience",
+      },
+      growth: {
+        title: "Scheduled growth",
+        description: "Content and campaigns prepared on a calendar",
+      },
+      approval: {
+        title: "Team approval",
+        description: "Final control before sensitive changes go live",
+      },
+    },
+    aiScheduleItems: {
+      blog: { day: "Mon", time: "09:00", title: "Publish blog post" },
+      email: { day: "Wed", time: "14:00", title: "Send email campaign" },
+      product: { day: "Fri", time: "10:30", title: "Update product page" },
+    },
+    aiOperations: {
+      launch: {
+        title: "Store build & launch",
+        description:
+          "Turn the brief into brand settings, catalog structure, and a repeatable delivery path.",
+      },
+      pages: {
+        title: "Pages & product content",
+        description:
+          "Create, translate, and update pages and product content for review.",
+      },
+      marketing: {
+        title: "Marketing & scheduling",
+        description:
+          "Prepare articles, campaigns, and email, then place approved work on the calendar.",
+      },
+      fulfillment: {
+        title: "Orders & fulfillment",
+        description:
+          "Review order queues and move approved state and tracking work forward.",
+      },
+      analytics: {
+        title: "Analytics & growth",
+        description:
+          "Turn live store, campaign, and customer data into clear next actions.",
+      },
+      tax: {
+        title: "Tax & accounting prep",
+        description:
+          "Organize commerce records and permitted tax and account controls for expert review.",
+      },
+    },
+    aiTrustPoints: [
+      "Shop-scoped access",
+      "Approval-gated changes",
+      "Revocable at any time",
+    ],
+    businessModels: {
+      studio: {
+        title: "Store launch studio",
+        description:
+          "Design, implement, migrate, and prepare commerce for client brands.",
+        items: [
+          "Project and migration fees",
+          "Training and handoff",
+          "Optional care packages",
+        ],
+        revenue: "Project revenue",
+      },
+      agency: {
+        title: "Managed commerce agency",
+        description:
+          "Operate and grow a portfolio of stores on an ongoing basis.",
+        items: [
+          "Monthly retainers",
+          "Operations and campaigns",
+          "Owner-approved temporary access",
+        ],
+        revenue: "Recurring revenue",
+      },
+      plans: {
+        title: "Custom plan packaging",
+        description:
+          "Bundle Startup, Company, or Enterprise plans with your delivery.",
+        items: [
+          "Agency cost from live pricing",
+          "Provision and renew in-panel",
+          "Your own service packaging",
+        ],
+        revenue: "License margin",
+      },
+      portfolio: {
+        title: "API-led portfolio delivery",
+        description:
+          "Standardize client, plan, and store workflows as volume grows.",
+        items: [
+          "Create clients by API",
+          "Logs and operational visibility",
+          "Repeatable delivery flows",
+        ],
+        revenue: "Operational scale",
+      },
+    },
+    capabilities: {
+      clients: {
+        title: "Clients & stores",
+        description:
+          "Add clients, build test stores, and transfer ownership when delivery is ready.",
+      },
+      plans: {
+        title: "Plans & purchases",
+        description:
+          "Manage custom plans, purchases, activation, and subscription changes.",
+      },
+      access: {
+        title: "Controlled access",
+        description:
+          "Request temporary store access only with the owner's permission.",
+      },
+      wallet: {
+        title: "Wallet & accounting",
+        description:
+          "See partner costs, purchases, and financial operations in one place.",
+      },
+      affiliates: {
+        title: "Your affiliate network",
+        description:
+          "Create agency deal affiliates and configure your own commission model.",
+      },
+      api: {
+        title: "API & operational logs",
+        description:
+          "Program client creation, plan changes, and repeatable portfolio flows.",
+      },
+    },
+    operatingFlow: [
+      "Create a plan",
+      "Add a client",
+      "Deliver the store",
+      "Operate and grow",
+    ],
+    processSteps: {
+      contact: {
+        title: "Contact us",
+        description:
+          "Email us to discuss your business model, market, and partnership needs.",
+      },
+      terms: {
+        title: "Align the partnership",
+        description:
+          "We agree on partnership terms and payment arrangements directly with you.",
+      },
+      activate: {
+        title: "Activate the workspace",
+        description:
+          "Once arranged, set up clients, plans, and delivery flows in the partner panel.",
+      },
+    },
+    faqs: [
+      {
+        question: "Where does partner income actually come from?",
+        answer:
+          "You build the model: setup fees, service retainers, support, and margin in a license package. Selldone does not set your service revenue; the calculator only models a scenario from your inputs.",
+      },
+      {
+        question: "What does the 30% figure mean?",
+        answer:
+          "There are two separate 30% figures: the standard agency license cost is 70% of the equivalent live public price, while Elite's 30% refers only to eligible Selldone platform fees. They are independent, and Elite details are confirmed in writing.",
+      },
+      {
+        question: "What does Elite's recurring share actually cover?",
+        answer:
+          "Elite may return 30% of eligible Selldone platform fees attributed to client stores enrolled under the signed agreement. It is not a share of GMV, merchant revenue, taxes, shipping, or payment-processing fees; eligibility, exclusions, and settlement terms are defined in writing.",
+      },
+      {
+        question: "Can I access a client's store?",
+        answer:
+          "The panel supports temporary access requests, but access is granted only with the store owner's permission, so the client remains in control.",
+      },
+      {
+        question: "How is Partner different from Affiliate?",
+        answer:
+          "Partner is for teams that build, serve, and operate a client portfolio. Affiliate is for sharing a referral link without taking on client delivery or support.",
+      },
+    ],
+    calculator: {
+      eyebrow: "Partner Income Lab",
+      title: "Put your business model into numbers.",
+      lead: "Adjust how you price services, how many clients you manage, and the plan mix. License prices come from Selldone's live pricing; every service number is your assumption.",
+      models: "Suggested business models",
+      deliveryModel: "Delivery capacity",
+      deliveryHint: "Mix new projects with paid stores on the selected plan",
+      newStores: "New stores per month",
+      managedStores: "Paid stores on selected plan",
+      yourPricing: "Your service economics",
+      yourPricingHint: "Set values for your market, team, and agreements",
+      setupFee: "Setup fee per store",
+      deliveryCost: "Delivery cost per project",
+      retainer: "Monthly retainer per client",
+      serviceCost: "Monthly support cost",
+      licenseModel: "License economics",
+      licenseHint: "Agency cost is calculated from the same plan's live price",
+      plan: "Plan",
+      billing: "Billing period",
+      monthly: "Monthly",
+      yearly: "Yearly",
+      month: "month",
+      year: "year",
+      loadingPricing: "Loading live pricing…",
+      pricingError:
+        "Live pricing is unavailable. Your service estimate still works.",
+      retry: "Try again",
+      publicPrice: "Public price",
+      partnerCost: "Agency cost",
+      thirtyPercent: "30% below public price",
+      estimatedMonthly: "Estimated monthly gross margin",
+      resultLead:
+        "Projects, recurring services, and license margin in one view.",
+      projectMargin: "Project margin",
+      serviceMargin: "Recurring service margin",
+      licenseMargin: "License margin",
+      firstYear: "Estimated first-year gross margin",
+      livePricingNote: "License calculations use Selldone's live plan price.",
+      gracePeriod:
+        "Plans issued manually or by API have a 30-day no-charge period.",
+      disclaimer:
+        "This is a scenario model, not an earnings guarantee. License margin models direct, manual, or API provisioning and excludes Deal-channel fees. Taxes, payment fees, refunds, sales costs, labor, and tooling are also excluded. Final economics depend on your partner agreement.",
+      presets: {
+        studio: {
+          title: "Store studio",
+          description: "Project revenue plus care plans",
+        },
+        managed: {
+          title: "Managed agency",
+          description: "A larger recurring client portfolio",
+        },
+        portfolio: {
+          title: "Portfolio partner",
+          description: "API-led delivery and plan operations",
+        },
+      },
+    },
+    membership: {
+      eyebrow: "Partner membership",
+      title: "Start free. Upgrade when it pays for itself.",
+      lead: "Partner gives you the essential workspace to get started. Elite Partner is an annual relationship for teams that have turned client-store delivery into a repeatable business.",
+      interactionHint:
+        "Select any feature to see exactly what it includes and where limits apply.",
+      tableLabel: "Partner and Elite Partner membership comparison",
+      whatYouGet: "What you get",
+      whatYouGetHint: "Every row opens for more detail",
+      partnerName: "Partner",
+      partnerDescription:
+        "The core workspace for approved partners building a client portfolio.",
+      partnerPrice: "Free",
+      eliteName: "Elite Partner",
+      eliteDescription:
+        "An annual commercial relationship for established agencies and delivery teams.",
+      elitePrice: "$5,000",
+      perYear: "/ year",
+      eliteBadge: "Annual program",
+      contact: "Contact us",
+      emailSubject: "Selldone Elite Partner inquiry",
+      planSelectorLabel: "Choose a membership plan to compare",
+      commercialNoteTitle: "Important commercial note",
+      commercialNote:
+        "Elite economics are governed by a signed agreement. The 30% share applies only to eligible Selldone platform fees collected under that agreement—not client GMV or sales. Store licenses, third-party services, payment fees, refunds, and taxes are separate unless explicitly included in writing.",
+      features: {
+        stores: {
+          title: "Build and manage client stores",
+          description:
+            "Organize, manage, and deliver client projects through the partner workspace. Each store's plan, license, usage, and third-party services remain separately priced.",
+          partner: "Included",
+          elite: "Included",
+        },
+        mcp: {
+          title: "MCP access for custom builds",
+          description:
+            "Use Selldone MCP with supported agents for custom builds and operations. Access remains shop-scoped, revocable, and subject to the client's permission and approval controls.",
+          partner: "Included",
+          elite: "Included",
+        },
+        "revenue-share": {
+          title: "Share of eligible platform fees",
+          description:
+            "Under a signed Elite agreement, the recurring share can be 30% of eligible Selldone platform fees actually collected. It is not calculated from GMV, client sales, or payment-processor revenue; licenses, third-party services, and taxes count only when expressly included in writing.",
+          partner: "Not included",
+          elite: "30%, recurring*",
+        },
+        workspace: {
+          title: "Portfolio-wide partner workspace",
+          description:
+            "Partner includes standard client-management tools. Elite adds the VIP relationship and priority paths stated in your agreement; access to every client store still requires owner approval.",
+          partner: "Standard",
+          elite: "Elite access",
+        },
+        ltd: {
+          title: "Lifetime store licenses (LTD)",
+          description:
+            "Lifetime licenses can be made available to Elite partners through a separate order or written agreement. They are not automatically included in the $5,000 annual membership.",
+          partner: "Not included",
+          elite: "By written agreement*",
+        },
+        support: {
+          title: "Engineering support",
+          description:
+            "Partner uses standard support routes. Elite adds a priority contact path and coordinated technical escalation; response times and scope follow the signed agreement.",
+          partner: "Standard",
+          elite: "Priority channel",
+        },
+        directory: {
+          title: "Partner directory and referrals",
+          description:
+            "Elite partners can be considered for directory placement and matched opportunities. Placement, market fit, and lead volume are not guaranteed and depend on profile quality and availability.",
+          partner: "Not included",
+          elite: "Included*",
+        },
+        enablement: {
+          title: "Co-marketing and team training",
+          description:
+            "Elite includes scheduled team enablement and co-marketing activities defined in the annual plan. Sales and campaign outcomes are not guaranteed.",
+          partner: "Not included",
+          elite: "Included",
+        },
+        "annual-fee": {
+          title: "Annual membership fee",
+          description:
+            "Partner has no annual membership fee. Elite is $5,000 per year. Store licenses, service usage, third-party tools, payment processing, and taxes remain separate unless explicitly included in writing.",
+          partner: "Free",
+          elite: "$5,000 / year",
+        },
+      },
+    },
+    preview: {
+      aria: "Illustrative preview of the Selldone partner management panel",
+      workspace: "Partner workspace",
+      sample: "Product preview · sample data",
+      operational: "Operational",
+      navigation: "Partner panel sections",
+      overview: "Overview",
+      clients: "Clients",
+      plans: "Plans",
+      purchases: "Purchases",
+      api: "API & logs",
+      clientStores: "Client stores",
+      clientStoresHint: "Licenses, access, and operations in one view",
+      addClient: "Add client",
+      active: "Active",
+      metricClients: "Active stores",
+      metricPlans: "Offerable plans",
+      metricApi: "API status",
+      thisMonth: "Sample portfolio",
+      ready: "Configurable",
+      live: "Ready",
+      licenses: "Licenses",
+      licensesNote: "Provision & renew",
+      access: "Access",
+      accessNote: "Owner-approved",
+      wallet: "Wallet",
+      walletNote: "Purchase & settle",
     },
   },
 };

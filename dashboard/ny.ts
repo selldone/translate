@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Mwachidule",
   },
+  "shop_team": {
+    "finished": "Zatha",
+    "optional": "Zosankha",
+    "overview": "Mwachidule",
+    "cancel": "Letsani",
+    "close": "Tsekani",
+    "save": "Sungani",
+    "retry": "Yesaninso",
+    "refresh": "Tsitsaninso",
+    "loading": "Loading",
+    "not_available": "Palibe",
+    "open": "Tsegulani",
+    "done": "Zatheka",
+    "status": "Mkhalidwe",
+    "page_resource": "Tsamba",
+    "time": "Nthawi",
+    "details": "Tsatanetsatane",
+    "my_work": "Ntchito zanga",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Palibe deta",
+      "operational": "Ikugwira ntchito",
+      "degraded": "Vuto pa mbali ina",
+      "outage": "Ntchito yaima",
+      "maintenance": "Kukonza",
+    },
+    "widget": {
+      "retry": "Yesaninso",
+      "title": "Ntchito za Selldone",
+      "subtitle": "Mmene nsanja imene sitolo yanu imagwiritsa ntchito ilili pompano.",
+    },
+  },
 };

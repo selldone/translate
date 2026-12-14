@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "ภาพรวม",
   },
+  "shop_team": {
+    "finished": "ที่เสร็จเรียบร้อย",
+    "optional": "ไม่จำเป็น",
+    "overview": "ภาพรวม",
+    "cancel": "ยกเลิก",
+    "close": "ปิด I",
+    "save": "บันทึก",
+    "retry": "ลองอีกครั้ง",
+    "refresh": "รีเฟรช",
+    "loading": "Loading",
+    "not_available": "ไม่พร้อมใช้งาน",
+    "open": "เปิด",
+    "done": "เสร็จแล้ว",
+    "status": "สถานะ",
+    "page_resource": "หน้า",
+    "time": "เวลา",
+    "details": "รายละเอียด",
+    "my_work": "งานของฉัน",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ไม่มีข้อมูล",
+      "operational": "ทำงานตามปกติ",
+      "degraded": "มีปัญหาบางส่วน",
+      "outage": "บริการขัดข้อง",
+      "maintenance": "กำลังบำรุงรักษา",
+    },
+    "widget": {
+      "retry": "ลองอีกครั้ง",
+      "title": "บริการ Selldone",
+      "subtitle": "สถานะแบบเรียลไทม์ของแพลตฟอร์มที่ร้านค้าของคุณใช้งาน",
+    },
+  },
 };

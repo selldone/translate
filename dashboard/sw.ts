@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "Muhtasari",
   },
+  "shop_team": {
+    "finished": "Imekamilika",
+    "optional": "Hiari",
+    "overview": "Muhtasari",
+    "cancel": "Ghairi",
+    "close": "Funga",
+    "save": "Hifadhi",
+    "retry": "Jaribu tena",
+    "refresh": "Onyesha upya",
+    "loading": "Loading",
+    "not_available": "Haipatikani",
+    "open": "Fungua",
+    "done": "Imekamilika",
+    "status": "Hali",
+    "page_resource": "Ukurasa",
+    "time": "Wakati",
+    "details": "Maelezo",
+    "my_work": "Kazi zangu",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Hakuna data",
+      "operational": "Inafanya kazi",
+      "degraded": "Hitilafu kwa sehemu",
+      "outage": "Huduma imekatika",
+      "maintenance": "Matengenezo",
+    },
+    "widget": {
+      "retry": "Jaribu tena",
+      "title": "Huduma za Selldone",
+      "subtitle": "Hali ya sasa ya jukwaa linaloendesha duka lako.",
+    },
+  },
 };

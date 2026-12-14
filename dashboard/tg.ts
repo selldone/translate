@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Барраси",
   },
+  "shop_team": {
+    "finished": "Ба охир расид",
+    "optional": "Ихтиёрӣ",
+    "overview": "Барраси",
+    "cancel": "Бекор кардан",
+    "close": "Пӯшед",
+    "save": "Захира кунед",
+    "retry": "Боз кӯшиш кунед",
+    "refresh": "Навсозӣ",
+    "loading": "Loading",
+    "not_available": "Дастрас нест",
+    "open": "Кушодан",
+    "done": "Иҷро шуд",
+    "status": "Статус",
+    "page_resource": "Саҳифа",
+    "time": "Вақт",
+    "details": "Тафсилот",
+    "my_work": "Вазифаҳои ман",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Маълумот нест",
+      "operational": "Фаъол",
+      "degraded": "Мушкили қисман",
+      "outage": "Қатъи хидмат",
+      "maintenance": "Корҳои нигоҳдорӣ",
+    },
+    "widget": {
+      "retry": "Боз кӯшиш кунед",
+      "title": "Хидматҳои Selldone",
+      "subtitle": "Вазъи платформае, ки мағозаатон дар он кор мекунад, дар вақти воқеӣ.",
+    },
+  },
 };

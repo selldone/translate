@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Visió general",
   },
+  "shop_team": {
+    "finished": "Acabat",
+    "optional": "Opcional",
+    "overview": "Visió general",
+    "cancel": "Cancel · lar",
+    "close": "Tanca",
+    "save": "Desa",
+    "retry": "Torna-ho a provar",
+    "refresh": "Actualització",
+    "loading": "Loading",
+    "not_available": "No disponible",
+    "open": "Obert",
+    "done": "Fet",
+    "status": "Estat",
+    "page_resource": "Pàgina",
+    "time": "Temps",
+    "details": "Detalls",
+    "my_work": "Les meves tasques",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Sense dades",
+      "operational": "Operatiu",
+      "degraded": "Incidència parcial",
+      "outage": "Interrupció del servei",
+      "maintenance": "En manteniment",
+    },
+    "widget": {
+      "retry": "Torna-ho a provar",
+      "title": "Serveis de Selldone",
+      "subtitle": "Estat en temps real de la plataforma on funciona la teva botiga.",
+    },
+  },
 };

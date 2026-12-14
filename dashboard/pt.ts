@@ -12643,4 +12643,36 @@ export default {
   "shop_crm_report": {
     "overview": "Visão geral",
   },
+  "shop_team": {
+    "finished": "Finalizado",
+    "optional": "Opcional",
+    "overview": "Visão geral",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "save": "Salvar",
+    "retry": "Tentar novamente",
+    "refresh": "Atualizar",
+    "loading": "Loading",
+    "not_available": "Não disponível",
+    "open": "Aberto",
+    "done": "Feito",
+    "page_resource": "Página",
+    "time": "Tempo",
+    "details": "Detalhes",
+    "my_work": "As minhas tarefas",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Sem dados",
+      "operational": "Operacional",
+      "degraded": "Problemas parciais",
+      "outage": "Interrupção do serviço",
+      "maintenance": "Em manutenção",
+    },
+    "widget": {
+      "retry": "Tentar novamente",
+      "title": "Serviços da Selldone",
+      "subtitle": "Estado em tempo real da plataforma em que a sua loja funciona.",
+    },
+  },
 };

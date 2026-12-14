@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "अवलोकन",
   },
+  "shop_team": {
+    "finished": "खत्म",
+    "optional": "वैकल्पिक",
+    "overview": "अवलोकन",
+    "cancel": "रद्द करें",
+    "close": "बंद करे",
+    "save": "सहेजें",
+    "retry": "फिर कोशिश करें",
+    "refresh": "ताज़ा करना",
+    "loading": "Loading",
+    "not_available": "उपलब्ध नहीं",
+    "open": "खुला",
+    "done": "पूर्ण",
+    "status": "स्थिति",
+    "page_resource": "पृष्ठ",
+    "time": "समय",
+    "details": "विवरण",
+    "my_work": "मेरे काम",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "कोई डेटा नहीं",
+      "operational": "सामान्य रूप से चालू",
+      "degraded": "आंशिक समस्या",
+      "outage": "सेवा बाधित",
+      "maintenance": "रखरखाव",
+    },
+    "widget": {
+      "retry": "फिर कोशिश करें",
+      "title": "Selldone सेवाएँ",
+      "subtitle": "आपका स्टोर जिस प्लैटफ़ॉर्म पर चलता है, उसकी मौजूदा स्थिति।",
+    },
+  },
 };

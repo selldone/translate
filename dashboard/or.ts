@@ -12648,4 +12648,35 @@ export default {
   "shop_crm_report": {
     "overview": "ସମୀକ୍ଷା",
   },
+  "shop_team": {
+    "finished": "ସମାପ୍ତ",
+    "optional": "ବ tion କଳ୍ପିକ",
+    "overview": "ସମୀକ୍ଷା",
+    "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+    "close": "ବନ୍ଦ",
+    "save": "ସଞ୍ଚୟ କରନ୍ତୁ",
+    "retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    "refresh": "ସତେଜ",
+    "loading": "Loading",
+    "not_available": "ଉପଲବ୍ଧ ନାହିଁ",
+    "status": "ସ୍ଥିତି",
+    "page_resource": "ପୃଷ୍ଠା",
+    "time": "ସମୟ",
+    "details": "ବିବରଣୀଗୁଡିକ",
+    "my_work": "ମୋର କାମ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ଡାଟା ନାହିଁ",
+      "operational": "ସାଧାରଣ ଭାବରେ ଚାଲୁଛି",
+      "degraded": "ଆଂଶିକ ସମସ୍ୟା",
+      "outage": "ସେବା ବନ୍ଦ",
+      "maintenance": "ରକ୍ଷଣାବେକ୍ଷଣ",
+    },
+    "widget": {
+      "retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+      "title": "Selldone ସେବା",
+      "subtitle": "ଆପଣଙ୍କ ଷ୍ଟୋର ଚାଲୁଥିବା ପ୍ଲାଟଫର୍ମର ବର୍ତ୍ତମାନ ସ୍ଥିତି।",
+    },
+  },
 };

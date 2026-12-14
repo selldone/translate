@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ઝાંખી",
   },
+  "shop_team": {
+    "finished": "સમાપ્ત",
+    "optional": "વૈકલ્પિક",
+    "overview": "ઝાંખી",
+    "cancel": "રદ કરો",
+    "close": "બંધ",
+    "save": "સાચવો",
+    "retry": "ફરી પ્રયાસ કરો",
+    "refresh": "તાજું કરો",
+    "loading": "Loading",
+    "not_available": "ઉપલબ્ધ નથી",
+    "open": "ખુલ્લા",
+    "done": "થઈ ગયું",
+    "status": "સ્થિતિ",
+    "page_resource": "પૃષ્ઠ",
+    "time": "સમય",
+    "details": "વિગતો",
+    "my_work": "મારી સોંપેલી કામગીરી",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ડેટા નથી",
+      "operational": "સામાન્ય રીતે ચાલુ",
+      "degraded": "આંશિક સમસ્યા",
+      "outage": "સેવા ખોરવાઈ છે",
+      "maintenance": "જાળવણી",
+    },
+    "widget": {
+      "retry": "ફરી પ્રયાસ કરો",
+      "title": "Selldone સેવાઓ",
+      "subtitle": "તમારો સ્ટોર જે પ્લેટફોર્મ પર ચાલે છે તેની વર્તમાન સ્થિતિ.",
+    },
+  },
 };

@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Trosolwg",
   },
+  "shop_team": {
+    "finished": "Wedi gorffen",
+    "optional": "Dewisol",
+    "overview": "Trosolwg",
+    "cancel": "Canslo",
+    "close": "Cau",
+    "save": "Arbed",
+    "retry": "Rhoi cynnig arall arni",
+    "refresh": "Adnewyddu",
+    "loading": "Loading",
+    "not_available": "Ddim ar gael",
+    "open": "Agored",
+    "done": "Wedi'i wneud",
+    "status": "Statws",
+    "page_resource": "Tudalen",
+    "time": "Amser",
+    "details": "Manylion",
+    "my_work": "Fy nhasgau",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Dim data",
+      "operational": "Yn gweithio",
+      "degraded": "Problem rannol",
+      "outage": "Toriad gwasanaeth",
+      "maintenance": "Yn cael ei gynnal a’i gadw",
+    },
+    "widget": {
+      "retry": "Rhoi cynnig arall arni",
+      "title": "Gwasanaethau Selldone",
+      "subtitle": "Statws byw y platfform y mae eich siop yn rhedeg arno.",
+    },
+  },
 };

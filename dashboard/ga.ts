@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Forbhreathnú",
   },
+  "shop_team": {
+    "finished": "Críochnaithe",
+    "optional": "Roghnach",
+    "overview": "Forbhreathnú",
+    "cancel": "Cealaigh",
+    "close": "Dún",
+    "save": "Sábháil",
+    "retry": "Bain triail eile as",
+    "refresh": "Athnuaigh",
+    "loading": "Loading",
+    "not_available": "Níl ar fáil",
+    "open": "Oscail",
+    "done": "Déanta",
+    "status": "Stádas",
+    "page_resource": "Leathanach",
+    "time": "Am",
+    "details": "Sonraí",
+    "my_work": "Mo thascanna",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Gan sonraí",
+      "operational": "Ag feidhmiú",
+      "degraded": "Fadhb pháirteach",
+      "outage": "Briseadh seirbhíse",
+      "maintenance": "Cothabháil ar siúl",
+    },
+    "widget": {
+      "retry": "Bain triail eile as",
+      "title": "Seirbhísí Selldone",
+      "subtitle": "Stádas beo an ardáin ar a ritheann do shiopa.",
+    },
+  },
 };

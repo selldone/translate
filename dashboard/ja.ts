@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "概要",
   },
+  "shop_team": {
+    "finished": "終了した",
+    "optional": "オプション",
+    "overview": "概要",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "save": "保存する",
+    "retry": "再試行",
+    "refresh": "更新",
+    "loading": "Loading",
+    "not_available": "利用不可",
+    "open": "開ける",
+    "done": "終わり",
+    "status": "状態",
+    "page_resource": "ページ",
+    "time": "時間",
+    "details": "詳細",
+    "my_work": "自分のタスク",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "データなし",
+      "operational": "正常稼働",
+      "degraded": "一部障害",
+      "outage": "サービス停止",
+      "maintenance": "メンテナンス中",
+    },
+    "widget": {
+      "retry": "再試行",
+      "title": "Selldone のサービス",
+      "subtitle": "ストアが稼働するプラットフォームのリアルタイムの状況。",
+    },
+  },
 };

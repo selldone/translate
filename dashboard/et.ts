@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Ülevaade",
   },
+  "shop_team": {
+    "finished": "Valmis",
+    "optional": "Valikuline",
+    "overview": "Ülevaade",
+    "cancel": "Tühista",
+    "close": "Sulge",
+    "save": "Salvesta",
+    "retry": "Proovi uuesti",
+    "refresh": "Värskenda",
+    "loading": "Loading",
+    "not_available": "Pole saadaval",
+    "open": "Avatud",
+    "done": "Valmis",
+    "status": "Olek",
+    "page_resource": "Lehekülg",
+    "time": "Aeg",
+    "details": "Üksikasjad",
+    "my_work": "Minu ülesanded",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Andmed puuduvad",
+      "operational": "Töötab",
+      "degraded": "Osaline häire",
+      "outage": "Katkestus",
+      "maintenance": "Hooldus",
+    },
+    "widget": {
+      "retry": "Proovi uuesti",
+      "title": "Selldone’i teenused",
+      "subtitle": "Sinu poodi käitava platvormi seis reaalajas.",
+    },
+  },
 };

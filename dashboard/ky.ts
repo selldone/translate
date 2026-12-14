@@ -12654,4 +12654,36 @@ export default {
   "shop_crm_report": {
     "overview": "Обзор",
   },
+  "shop_team": {
+    "finished": "Бүттү",
+    "optional": "Кошумча",
+    "overview": "Обзор",
+    "cancel": "Жокко чыгаруу",
+    "close": "Жабуу",
+    "save": "Сактоо",
+    "retry": "Кайра аракет кылуу",
+    "refresh": "Жаңылоо",
+    "loading": "Loading",
+    "not_available": "Жеткиликсиз",
+    "done": "Бүттү",
+    "status": "Статус",
+    "page_resource": "Барак",
+    "time": "Убакыт",
+    "details": "Толук маалымат",
+    "my_work": "Менин тапшырмаларым",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Маалымат жок",
+      "operational": "Иштеп жатат",
+      "degraded": "Жарым-жартылай мүчүлүштүк",
+      "outage": "Кызмат иштебей калды",
+      "maintenance": "Техникалык тейлөө жүрүп жатат",
+    },
+    "widget": {
+      "retry": "Кайра аракет кылуу",
+      "title": "Selldone кызматтары",
+      "subtitle": "Дүкөнүңүз иштеген платформанын учурдагы абалы.",
+    },
+  },
 };

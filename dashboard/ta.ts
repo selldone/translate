@@ -12657,4 +12657,37 @@ export default {
   "shop_crm_report": {
     "overview": "கண்ணோட்டம்",
   },
+  "shop_team": {
+    "finished": "முடிந்தது",
+    "optional": "விருப்பமானது",
+    "overview": "கண்ணோட்டம்",
+    "cancel": "ரத்து செய்",
+    "close": "நெருக்கமான",
+    "save": "சேமிக்கவும்",
+    "retry": "மீண்டும் முயலுங்கள்",
+    "refresh": "புதுப்பிப்பு",
+    "loading": "Loading",
+    "not_available": "கிடைக்கவில்லை",
+    "open": "திற",
+    "done": "முடிந்தது",
+    "status": "நிலை",
+    "page_resource": "பக்கம்",
+    "time": "நேரம்",
+    "details": "விவரங்கள்",
+    "my_work": "என் பணிகள்",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "தரவு இல்லை",
+      "operational": "வழக்கம்போல் இயங்குகிறது",
+      "degraded": "பகுதியளவு சிக்கல்",
+      "outage": "சேவைத் தடை",
+      "maintenance": "பராமரிப்பு",
+    },
+    "widget": {
+      "retry": "மீண்டும் முயலுங்கள்",
+      "title": "Selldone சேவைகள்",
+      "subtitle": "உங்கள் கடை இயங்கும் தளத்தின் நிகழ்நேர நிலை.",
+    },
+  },
 };

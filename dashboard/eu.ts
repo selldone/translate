@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Ikuspegi orokorra",
   },
+  "shop_team": {
+    "finished": "Amaitu",
+    "optional": "Aukerakoa",
+    "overview": "Ikuspegi orokorra",
+    "cancel": "Utzi",
+    "close": "Itxi",
+    "save": "Gorde",
+    "retry": "Saiatu berriro",
+    "refresh": "Freskatu",
+    "loading": "Loading",
+    "not_available": "Ez dago erabilgarri",
+    "open": "Ireki",
+    "done": "Eginda",
+    "status": "Egoera",
+    "page_resource": "Orria",
+    "time": "Denbora",
+    "details": "Xehetasunak",
+    "my_work": "Nire zereginak",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Daturik ez",
+      "operational": "Martxan",
+      "degraded": "Arazo partzialak",
+      "outage": "Zerbitzua etenda",
+      "maintenance": "Mantentze-lanetan",
+    },
+    "widget": {
+      "retry": "Saiatu berriro",
+      "title": "Selldoneren zerbitzuak",
+      "subtitle": "Zure dendak erabiltzen duen plataformaren egoera denbora errealean.",
+    },
+  },
 };

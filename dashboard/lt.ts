@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Apžvalga",
   },
+  "shop_team": {
+    "finished": "Baigta",
+    "optional": "Neprivaloma",
+    "overview": "Apžvalga",
+    "cancel": "Atšaukti",
+    "close": "Uždaryti",
+    "save": "Sutaupyti",
+    "retry": "Bandyti dar kartą",
+    "refresh": "Atnaujinti",
+    "loading": "Loading",
+    "not_available": "Nepasiekiama",
+    "open": "Atviras",
+    "done": "padaryta",
+    "status": "Būsena",
+    "page_resource": "Puslapis",
+    "time": "Laikas",
+    "details": "Detalės",
+    "my_work": "Mano užduotys",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nėra duomenų",
+      "operational": "Veikia",
+      "degraded": "Daliniai sutrikimai",
+      "outage": "Veikla nutrūkusi",
+      "maintenance": "Techninė priežiūra",
+    },
+    "widget": {
+      "retry": "Bandyti dar kartą",
+      "title": "„Selldone“ paslaugos",
+      "subtitle": "Jūsų parduotuvės platformos būklė realiuoju laiku.",
+    },
+  },
 };

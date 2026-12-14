@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "סקירה כללית",
   },
+  "shop_team": {
+    "finished": "גָמוּר",
+    "optional": "אופציונאלי",
+    "overview": "סקירה כללית",
+    "cancel": "לְבַטֵל",
+    "close": "סגור",
+    "save": "להציל",
+    "retry": "ניסיון חוזר",
+    "refresh": "לְרַעֲנֵן",
+    "loading": "Loading",
+    "not_available": "לא זמין",
+    "open": "לִפְתוֹחַ",
+    "done": "בוצע",
+    "status": "סטָטוּס",
+    "page_resource": "עמוד",
+    "time": "זְמַן",
+    "details": "פרטים",
+    "my_work": "המשימות שלי",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "אין נתונים",
+      "operational": "פועל כרגיל",
+      "degraded": "תקלה חלקית",
+      "outage": "השבתה",
+      "maintenance": "תחזוקה",
+    },
+    "widget": {
+      "retry": "ניסיון חוזר",
+      "title": "שירותי Selldone",
+      "subtitle": "המצב העדכני של הפלטפורמה שמפעילה את החנות שלך.",
+    },
+  },
 };

@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Гомуми күзәтү",
   },
+  "shop_team": {
+    "finished": "Тәмамланды",
+    "optional": "Ихтыярсыз",
+    "overview": "Гомуми күзәтү",
+    "cancel": "Баш тарту",
+    "close": "Ябу",
+    "save": "Саклагыз",
+    "retry": "Кабатлап карау",
+    "refresh": "Яңарту",
+    "loading": "Loading",
+    "not_available": "Кулланып булмый",
+    "open": "Ачык",
+    "done": "Булды",
+    "status": "Статус",
+    "page_resource": "Бит",
+    "time": "Вакыт",
+    "details": "Детальләр",
+    "my_work": "Минем бурычларым",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Мәгълүмат юк",
+      "operational": "Эшли",
+      "degraded": "Өлешчә хилафлык",
+      "outage": "Хезмәт өзеклеге",
+      "maintenance": "Техник хезмәт күрсәтелә",
+    },
+    "widget": {
+      "retry": "Кабатлап карау",
+      "title": "Selldone хезмәтләре",
+      "subtitle": "Кибетегез эшли торган платформаның хәзерге торышы.",
+    },
+  },
 };

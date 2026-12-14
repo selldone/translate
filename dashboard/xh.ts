@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Isishwankathelo",
   },
+  "shop_team": {
+    "finished": "Igqitywe tu",
+    "optional": "Ukhetho",
+    "overview": "Isishwankathelo",
+    "cancel": "Rhoxisa",
+    "close": "Vala",
+    "save": "Gcina",
+    "retry": "Zama kwakhona",
+    "refresh": "Hlaziya",
+    "loading": "Loading",
+    "not_available": "Ayifumaneki",
+    "open": "Vula",
+    "done": "Ugqibile",
+    "status": "Ubume",
+    "page_resource": "Iphepha",
+    "time": "Ixesha",
+    "details": "Iinkcukacha",
+    "my_work": "Imisebenzi yam",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Akukho datha",
+      "operational": "Iyasebenza",
+      "degraded": "Ingxaki kwinxalenye yenkonzo",
+      "outage": "Inkonzo imile",
+      "maintenance": "Ulungiso",
+    },
+    "widget": {
+      "retry": "Zama kwakhona",
+      "title": "Iinkonzo zeSelldone",
+      "subtitle": "Imeko yangoku yeqonga apho ivenkile yakho isebenza khona.",
+    },
+  },
 };

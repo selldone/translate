@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Apèsi sou lekòl la",
   },
+  "shop_team": {
+    "finished": "Fini",
+    "optional": "Si ou vle",
+    "overview": "Apèsi sou lekòl la",
+    "cancel": "Anile",
+    "close": "Fèmen",
+    "save": "Sove",
+    "retry": "Eseye ankò",
+    "refresh": "Rafrechi",
+    "loading": "Loading",
+    "not_available": "Pa disponib",
+    "open": "Louvri",
+    "done": "Fè",
+    "status": "Estati",
+    "page_resource": "Paj",
+    "time": "Tan",
+    "details": "Detay yo",
+    "my_work": "Travay mwen",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Pa gen done",
+      "operational": "Ap mache nòmalman",
+      "degraded": "Pwoblèm pasyèl",
+      "outage": "Sèvis la kanpe",
+      "maintenance": "Antretyen",
+    },
+    "widget": {
+      "retry": "Eseye ankò",
+      "title": "Sèvis Selldone",
+      "subtitle": "Eta an dirèk platfòm ki fè boutik ou mache a.",
+    },
+  },
 };

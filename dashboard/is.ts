@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Yfirlit",
   },
+  "shop_team": {
+    "finished": "Lokið",
+    "optional": "Valfrjálst",
+    "overview": "Yfirlit",
+    "cancel": "Hætta við",
+    "close": "Loka",
+    "save": "Vista",
+    "retry": "Reyna aftur",
+    "refresh": "Endurnýja",
+    "loading": "Loading",
+    "not_available": "Ekki tiltækt",
+    "open": "Opið",
+    "done": "Búið",
+    "status": "Staða",
+    "page_resource": "Síða",
+    "time": "Tími",
+    "details": "Upplýsingar",
+    "my_work": "Verkefnin mín",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Engin gögn",
+      "operational": "Í lagi",
+      "degraded": "Truflun að hluta",
+      "outage": "Þjónusturof",
+      "maintenance": "Í viðhaldi",
+    },
+    "widget": {
+      "retry": "Reyna aftur",
+      "title": "Þjónustur Selldone",
+      "subtitle": "Staða kerfisins sem verslunin þín notar, í rauntíma.",
+    },
+  },
 };

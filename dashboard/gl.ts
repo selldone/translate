@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Visión xeral",
   },
+  "shop_team": {
+    "finished": "Rematou",
+    "optional": "Opcional",
+    "overview": "Visión xeral",
+    "cancel": "Cancelar",
+    "close": "Pechar",
+    "save": "Gardar",
+    "retry": "Tentar de novo",
+    "refresh": "Actualizar",
+    "loading": "Loading",
+    "not_available": "Non dispoñible",
+    "open": "Aberto",
+    "done": "Feito",
+    "status": "Estado",
+    "page_resource": "Páx",
+    "time": "Tempo",
+    "details": "Detalles",
+    "my_work": "As miñas tarefas",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Sen datos",
+      "operational": "Operativo",
+      "degraded": "Incidencia parcial",
+      "outage": "Interrupción do servizo",
+      "maintenance": "En mantemento",
+    },
+    "widget": {
+      "retry": "Tentar de novo",
+      "title": "Servizos de Selldone",
+      "subtitle": "Estado en tempo real da plataforma na que funciona a túa tenda.",
+    },
+  },
 };

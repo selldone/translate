@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "आढावा",
   },
+  "shop_team": {
+    "finished": "संपले",
+    "optional": "ऐच्छिक",
+    "overview": "आढावा",
+    "cancel": "रद्द करा",
+    "close": "बंद",
+    "save": "जतन करा",
+    "retry": "पुन्हा प्रयत्न करा",
+    "refresh": "रिफ्रेश करा",
+    "loading": "Loading",
+    "not_available": "उपलब्ध नाही",
+    "open": "उघडा",
+    "done": "झाले",
+    "status": "स्थिती",
+    "page_resource": "पृष्ठ",
+    "time": "वेळ",
+    "details": "तपशील",
+    "my_work": "माझी कामे",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "डेटा नाही",
+      "operational": "सुरळीत सुरू",
+      "degraded": "अंशतः समस्या",
+      "outage": "सेवा खंडित",
+      "maintenance": "देखभाल सुरू",
+    },
+    "widget": {
+      "retry": "पुन्हा प्रयत्न करा",
+      "title": "Selldone सेवा",
+      "subtitle": "तुमचे स्टोअर ज्या प्लॅटफॉर्मवर चालते त्याची सध्याची स्थिती.",
+    },
+  },
 };

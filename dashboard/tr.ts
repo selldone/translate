@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "genel bakış",
   },
+  "shop_team": {
+    "finished": "bitmiş",
+    "optional": "İsteğe bağlı",
+    "overview": "genel bakış",
+    "cancel": "İptal et",
+    "close": "Kapat",
+    "save": "Kaydetmek",
+    "retry": "Tekrar dene",
+    "refresh": "Yenile",
+    "loading": "Loading",
+    "not_available": "Kullanılamıyor",
+    "open": "Açık",
+    "done": "Tamamlandı",
+    "status": "Durum",
+    "page_resource": "Sayfa",
+    "time": "Zaman",
+    "details": "Detaylar",
+    "my_work": "Görevlerim",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Veri yok",
+      "operational": "Normal çalışıyor",
+      "degraded": "Kısmi sorun",
+      "outage": "Hizmet kesintisi",
+      "maintenance": "Bakım",
+    },
+    "widget": {
+      "retry": "Tekrar dene",
+      "title": "Selldone hizmetleri",
+      "subtitle": "Mağazanızın çalıştığı platformun anlık durumu.",
+    },
+  },
 };

@@ -12652,4 +12652,36 @@ export default {
   "shop_crm_report": {
     "overview": "Iwwersiicht",
   },
+  "shop_team": {
+    "finished": "Fäerdeg",
+    "optional": "Fakultativ",
+    "overview": "Iwwersiicht",
+    "cancel": "Ofbriechen",
+    "close": "Zoumaachen",
+    "save": "Spueren",
+    "retry": "Nach eng Kéier probéieren",
+    "refresh": "Erfrëschen",
+    "loading": "Loading",
+    "not_available": "Net disponibel",
+    "open": "Oppen",
+    "done": "Gemaach",
+    "page_resource": "Säit",
+    "time": "Zäit",
+    "details": "Detailer",
+    "my_work": "Meng Aufgaben",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Keng Donnéeën",
+      "operational": "A Betrib",
+      "degraded": "Deelweis Stéierung",
+      "outage": "Ausfall",
+      "maintenance": "An der Maintenance",
+    },
+    "widget": {
+      "retry": "Nach eng Kéier probéieren",
+      "title": "Selldone-Servicer",
+      "subtitle": "Echtzäitstatus vun der Plattform, op där däi Buttek leeft.",
+    },
+  },
 };

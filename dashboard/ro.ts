@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Prezentare generală",
   },
+  "shop_team": {
+    "finished": "Terminat",
+    "optional": "Opțional",
+    "overview": "Prezentare generală",
+    "cancel": "Anulare",
+    "close": "Închide",
+    "save": "salva",
+    "retry": "Încearcă din nou",
+    "refresh": "Reîmprospăta",
+    "loading": "Loading",
+    "not_available": "Indisponibil",
+    "open": "Deschis",
+    "done": "Terminat",
+    "status": "stare",
+    "page_resource": "Pagină",
+    "time": "Timp",
+    "details": "Detalii",
+    "my_work": "Sarcinile mele",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nu sunt date",
+      "operational": "Operațional",
+      "degraded": "Probleme parțiale",
+      "outage": "Întrerupere",
+      "maintenance": "Mentenanță",
+    },
+    "widget": {
+      "retry": "Încearcă din nou",
+      "title": "Servicii Selldone",
+      "subtitle": "Starea în timp real a platformei pe care funcționează magazinul tău.",
+    },
+  },
 };

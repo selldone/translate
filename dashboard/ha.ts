@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Bayanin",
   },
+  "shop_team": {
+    "finished": "An gama",
+    "optional": "Na zaɓi",
+    "overview": "Bayanin",
+    "cancel": "Soke",
+    "close": "Rufe",
+    "save": "Ajiye",
+    "retry": "Sake gwadawa",
+    "refresh": "Sake sabuntawa",
+    "loading": "Loading",
+    "not_available": "Babu",
+    "open": "Bude",
+    "done": "Anyi",
+    "status": "Matsayi",
+    "page_resource": "Shafi",
+    "time": "Lokaci",
+    "details": "Cikakkun bayanai",
+    "my_work": "Ayyukana",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Babu bayanai",
+      "operational": "Yana aiki",
+      "degraded": "Matsala ta wani ɓangare",
+      "outage": "An samu katsewa",
+      "maintenance": "Aikin kulawa",
+    },
+    "widget": {
+      "retry": "Sake gwadawa",
+      "title": "Ayyukan Selldone",
+      "subtitle": "Halin dandamalin da shagonka ke aiki a kai a wannan lokaci.",
+    },
+  },
 };

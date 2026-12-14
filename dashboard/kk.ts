@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Шолу",
   },
+  "shop_team": {
+    "finished": "Аяқталды",
+    "optional": "Қосымша",
+    "overview": "Шолу",
+    "cancel": "Болдырмау",
+    "close": "Жабық",
+    "save": "Сақтау",
+    "retry": "Қайта көру",
+    "refresh": "Жаңарту",
+    "loading": "Loading",
+    "not_available": "Қолжетімсіз",
+    "open": "Ашық",
+    "done": "Дайын",
+    "status": "Күй",
+    "page_resource": "Бет",
+    "time": "Уақыт",
+    "details": "Егжей",
+    "my_work": "Менің тапсырмаларым",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Деректер жоқ",
+      "operational": "Қалыпты жұмыс істейді",
+      "degraded": "Ішінара ақау",
+      "outage": "Қызмет тоқтаған",
+      "maintenance": "Техникалық қызмет көрсетілуде",
+    },
+    "widget": {
+      "retry": "Қайта көру",
+      "title": "Selldone қызметтері",
+      "subtitle": "Дүкеніңіз жұмыс істейтін платформаның нақты уақыттағы күйі.",
+    },
+  },
 };

@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Pārskats",
   },
+  "shop_team": {
+    "finished": "Pabeigts",
+    "optional": "Neobligāti",
+    "overview": "Pārskats",
+    "cancel": "Atcelt",
+    "close": "Aizvērt",
+    "save": "Saglabāt",
+    "retry": "Mēģināt vēlreiz",
+    "refresh": "atjaunot",
+    "loading": "Loading",
+    "not_available": "Nav pieejams",
+    "open": "Atvērt",
+    "done": "Gatavs",
+    "status": "Statuss",
+    "page_resource": "Lappuse",
+    "time": "Laiks",
+    "details": "Sīkāka informācija",
+    "my_work": "Mani uzdevumi",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nav datu",
+      "operational": "Darbojas",
+      "degraded": "Daļēji traucējumi",
+      "outage": "Darbības pārtraukums",
+      "maintenance": "Apkope",
+    },
+    "widget": {
+      "retry": "Mēģināt vēlreiz",
+      "title": "Selldone pakalpojumi",
+      "subtitle": "Jūsu veikala platformas stāvoklis reāllaikā.",
+    },
+  },
 };

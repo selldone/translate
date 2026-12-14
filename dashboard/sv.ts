@@ -12652,4 +12652,36 @@ export default {
   "shop_crm_report": {
     "overview": "Översikt",
   },
+  "shop_team": {
+    "finished": "Färdiga",
+    "optional": "Frivillig",
+    "overview": "Översikt",
+    "cancel": "Avbryt",
+    "close": "Stänga",
+    "save": "Spara",
+    "retry": "Försök igen",
+    "refresh": "Uppdatera",
+    "loading": "Loading",
+    "not_available": "Inte tillgängligt",
+    "open": "Öppen",
+    "done": "Gjort",
+    "page_resource": "Sida",
+    "time": "Tid",
+    "details": "Detaljer",
+    "my_work": "Mina uppgifter",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Inga data",
+      "operational": "I drift",
+      "degraded": "Delvisa störningar",
+      "outage": "Driftavbrott",
+      "maintenance": "Underhåll pågår",
+    },
+    "widget": {
+      "retry": "Försök igen",
+      "title": "Selldone-tjänster",
+      "subtitle": "Realtidsstatus för plattformen som din butik körs på.",
+    },
+  },
 };

@@ -15,6 +15,13 @@
 export default {
   /** @see OLayoutFooter **/
   footer: {
+    agency_panel: "My Panel",
+    online_chat: "Chat with us",
+    build_with_ai: "Build with AI",
+    custom_storefronts: "Custom Storefronts",
+    commerce_ai: "Commerce AI",
+    api_documentation: "API Documentation",
+    application_builder: "Application Builder",
     title: "The #1 operating system for fast-growing companies",
     message:
       "Selldone, as an ecommerce platform, operates like an angel for the growth of businesses. Whether you have a brick-and-mortar store or a large company, you need to showcase your product on the internet. Selldone used to build online stores with lower operating costs and greater flexibility. In addition, we provide an always-improving ecommerce management toolchain that gains new features every week, like integrating store administration and visual programming interface to create custom automation processes or AI integration.",

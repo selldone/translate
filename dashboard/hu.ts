@@ -12652,4 +12652,37 @@ export default {
   "shop_crm_report": {
     "overview": "Áttekintés",
   },
+  "shop_team": {
+    "finished": "Befejezett",
+    "optional": "Választható",
+    "overview": "Áttekintés",
+    "cancel": "Megszünteti",
+    "close": "Bezárás",
+    "save": "Megment",
+    "retry": "Újrapróbálkozás",
+    "refresh": "Frissítés",
+    "loading": "Loading",
+    "not_available": "Nem érhető el",
+    "open": "Nyisd ki",
+    "done": "Kész",
+    "status": "Állapot",
+    "page_resource": "oldal",
+    "time": "Idő",
+    "details": "Részletek",
+    "my_work": "Feladataim",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nincs adat",
+      "operational": "Működik",
+      "degraded": "Részleges fennakadás",
+      "outage": "Szolgáltatáskiesés",
+      "maintenance": "Karbantartás",
+    },
+    "widget": {
+      "retry": "Újrapróbálkozás",
+      "title": "Selldone-szolgáltatások",
+      "subtitle": "Az áruházadat működtető platform állapota valós időben.",
+    },
+  },
 };

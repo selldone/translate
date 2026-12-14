@@ -12646,4 +12646,37 @@ export default {
   "shop_crm_report": {
     "overview": "Uhlolojikelele",
   },
+  "shop_team": {
+    "finished": "Kuqediwe",
+    "optional": "Ongakukhetha",
+    "overview": "Uhlolojikelele",
+    "cancel": "Khansela",
+    "close": "Vala",
+    "save": "Londoloza",
+    "retry": "Zama futhi",
+    "refresh": "Vuselela",
+    "loading": "Loading",
+    "not_available": "Akutholakali",
+    "open": "Vula",
+    "done": "Kwenziwe",
+    "status": "Isimo",
+    "page_resource": "Ikhasi",
+    "time": "Isikhathi",
+    "details": "Imininingwane",
+    "my_work": "Imisebenzi yami",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ayikho idatha",
+      "operational": "Iyasebenza",
+      "degraded": "Ukuphazamiseka engxenyeni yesevisi",
+      "outage": "Isevisi imile",
+      "maintenance": "Ukulungiswa",
+    },
+    "widget": {
+      "retry": "Zama futhi",
+      "title": "Izinsizakalo ze-Selldone",
+      "subtitle": "Isimo samanje senkundla isitolo sakho esisebenza kuyo.",
+    },
+  },
 };

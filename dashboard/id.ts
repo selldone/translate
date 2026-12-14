@@ -12655,4 +12655,36 @@ export default {
   "shop_crm_report": {
     "overview": "Ringkasan",
   },
+  "shop_team": {
+    "finished": "Selesai",
+    "optional": "Opsional",
+    "overview": "Ringkasan",
+    "cancel": "Membatalkan",
+    "close": "Menutup",
+    "save": "Menyimpan",
+    "retry": "Coba lagi",
+    "refresh": "Menyegarkan",
+    "loading": "Loading",
+    "not_available": "Tidak tersedia",
+    "open": "Membuka",
+    "done": "Selesai",
+    "page_resource": "Halaman",
+    "time": "Waktu",
+    "details": "rincian",
+    "my_work": "Tugas saya",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Tidak ada data",
+      "operational": "Beroperasi normal",
+      "degraded": "Gangguan sebagian",
+      "outage": "Layanan terhenti",
+      "maintenance": "Pemeliharaan",
+    },
+    "widget": {
+      "retry": "Coba lagi",
+      "title": "Layanan Selldone",
+      "subtitle": "Status terkini platform tempat toko Anda beroperasi.",
+    },
+  },
 };

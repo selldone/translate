@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "ওভারভিউ",
   },
+  "shop_team": {
+    "finished": "সমাপ্ত",
+    "optional": "ঐচ্ছিক",
+    "overview": "ওভারভিউ",
+    "cancel": "বাতিল করুন",
+    "close": "বন্ধ",
+    "save": "সংরক্ষণ",
+    "retry": "আবার চেষ্টা করুন",
+    "refresh": "রিফ্রেশ",
+    "loading": "Loading",
+    "not_available": "উপলব্ধ নয়",
+    "open": "খোলা",
+    "done": "সম্পন্ন",
+    "status": "স্ট্যাটাস",
+    "page_resource": "পাতা",
+    "time": "সময়",
+    "details": "বিস্তারিত",
+    "my_work": "আমার কাজ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "কোনো ডেটা নেই",
+      "operational": "স্বাভাবিকভাবে চলছে",
+      "degraded": "আংশিক সমস্যা",
+      "outage": "পরিষেবা বিভ্রাট",
+      "maintenance": "রক্ষণাবেক্ষণ",
+    },
+    "widget": {
+      "retry": "আবার চেষ্টা করুন",
+      "title": "Selldone পরিষেবা",
+      "subtitle": "আপনার স্টোর যে প্ল্যাটফর্মে চলে তার বর্তমান অবস্থা।",
+    },
+  },
 };

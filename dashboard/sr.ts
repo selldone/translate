@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Преглед",
   },
+  "shop_team": {
+    "finished": "Готов",
+    "optional": "Опционо",
+    "overview": "Преглед",
+    "cancel": "Поништити, отказати",
+    "close": "Близу",
+    "save": "сачувати",
+    "retry": "Покушај поново",
+    "refresh": "Освјежи",
+    "loading": "Loading",
+    "not_available": "Није доступно",
+    "open": "Отвори",
+    "done": "Готово",
+    "status": "Статус",
+    "page_resource": "Страна",
+    "time": "време",
+    "details": "Детаљи",
+    "my_work": "Моји задаци",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Нема података",
+      "operational": "Ради",
+      "degraded": "Делимичне сметње",
+      "outage": "Прекид рада",
+      "maintenance": "Одржавање",
+    },
+    "widget": {
+      "retry": "Покушај поново",
+      "title": "Selldone услуге",
+      "subtitle": "Стање платформе на којој ради ваша продавница у реалном времену.",
+    },
+  },
 };

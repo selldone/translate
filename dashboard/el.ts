@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ΣΦΑΙΡΙΚΗ ΕΙΚΟΝΑ",
   },
+  "shop_team": {
+    "finished": "Πεπερασμένος",
+    "optional": "Προαιρετικός",
+    "overview": "ΣΦΑΙΡΙΚΗ ΕΙΚΟΝΑ",
+    "cancel": "Ματαίωση",
+    "close": "Κλείσε",
+    "save": "Σώσει",
+    "retry": "Δοκιμάστε ξανά",
+    "refresh": "Φρεσκάρω",
+    "loading": "Loading",
+    "not_available": "Μη διαθέσιμο",
+    "open": "Ανοιξε",
+    "done": "Εγινε",
+    "status": "Κατάσταση",
+    "page_resource": "Σελίδα",
+    "time": "χρόνος",
+    "details": "Λεπτομέριες",
+    "my_work": "Οι εργασίες μου",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Δεν υπάρχουν δεδομένα",
+      "operational": "Σε λειτουργία",
+      "degraded": "Μερική δυσλειτουργία",
+      "outage": "Διακοπή λειτουργίας",
+      "maintenance": "Συντήρηση",
+    },
+    "widget": {
+      "retry": "Δοκιμάστε ξανά",
+      "title": "Υπηρεσίες Selldone",
+      "subtitle": "Η κατάσταση της πλατφόρμας του καταστήματός σας σε πραγματικό χρόνο.",
+    },
+  },
 };

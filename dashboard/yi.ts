@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "איבערבליק",
   },
+  "shop_team": {
+    "finished": "געענדיקט",
+    "optional": "אָפּטיאָנאַל",
+    "overview": "איבערבליק",
+    "cancel": "באָטל מאַכן",
+    "close": "נאָענט",
+    "save": "היט",
+    "retry": "פּרוּוון ווידער",
+    "refresh": "דערפרישן",
+    "loading": "Loading",
+    "not_available": "ניט בנימצא",
+    "open": "עפענען",
+    "done": "געטאן",
+    "status": "סטאַטוס",
+    "page_resource": "זייַט",
+    "time": "צייַט",
+    "details": "דעטאַילס",
+    "my_work": "מײַנע אויפֿגאַבן",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "קיין דאַטן",
+      "operational": "אַרבעט נאָרמאַל",
+      "degraded": "טיילווײַזיקע שטערונגען",
+      "outage": "דינסט־איבעררײַס",
+      "maintenance": "אין אויפֿהאַלטונג",
+    },
+    "widget": {
+      "retry": "פּרוּוון ווידער",
+      "title": "Selldone־דינסטן",
+      "subtitle": "די איצטיקע לאַגע פֿון דער פּלאַטפֿאָרמע אויף וועלכער אײַער קראָם לויפֿט.",
+    },
+  },
 };

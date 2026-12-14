@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "Общ преглед",
   },
+  "shop_team": {
+    "finished": "Готово",
+    "optional": "По избор",
+    "overview": "Общ преглед",
+    "cancel": "Отмяна",
+    "close": "Затваряне",
+    "save": "Запазване",
+    "retry": "Опитайте отново",
+    "refresh": "Обновяване",
+    "loading": "Loading",
+    "not_available": "Недостъпно",
+    "open": "Отвори",
+    "done": "Готово",
+    "status": "Състояние",
+    "page_resource": "Страница",
+    "time": "Време",
+    "details": "Подробности",
+    "my_work": "Моите задачи",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Няма данни",
+      "operational": "Работи",
+      "degraded": "Частичен проблем",
+      "outage": "Прекъсване",
+      "maintenance": "Техническа поддръжка",
+    },
+    "widget": {
+      "retry": "Опитайте отново",
+      "title": "Услуги на Selldone",
+      "subtitle": "Състояние в реално време на платформата, на която работи магазинът ви.",
+    },
+  },
 };

@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Агляд",
   },
+  "shop_team": {
+    "finished": "Скончаны",
+    "optional": "Неабавязкова",
+    "overview": "Агляд",
+    "cancel": "Адмяніць",
+    "close": "Закрыць",
+    "save": "Захаваць",
+    "retry": "Паспрабаваць яшчэ раз",
+    "refresh": "Абнавіць",
+    "loading": "Loading",
+    "not_available": "Недаступна",
+    "open": "Адкрыць",
+    "done": "Зроблена",
+    "status": "Статус",
+    "page_resource": "Старонка",
+    "time": "Час",
+    "details": "Падрабязнасці",
+    "my_work": "Мае заданні",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Няма даных",
+      "operational": "Працуе",
+      "degraded": "Частковы збой",
+      "outage": "Недаступна",
+      "maintenance": "Тэхнічнае абслугоўванне",
+    },
+    "widget": {
+      "retry": "Паспрабаваць яшчэ раз",
+      "title": "Сэрвісы Selldone",
+      "subtitle": "Стан платформы вашай крамы ў рэальным часе.",
+    },
+  },
 };

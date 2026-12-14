@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Tirohanga",
   },
+  "shop_team": {
+    "finished": "Kua oti",
+    "optional": "Kōwhiringa",
+    "overview": "Tirohanga",
+    "cancel": "Whakakore",
+    "close": "Katia",
+    "save": "Tiaki",
+    "retry": "Ngana anō",
+    "refresh": "Tāmata",
+    "loading": "Loading",
+    "not_available": "Kāore i te wātea",
+    "open": "Tuwhera",
+    "done": "Kua oti",
+    "status": "Tūnga",
+    "page_resource": "Whārangi",
+    "time": "Te wa",
+    "details": "Nga korero",
+    "my_work": "Aku tūmahi",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Kāore he raraunga",
+      "operational": "Kei te mahi tika",
+      "degraded": "He raruraru i ētahi wāhanga",
+      "outage": "Kua motu te ratonga",
+      "maintenance": "Kei te tiakina",
+    },
+    "widget": {
+      "retry": "Ngana anō",
+      "title": "Ngā ratonga Selldone",
+      "subtitle": "Te tūnga o nāianei o te tūāpapa e whakahaere ana i tō toa.",
+    },
+  },
 };

@@ -12650,4 +12650,36 @@ export default {
   "shop_crm_report": {
     "overview": "Gambaran keseluruhan",
   },
+  "shop_team": {
+    "finished": "Selesai",
+    "optional": "Pilihan",
+    "overview": "Gambaran keseluruhan",
+    "cancel": "Batal",
+    "close": "tutup",
+    "save": "Jimat",
+    "retry": "Cuba lagi",
+    "refresh": "Segarkan semula",
+    "loading": "Loading",
+    "not_available": "Tidak tersedia",
+    "open": "Buka",
+    "done": "Selesai",
+    "page_resource": "Halaman",
+    "time": "Masa",
+    "details": "Butiran",
+    "my_work": "Tugas saya",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Tiada data",
+      "operational": "Beroperasi seperti biasa",
+      "degraded": "Gangguan separa",
+      "outage": "Perkhidmatan terhenti",
+      "maintenance": "Penyelenggaraan",
+    },
+    "widget": {
+      "retry": "Cuba lagi",
+      "title": "Perkhidmatan Selldone",
+      "subtitle": "Status masa nyata platform yang menjalankan kedai anda.",
+    },
+  },
 };

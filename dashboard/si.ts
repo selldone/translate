@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "දළ විශ්ලේෂණය",
   },
+  "shop_team": {
+    "finished": "අවසන්",
+    "optional": "විකල්ප",
+    "overview": "දළ විශ්ලේෂණය",
+    "cancel": "අවලංගු කරන්න",
+    "close": "වසන්න",
+    "save": "සුරකින්න",
+    "retry": "නැවත උත්සාහ කරන්න",
+    "refresh": "නැවුම් කරන්න",
+    "loading": "Loading",
+    "not_available": "ලබාගත නොහැක",
+    "open": "විවෘත",
+    "done": "කළා",
+    "status": "තත්ත්වය",
+    "page_resource": "පිටුව",
+    "time": "වේලාව",
+    "details": "විස්තර",
+    "my_work": "මගේ කාර්යයන්",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "දත්ත නැත",
+      "operational": "සාමාන්‍ය පරිදි ක්‍රියාත්මකයි",
+      "degraded": "අර්ධ වශයෙන් ගැටලුවක්",
+      "outage": "සේවාව බිඳ වැටී ඇත",
+      "maintenance": "නඩත්තු කටයුතු",
+    },
+    "widget": {
+      "retry": "නැවත උත්සාහ කරන්න",
+      "title": "Selldone සේවා",
+      "subtitle": "ඔබේ වෙළඳසැල ක්‍රියාත්මක වන වේදිකාවේ සජීවී තත්ත්වය.",
+    },
+  },
 };

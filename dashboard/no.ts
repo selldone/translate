@@ -12652,4 +12652,36 @@ export default {
   "shop_crm_report": {
     "overview": "Oversikt",
   },
+  "shop_team": {
+    "finished": "Ferdig",
+    "optional": "Valgfri",
+    "overview": "Oversikt",
+    "cancel": "Avbryt",
+    "close": "Lukk",
+    "save": "Lagre",
+    "retry": "Prøv igjen",
+    "refresh": "Forfriske",
+    "loading": "Loading",
+    "not_available": "Ikke tilgjengelig",
+    "open": "Åpen",
+    "done": "Ferdig",
+    "page_resource": "Side",
+    "time": "Tid",
+    "details": "Detaljer",
+    "my_work": "Mine oppgaver",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ingen data",
+      "operational": "I drift",
+      "degraded": "Delvise problemer",
+      "outage": "Driftsavbrudd",
+      "maintenance": "Under vedlikehold",
+    },
+    "widget": {
+      "retry": "Prøv igjen",
+      "title": "Selldone-tjenester",
+      "subtitle": "Status i sanntid for plattformen butikken din kjører på.",
+    },
+  },
 };

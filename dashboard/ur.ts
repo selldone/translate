@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "جائزہ",
   },
+  "shop_team": {
+    "finished": "ختم",
+    "optional": "اختیاری",
+    "overview": "جائزہ",
+    "cancel": "منسوخ کریں۔",
+    "close": "بند کریں",
+    "save": "محفوظ کریں۔",
+    "retry": "دوبارہ کوشش کریں",
+    "refresh": "ریفریش کریں۔",
+    "loading": "Loading",
+    "not_available": "دستیاب نہیں",
+    "open": "کھولیں۔",
+    "done": "ہو گیا",
+    "status": "حالت",
+    "page_resource": "صفحہ",
+    "time": "وقت",
+    "details": "تفصیلات",
+    "my_work": "میرے کام",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "کوئی ڈیٹا نہیں",
+      "operational": "معمول کے مطابق فعال",
+      "degraded": "جزوی مسئلہ",
+      "outage": "سروس میں تعطل",
+      "maintenance": "دیکھ بھال جاری",
+    },
+    "widget": {
+      "retry": "دوبارہ کوشش کریں",
+      "title": "Selldone خدمات",
+      "subtitle": "آپ کے اسٹور کو چلانے والے پلیٹ فارم کی موجودہ حالت۔",
+    },
+  },
 };

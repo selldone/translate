@@ -12651,4 +12651,36 @@ export default {
   "shop_crm_report": {
     "overview": "Ħarsa ġenerali",
   },
+  "shop_team": {
+    "finished": "Lest",
+    "optional": "Fakultattiv",
+    "overview": "Ħarsa ġenerali",
+    "cancel": "Ikkanċella",
+    "close": "Agħlaq",
+    "save": "Ħlief",
+    "retry": "Erġa’ pprova",
+    "refresh": "Aġġorna",
+    "loading": "Loading",
+    "not_available": "Mhux disponibbli",
+    "open": "Miftuħa",
+    "done": "Magħmul",
+    "page_resource": "Paġna",
+    "time": "Ħin",
+    "details": "Dettalji",
+    "my_work": "Il-kompiti tiegħi",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ebda dejta",
+      "operational": "Operattiv",
+      "degraded": "Problemi parzjali",
+      "outage": "Qtugħ fis-servizz",
+      "maintenance": "Manutenzjoni għaddejja",
+    },
+    "widget": {
+      "retry": "Erġa’ pprova",
+      "title": "Servizzi ta’ Selldone",
+      "subtitle": "Stat f’ħin reali tal-pjattaforma li fuqha jaħdem il-ħanut tiegħek.",
+    },
+  },
 };

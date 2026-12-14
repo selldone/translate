@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Kakaretso",
   },
+  "shop_team": {
+    "finished": "E felile",
+    "optional": "Taba ea boikhethelo",
+    "overview": "Kakaretso",
+    "cancel": "Hlakola",
+    "close": "Koala",
+    "save": "Boloka",
+    "retry": "Leka hape",
+    "refresh": "Hlasimolla",
+    "loading": "Loading",
+    "not_available": "Ha e fumanehe",
+    "open": "Bula",
+    "done": "E felile",
+    "status": "Boemo",
+    "page_resource": "Leqephe",
+    "time": "Nako",
+    "details": "Lintlha",
+    "my_work": "Mesebetsi ea ka",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ha ho data",
+      "operational": "E ea sebetsa",
+      "degraded": "Tšitiso e sa fellang",
+      "outage": "Tšebeletso e emisitsoe",
+      "maintenance": "Tlhokomelo",
+    },
+    "widget": {
+      "retry": "Leka hape",
+      "title": "Litšebeletso tsa Selldone",
+      "subtitle": "Boemo ba hona joale ba sethala seo lebenkele la hao le sebetsang ho sona.",
+    },
+  },
 };

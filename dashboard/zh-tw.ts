@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "概述",
   },
+  "shop_team": {
+    "finished": "完成的",
+    "optional": "可選的",
+    "overview": "概述",
+    "cancel": "取消",
+    "close": "關閉",
+    "save": "儲存",
+    "retry": "再試一次",
+    "refresh": "刷新",
+    "loading": "Loading",
+    "not_available": "無法使用",
+    "open": "打開",
+    "done": "完畢",
+    "status": "狀態",
+    "page_resource": "頁",
+    "time": "時間",
+    "details": "細節",
+    "my_work": "我的任務",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "沒有資料",
+      "operational": "運作正常",
+      "degraded": "部分異常",
+      "outage": "服務中斷",
+      "maintenance": "維護中",
+    },
+    "widget": {
+      "retry": "再試一次",
+      "title": "Selldone 服務",
+      "subtitle": "查看商店所用平台的即時狀態。",
+    },
+  },
 };

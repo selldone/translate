@@ -12652,4 +12652,37 @@ export default {
   "shop_crm_report": {
     "overview": "Panoramica",
   },
+  "shop_team": {
+    "finished": "Finito",
+    "optional": "Opzionale",
+    "overview": "Panoramica",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "save": "Salva",
+    "retry": "Riprova",
+    "refresh": "Ricarica",
+    "loading": "Loading",
+    "not_available": "Non disponibile",
+    "open": "Apri",
+    "done": "Fatto",
+    "status": "Stato",
+    "page_resource": "Pagina",
+    "time": "Tempo",
+    "details": "Dettagli",
+    "my_work": "Le mie attività",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nessun dato",
+      "operational": "Operativo",
+      "degraded": "Problemi parziali",
+      "outage": "Interruzione",
+      "maintenance": "In manutenzione",
+    },
+    "widget": {
+      "retry": "Riprova",
+      "title": "Servizi Selldone",
+      "subtitle": "Stato in tempo reale della piattaforma su cui funziona il tuo negozio.",
+    },
+  },
 };

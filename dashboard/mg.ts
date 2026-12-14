@@ -12648,4 +12648,35 @@ export default {
   "domain_layouts": {
     "unavailable": "Tsy misy",
   },
+  "shop_team": {
+    "finished": "vita",
+    "optional": "tsy voatery",
+    "cancel": "hanafoana",
+    "close": "AKAIKY",
+    "save": "afa-tsy",
+    "retry": "Andramo indray",
+    "refresh": "Havaozina",
+    "loading": "Loading",
+    "not_available": "Tsy misy",
+    "open": "misokatra",
+    "done": "hatao",
+    "status": "sata",
+    "page_resource": "Pejy",
+    "details": "tsipiriany",
+    "my_work": "Asako",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Tsy misy angona",
+      "operational": "Miasa",
+      "degraded": "Olana amin’ny ampahany",
+      "outage": "Tapaka ny tolotra",
+      "maintenance": "Fikojakojana",
+    },
+    "widget": {
+      "retry": "Andramo indray",
+      "title": "Tolotra Selldone",
+      "subtitle": "Toetry ny sehatra iasan’ny fivarotanao amin’izao fotoana izao.",
+    },
+  },
 };

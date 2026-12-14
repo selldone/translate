@@ -13,6 +13,124 @@
  */
 
 export default {
+  page: {
+    hero: {
+      firstLine: "You only pay more",
+      secondLine: "when you",
+      emphasis: "sell more.",
+      lead: "No setup fee, no plugin bills, no per-feature upsells. Start free and move up when the numbers say so.",
+    },
+    faq: {
+      tag: "Questions",
+      title: "The bits people ask about.",
+    },
+    comparison: {
+      tag: "Every detail",
+      title: "Transparency in services.",
+      lead: "All 105 line items across 18 areas, exactly as the platform reports them. Search, or collapse what you don't need.",
+      mobileAction: "Compare all 105 features",
+    },
+    ecosystem_aria: {
+      gateways: "Supported payment gateways; scroll horizontally for more",
+      notifications:
+        "Notification channels; scroll horizontally for more",
+      agents: "MCP AI agents; scroll horizontally for more",
+      pos: "POS hardware; scroll horizontally for more",
+    },
+    final_cta: {
+      title: "Ready to run your business from one place?",
+      message:
+        "Bring your storefront, payments, customers, and daily operations together in Selldone.",
+      primaryAction: "Create my store",
+      secondaryAction: "Talk to our team",
+    },
+    faqs: [
+      {
+        question: "Do you take a cut of my payments?",
+        answer:
+          "No. Your customers pay into your own gateway account and it settles directly to you. The transaction fee is a separate platform fee based on your sales.",
+      },
+      {
+        question: "What happens if I outgrow my plan?",
+        answer:
+          "Nothing breaks. The calculator above shows exactly where the next plan becomes the better fit — switch whenever you like.",
+      },
+      {
+        question: "Are features locked behind higher plans?",
+        answer:
+          "Almost none. The whole toolkit is on every plan, including free. Higher plans raise the limits, and a few advanced modules — the marketplace builder and dropshipping-supplier tools — sit on Enterprise.",
+      },
+      {
+        question: "Is there a contract?",
+        answer:
+          "No lock-in. Monthly plans cancel any time; yearly plans come with a 30-day money-back guarantee.",
+      },
+    ],
+    mcp: "Connect your AI securely to your business",
+    genesis: "Build a commerce experience with AI",
+  },
+  plan_features: {
+    searchLabel: "Search plan features",
+    searchPlaceholder: "Search features — MCP, POS, marketplace, tax…",
+    collapseAll: "Collapse all",
+    expandAll: "Expand all",
+    onlyDifferences: "Only what differs",
+    showEverything: "Show everything",
+    of: "of",
+    lineItems: "line items",
+    enterpriseOnly: "Only on Enterprise:",
+    selectPlan: "Select a plan to compare",
+    feature: "Feature",
+    fee: "fee",
+    general: "General",
+    teamTasks: "Team tasks, text updates and up to 10 images per task",
+    included: "Included",
+    logRetention: "Log retention",
+    logRetentionInfo:
+      "Staff activity and sessions, SMS and email delivery logs and other store logs are kept for this period, then deleted automatically.",
+    twentyFourHours: "24 hours",
+    retentionDays: "{days} days",
+    mcpTitle: "MCP · AI agents",
+    mcpDescription:
+      "Connect ChatGPT, Claude, Copilot, and other MCP clients to operate your business securely.",
+    empty:
+      "No matching features. Try POS, tax, vendor, storage, or domain.",
+  },
+  enterprise_highlights: [
+    "Marketplace builder",
+    "Wholesaler / dropshipping supplier",
+    "Community builder (Advanced)",
+    "Autopilot automation",
+  ],
+  plan_calculator: {
+    billingHint: "billing · drag to your monthly sales",
+    inMonthlySales: "in monthly sales",
+    plan: "Plan",
+    transactionFee: "Transaction fee",
+    planPrice: "Plan price",
+    monthlyCost: "Your monthly cost",
+    costFormula:
+      "Your monthly cost = plan price + transaction fee on your sales",
+    bestFit: "Best fit for you",
+    personalFitPrefix: "At this level,",
+    personalFitSuffix: "is the right fit.",
+    personalFitDetail: "Stay on the free plan while your sales grow.",
+    paidFitPrimary: "fits your sales best.",
+    savingPrefix: "Save",
+    savingSuffix: "a month compared with Personal.",
+    sellingOver: "Selling over",
+    aMonth: "a month?",
+    talkToUs: "Talk to us",
+    startFree: "Start free",
+    choosePlan: "Choose {plan}",
+    feeNotePrimary:
+      "The transaction fee only applies to sales made through your store.",
+    feeNoteSecondary:
+      "Payment processing fees go directly to your gateway—not Selldone.",
+    pricingUnavailable:
+      "Pricing is temporarily unavailable. Please try again shortly.",
+  },
+
   title: "Start Free, Grow Fast!",
   sub_title:
     "Unlimited access to all features at no cost! Only<b> 2% of sale</b>, just after successful purchases. Do you have a lot of sales and want to reduce the fees?",

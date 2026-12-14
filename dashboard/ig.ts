@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Nchịkọta",
   },
+  "shop_team": {
+    "finished": "Emechaala",
+    "optional": "Nhọrọ",
+    "overview": "Nchịkọta",
+    "cancel": "Kagbuo",
+    "close": "Mechie",
+    "save": "Chekwa",
+    "retry": "Nwaa ọzọ",
+    "refresh": "Weghachite ume",
+    "loading": "Loading",
+    "not_available": "Adịghị",
+    "open": "Mepee",
+    "done": "Emechaala",
+    "status": "Ọnọdụ",
+    "page_resource": "Ibe",
+    "time": "Oge",
+    "details": "Nkọwa",
+    "my_work": "Ọrụ m",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Enweghị data",
+      "operational": "Na-arụ ọrụ",
+      "degraded": "Nsogbu n’akụkụ ụfọdụ",
+      "outage": "Ọrụ kwụsịrị",
+      "maintenance": "Nlekọta",
+    },
+    "widget": {
+      "retry": "Nwaa ọzọ",
+      "title": "Ọrụ Selldone",
+      "subtitle": "Ọnọdụ ozugbo nke ikpo okwu ụlọ ahịa gị na-arụ ọrụ na ya.",
+    },
+  },
 };

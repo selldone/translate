@@ -12651,4 +12651,35 @@ export default {
   "shop_crm_report": {
     "overview": "Panoramica",
   },
+  "shop_team": {
+    "finished": "Finitu",
+    "optional": "Opcional",
+    "overview": "Panoramica",
+    "cancel": "Cancella",
+    "close": "Chiudi",
+    "save": "Salvà",
+    "retry": "Pruvà torna",
+    "loading": "Loading",
+    "not_available": "Micca dispunibule",
+    "open": "Apertu",
+    "done": "Fattu",
+    "page_resource": "Pagina",
+    "time": "U tempu",
+    "details": "Dettagli",
+    "my_work": "I mo compiti",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Nisun datu",
+      "operational": "Operativu",
+      "degraded": "Prublemi parziali",
+      "outage": "Interruzzione di serviziu",
+      "maintenance": "In mantenimentu",
+    },
+    "widget": {
+      "retry": "Pruvà torna",
+      "title": "Servizii di Selldone",
+      "subtitle": "Statu in tempu reale di a piattaforma induve funziona a vostra buttega.",
+    },
+  },
 };

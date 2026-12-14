@@ -12656,4 +12656,37 @@ export default {
   "shop_crm_report": {
     "overview": "അവലോകനം",
   },
+  "shop_team": {
+    "finished": "തീർന്നു",
+    "optional": "ഓപ്ഷണൽ",
+    "overview": "അവലോകനം",
+    "cancel": "റദ്ദാക്കുക",
+    "close": "അടയ്ക്കുക",
+    "save": "രക്ഷിക്കും",
+    "retry": "വീണ്ടും ശ്രമിക്കുക",
+    "refresh": "പുതുക്കുക",
+    "loading": "Loading",
+    "not_available": "ലഭ്യമല്ല",
+    "open": "തുറക്കുക",
+    "done": "ചെയ്തു",
+    "status": "പദവി",
+    "page_resource": "പേജ്",
+    "time": "സമയം",
+    "details": "വിശദാംശങ്ങൾ",
+    "my_work": "എന്റെ ജോലികൾ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "ഡാറ്റയില്ല",
+      "operational": "സാധാരണ നിലയിൽ പ്രവർത്തിക്കുന്നു",
+      "degraded": "ഭാഗിക പ്രശ്‌നം",
+      "outage": "സേവനം തടസ്സപ്പെട്ടു",
+      "maintenance": "അറ്റകുറ്റപ്പണി",
+    },
+    "widget": {
+      "retry": "വീണ്ടും ശ്രമിക്കുക",
+      "title": "Selldone സേവനങ്ങൾ",
+      "subtitle": "നിങ്ങളുടെ സ്റ്റോർ പ്രവർത്തിക്കുന്ന പ്ലാറ്റ്‌ഫോമിന്റെ തത്സമയ സ്ഥിതി.",
+    },
+  },
 };

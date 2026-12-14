@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Dulmar",
   },
+  "shop_team": {
+    "finished": "Dhammaatay",
+    "optional": "Ikhtiyaar",
+    "overview": "Dulmar",
+    "cancel": "Jooji",
+    "close": "Xir",
+    "save": "Badbaadin",
+    "retry": "Mar kale isku day",
+    "refresh": "Dib u cusboonaysii",
+    "loading": "Loading",
+    "not_available": "Lama heli karo",
+    "open": "Furan",
+    "done": "La sameeyay",
+    "status": "Xaalada",
+    "page_resource": "Bogga",
+    "time": "Waqtiga",
+    "details": "Faahfaahin",
+    "my_work": "Hawlahayga",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Xog ma jirto",
+      "operational": "Wuu shaqaynayaa",
+      "degraded": "Cillad qayb ka mid ah",
+      "outage": "Adeeggu wuu go’ay",
+      "maintenance": "Dayactir",
+    },
+    "widget": {
+      "retry": "Mar kale isku day",
+      "title": "Adeegyada Selldone",
+      "subtitle": "Xaaladda hadda ee madasha uu dukaankaagu ku shaqeeyo.",
+    },
+  },
 };

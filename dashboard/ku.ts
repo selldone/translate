@@ -12652,4 +12652,36 @@ export default {
   "shop_crm_report": {
     "overview": "Têgihiştinî",
   },
+  "shop_team": {
+    "finished": "Qediya",
+    "optional": "Bixwe",
+    "overview": "Têgihiştinî",
+    "cancel": "Bişûndekirin",
+    "close": "Nêzîkî",
+    "save": "Rizgarkirin",
+    "retry": "Dîsa biceribîne",
+    "refresh": "Hênikkirin",
+    "loading": "Loading",
+    "not_available": "Li ber dest nîne",
+    "open": "Vekirî",
+    "done": "Kirin",
+    "status": "Cî",
+    "page_resource": "Rûpel",
+    "time": "Dem",
+    "my_work": "Erkên min",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Dane tune ne",
+      "operational": "Di xebatê de",
+      "degraded": "Pirsgirêka beşekî",
+      "outage": "Qutbûna karûbarê",
+      "maintenance": "Di bin lênêrînê de",
+    },
+    "widget": {
+      "retry": "Dîsa biceribîne",
+      "title": "Karûbarên Selldone",
+      "subtitle": "Rewşa zindî ya platforma ku firotgeha we li ser dixebite.",
+    },
+  },
 };

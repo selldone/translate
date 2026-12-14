@@ -12655,4 +12655,37 @@ export default {
   "shop_crm_report": {
     "overview": "አጠቃላይ እይታ",
   },
+  "shop_team": {
+    "finished": "ጨርሷል",
+    "optional": "አማራጭ",
+    "overview": "አጠቃላይ እይታ",
+    "cancel": "ሰርዝ",
+    "close": "ዝጋ",
+    "save": "አስቀምጥ",
+    "retry": "እንደገና ሞክር",
+    "refresh": "አድስ",
+    "loading": "Loading",
+    "not_available": "አይገኝም",
+    "open": "ክፈት",
+    "done": "ተከናውኗል",
+    "status": "ሁኔታ",
+    "page_resource": "ገጽ",
+    "time": "ጊዜ",
+    "details": "ዝርዝሮች",
+    "my_work": "ተግባሮቼ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "መረጃ የለም",
+      "operational": "እየሠራ ነው",
+      "degraded": "ከፊል ችግር",
+      "outage": "አገልግሎት ተቋርጧል",
+      "maintenance": "ጥገና",
+    },
+    "widget": {
+      "retry": "እንደገና ሞክር",
+      "title": "የSelldone አገልግሎቶች",
+      "subtitle": "መደብርዎ የሚሠራበት መድረክ ወቅታዊ ሁኔታ።",
+    },
+  },
 };

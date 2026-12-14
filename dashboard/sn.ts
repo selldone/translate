@@ -12641,4 +12641,32 @@ export default {
   "domain_layouts": {
     "unavailable": "Hazviwanikwi",
   },
+  "shop_team": {
+    "finished": "Yapera",
+    "cancel": "Kanzura",
+    "close": "Vhara",
+    "save": "Sevha",
+    "retry": "Edzazve",
+    "loading": "Loading",
+    "not_available": "Hazviwanikwi",
+    "open": "Vhura",
+    "done": "Zvaita",
+    "page_resource": "Peji",
+    "time": "Nguva",
+    "my_work": "Mabasa angu",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Hapana data",
+      "operational": "Iri kushanda",
+      "degraded": "Dambudziko pane chimwe chikamu",
+      "outage": "Sevhisi yamira",
+      "maintenance": "Kugadzirisa kuri kuitwa",
+    },
+    "widget": {
+      "retry": "Edzazve",
+      "title": "Masevhisi eSelldone",
+      "subtitle": "Mamiriro azvino epuratifomu inofambisira chitoro chako.",
+    },
+  },
 };

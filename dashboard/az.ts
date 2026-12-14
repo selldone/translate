@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Ümumi baxış",
   },
+  "shop_team": {
+    "finished": "Bitdi",
+    "optional": "Könüllü",
+    "overview": "Ümumi baxış",
+    "cancel": "Ləğv et",
+    "close": "Yaxın",
+    "save": "Yadda saxla",
+    "retry": "Yenidən cəhd et",
+    "refresh": "təzələmək",
+    "loading": "Loading",
+    "not_available": "Mövcud deyil",
+    "open": "Açıq",
+    "done": "Bitdi",
+    "status": "Vəziyyət",
+    "page_resource": "Səhifə",
+    "time": "Vaxt",
+    "details": "Təfərrüatlar",
+    "my_work": "Tapşırıqlarım",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Məlumat yoxdur",
+      "operational": "İşləyir",
+      "degraded": "Qismən nasazlıq",
+      "outage": "Fasilə",
+      "maintenance": "Texniki xidmət",
+    },
+    "widget": {
+      "retry": "Yenidən cəhd et",
+      "title": "Selldone xidmətləri",
+      "subtitle": "Mağazanızın işlədiyi platformanın real vaxtdakı vəziyyəti.",
+    },
+  },
 };

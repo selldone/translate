@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ទិដ្ឋភាពទូទៅ",
   },
+  "shop_team": {
+    "finished": "ចប់",
+    "optional": "ស្រេចចិត្ត",
+    "overview": "ទិដ្ឋភាពទូទៅ",
+    "cancel": "បោះបង់",
+    "close": "បិទ",
+    "save": "រក្សាទុក",
+    "retry": "ព្យាយាមម្តងទៀត",
+    "refresh": "ធ្វើ​ឱ្យ​ស្រស់",
+    "loading": "Loading",
+    "not_available": "មិនអាចប្រើបាន",
+    "open": "បើក",
+    "done": "រួចរាល់",
+    "status": "ស្ថានភាព",
+    "page_resource": "ទំព័រ",
+    "time": "ពេលវេលា",
+    "details": "ព័ត៌មានលម្អិត",
+    "my_work": "កិច្ចការរបស់ខ្ញុំ",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "មិនមានទិន្នន័យ",
+      "operational": "ដំណើរការធម្មតា",
+      "degraded": "មានបញ្ហាផ្នែកខ្លះ",
+      "outage": "ដាច់សេវា",
+      "maintenance": "កំពុងថែទាំ",
+    },
+    "widget": {
+      "retry": "ព្យាយាមម្តងទៀត",
+      "title": "សេវាកម្ម Selldone",
+      "subtitle": "ស្ថានភាពផ្ទាល់នៃវេទិកាដែលដំណើរការហាងរបស់អ្នក។",
+    },
+  },
 };

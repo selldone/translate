@@ -12642,4 +12642,35 @@ export default {
   "shop_crm_report": {
     "overview": "Overzicht",
   },
+  "shop_team": {
+    "finished": "Afgewerkt",
+    "optional": "Optioneel",
+    "overview": "Overzicht",
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "save": "Opslaan",
+    "retry": "Opnieuw proberen",
+    "refresh": "Vernieuwen",
+    "loading": "Loading",
+    "not_available": "Niet beschikbaar",
+    "done": "Klaar",
+    "status": "Toestand",
+    "page_resource": "Bladzijde",
+    "time": "Tijd",
+    "my_work": "Mijn taken",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Geen gegevens",
+      "operational": "Operationeel",
+      "degraded": "Gedeeltelijke problemen",
+      "outage": "Uitval",
+      "maintenance": "In onderhoud",
+    },
+    "widget": {
+      "retry": "Opnieuw proberen",
+      "title": "Selldone-diensten",
+      "subtitle": "Actuele status van het platform waarop je winkel draait.",
+    },
+  },
 };

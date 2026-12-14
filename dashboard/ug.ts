@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "ئومۇمىي چۈشەنچە",
   },
+  "shop_team": {
+    "finished": "تاماملاندى",
+    "optional": "ئىختىيارىي",
+    "overview": "ئومۇمىي چۈشەنچە",
+    "cancel": "بىكار قىلىش",
+    "close": "تاقاش",
+    "save": "ساقلاش",
+    "retry": "قايتا سىناش",
+    "refresh": "يېڭىلاش",
+    "loading": "Loading",
+    "not_available": "ئىشلەتكىلى بولمايدۇ",
+    "open": "ئېچىڭ",
+    "done": "تامام",
+    "status": "ھالەت",
+    "page_resource": "بەت",
+    "time": "ۋاقىت",
+    "details": "تەپسىلاتى",
+    "my_work": "ۋەزىپىلىرىم",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "سانلىق مەلۇمات يوق",
+      "operational": "نورمال ئىشلەۋاتىدۇ",
+      "degraded": "قىسمەن مەسىلە",
+      "outage": "مۇلازىمەت ئۈزۈلدى",
+      "maintenance": "ئاسراش داۋاملىشىۋاتىدۇ",
+    },
+    "widget": {
+      "retry": "قايتا سىناش",
+      "title": "Selldone مۇلازىمەتلىرى",
+      "subtitle": "دۇكىنىڭىز ئىشلەيدىغان سۇپىنىڭ ھەقىقىي ۋاقىتتىكى ھالىتى.",
+    },
+  },
 };

@@ -12647,4 +12647,35 @@ export default {
   "shop_crm_report": {
     "overview": "Ringkesan",
   },
+  "shop_team": {
+    "finished": "Rampung",
+    "optional": "Opsional",
+    "overview": "Ringkesan",
+    "cancel": "Batal",
+    "close": "Nutup",
+    "save": "Simpen",
+    "retry": "Coba maneh",
+    "loading": "Loading",
+    "not_available": "Ora kasedhiya",
+    "open": "Mbukak",
+    "done": "rampung",
+    "page_resource": "kaca",
+    "time": "Wektu",
+    "details": "Rincian",
+    "my_work": "Tugasku",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Ora ana data",
+      "operational": "Mlaku normal",
+      "degraded": "Gangguan sebagian",
+      "outage": "Layanan mandheg",
+      "maintenance": "Pangopènan",
+    },
+    "widget": {
+      "retry": "Coba maneh",
+      "title": "Layanan Selldone",
+      "subtitle": "Status saiki saka platform sing nglakokake tokomu.",
+    },
+  },
 };

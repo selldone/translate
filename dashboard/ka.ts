@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "მიმოხილვა",
   },
+  "shop_team": {
+    "finished": "დასრულდა",
+    "optional": "სურვილისამებრ",
+    "overview": "მიმოხილვა",
+    "cancel": "გაუქმება",
+    "close": "დახურვა",
+    "save": "Გადარჩენა",
+    "retry": "ხელახლა ცდა",
+    "refresh": "განაახლეთ",
+    "loading": "Loading",
+    "not_available": "მიუწვდომელია",
+    "open": "გახსენით",
+    "done": "შესრულებულია",
+    "status": "სტატუსი",
+    "page_resource": "გვერდი",
+    "time": "დრო",
+    "details": "დეტალები",
+    "my_work": "ჩემი დავალებები",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "მონაცემები არ არის",
+      "operational": "მუშაობს",
+      "degraded": "ნაწილობრივი შეფერხება",
+      "outage": "მუშაობა შეწყვეტილია",
+      "maintenance": "ტექნიკური მომსახურება",
+    },
+    "widget": {
+      "retry": "ხელახლა ცდა",
+      "title": "Selldone-ის სერვისები",
+      "subtitle": "პლატფორმის მიმდინარე მდგომარეობა, რომელზეც თქვენი მაღაზია მუშაობს.",
+    },
+  },
 };

@@ -12654,4 +12654,37 @@ export default {
   "shop_crm_report": {
     "overview": "Umumiy koʻrinish",
   },
+  "shop_team": {
+    "finished": "Tugallandi",
+    "optional": "Majburiy emas",
+    "overview": "Umumiy koʻrinish",
+    "cancel": "Bekor qilish",
+    "close": "Yopish",
+    "save": "Saqlash",
+    "retry": "Qayta urinish",
+    "refresh": "Yangilash",
+    "loading": "Loading",
+    "not_available": "Mavjud emas",
+    "open": "Ochiq",
+    "done": "Bajarildi",
+    "status": "Holat",
+    "page_resource": "Sahifa",
+    "time": "Vaqt",
+    "details": "Tafsilotlar",
+    "my_work": "Mening vazifalarim",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Maʼlumot yoʻq",
+      "operational": "Ishlayapti",
+      "degraded": "Qisman nosozlik",
+      "outage": "Xizmat uzilgan",
+      "maintenance": "Texnik xizmat koʻrsatilmoqda",
+    },
+    "widget": {
+      "retry": "Qayta urinish",
+      "title": "Selldone xizmatlari",
+      "subtitle": "Doʻkoningiz ishlaydigan platformaning real vaqtdagi holati.",
+    },
+  },
 };

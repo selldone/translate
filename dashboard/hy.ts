@@ -12653,4 +12653,37 @@ export default {
   "shop_crm_report": {
     "overview": "Ընդհանուր ակնարկ",
   },
+  "shop_team": {
+    "finished": "Ավարտված",
+    "optional": "Ընտրովի",
+    "overview": "Ընդհանուր ակնարկ",
+    "cancel": "Չեղարկել",
+    "close": "փակել",
+    "save": "Պահպանել",
+    "retry": "Նորից փորձել",
+    "refresh": "Թարմացնել",
+    "loading": "Loading",
+    "not_available": "Հասանելի չէ",
+    "open": "Բաց",
+    "done": "Կատարած",
+    "status": "Կարգավիճակ",
+    "page_resource": "Էջ",
+    "time": "Ժամանակը",
+    "details": "Մանրամասներ",
+    "my_work": "Իմ առաջադրանքները",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "Տվյալներ չկան",
+      "operational": "Աշխատում է",
+      "degraded": "Մասնակի խափանում",
+      "outage": "Աշխատանքը դադարեցված է",
+      "maintenance": "Տեխնիկական սպասարկում",
+    },
+    "widget": {
+      "retry": "Նորից փորձել",
+      "title": "Selldone-ի ծառայություններ",
+      "subtitle": "Ձեր խանութի հարթակի վիճակը իրական ժամանակում։",
+    },
+  },
 };

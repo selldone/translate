@@ -12657,4 +12657,37 @@ export default {
   "shop_crm_report": {
     "overview": "개요",
   },
+  "shop_team": {
+    "finished": "완성된",
+    "optional": "선택 과목",
+    "overview": "개요",
+    "cancel": "취소",
+    "close": "닫기",
+    "save": "저장",
+    "retry": "다시 시도",
+    "refresh": "새로 고치다",
+    "loading": "Loading",
+    "not_available": "사용할 수 없음",
+    "open": "열려 있는",
+    "done": "완료",
+    "status": "상태",
+    "page_resource": "페이지",
+    "time": "시간",
+    "details": "세부",
+    "my_work": "내 작업",
+  },
+  "system_status": {
+    "states": {
+      "unknown": "데이터 없음",
+      "operational": "정상 작동",
+      "degraded": "부분 장애",
+      "outage": "서비스 중단",
+      "maintenance": "유지보수 중",
+    },
+    "widget": {
+      "retry": "다시 시도",
+      "title": "Selldone 서비스",
+      "subtitle": "스토어가 운영되는 플랫폼의 실시간 상태입니다.",
+    },
+  },
 };
