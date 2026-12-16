@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Okuzenzakalelayo",
-    "niomatic": "I-Niomatic",
-    "niomatic_info": "Inqubo ethuthukisiwe yokuzenzakalela ngokusekelwe kokuthandwayo kwebhulokhi eyisithombe",
     "autopilot": "I-Autopilot",
     "autopilot_info": "Hlela imicimbi, izaphulelo, shicilela okuthunyelwe kwebhulogi, imikhiqizo nezinye izinto.",
     "webhook": "Webhook",

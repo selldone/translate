@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatika",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Pažangus procesų automatizavimas, pagrįstas grafinių blokų nuostatomis",
     "autopilot": "Autopilotas",
     "autopilot_info": "Suplanuokite renginius, nuolaidas, skelbkite tinklaraščio įrašus, produktus ir kitus dalykus.",
     "webhook": "Webhook",

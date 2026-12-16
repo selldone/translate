@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Awtomazzjoni",
-    "niomatic": "Niomatika",
-    "niomatic_info": "Awtomazzjoni avvanzata tal-proċess ibbażata fuq preferenzi tal-blokki grafiċi",
     "autopilot": "Awtopilota",
     "autopilot_info": "Skeda avvenimenti, roħs, ippubblika blog posts, prodotti u affarijiet oħra.",
     "webhook": "Webhook",

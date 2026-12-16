@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "automatique",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Automation dingana mandroso mifototra amin'ny safidin'ny sakana sary",
     "autopilot": "Tsy Mifantoka",
     "autopilot_info": "Manomàna hetsika, fihenam-bidy, mamoaka lahatsoratra bilaogy, vokatra ary zavatra hafa.",
     "webhook": "Webhook",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Kwikora",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Iterambere ryambere ryimikorere rishingiye kubishushanyo mbonera",
     "autopilot": "Autopilot",
     "autopilot_info": "Teganya ibyabaye, kugabanuka, gutangaza inyandiko za blog, ibicuruzwa nibindi bintu.",
     "webhook": "Urubuga",

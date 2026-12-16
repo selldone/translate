@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automasi",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Automasi proses lanjutan berdasarkan keutamaan blok grafik",
     "autopilot": "Autopilot",
     "autopilot_info": "Jadualkan acara, diskaun, terbitkan catatan blog, produk dan perkara lain.",
     "webhook": "Webhook",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "ئاپتوماتلاشتۇرۇش",
-    "niomatic": "Niomatic",
-    "niomatic_info": "گرافىكلىق بۆلەك ئەۋزەللىكىگە ئاساسەن ئىلغار جەرياننى ئاپتوماتلاشتۇرۇش",
     "autopilot": "Autopilot",
     "autopilot_info": "پائالىيەتلەر ، ئېتىبارلار ، بىلوگ يازمىلىرى ، مەھسۇلاتلار ۋە باشقا نەرسىلەرنى ئېلان قىلىڭ.",
     "webhook": "Webhook",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatiseerimine",
-    "niomatic": "Niomaatiline",
-    "niomatic_info": "Täiustatud protsesside automatiseerimine, mis põhineb graafilise ploki eelistustel",
     "autopilot": "Autopiloot",
     "autopilot_info": "Planeerige üritusi, allahindlusi, avaldage ajaveebi postitusi, tooteid ja muud.",
     "webhook": "Veebihaak",

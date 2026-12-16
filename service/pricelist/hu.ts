@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatizálás",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Fejlett folyamatautomatizálás a grafikus blokk preferenciái alapján",
     "autopilot": "Robotpilóta",
     "autopilot_info": "Ütemezzen eseményeket, kedvezményeket, tegyen közzé blogbejegyzéseket, termékeket és egyéb dolgokat.",
     "webhook": "Webhook",

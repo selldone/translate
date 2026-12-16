@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Uathoibriú",
-    "niomatic": "Niomatacha",
-    "niomatic_info": "Uathoibriú próisis chun cinn bunaithe ar roghanna bloc grafacha",
     "autopilot": "Uathphíolótach",
     "autopilot_info": "Sceidealaigh imeachtaí, lascainí, foilsigh blogphoist, táirgí agus rudaí eile.",
     "webhook": "Crúca gréasáin",

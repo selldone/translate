@@ -489,9 +489,6 @@ export default {
 
   automation: {
     title: "Automation",
-    niomatic: "Niomatic",
-    niomatic_info:
-      "Advanced process automation based on graphical block preferences",
 
     autopilot: "Autopilot",
     autopilot_info:

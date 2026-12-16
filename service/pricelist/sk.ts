@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "automatizácia",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Pokročilá automatizácia procesov založená na preferenciách grafických blokov",
     "autopilot": "Autopilot",
     "autopilot_info": "Plánujte akcie, zľavy, publikujte blogové príspevky, produkty a iné veci.",
     "webhook": "Webhook",

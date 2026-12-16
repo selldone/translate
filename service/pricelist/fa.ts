@@ -491,9 +491,6 @@ export default {
 
   automation: {
     title: "اتوماسیون و خودکار سازی",
-    niomatic: "نیومتیک",
-    niomatic_info:
-      "خودکار سازی پیشرفته فرایندها بر اساس ترجیحات شما به کمک بلوک های گرافیکی",
 
     autopilot: "اجرای خودکار",
     autopilot_info:

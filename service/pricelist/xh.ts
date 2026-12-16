@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Ukuzenzekela",
-    "niomatic": "I-Niomatic",
-    "niomatic_info": "I-automation yenkqubo ephucukileyo esekwe kukhetho lwebhloko yegraphical",
     "autopilot": "I-Autopilot",
     "autopilot_info": "Imicimbi yeshedyuli, izaphulelo, ukupapasha izithuba zeblogi, iimveliso kunye nezinye izinto.",
     "webhook": "Webhook",

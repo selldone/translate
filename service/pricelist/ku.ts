@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Otomatîkî",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Xweseriya pêvajoyê ya pêşkeftî li ser bingeha tercîhên blokên grafîkî",
     "autopilot": "Autopilot",
     "autopilot_info": "Bûyeran, dakêşan plansaz bikin, postên blogê, hilber û tiştên din biweşînin.",
     "webhook": "Webhook",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "אוטומציה",
-    "niomatic": "ניומטי",
-    "niomatic_info": "אוטומציה מתקדמת של תהליכים המבוססת על העדפות בלוק גרפי",
     "autopilot": "טייס אוטומטי",
     "autopilot_info": "תזמן אירועים, הנחות, פרסם פוסטים בבלוג, מוצרים ודברים אחרים.",
     "webhook": "Webhook",

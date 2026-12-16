@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Otomatik",
-    "niomatic": "Niomatik",
-    "niomatic_info": "Otomatik pwosesis avanse ki baze sou preferans blòk grafik",
     "autopilot": "Pilòt otomatik",
     "autopilot_info": "Orè evènman, rabè, pibliye pòs blog, pwodwi ak lòt bagay.",
     "webhook": "Webhook",

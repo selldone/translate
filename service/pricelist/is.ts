@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Sjálfvirkni",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Háþróuð ferli sjálfvirkni byggt á myndrænum blokkastillingum",
     "autopilot": "Sjálfstýring",
     "autopilot_info": "Skipuleggðu viðburði, afslætti, birtu bloggfærslur, vörur og annað.",
     "webhook": "Webhook",

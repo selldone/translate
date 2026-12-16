@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automaatio",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Edistyksellinen prosessiautomaatio graafisten lohkoasetusten perusteella",
     "autopilot": "Autopilotti",
     "autopilot_info": "Aikatauluta tapahtumia, alennuksia, julkaise blogipostauksia, tuotteita ja muuta.",
     "webhook": "Webhook",

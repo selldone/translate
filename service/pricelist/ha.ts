@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Kayan aiki da kai",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Babban tsari mai sarrafa kansa dangane da zaɓin toshe na hoto",
     "autopilot": "matukin jirgi",
     "autopilot_info": "Jadawalin abubuwan da suka faru, rangwame, buga posts na blog, samfurori da sauran abubuwa.",
     "webhook": "Webhook",

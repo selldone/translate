@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Tự động hóa",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Tự động hóa quy trình nâng cao dựa trên tùy chọn khối đồ họa",
     "autopilot": "Lái tự động",
     "autopilot_info": "Lên lịch sự kiện, giảm giá, xuất bản bài đăng trên blog, sản phẩm và những thứ khác.",
     "webhook": "Webhook",

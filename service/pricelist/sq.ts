@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatizimi",
-    "niomatic": "Niomatike",
-    "niomatic_info": "Automatizimi i avancuar i procesit bazuar në preferencat e bllokut grafik",
     "autopilot": "Autopilot",
     "autopilot_info": "Programoni ngjarje, zbritje, publikoni postime në blog, produkte dhe gjëra të tjera.",
     "webhook": "Uebhook",

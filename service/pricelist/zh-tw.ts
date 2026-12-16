@@ -300,8 +300,6 @@ export default {
   },
   "automation": {
     "title": "自動化",
-    "niomatic": "Niomatic",
-    "niomatic_info": "基於圖形塊首選項的高級流程自動化",
     "autopilot": "自動駕駛儀",
     "autopilot_info": "安排活動、折扣、發布博客文章、產品和其他內容。",
     "webhook": "網絡鉤子",

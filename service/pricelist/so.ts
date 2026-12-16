@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automation",
-    "niomatic": "Niyomatic",
-    "niomatic_info": "Automation-ka horumarsan ee ku salaysan garaafyada dookhyada",
     "autopilot": "Duuliye baabuur",
     "autopilot_info": "Jadwalka dhacdooyinka, qiimo dhimista, daabac qoraalada blogka, alaabada iyo waxyaabo kale.",
     "webhook": "Webhook",

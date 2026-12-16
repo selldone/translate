@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatisearring",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Avansearre proses automatisearring basearre op grafyske blok foarkar",
     "autopilot": "Autopilot",
     "autopilot_info": "Plan eveneminten, koartingen, publisearje blogposten, produkten en oare dingen.",
     "webhook": "Webhook",

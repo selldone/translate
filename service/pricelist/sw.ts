@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automation",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Mchakato wa hali ya juu otomatiki kulingana na mapendeleo ya kizuizi cha picha",
     "autopilot": "Otomatiki",
     "autopilot_info": "Panga matukio, punguzo, chapisha machapisho ya blogu, bidhaa na mambo mengine.",
     "webhook": "Mtandao",

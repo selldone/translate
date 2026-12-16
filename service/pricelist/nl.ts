@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatisering",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Geavanceerde procesautomatisering op basis van grafische blokvoorkeuren",
     "autopilot": "automatische piloot",
     "autopilot_info": "Plan evenementen, kortingen, publiceer blogberichten, producten en andere dingen.",
     "webhook": "webhook",

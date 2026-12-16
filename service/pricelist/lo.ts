@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "ອັດຕະໂນມັດ",
-    "niomatic": "Niomatic",
-    "niomatic_info": "ອັດຕະໂນມັດຂະບວນການຂັ້ນສູງໂດຍອີງໃສ່ຄວາມມັກຂອງບລັອກກາຟິກ",
     "autopilot": "Autopilot",
     "autopilot_info": "ຈັດຕາຕະລາງເຫດການ, ສ່ວນຫຼຸດ, ເຜີຍແຜ່ບົດຄວາມ blog, ຜະລິດຕະພັນແລະສິ່ງອື່ນໆ.",
     "webhook": "Webhook",

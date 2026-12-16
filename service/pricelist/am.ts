@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "አውቶማቲክ",
-    "niomatic": "ኒዮማቲክ",
-    "niomatic_info": "በግራፊክ የማገጃ ምርጫዎች ላይ የተመሠረተ የላቀ ሂደት አውቶማቲክ",
     "autopilot": "አውቶ ፓይለት",
     "autopilot_info": "ዝግጅቶችን ፣ ቅናሾችን ፣ የብሎግ ልጥፎችን ፣ ምርቶችን እና ሌሎች ነገሮችን ያትሙ።",
     "webhook": "የድር መንጠቆ",

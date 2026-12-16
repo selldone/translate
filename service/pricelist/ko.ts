@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "오토메이션",
-    "niomatic": "니오매틱",
-    "niomatic_info": "그래픽 블록 기본 설정을 기반으로 하는 고급 프로세스 자동화",
     "autopilot": "자동 조종 장치",
     "autopilot_info": "이벤트, 할인을 예약하고 블로그 게시물, 제품 및 기타 사항을 게시하십시오.",
     "webhook": "웹훅",

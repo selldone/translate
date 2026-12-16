@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatizacija",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Napredna automatizacija procesa zasnovana na preferencijama grafičkih blokova",
     "autopilot": "Autopilot",
     "autopilot_info": "Zakažite događaje, popuste, objavite blog postove, proizvode i ostalo.",
     "webhook": "Webhook",

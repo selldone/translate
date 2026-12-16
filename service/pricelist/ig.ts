@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Akpaaka",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Akpaaka usoro dị elu dabere na mmasị ngọngọ eserese",
     "autopilot": "Onye na-anya ụgbọ elu",
     "autopilot_info": "Hazie mmemme, mbelata ego, bipụta blọgụ, ngwaahịa na ihe ndị ọzọ.",
     "webhook": "Webhook",

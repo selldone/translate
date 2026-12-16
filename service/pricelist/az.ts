@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Avtomatlaşdırma",
-    "niomatic": "Niomatik",
-    "niomatic_info": "Qrafik blok seçimlərinə əsaslanan qabaqcıl proseslərin avtomatlaşdırılması",
     "autopilot": "Avtopilot",
     "autopilot_info": "Tədbirləri, endirimləri planlaşdırın, blog yazılarını, məhsulları və digər şeyləri dərc edin.",
     "webhook": "Veb kanca",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatización",
-    "niomatic": "Niomática",
-    "niomatic_info": "Automatización avanzada de procesos baseada en preferencias de bloques gráficos",
     "autopilot": "Piloto automático",
     "autopilot_info": "Programa eventos, descontos, publica publicacións de blog, produtos e outras cousas.",
     "webhook": "Webhook",

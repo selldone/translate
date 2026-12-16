@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automation",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Yepamberi process otomatiki yakavakirwa pane graphical block zvido",
     "autopilot": "Autopilot",
     "autopilot_info": "Rongedza zviitiko, zvidzikiso, buritsa mablog blog, zvigadzirwa uye zvimwe zvinhu.",
     "webhook": "Webhook",

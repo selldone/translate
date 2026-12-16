@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "オートメーション",
-    "niomatic": "ニオマティック",
-    "niomatic_info": "グラフィカルなブロック設定に基づく高度なプロセス自動化",
     "autopilot": "オートパイロット",
     "autopilot_info": "イベントのスケジュール、割引、ブログ投稿、製品などの公開。",
     "webhook": "Webhook",

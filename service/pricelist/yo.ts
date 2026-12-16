@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Adaṣiṣẹ",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Adaṣiṣẹ ilana ilọsiwaju ti o da lori awọn ayanfẹ bulọki ayaworan",
     "autopilot": "Atukọ ọkọ ayọkẹlẹ",
     "autopilot_info": "Ṣeto awọn iṣẹlẹ iṣeto, awọn ẹdinwo, ṣe atẹjade awọn ifiweranṣẹ bulọọgi, awọn ọja ati awọn nkan miiran.",
     "webhook": "Webhook",

@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Aunoatanga",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Aunoatanga tukanga matatau i runga i nga manakohanga poraka kauwhata",
     "autopilot": "KaiurungiAunoa",
     "autopilot_info": "Whakaritea nga huihuinga, nga utu, te whakaputa i nga panui rangitaki, nga hua me etahi atu mea.",
     "webhook": "Tukutuku",

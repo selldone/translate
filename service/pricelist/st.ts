@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Boiketsetso",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Advanced process automation e ipapisitse le likhetho tsa graphical block",
     "autopilot": "Autopilot",
     "autopilot_info": "Kemiso ea liketsahalo, litheolelo, phatlalatsa li-blog, lihlahisoa le lintho tse ling.",
     "webhook": "Webhook",

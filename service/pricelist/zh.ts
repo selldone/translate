@@ -304,8 +304,6 @@ export default {
   },
   "automation": {
     "title": "自动化",
-    "niomatic": "Niomatic",
-    "niomatic_info": "基于图形块的高级流程自动化",
     "autopilot": "自动任务",
     "autopilot_info": "安排事件、折扣、博客文章、产品及其他内容自动化发布。",
     "webhook": "Webhook",

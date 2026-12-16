@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatisatioun",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Fortgeschratt Prozessautomatiséierung baséiert op grafesche Blockvirstellungen",
     "autopilot": "Autopilot",
     "autopilot_info": "Zäitplang Eventer, Remise, publizéieren Blog Posts, Produkter an aner Saachen.",
     "webhook": "Webhook",

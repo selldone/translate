@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Zochita zokha",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Advanced process automation kutengera zokonda za block block",
     "autopilot": "Autopilot",
     "autopilot_info": "Konzani zochitika, kuchotsera, kufalitsa zolemba zamabulogu, malonda ndi zinthu zina.",
     "webhook": "Webhook",

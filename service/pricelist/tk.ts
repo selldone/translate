@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Awtomatlaşdyryş",
-    "niomatic": "Niomatik",
-    "niomatic_info": "Grafiki blok ileri tutmalaryna esaslanýan ösen prosesi awtomatlaşdyrmak",
     "autopilot": "Awtopilot",
     "autopilot_info": "Wakalary, arzanladyşlary meýilleşdiriň, blog ýazgylaryny, önümleri we beýleki zatlary çap ediň.",
     "webhook": "Webhook",

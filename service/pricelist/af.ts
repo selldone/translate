@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Outomatisering",
-    "niomatic": "Niomatiese",
-    "niomatic_info": "Gevorderde proses outomatisering gebaseer op grafiese blok voorkeure",
     "autopilot": "Autopilot",
     "autopilot_info": "Skeduleer geleenthede, afslag, publiseer blogplasings, produkte en ander dinge.",
     "webhook": "Webhaak",

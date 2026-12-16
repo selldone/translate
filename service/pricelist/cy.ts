@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Awtomatiaeth",
-    "niomatic": "Niomatig",
-    "niomatic_info": "Awtomatiaeth proses uwch yn seiliedig ar ddewisiadau bloc graffigol",
     "autopilot": "Awtobeilot",
     "autopilot_info": "Trefnu digwyddiadau, gostyngiadau, cyhoeddi postiadau blog, cynhyrchion a phethau eraill.",
     "webhook": "Bachyn gwe",

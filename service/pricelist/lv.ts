@@ -299,8 +299,6 @@ export default {
   },
   "automation": {
     "title": "Automatizācija",
-    "niomatic": "Niomatic",
-    "niomatic_info": "Uzlabota procesu automatizācija, kuras pamatā ir grafisko bloku preferences",
     "autopilot": "Autopilots",
     "autopilot_info": "Plānojiet pasākumus, atlaides, publicējiet emuāra ierakstus, produktus un citas lietas.",
     "webhook": "Web aizķere",
