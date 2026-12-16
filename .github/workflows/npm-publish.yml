@@ -116,7 +116,7 @@ jobs:
     needs: build
     if: github.repository == 'selldone/translate' && github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.version != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     environment: npm
     permissions:
       contents: read
@@ -147,13 +147,15 @@ jobs:
           fi
           npm publish ./package.tgz --registry=https://registry.npmjs.org/ --provenance --ignore-scripts
           # npm can accept a publish before automated review makes it installable.
-          for attempt in {1..30}; do
-            current=$(npm view @selldone/translate@latest dist.integrity --prefer-online --fetch-retries=1 || true)
+          echo "Submitted @selldone/translate@$VERSION. Waiting for npm to serve the tested archive." >> "$GITHUB_STEP_SUMMARY"
+          deadline=$((SECONDS + 1800))
+          while (( SECONDS < deadline )); do
+            current=$(npm view @selldone/translate@latest dist.integrity --prefer-online --fetch-retries=1 --fetch-timeout=10000 || true)
             if [[ "$current" == "$INTEGRITY" ]]; then
               echo "Verified @selldone/translate@$VERSION on npm." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
-            sleep 20
+            sleep 30
           done
-          echo "::error::npm latest does not yet match the submitted tarball. Check npm review status."
+          echo "::error::npm accepted @selldone/translate@$VERSION but latest has not matched its integrity after 30 minutes. Check registry status before retrying."
           exit 1
