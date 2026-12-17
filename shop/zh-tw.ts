@@ -357,7 +357,7 @@ export default {
     subscription: "新聞訂閱",
     leave_shop: "離開此商店並移除所有客戶級別",
     leave_shop_action: "離開商店",
-    edit_personal_info: "編輯個人信息",
+    edit_personal_info: "編輯個人資料",
     leave_dialog: {
       title: "離開商店",
       message:
