@@ -35802,6 +35802,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
         private_notice: "{name} isn’t published yet, so it runs in limited mode. Ask its developer to publish it to sync everything.",
         limited: "Limited sync",
         limited_body: "Brings in up to 5 {what} so you can check the result first. Switch to a full sync any time in Settings.",
+        limited_body_dropshipping: "Brings in up to 5 {what} so you can check the result first. With some suppliers it is also a test connection that sends no orders for production, so switch to a full sync in Settings before you take live orders.",
         all: "Sync everything",
         all_body: "Brings in all {what} now. They count toward your plan’s limits.",
         all_locked: "Available after this service is published.",
