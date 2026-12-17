@@ -35647,6 +35647,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     amazon: {
       marketplace: "Amazon marketplace",
       authorization: "Choose the country where you sell. Authorize Selldone in Seller Central to sync your own listings.",
+      disconnect: "Disconnecting stops sync and takes products imported through this connection off sale in Selldone. Selldone removes their Amazon variants and any imported details you haven’t changed. Your listings on Amazon stay unchanged.",
       source: "Connection method",
       feed: "My catalog feed",
       oauth: "Authorize in Seller Central",
