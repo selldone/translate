@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "اشترِ من المتجر",
+    buy_handoff: "تابع إلى المتجر لإتمام عملية الشراء.",
+    open_image: "فتح صورة المنتج",
+    select_media: "اختيار الوسائط {number}",
+    previous_media: "الوسائط السابقة",
+    next_media: "الوسائط التالية",
+    price_unavailable: "السعر غير متاح",
+    price_unavailable_help: "سعر هذا الاختيار غير متاح. افتح المتجر للاطلاع على السعر الحالي.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["سيء جدا", "سيء", "طبيعي", "جيد", "ممتاز"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "الكمية المحتسبة · {count} {unit}",
+    estimated_total: "الإجمالي التقديري",
+    enter_area: "أدخل العرض والطول",
+    enter_volume: "أدخل العرض والطول والارتفاع",
+    check_dimensions: "تحقق من الأبعاد المحددة",
+    minimum_size: "الحد الأدنى للاحتساب · {count} {unit}",
+    invalid_dimension: "أدخل {range} {unit}",
+    min_dimension: "{min} {unit} على الأقل",
+    max_dimension: "{max} {unit} كحد أقصى",
+    size_unavailable: "هذا المقاس يتجاوز الكمية المتاحة. تحقق من الأبعاد.",
+    update_size: "تحديث المقاس في السلة",
     waiting_for_availability: "في انتظار توفر المنتج",
     inform_me_when_available: "اخبرني عندما يتوفر",
     pay_buy: "الدفع والشراء",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "الرمز البريدي / PIN",
     zip_pin_not_available_msg: "غير متوفر في هذا الموقع!",
     zip_pin_placeholder: "حدد الرمز البريدي/PIN...",
+    sales_location: "من أين تشتري؟",
+    sales_location_country: "الدولة",
+    sales_location_state: "الولاية أو المنطقة",
+    sales_location_postal: "الرمز البريدي",
+    sales_location_use: "استخدام هذا الموقع",
+    sales_location_saved: "تم اختيار الموقع",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "متاجري",
       go_to_admin: "إدارة {shop_name}",
       exit_from: "تسجيل الخروج {shop_name}",
+      logout_failed: "تعذّر تسجيل الخروج. يُرجى المحاولة مرة أخرى.",
       chips: "{chips} شريحة",
     },
     login_to_shop: "تسجيل الدخول إلى المتجر",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "طلب",
 
+    hero: {
+      placed: "تاريخ الطلب: {date}",
+      items: "عدد المنتجات: {count} | عدد المنتجات: {count}",
+      track: "تتبّع الشحنة",
+      cancel_countdown: "الوقت المتبقي قبل إلغاء هذا الطلب:",
+      pay: { title: "أكمل الدفع", lead: "تم حفظ طلبك. ادفع الآن وسنرسله إلى البائع." },
+      review: { title: "تم استلام الطلب", lead: "يراجع البائع طلبك وسيؤكده قريبًا." },
+      confirmed: { title: "تم تأكيد الطلب", lead: "أكّد البائع طلبك وسيبدأ في تجهيزه." },
+      preparing: { title: "جارٍ تجهيز طلبك", lead: "يعمل البائع على تجهيز طلبك." },
+      sent: { title: "طلبك في الطريق إليك", lead: "تم شحن طلبك. تابعه باستخدام تفاصيل التتبع أدناه." },
+      pickup: { title: "جاهز للاستلام", lead: "طلبك بانتظارك في نقطة الاستلام." },
+      pickup_action: "تفاصيل الاستلام",
+      delivered: {
+        title: "تم التوصيل",
+        lead: "اكتمل طلبك. شكرًا لك على الشراء.",
+        lead_dated: "تم توصيل طلبك في {date}.",
+        lead_return: "يمكن إرجاع المنتجات المؤهلة حتى {date}.",
+      },
+      cancelled: { title: "تم إلغاء الطلب", lead: "تم إلغاء هذا الطلب." },
+    },
+
+    credit_notes: {
+      title: "الإشعارات الدائنة",
+      invoice: "الفاتورة الأصلية",
+      issued: "تاريخ الإصدار: {date}",
+      full: "استرداد كامل",
+      partial: "استرداد جزئي",
+      preview: "عرض ملف PDF",
+      preview_named: "عرض ملف PDF للإشعار الدائن {number}",
+      download: "تنزيل ملف PDF",
+      download_named: "تنزيل ملف PDF للإشعار الدائن {number}",
+      unavailable: "تعذّر تحميل الإشعارات الدائنة.",
+      denied: "الإشعارات الدائنة غير متاحة بصلاحية الوصول الحالية إلى هذا الطلب.",
+      pdf_unavailable: "تعذّر فتح ملف PDF هذا. حاول مرة أخرى.",
+      retry: "إعادة المحاولة",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "نقدا",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "لقد تلقينا دفعتك، لكنها لم تُحصّل بعد.",
       settle_the_earlier_bill_first: "قم بتسوية الفاتورة السابقة أولاً!",
+      total: "الإجمالي",
+      invoice_pdf: "تنزيل الفاتورة (PDF)",
+      details: "تفاصيل الدفع",
+      subscribed: "الاشتراك نشط",
+      unsubscribed: "تم إلغاء الاشتراك",
+      not_paid_yet: "لم يتم الدفع بعد",
+      by_subscription: "عبر الاشتراك",
+      portal: "إدارة الاشتراك",
+      portal_note: "سجل الفواتير والخطط الحالية وطرق الدفع المحفوظة.",
+    },
+    billing: {
+      title: "تفاصيل الفوترة",
+      tax_id: "الرقم الضريبي",
+    },
+    chat: {
+      empty: "هل لديك أسئلة حول هذا الطلب؟ راسل البائع من هنا.",
+      placeholder: "اكتب رسالة إلى البائع",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "تقدّم الخدمة",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "طلبات الإرجاع",
+    },
+    files: {
+      scan_note: "افحص الملفات التي نزّلتها ببرنامج مكافحة الفيروسات قبل فتحها.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "العدول عن الطلب",
+      withdrawn: "تم العدول عن هذا الطلب.",
+      until: "يمكنك العدول عن هذا الطلب حتى {date}.",
+      expired: "انتهت مهلة العدول عن هذا الطلب.",
+      expired_on: "انتهت مهلة العدول عن هذا الطلب في {date}.",
+      no_auto_refund:
+        "لا تدعم طريقة الدفع هذه الاسترداد التلقائي. يُرجى التواصل مع البائع.",
+      action: "العدول عن الطلب",
+      confirm_title: "تأكيد العدول عن الطلب",
+      confirm_message:
+        "يطلب هذا الإجراء استردادًا تلقائيًا كاملًا للمبلغ المدفوع. إذا لم يُشحن الطلب بعد، فسيُلغى تلقائيًا.",
+      confirm_check:
+        "أؤكد رغبتي في العدول عن هذا الطلب وطلب استرداد المبلغ كاملًا.",
+      confirm_action: "تأكيد العدول",
+      submitted: "تم إرسال طلب العدول.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "تأكيد استلام المنتج",
       confirm_received_info:
         "انقر فوق زر التأكيد إذا تلقيت الطلب. إذا لزم الأمر ، ستتمكن من إرسال إحالة إذا تلقيت تأكيدًا.",
+      confirm_title: "هل استلمت طلبك؟",
+      confirm_pickup_title: "هل استلمت طلبك من نقطة الاستلام؟",
+      confirm_auto: "وإلا فسيكتمل تلقائيًا {when}.",
       Recipient: "متلقي",
       bill: "فاتورة",
       name: "اسم",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "موعد التسليم",
       tracking_code: "كود التتبع",
       tracking_url: "رابط التتبع",
+      copy: "نسخ",
+      copied: "تم النسخ",
+      track_carrier: "التتبّع على موقع شركة الشحن",
+      delivered_on: "تم التوصيل في {date}.",
+      picked_up_on: "تم الاستلام في {date}.",
+      cancelled_before_ship:
+        "أُلغي هذا الطلب قبل شحنه. لن يتم توصيل أي شيء.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "تحديثات الشحنة",
+        pickup_title: "تحديثات الاستلام",
+        carrier: "شركة الشحن",
+        service: "خدمة الشحن",
+        courier: "مندوب المتجر",
+        store: "توصيل من المتجر",
+        call_courier: "الاتصال بالمندوب",
+        waiting: "تظهر تحديثات التتبع هنا بمجرد شحن الطلب.",
+        waiting_pickup:
+          "سترى هنا متى يصبح طلبك جاهزًا للاستلام.",
+        placed: "تم تقديم الطلب",
+        scheduled: "تمت جدولة الاستلام من قِبل شركة الشحن",
+        sent_service: "تم التسليم إلى {carrier}",
+        sent_courier: "تم التسليم إلى المندوب",
+        sent_store: "تم الشحن بواسطة {seller}",
+        ready: "جاهز للاستلام",
+        ready_note: "طلبك بانتظارك في نقطة الاستلام.",
+        transit: "قيد النقل",
+        transit_service:
+          "طردك في الطريق مع {carrier}. تظهر تحديثات شركة الشحن الجديدة هنا.",
+        transit_courier: "{carrier} في الطريق إليك بطلبك.",
+        transit_store:
+          "يتولى {seller} توصيل هذا الطلب بنفسه. لا يتوفر تتبّع مباشر لهذه الطريقة.",
+        scan: "تحديث من شركة الشحن",
+        cod_paid: "تم تحصيل المبلغ عند التسليم",
+        delivered: "تم التوصيل",
+        delivered_note: "تم التسليم إلى المستلم",
+        picked_up: "تم الاستلام",
+        picked_up_note: "تم الاستلام من نقطة الاستلام",
+        returned: "أُعيد إلى البائع",
+        returned_note: "أُعيد الطرد ولم يصل إليك.",
+        canceled: "أُلغيت الشحنة",
+        canceled_note: "ألغى البائع أو شركة الشحن هذه الشحنة.",
+        next_delivery: "التوصيل",
+        next_pickup: "الاستلام",
+      },
 
       notifications: {
         confirm_delivery: "تم تأكيد طلبك.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "ضمان المنتج الأصلي",
       return: "استرجاع",
+      return_item: "إرجاع المنتج",
+      customized: "مخصّص",
+      waiting_confirm: "بانتظار تأكيد البائع لهذا المنتج",
+      returnable_until: "قابل للإرجاع حتى {date}",
+      return_requested: "تم طلب الإرجاع",
+      view_request: "عرض الطلب",
       table: {
         product: "اسم المنتج",
         count: "عدد",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "ملخص الطلب",
+    bill_unavailable: "تعذّر علينا حساب الإجمالي.",
+    retry_bill: "حاول مرة أخرى",
     title: "عربة التسوق",
     total_price: "المبلغ الإجمالي",
     shipping: "تكلفة الشحن",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "حدد منطقتك ",
     },
     same_billing_address: "معلومات الفواتير هي نفسها معلومات المستلم",
+    invoice_recipient: "مستلم الفاتورة",
     same_billing_address_desc:
       "عنوان الفواتير هو نفسه عنوان الشحن.",
     custom_billing_info: "معلومات الفواتير المختلفة",
     custom_billing_info_desc:
       "يمكنك إدخال الرقم الضريبي الخاص بك وتعيين عنوان مختلف للفواتير.",
     basket_empty: "السلة فارغة",
+    browse_products: "متابعة التسوق",
     extra_shipping_count: "ستتلقى {count} حزم.",
     select_location_error:
       "ابحث عن مكان استلام الشحنة على الخريطة وانقر على المؤشر في منتصف الخريطة لتحديد العنوان الدقيق للمستلم.",
 
     billing_business_desc: "إنه حساب تجاري برقم ضريبي.",
     billing_personal_desc: "إنه حساب شخصي.",
+    business_vat: {
+      enter_details: "أدخل تفاصيل الفوترة",
+      street_address: "عنوان الشارع",
+      number_hint: "للتحقق من ضريبة القيمة المضافة في الاتحاد الأوروبي، أضف رمز الدولة في بداية الرقم.",
+      verification_details:
+        "عند التحقق، يُرسَل رقم ضريبة القيمة المضافة وبيانات نشاطك التجاري إلى نظام تبادل معلومات ضريبة القيمة المضافة في الاتحاد الأوروبي (VIES).",
+      verify: "التحقق من رقم ضريبة القيمة المضافة",
+      complete_details: "أدخل الاسم المسجّل لنشاطك التجاري وعنوان الفوترة الكامل لإجراء التحقق.",
+      verified: "تم التحقق من رقم ضريبة القيمة المضافة وبيانات النشاط التجاري. تُطبَّق القواعد الضريبية المعتادة على هذا الطلب.",
+      reverse_charge: "تم التحقق من ضريبة القيمة المضافة. تُطبَّق آلية الاحتساب العكسي على المنتجات المؤهلة في هذا الطلب.",
+      invalid: "تعذّر التحقق من صحة رقم ضريبة القيمة المضافة. تحقق من الرقم والدولة. تُطبَّق القواعد الضريبية المعتادة.",
+      unavailable: "التحقق من ضريبة القيمة المضافة غير متاح مؤقتًا. تُطبَّق القواعد الضريبية المعتادة.",
+      identity_unconfirmed: "تعذّر على VIES تأكيد بيانات هذا النشاط التجاري. تحقق من الاسم والعنوان المسجّلين. تُطبَّق القواعد الضريبية المعتادة.",
+      not_eligible: "هذا الطلب غير مؤهل للتحقق من ضريبة القيمة المضافة في الاتحاد الأوروبي. تُطبَّق القواعد الضريبية المعتادة.",
+      save_failed: "تعذّر حفظ تغييرات الفوترة.",
+      retry_save: "إعادة محاولة الحفظ",
+    },
 
     no_billing_title: "لا يوجد فواتير",
     no_billing_desc: "اترك عنوان الفاتورة فارغًا.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ساعة",
     count_input: "عدد",
+    edit_add_ons: "تعديل الإضافات",
 
     price_changed: "تغير السعر. سعر جديد:",
     offer: "احصل على {count} من العناصر بخصم {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "اختر قسيمة",
     coupon_code: "رمز الكوبون",
     add_coupon: "أضف كوبون",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "استرجاع الأمر الخارجي",
     address_included: "مشاركة عناصر السلة + العنوان",
     address_excluded: "مشاركة عناصر السلة فقط",
+    shared_cart_title: "سلتك المشتركة",
+    shared_cart_help: "راجع هذه المنتجات وأضفها إلى سلتك عندما تكون مستعدًا.",
+    shared_cart_quantity: "الكمية: {count}",
+    shared_cart_action: "أضف إلى سلتي",
+    shared_cart_added: "تمت إضافة المنتجات إلى سلتك",
+    shared_cart_add_failed: "تعذّرت إضافة المنتجات. يُرجى المحاولة مرة أخرى.",
+    shared_cart_unavailable: "رابط السلة هذا غير متاح. اطلب من المتجر إرسال رابط جديد إليك.",
   },
 
   /** {@see ProductVariantsView} **/

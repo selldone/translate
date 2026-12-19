@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Koupit v obchodě",
+    buy_handoff: "Pokračujte do obchodu a dokončete nákup.",
+    open_image: "Otevřít obrázek produktu",
+    select_media: "Vybrat médium {number}",
+    previous_media: "Předchozí médium",
+    next_media: "Další médium",
+    price_unavailable: "Cena není k dispozici",
+    price_unavailable_help: "Cena pro tento výběr není k dispozici. Aktuální cenu najdete v obchodě.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Velmi špatné", "Chudý", "Normální", "Dobrý", "Vynikající"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Účtované množství · {count} {unit}",
+    estimated_total: "Odhadovaná cena celkem",
+    enter_area: "Zadejte šířku a délku",
+    enter_volume: "Zadejte šířku, délku a výšku",
+    check_dimensions: "Zkontrolujte označené rozměry",
+    minimum_size: "Minimum pro účtování · {count} {unit}",
+    invalid_dimension: "Zadejte {range} {unit}",
+    min_dimension: "Alespoň {min} {unit}",
+    max_dimension: "Nejvýše {max} {unit}",
+    size_unavailable: "Tato velikost je mimo dostupné množství. Zkontrolujte rozměry.",
+    update_size: "Aktualizovat velikost v košíku",
     waiting_for_availability: "Čekání na dostupnost",
     inform_me_when_available: "Čekání na tohle?",
     pay_buy: "Zaplatit a koupit",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "PSČ / PIN",
     zip_pin_not_available_msg: "V této lokalitě není k dispozici!",
     zip_pin_placeholder: "Vyberte PSČ/PIN...",
+    sales_location: "Odkud nakupujete?",
+    sales_location_country: "Země",
+    sales_location_state: "Kraj nebo oblast",
+    sales_location_postal: "PSČ",
+    sales_location_use: "Použít toto místo",
+    sales_location_saved: "Místo vybráno",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Moje obchody",
       go_to_admin: "Spravovat {shop_name}",
       exit_from: "Odhlásit {shop_name}",
+      logout_failed: "Odhlášení se nezdařilo. Zkuste to prosím znovu.",
       chips: "{chips} Čipy",
     },
     login_to_shop: "Přihlaste se do obchodu",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Objednat",
 
+    hero: {
+      placed: "Objednáno {date}",
+      items: "{count} položka | Položky: {count}",
+      track: "Sledovat zásilku",
+      cancel_countdown: "Zbývající čas do zrušení objednávky:",
+      pay: { title: "Dokončete platbu", lead: "Vaše objednávka je uložena. Zaplaťte nyní a my ji předáme prodejci." },
+      review: { title: "Objednávka přijata", lead: "Prodejce vaši objednávku kontroluje a brzy ji potvrdí." },
+      confirmed: { title: "Objednávka potvrzena", lead: "Prodejce potvrdil vaši objednávku a začne ji připravovat." },
+      preparing: { title: "Vaše objednávka se připravuje", lead: "Prodejce vaši objednávku chystá." },
+      sent: { title: "Je na cestě k vám", lead: "Vaše objednávka byla odeslána. Sledujte ji pomocí údajů o zásilce níže." },
+      pickup: { title: "Připraveno k vyzvednutí", lead: "Vaše objednávka na vás čeká na výdejním místě." },
+      pickup_action: "Podrobnosti o vyzvednutí",
+      delivered: {
+        title: "Doručeno",
+        lead: "Vaše objednávka je dokončena. Děkujeme za nákup.",
+        lead_dated: "Vaše objednávka byla doručena {date}.",
+        lead_return: "Položky s možností vrácení lze vrátit do {date}.",
+      },
+      cancelled: { title: "Objednávka zrušena", lead: "Tato objednávka byla zrušena." },
+    },
+
+    credit_notes: {
+      title: "Dobropisy",
+      invoice: "Původní faktura",
+      issued: "Vystaveno {date}",
+      full: "Úplné vrácení peněz",
+      partial: "Částečné vrácení peněz",
+      preview: "Zobrazit PDF",
+      preview_named: "Zobrazit PDF dobropisu {number}",
+      download: "Stáhnout PDF",
+      download_named: "Stáhnout PDF dobropisu {number}",
+      unavailable: "Dobropisy se nepodařilo načíst.",
+      denied: "S tímto přístupem k objednávce nejsou dobropisy k dispozici.",
+      pdf_unavailable: "Toto PDF se nepodařilo otevřít. Zkuste to znovu.",
+      retry: "Zkusit znovu",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Způsob platby",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Vaši platbu jsme přijali, ale zatím nebyla zachycena.",
       settle_the_earlier_bill_first: "Nejprve uhraďte předchozí účet!",
+      total: "Celkem",
+      invoice_pdf: "Stáhnout fakturu (PDF)",
+      details: "Podrobnosti platby",
+      subscribed: "Předplatné je aktivní",
+      unsubscribed: "Předplatné zrušeno",
+      not_paid_yet: "Zatím nezaplaceno",
+      by_subscription: "Předplatným",
+      portal: "Spravovat předplatné",
+      portal_note: "Historie fakturace, aktuální tarify a uložené platební metody.",
+    },
+    billing: {
+      title: "Fakturační údaje",
+      tax_id: "DIČ",
+    },
+    chat: {
+      empty: "Máte dotazy k této objednávce? Napište zde prodejci.",
+      placeholder: "Napište zprávu prodejci",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Průběh služby",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Žádosti o vrácení",
+    },
+    files: {
+      scan_note: "Stažené soubory před otevřením zkontrolujte antivirem.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Odstoupení od objednávky",
+      withdrawn: "Od této objednávky jste odstoupili.",
+      until: "Od této objednávky můžete odstoupit do {date}.",
+      expired: "Lhůta pro odstoupení od této objednávky uplynula.",
+      expired_on: "Lhůta pro odstoupení od této objednávky skončila {date}.",
+      no_auto_refund:
+        "U tohoto způsobu platby není automatické vrácení peněz podporováno. Kontaktujte prosím prodejce.",
+      action: "Odstoupit od objednávky",
+      confirm_title: "Potvrďte odstoupení od objednávky",
+      confirm_message:
+        "Touto akcí požádáte o úplné automatické vrácení zaplacené částky. Pokud objednávka ještě nebyla odeslána, bude automaticky zrušena.",
+      confirm_check:
+        "Potvrzuji, že chci od této objednávky odstoupit a požádat o vrácení celé částky.",
+      confirm_action: "Potvrdit odstoupení",
+      submitted: "Odstoupení od objednávky bylo odesláno.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Potvrďte příjem produktu",
       confirm_received_info:
         "Pokud jste objednávku obdrželi, klikněte na potvrzovací tlačítko. V případě potřeby budete moci odeslat doporučení, pokud obdržíte potvrzení.",
+      confirm_title: "Dorazila vám objednávka?",
+      confirm_pickup_title: "Vyzvedli jste si objednávku?",
+      confirm_auto: "Jinak se objednávka automaticky dokončí {when}.",
       Recipient: "Příjemce",
       bill: "Faktura",
       name: "název",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Čas doručení",
       tracking_code: "Sledovací kód",
       tracking_url: "Sledovací URL",
+      copy: "Kopírovat",
+      copied: "Zkopírováno",
+      track_carrier: "Sledovat na webu dopravce",
+      delivered_on: "Doručeno {date}.",
+      picked_up_on: "Vyzvednuto {date}.",
+      cancelled_before_ship:
+        "Tato objednávka byla zrušena před odesláním. Nic nebude doručeno.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Stav zásilky",
+        pickup_title: "Stav vyzvednutí",
+        carrier: "Odesláno přes",
+        service: "Přepravní služba",
+        courier: "Kurýr obchodu",
+        store: "Doručení obchodem",
+        call_courier: "Zavolat kurýrovi",
+        waiting: "Informace o sledování se zde zobrazí po odeslání objednávky.",
+        waiting_pickup:
+          "Zde uvidíte, až bude vaše objednávka připravena k vyzvednutí.",
+        placed: "Objednávka vytvořena",
+        scheduled: "Vyzvednutí dopravcem naplánováno",
+        sent_service: "Předáno dopravci {carrier}",
+        sent_courier: "Předáno kurýrovi",
+        sent_store: "Odesláno obchodem {seller}",
+        ready: "Připraveno k vyzvednutí",
+        ready_note: "Vaše objednávka na vás čeká na výdejním místě.",
+        transit: "Na cestě",
+        transit_service:
+          "Vaši zásilku přepravuje {carrier}. Nové záznamy dopravce se zobrazí zde.",
+        transit_courier: "{carrier} je na cestě s vaší objednávkou.",
+        transit_store:
+          "{seller} doručuje tuto objednávku vlastními silami. Tento způsob nemá sledování v reálném čase.",
+        scan: "Aktualizace od dopravce",
+        cod_paid: "Platba přijata při doručení",
+        delivered: "Doručeno",
+        delivered_note: "Předáno příjemci",
+        picked_up: "Vyzvednuto",
+        picked_up_note: "Vyzvednuto na výdejním místě",
+        returned: "Vráceno prodejci",
+        returned_note: "Zásilka byla odeslána zpět a nedorazila k vám.",
+        canceled: "Zásilka zrušena",
+        canceled_note: "Prodejce nebo dopravce tuto zásilku zrušil.",
+        next_delivery: "Doručení",
+        next_pickup: "Vyzvednutí",
+      },
 
       notifications: {
         confirm_delivery: "Vaše objednávka je potvrzena.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Záruka originality zboží",
       return: "Vrátit se",
+      return_item: "Vrátit položku",
+      customized: "Přizpůsobeno",
+      waiting_confirm: "Čeká se na potvrzení této položky prodejcem",
+      returnable_until: "Lze vrátit do {date}",
+      return_requested: "Požádáno o vrácení",
+      view_request: "Zobrazit žádost",
       table: {
         product: "jméno výrobku",
         count: "Počet",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Souhrn objednávky",
+    bill_unavailable: "Celkovou částku se nepodařilo vypočítat.",
+    retry_bill: "Zkusit znovu",
     title: "Nákupní košík",
     total_price: "Celková částka",
     shipping: "Cena poštovného",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Vyberte svou daňovou oblast",
     },
     same_billing_address: "Fakturační údaje stejné jako údaje o příjemci",
+    invoice_recipient: "Příjemce faktury",
     same_billing_address_desc:
       "Fakturační adresa je stejná jako dodací adresa.",
     custom_billing_info: "Jiné fakturační údaje",
     custom_billing_info_desc:
       "Můžete zadat své DIČ a nastavit jinou fakturační adresu.",
     basket_empty: "Košík je prázdný",
+    browse_products: "Pokračovat v nákupu",
     extra_shipping_count: "Obdržíte {count} balíčků.",
     select_location_error:
       "Najděte na mapě místo příjmu zásilky a kliknutím na indikátor uprostřed mapy určíte přesnou adresu příjemce.",
 
     billing_business_desc: "Je to podnikatelský účet s daňovým číslem.",
     billing_personal_desc: "Je to osobní účet.",
+    business_vat: {
+      enter_details: "Zadejte fakturační údaje",
+      street_address: "Ulice a číslo",
+      number_hint: "Pro ověření DIČ v EU uveďte předponu země.",
+      verification_details:
+        "Při ověření se vaše DIČ a údaje o firmě odešlou do systému VIES (systém pro výměnu informací o DPH v EU).",
+      verify: "Ověřit DIČ",
+      complete_details: "Pro ověření zadejte registrovaný název firmy a úplnou fakturační adresu.",
+      verified: "DIČ a údaje o firmě byly ověřeny. Na tuto objednávku se vztahují standardní daňová pravidla.",
+      reverse_charge: "DIČ ověřeno. Na způsobilé položky této objednávky se uplatní přenesení daňové povinnosti.",
+      invalid: "DIČ se nepodařilo ověřit. Zkontrolujte číslo a zemi. Uplatní se standardní daňová pravidla.",
+      unavailable: "Ověření DIČ je dočasně nedostupné. Uplatní se standardní daňová pravidla.",
+      identity_unconfirmed: "Systém VIES tyto údaje o firmě nepotvrdil. Zkontrolujte registrovaný název a adresu. Uplatní se standardní daňová pravidla.",
+      not_eligible: "Tato objednávka nesplňuje podmínky pro ověření DIČ v EU. Uplatní se standardní daňová pravidla.",
+      save_failed: "Změny fakturačních údajů se nepodařilo uložit.",
+      retry_save: "Zkusit uložit znovu",
+    },
 
     no_billing_title: "Žádné účtování",
     no_billing_desc: "Fakturační adresu ponechte prázdnou.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "X",
     lead_unit: "Hodina",
     count_input: "Počet",
+    edit_add_ons: "Upravit doplňky",
 
     price_changed: "Cena se změnila. nová cena:",
     offer: "Získejte slevu {count}x položky o {percent} %.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Vybrat kupon",
     coupon_code: "Kód kupónu",
     add_coupon: "Přidat kupón",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Načíst externí objednávku",
     address_included: "Sdílejte položky košíku + adresa",
     address_excluded: "Sdílejte pouze položky košíku",
+    shared_cart_title: "Váš sdílený košík",
+    shared_cart_help: "Prohlédněte si tyto produkty a až budete připraveni, přidejte je do košíku.",
+    shared_cart_quantity: "Množství: {count}",
+    shared_cart_action: "Přidat do mého košíku",
+    shared_cart_added: "Položky byly přidány do košíku",
+    shared_cart_add_failed: "Položky se nepodařilo přidat. Zkuste to prosím znovu.",
+    shared_cart_unavailable: "Tento odkaz na košík není dostupný. Požádejte obchod o nový odkaz.",
   },
 
   /** {@see ProductVariantsView} **/

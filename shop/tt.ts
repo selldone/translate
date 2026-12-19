@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Кибеттә сатып алу",
+    buy_handoff: "Сатып алуны тәмамлау өчен кибеткә күчегез.",
+    open_image: "Товар рәсемен ачу",
+    select_media: "Медиа сайлау: {number}",
+    previous_media: "Алдагы медиа",
+    next_media: "Киләсе медиа",
+    price_unavailable: "Бәя билгесез",
+    price_unavailable_help: "Бу сайлау өчен бәя билгесез. Хәзерге бәяне белү өчен кибетне ачыгыз.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Бик начар", "Начар", "Уртача", "Яхшы", "Бик яхшы"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Исәпләнә торган күләм · {count} {unit}",
+    estimated_total: "Фаразланган гомуми сумма",
+    enter_area: "Киңлеген һәм озынлыгын кертегез",
+    enter_volume: "Киңлеген, озынлыгын һәм биеклеген кертегез",
+    check_dimensions: "Билгеләнгән үлчәмнәрне тикшерегез",
+    minimum_size: "Иң аз исәпләнә торган күләм · {count} {unit}",
+    invalid_dimension: "{range} {unit} кертегез",
+    min_dimension: "Кимендә {min} {unit}",
+    max_dimension: "Күп дигәндә {max} {unit}",
+    size_unavailable: "Бу үлчәм булган күләмнән читтә. Үлчәмнәрне тикшерегез.",
+    update_size: "Кәрзиндәге үлчәмне яңарту",
     waiting_for_availability: "Мөмкинлекне көтү",
     inform_me_when_available: "Моны көтәсезме?",
     pay_buy: "Түләү һәм сатып алу",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Почта индексы / PIN",
     zip_pin_not_available_msg: "Бу урында мөмкин түгел!",
     zip_pin_placeholder: "Почта индексы/PIN кодын сайлагыз...",
+    sales_location: "Кайдан сатып аласыз?",
+    sales_location_country: "Ил",
+    sales_location_state: "Өлкә яки төбәк",
+    sales_location_postal: "Почта индексы",
+    sales_location_use: "Бу урынны куллану",
+    sales_location_saved: "Урын сайланды",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Минем кибетләр",
       go_to_admin: "{shop_name} белән идарә итү",
       exit_from: "{shop_name} дан чыгу",
+      logout_failed: "Чыгып булмады. Зинһар, кабат тырышып карагыз.",
       chips: "{chips} жетон",
     },
     login_to_shop: "Кибеткә керегез",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Заказ",
 
+    hero: {
+      placed: "Рәсмиләштерелде: {date}",
+      items: "{count} товар | {count} товар",
+      track: "Посылканы күзәтү",
+      cancel_countdown: "Бу заказ юкка чыгарылганчы калган вакыт:",
+      pay: { title: "Түләүне тәмамлагыз", lead: "Заказыгыз сакланды. Хәзер түләгез, һәм без аны сатучыга җибәрербез." },
+      review: { title: "Заказ кабул ителде", lead: "Сатучы заказыгызны карый һәм тиздән раслаячак." },
+      confirmed: { title: "Заказ расланды", lead: "Сатучы заказыгызны раслады һәм аны әзерли башлаячак." },
+      preparing: { title: "Заказыгыз әзерләнә", lead: "Сатучы заказыгызны әзерли." },
+      sent: { title: "Сезгә юлда", lead: "Заказыгыз җибәрелде. Аны түбәндәге күзәтү мәгълүматлары аша күзәтегез." },
+      pickup: { title: "Алып китәргә әзер", lead: "Заказыгыз бирү пунктында сезне көтә." },
+      pickup_action: "Алып китү мәгълүматлары",
+      delivered: {
+        title: "Тапшырылды",
+        lead: "Заказыгыз тәмамланды. Сатып алуыгыз өчен рәхмәт.",
+        lead_dated: "Заказыгызның тапшырылу көне: {date}.",
+        lead_return: "Таләпләргә туры килгән товарларны кайтаруның соңгы көне: {date}.",
+      },
+      cancelled: { title: "Заказ юкка чыгарылды", lead: "Бу заказ юкка чыгарылды." },
+    },
+
+    credit_notes: {
+      title: "Кредит ноталары",
+      invoice: "Беренчел счет-фактура",
+      issued: "Бирелде: {date}",
+      full: "Акчаны тулысынча кайтару",
+      partial: "Акчаны өлешчә кайтару",
+      preview: "PDF карау",
+      preview_named: "{number} кредит нотасының PDF файлын карау",
+      download: "PDF йөкләү",
+      download_named: "{number} кредит нотасының PDF файлын йөкләү",
+      unavailable: "Кредит ноталарын йөкләп булмады.",
+      denied: "Заказга мондый керү хокукы белән кредит ноталары күрсәтелми.",
+      pdf_unavailable: "Бу PDF файлны ачып булмады. Кабат тырышып карагыз.",
+      retry: "Кабатлау",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Түләү",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Түләвегезне кабул иттек, ләкин акча әле тотып алынмаган.",
       settle_the_earlier_bill_first: "Башта алдагы исәп-хисапны түләгез!",
+      total: "Барлыгы",
+      invoice_pdf: "Счет-фактураны йөкләү (PDF)",
+      details: "Түләү мәгълүматлары",
+      subscribed: "Язылу актив",
+      unsubscribed: "Язылу юкка чыгарылды",
+      not_paid_yet: "Әле түләнмәгән",
+      by_subscription: "Язылу буенча",
+      portal: "Язылу белән идарә итү",
+      portal_note: "Түләүләр тарихы, хәзерге тарифлар һәм сакланган түләү ысуллары.",
+    },
+    billing: {
+      title: "Исәп-хисап мәгълүматлары",
+      tax_id: "Салым номеры",
+    },
+    chat: {
+      empty: "Бу заказ буенча сорауларыгыз бармы? Сатучыга монда языгыз.",
+      placeholder: "Сатучыга хәбәр языгыз",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Хезмәт барышы",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Кайтару сораулары",
+    },
+    files: {
+      scan_note: "Йөкләнгән файлларны ачканчы антивирус белән тикшерегез.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Заказдан баш тарту",
+      withdrawn: "Бу заказдан баш тартылды.",
+      until: "Бу заказдан баш тартуның соңгы көне: {date}.",
+      expired: "Бу заказдан баш тарту вакыты узды.",
+      expired_on: "Бу заказдан баш тарту вакыты тәмамланды: {date}.",
+      no_auto_refund:
+        "Бу түләү ысулы өчен акчаны автоматик кайтару каралмаган. Зинһар, сатучыга мөрәҗәгать итегез.",
+      action: "Заказдан баш тарту",
+      confirm_title: "Заказдан баш тартуны раслау",
+      confirm_message:
+        "Бу гамәл түләнгән сумманы тулысынча автоматик кайтаруны сорый. Әгәр заказ әле җибәрелмәгән булса, ул автоматик рәвештә юкка чыгарылачак.",
+      confirm_check:
+        "Бу заказдан баш тартырга һәм акчаны тулысынча кайтаруны сорарга теләвемне раслыйм.",
+      confirm_action: "Баш тартуны раслау",
+      submitted: "Заказдан баш тарту гаризасы җибәрелде.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Продукция квитанциясен раслагыз",
       confirm_received_info:
         "Заказны алсагыз, раслау төймәсенә басыгыз. Кирәк булса, раслауны алсагыз, юллама җибәрә аласыз.",
+      confirm_title: "Заказыгызны алдыгызмы?",
+      confirm_pickup_title: "Заказыгызны алып киттегезме?",
+      confirm_auto: "Югыйсә ул {when} автоматик рәвештә тәмамланачак.",
       Recipient: "Алучы",
       bill: "Фактура",
       name: "Исем",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Тапшыру вакыты",
       tracking_code: "Күзәтү коды",
       tracking_url: "Күзәтү сылтамасы",
+      copy: "Күчермә алу",
+      copied: "Күчермә алынды",
+      track_carrier: "Ташучы сайтында күзәтү",
+      delivered_on: "Тапшырылды: {date}.",
+      picked_up_on: "Алып кителде: {date}.",
+      cancelled_before_ship:
+        "Бу заказ җибәрелгәнче юкка чыгарылды. Бернәрсә дә китерелмәячәк.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Җибәрү барышы",
+        pickup_title: "Алып китү барышы",
+        carrier: "Ташучы",
+        service: "Китерү хезмәте",
+        courier: "Кибет курьеры",
+        store: "Кибетнең үз китерүе",
+        call_courier: "Курьерга шалтырату",
+        waiting: "Заказ җибәрелгәч, күзәтү мәгълүматлары монда күренәчәк.",
+        waiting_pickup:
+          "Заказыгыз алып китәргә әзер булгач, моны монда күрерсез.",
+        placed: "Заказ рәсмиләштерелде",
+        scheduled: "Ташучының алып китүе планлаштырылды",
+        sent_service: "{carrier} хезмәтенә тапшырылды",
+        sent_courier: "Курьерга тапшырылды",
+        sent_store: "Җибәрүче: {seller}",
+        ready: "Алып китәргә әзер",
+        ready_note: "Заказыгыз бирү пунктында сезне көтә.",
+        transit: "Юлда",
+        transit_service:
+          "{carrier} посылкагызны китерә. Ташучының яңа билгеләре монда күренәчәк.",
+        transit_courier: "{carrier} заказыгыз белән юлда.",
+        transit_store:
+          "{seller} бу заказны үзе китерә. Бу ысулда турыдан-туры күзәтү юк.",
+        scan: "Ташучыдан яңалык",
+        cod_paid: "Түләү тапшырганда алынды",
+        delivered: "Тапшырылды",
+        delivered_note: "Алучыга тапшырылды",
+        picked_up: "Алып кителде",
+        picked_up_note: "Бирү пунктыннан алынды",
+        returned: "Сатучыга кайтарылды",
+        returned_note: "Посылка кире җибәрелде һәм сезгә барып җитмәде.",
+        canceled: "Җибәрү юкка чыгарылды",
+        canceled_note: "Сатучы яки ташучы бу җибәрүне юкка чыгарды.",
+        next_delivery: "Китерү",
+        next_pickup: "Алып китү",
+      },
 
       notifications: {
         confirm_delivery: "Сезнең заказ расланды.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Товарның оригинальлегенә гарантия",
       return: "Кайту",
+      return_item: "Товарны кайтару",
+      customized: "Шәхсиләштерелгән",
+      waiting_confirm: "Сатучының бу товарны раславы көтелә",
+      returnable_until: "Кайтаруның соңгы көне: {date}",
+      return_requested: "Кайтару соралды",
+      view_request: "Сорауны карау",
       table: {
         product: "Продукциянең исеме",
         count: "Сана",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Заказ йомгагы",
+    bill_unavailable: "Гомуми сумманы исәпләп булмады.",
+    retry_bill: "Кабат тырышу",
     title: "Кәрҗин",
     total_price: "Тулы сумма",
     shipping: "Китерү бәясе",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Салым өлкәсен сайлагыз",
     },
     same_billing_address: "Хисап мәгълүматы Алучы мәгълүматы белән бер үк",
+    invoice_recipient: "Счет-фактура алучы",
     same_billing_address_desc:
       "Хисап адресы җибәрү адресы белән бертигез.",
     custom_billing_info: "Төрле исәп-хисап мәгълүматлары",
     custom_billing_info_desc:
       "Сез салым номерыгызны кертә аласыз һәм исәп-хисап өчен бүтән адрес куя аласыз.",
     basket_empty: "Кәрзин буш",
+    browse_products: "Сатып алуны дәвам итү",
     extra_shipping_count: "Сез {count} пакет алачаксыз.",
     select_location_error:
       "Картаны җибәрү урынын табыгыз һәм алучының төгәл адресын билгеләр өчен карта уртасындагы индикаторга басыгыз.",
 
     billing_business_desc: "Бу салым номеры булган бизнес-счет.",
     billing_personal_desc: "Бу шәхси хисап.",
+    business_vat: {
+      enter_details: "Исәп-хисап мәгълүматларын кертегез",
+      street_address: "Урам адресы",
+      number_hint: "ЕБ ӨБС тикшерүе өчен ил префиксын өстәгез.",
+      verification_details:
+        "Тикшергәндә ӨБС номерыгыз һәм компания мәгълүматлары ЕБнең ӨБС мәгълүмат алмашу системасына (VIES) җибәрелә.",
+      verify: "ӨБС номерын тикшерү",
+      complete_details: "Тикшерү өчен компаниянең теркәлгән исемен һәм тулы исәп-хисап адресын кертегез.",
+      verified: "ӨБС номеры һәм компания мәгълүматлары расланды. Бу заказга стандарт салым кагыйдәләре кулланыла.",
+      reverse_charge: "ӨБС расланды. Бу заказдагы туры килгән товарларга ӨБСны кире исәпләү кулланыла.",
+      invalid: "ӨБС номерын раслап булмады. Номерны һәм илне тикшерегез. Стандарт салым кагыйдәләре кулланыла.",
+      unavailable: "ӨБС тикшерүе вакытлыча мөмкин түгел. Стандарт салым кагыйдәләре кулланыла.",
+      identity_unconfirmed: "VIES бу компания мәгълүматларын раслый алмады. Теркәлгән исемне һәм адресны тикшерегез. Стандарт салым кагыйдәләре кулланыла.",
+      not_eligible: "Бу заказ ЕБ ӨБС тикшерүенә туры килми. Стандарт салым кагыйдәләре кулланыла.",
+      save_failed: "Исәп-хисап мәгълүматларындагы үзгәрешләрне саклап булмады.",
+      retry_save: "Кабат саклау",
+    },
 
     no_billing_title: "Хисап юк",
     no_billing_desc: "Хисап адресын буш калдырыгыз.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "данә",
     lead_unit: "Сәгать",
     count_input: "Сана",
+    edit_add_ons: "Өстәмәләрне үзгәртү",
 
     price_changed: "Бәяләр үзгәрде. яңа бәя:",
     offer: "{count} данәне {percent}% ташлама белән алыгыз",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Купон сайлау",
     coupon_code: "Купон коды",
     add_coupon: "Купон өстәргә",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Тышкы тәртипне алу",
     address_included: "Кәрзин әйберләрен бүлешү + Адрес",
     address_excluded: "Кәрзин әйберләрен генә бүлешегез",
+    shared_cart_title: "Сезнең белән уртаклашылган кәрзин",
+    shared_cart_help: "Бу товарларны карап чыгыгыз һәм әзер булгач кәрзинегезгә өстәгез.",
+    shared_cart_quantity: "Саны: {count}",
+    shared_cart_action: "Минем кәрзингә өстәү",
+    shared_cart_added: "Товарлар кәрзинегезгә өстәлде",
+    shared_cart_add_failed: "Товарларны өстәп булмады. Зинһар, кабат тырышып карагыз.",
+    shared_cart_unavailable: "Бу кәрзин сылтамасы эшләми. Кибеттән сезгә яңа сылтама җибәрүне сорагыз.",
   },
 
   /** {@see ProductVariantsView} **/

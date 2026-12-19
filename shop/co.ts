@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Cumprà in buttega",
+    buy_handoff: "Cuntinuate in a buttega per compie a vostra compra.",
+    open_image: "Apre l'imagine di u pruduttu",
+    select_media: "Selezziunà u media {number}",
+    previous_media: "Media precedente",
+    next_media: "Media seguente",
+    price_unavailable: "Prezzu micca dispunibule",
+    price_unavailable_help: "U prezzu di sta selezzione ùn hè micca dispunibule. Aprite a buttega per verificà u prezzu attuale.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Assai male", "Male", "Normale", "Bene", "Eccellente"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Quantità fatturata · {count} {unit}",
+    estimated_total: "Tutale stimatu",
+    enter_area: "Inserite a larghezza è a lunghezza",
+    enter_volume: "Inserite a larghezza, a lunghezza è l'altezza",
+    check_dimensions: "Verificate e dimensioni marcate",
+    minimum_size: "Minimu fatturatu · {count} {unit}",
+    invalid_dimension: "Inserite {range} {unit}",
+    min_dimension: "Almenu {min} {unit}",
+    max_dimension: "À u più {max} {unit}",
+    size_unavailable: "Sta misura hè fora di a quantità dispunibule. Verificate e dimensioni.",
+    update_size: "Aghjurnà a misura in u carrettu",
     waiting_for_availability: "Aspittendu a dispunibilità",
     inform_me_when_available: "Aspittendu questu?",
     pay_buy: "Paga è cumprà",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Codice postale / PIN",
     zip_pin_not_available_msg: "Micca dispunibule in questu locu!",
     zip_pin_placeholder: "Selezziunate u codice postale/PIN...",
+    sales_location: "Da induve cumprate?",
+    sales_location_country: "Paese",
+    sales_location_state: "Statu o regione",
+    sales_location_postal: "Codice postale",
+    sales_location_use: "Aduprà stu locu",
+    sales_location_saved: "Locu selezziunatu",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "I mo magazini",
       go_to_admin: "Gestisce {shop_name}",
       exit_from: "Esci da {shop_name}",
+      logout_failed: "Ùn hè statu pussibule di scunnettesi. Pruvate torna.",
       chips: "{chips} gettoni",
     },
     login_to_shop: "Accede à u magazinu",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ordine",
 
+    hero: {
+      placed: "Passatu u {date}",
+      items: "{count} articulu | {count} articuli",
+      track: "Seguità u pacchettu",
+      cancel_countdown: "Tempu chì ferma prima chì st'ordine sia annullatu:",
+      pay: { title: "Compiite u vostru pagamentu", lead: "U vostru ordine hè arregistratu. Pagate avà è u manderemu à u venditore." },
+      review: { title: "Ordine ricevutu", lead: "U venditore esamina u vostru ordine è u cunfirmerà prestu." },
+      confirmed: { title: "Ordine cunfirmatu", lead: "U venditore hà cunfirmatu u vostru ordine è cumincerà à preparallu." },
+      preparing: { title: "U vostru ordine hè in preparazione", lead: "U venditore prepara u vostru ordine." },
+      sent: { title: "In strada versu voi", lead: "U vostru ordine hè statu speditu. Seguitatelu cù l'infurmazioni di seguimentu quì sottu." },
+      pickup: { title: "Prontu à esse ritiratu", lead: "U vostru ordine vi aspetta à u puntu di ritiru." },
+      pickup_action: "Dettagli di ritiru",
+      delivered: {
+        title: "Cunsegnatu",
+        lead: "U vostru ordine hè compiu. Grazie per a vostra compra.",
+        lead_dated: "U vostru ordine hè statu cunsegnatu u {date}.",
+        lead_return: "L'articuli ammissibili ponu esse resi finu à u {date}.",
+      },
+      cancelled: { title: "Ordine annullatu", lead: "St'ordine hè statu annullatu." },
+    },
+
+    credit_notes: {
+      title: "Note di creditu",
+      invoice: "Fattura originale",
+      issued: "Emessa u {date}",
+      full: "Rimborsu tutale",
+      partial: "Rimborsu parziale",
+      preview: "Vede u PDF",
+      preview_named: "Vede u PDF di a nota di creditu {number}",
+      download: "Scaricà u PDF",
+      download_named: "Scaricà u PDF di a nota di creditu {number}",
+      unavailable: "Ùn hè statu pussibule di caricà e note di creditu.",
+      denied: "E note di creditu ùn sò micca dispunibule cù st'accessu à l'ordine.",
+      pdf_unavailable: "Ùn hè statu pussibule d'apre stu PDF. Pruvate torna.",
+      retry: "Pruvà torna",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Pagamentu",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Avemu ricevutu u vostru pagamentu, ma ùn hè ancu statu catturatu.",
       settle_the_earlier_bill_first: "Saldate prima a fattura precedente!",
+      total: "Tutale",
+      invoice_pdf: "Scaricà a fattura (PDF)",
+      details: "Dettagli di u pagamentu",
+      subscribed: "Abbunamentu attivu",
+      unsubscribed: "Abbunamentu annullatu",
+      not_paid_yet: "Micca ancu pagatu",
+      by_subscription: "Per abbunamentu",
+      portal: "Gestisce l'abbunamentu",
+      portal_note: "Storia di fatturazione, piani attuali è metodi di pagamentu arregistrati.",
+    },
+    billing: {
+      title: "Dettagli di fatturazione",
+      tax_id: "Numeru fiscale",
+    },
+    chat: {
+      empty: "Avete dumande nantu à st'ordine? Scrivite quì à u venditore.",
+      placeholder: "Scrivite un messaghju à u venditore",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Avanzamentu di u serviziu",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Dumande di resa",
+    },
+    files: {
+      scan_note: "Verificate i schedarii scaricati cù u vostru antivirus nanzu d'apreli.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Recessu di l'ordine",
+      withdrawn: "U recessu hè statu esercitatu per st'ordine.",
+      until: "Pudete esercità u recessu per st'ordine finu à u {date}.",
+      expired: "U termine di recessu per st'ordine hè scadutu.",
+      expired_on: "U termine di recessu per st'ordine hè finitu u {date}.",
+      no_auto_refund:
+        "U rimborsu autumaticu ùn hè micca suppurtatu per stu metodu di pagamentu. Cuntattate u venditore.",
+      action: "Esercità u recessu",
+      confirm_title: "Cunfirmà u recessu di l'ordine",
+      confirm_message:
+        "St'azzione dumanda un rimborsu autumaticu tutale di a somma pagata. S'è l'ordine ùn hè ancu statu speditu, serà annullatu autumaticamente.",
+      confirm_check:
+        "Cunfirmu ch'e vogliu esercità u recessu per st'ordine è dumandà un rimborsu tutale.",
+      confirm_action: "Cunfirmà u recessu",
+      submitted: "U recessu di l'ordine hè statu mandatu.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Cunfirmà a Ricevuta di u Produttu",
       confirm_received_info:
         "Cliccate u buttone di cunferma s'ellu avete ricevutu l'ordine. Se necessariu, puderà mandà un riferimentu se ricevi cunferma.",
+      confirm_title: "Avete ricevutu u vostru ordine?",
+      confirm_pickup_title: "Avete ritiratu u vostru ordine?",
+      confirm_auto: "Altrimente, si compie autumaticamente {when}.",
       Recipient: "Destinatariu",
       bill: "Fattura",
       name: "Nome",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Tempu di consegna",
       tracking_code: "Codice di seguimentu",
       tracking_url: "URL di seguimentu",
+      copy: "Cupià",
+      copied: "Cupiatu",
+      track_carrier: "Seguità nantu à u situ di u traspurtatore",
+      delivered_on: "Cunsegnatu u {date}.",
+      picked_up_on: "Ritiratu u {date}.",
+      cancelled_before_ship:
+        "St'ordine hè statu annullatu nanzu à a spedizione. Nunda ùn serà cunsegnatu.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Nutizie di a spedizione",
+        pickup_title: "Nutizie di u ritiru",
+        carrier: "Speditu cù",
+        service: "Serviziu di spedizione",
+        courier: "Fattorinu di a buttega",
+        store: "Cunsegna da a buttega",
+        call_courier: "Chjamà u fattorinu",
+        waiting: "E nutizie di seguimentu cumpariscenu quì quandu l'ordine serà speditu.",
+        waiting_pickup:
+          "Viderete quì quandu u vostru ordine serà prontu à esse ritiratu.",
+        placed: "Ordine passatu",
+        scheduled: "Ritiru da u traspurtatore prugrammatu",
+        sent_service: "Rimessu à {carrier}",
+        sent_courier: "Rimessu à u fattorinu",
+        sent_store: "Speditu da {seller}",
+        ready: "Prontu à esse ritiratu",
+        ready_note: "U vostru ordine vi aspetta à u puntu di ritiru.",
+        transit: "In transitu",
+        transit_service:
+          "{carrier} traspurta u vostru pacchettu. E nove scansioni di u traspurtatore cumpariscenu quì.",
+        transit_courier: "{carrier} hè in strada cù u vostru ordine.",
+        transit_store:
+          "{seller} cunsegna direttamente st'ordine. Stu metodu ùn hà micca seguimentu in tempu reale.",
+        scan: "Nutizia di u traspurtatore",
+        cod_paid: "Pagamentu incassatu à a cunsegna",
+        delivered: "Cunsegnatu",
+        delivered_note: "Rimessu à u destinatariu",
+        picked_up: "Ritiratu",
+        picked_up_note: "Ritiratu à u puntu di ritiru",
+        returned: "Resu à u venditore",
+        returned_note: "U pacchettu hè statu rimandatu è ùn vi hè micca ghjuntu.",
+        canceled: "Spedizione annullata",
+        canceled_note: "U venditore o u traspurtatore hà annullatu sta spedizione.",
+        next_delivery: "Cunsegna",
+        next_pickup: "Ritiru",
+      },
 
       notifications: {
         confirm_delivery: "U vostru ordine hè cunfirmatu.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanzia di l'uriginale di e merchenzie",
       return: "Ritorna",
+      return_item: "Rende l'articulu",
+      customized: "Persunalizatu",
+      waiting_confirm: "In attesa di a cunferma di u venditore per st'articulu",
+      returnable_until: "Si pò rende finu à u {date}",
+      return_requested: "Resa dumandata",
+      view_request: "Vede a dumanda",
       table: {
         product: "Nome di u pruduttu",
         count: "Quantità",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Riassuntu di l'ordine",
+    bill_unavailable: "Ùn avemu micca pussutu calculà u vostru tutale.",
+    retry_bill: "Pruvà torna",
     title: "Carrettu di shopping",
     total_price: "A quantità tutale",
     shipping: "Costu di spedizione",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Sceglite a vostra regione fiscale",
     },
     same_billing_address: "L'infurmazione di fatturazione hè uguale à l'infurmazione di u destinatariu",
+    invoice_recipient: "Destinatariu di a fattura",
     same_billing_address_desc:
       "L'indirizzu di fatturazione hè u listessu cum'è l'indirizzu di spedizione.",
     custom_billing_info: "Diverse infurmazione di fattura",
     custom_billing_info_desc:
       "Pudete inserisce u vostru numeru TAX è stabilisce un indirizzu diversu per a fatturazione.",
     basket_empty: "A cesta hè viota",
+    browse_products: "Cuntinuà e compre",
     extra_shipping_count: "Riceverete {count} pacchetti.",
     select_location_error:
       "Truvate u locu di ricezione di a spedizione nantu à a mappa è cliccate nantu à l'indicatore à mezu à a mappa per determinà l'indirizzu esatta di u destinatariu.",
 
     billing_business_desc: "Hè un contu cummerciale cù un numeru TAX.",
     billing_personal_desc: "Hè un contu persunale.",
+    business_vat: {
+      enter_details: "Inserite i dettagli di fatturazione",
+      street_address: "Indirizzu",
+      number_hint: "Per a verificazione di l'IVA di l'UE, includite u prefissu di u paese.",
+      verification_details:
+        "A verificazione manda u vostru numeru d'IVA è i dettagli di a vostra impresa à u Sistema di scambiu d'infurmazioni nantu à l'IVA di l'UE (VIES).",
+      verify: "Verificà u numeru d'IVA",
+      complete_details: "Inserite u nome registratu di a vostra impresa è l'indirizzu cumpletu di fatturazione per verificà.",
+      verified: "Numeru d'IVA è dettagli di l'impresa verificati. E regule fiscale ordinarie s'applicanu à st'ordine.",
+      reverse_charge: "IVA verificata. L'autoliquidazione s'applica à l'articuli ammissibili di st'ordine.",
+      invalid: "Ùn hè statu pussibule di validà u numeru d'IVA. Verificate u numeru è u paese. S'applicanu e regule fiscale ordinarie.",
+      unavailable: "A verificazione di l'IVA ùn hè micca dispunibule per avà. S'applicanu e regule fiscale ordinarie.",
+      identity_unconfirmed: "VIES ùn hà micca pussutu cunfirmà sti dettagli di l'impresa. Verificate u nome è l'indirizzu registrati. S'applicanu e regule fiscale ordinarie.",
+      not_eligible: "St'ordine ùn hè micca ammissibule per a verificazione di l'IVA di l'UE. S'applicanu e regule fiscale ordinarie.",
+      save_failed: "Ùn hè statu pussibule di salvà i vostri cambiamenti di fatturazione.",
+      retry_save: "Pruvà torna à salvà",
+    },
 
     no_billing_title: "Nisuna fattura",
     no_billing_desc: "Lasciate l'indirizzu di fatturazione viotu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Ora",
     count_input: "Quantità",
+    edit_add_ons: "Mudificà l'opzioni aghjunte",
 
     price_changed: "U prezzu hè cambiatu. Novu prezzu:",
     offer: "Ottenite {count}x articulu cù {percent}% di scontu",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Sceglie un cuponu",
     coupon_code: "Codice di cuponu",
     add_coupon: "Aghjunghjite cuponu",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Ritruvà l'ordine esternu",
     address_included: "Sparte l'articuli di a cesta + Indirizzu",
     address_excluded: "Sparte solu l'articuli di cesti",
+    shared_cart_title: "U vostru carrettu spartutu",
+    shared_cart_help: "Fighjate sti prudutti è aghjunghjiteli à u vostru carrettu quandu site pronti.",
+    shared_cart_quantity: "Quantità: {count}",
+    shared_cart_action: "Aghjunghje à u mo carrettu",
+    shared_cart_added: "Articuli aghjunti à u vostru carrettu",
+    shared_cart_add_failed: "Ùn hè statu pussibule d'aghjunghje l'articuli. Pruvate torna.",
+    shared_cart_unavailable: "Stu ligame di carrettu ùn hè micca dispunibule. Dumandate à a buttega di mandavvi un ligame novu.",
   },
 
   /** {@see ProductVariantsView} **/

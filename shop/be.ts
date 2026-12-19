@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Купіць у краме",
+    buy_handoff: "Перайдзіце ў краму, каб завяршыць пакупку.",
+    open_image: "Адкрыць выяву тавару",
+    select_media: "Выбраць медыяфайл {number}",
+    previous_media: "Папярэдні медыяфайл",
+    next_media: "Наступны медыяфайл",
+    price_unavailable: "Цана недаступная",
+    price_unavailable_help: "Цана для гэтага варыянта недаступная. Адкрыйце краму, каб праверыць актуальную цану.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Вельмі дрэннае", "Бедны", "Нармальны", "Добра", "Выдатна"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Колькасць да аплаты · {count} {unit}",
+    estimated_total: "Арыенцірная сума",
+    enter_area: "Увядзіце шырыню і даўжыню",
+    enter_volume: "Увядзіце шырыню, даўжыню і вышыню",
+    check_dimensions: "Праверце пазначаныя памеры",
+    minimum_size: "Мінімум да аплаты · {count} {unit}",
+    invalid_dimension: "Увядзіце {range} {unit}",
+    min_dimension: "Не менш за {min} {unit}",
+    max_dimension: "Не больш за {max} {unit}",
+    size_unavailable: "Гэты памер выходзіць за межы даступнай колькасці. Праверце памеры.",
+    update_size: "Абнавіць памер у кошыку",
     waiting_for_availability: "Чакаем даступнасці",
     inform_me_when_available: "Чакаеш гэтага?",
     pay_buy: "Плаці і купляй",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Паштовы код / PIN",
     zip_pin_not_available_msg: "Недаступна ў гэтым месцы!",
     zip_pin_placeholder: "Выберыце паштовы код/PIN...",
+    sales_location: "Адкуль вы купляеце?",
+    sales_location_country: "Краіна",
+    sales_location_state: "Вобласць або рэгіён",
+    sales_location_postal: "Паштовы індэкс",
+    sales_location_use: "Выкарыстаць гэта месцазнаходжанне",
+    sales_location_saved: "Месцазнаходжанне выбрана",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Мае крамы",
       go_to_admin: "Кіраваць {shop_name}",
       exit_from: "Выйсці з крамы {shop_name}",
+      logout_failed: "Не ўдалося выйсці. Паспрабуйце яшчэ раз.",
       chips: "{chips} Фішкі",
     },
     login_to_shop: "Увайдзіце ў краму",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Парадак",
 
+    hero: {
+      placed: "Аформлена {date}",
+      items: "{count} тавар | Тавараў: {count}",
+      track: "Адсачыць пасылку",
+      cancel_countdown: "Час да адмены гэтай замовы:",
+      pay: { title: "Завяршыце аплату", lead: "Ваша замова захавана. Аплаціце яе зараз, і мы перададзім яе прадаўцу." },
+      review: { title: "Замова атрымана", lead: "Прадавец правярае вашу замову і хутка яе пацвердзіць." },
+      confirmed: { title: "Замова пацверджана", lead: "Прадавец пацвердзіў вашу замову і пачне яе рыхтаваць." },
+      preparing: { title: "Ваша замова рыхтуецца", lead: "Прадавец рыхтуе вашу замову." },
+      sent: { title: "Ужо ў дарозе да вас", lead: "Ваша замова адпраўлена. Сачыце за ёй па даных адсочвання ніжэй." },
+      pickup: { title: "Гатова да выдачы", lead: "Ваша замова чакае вас у пункце выдачы." },
+      pickup_action: "Падрабязнасці атрымання",
+      delivered: {
+        title: "Дастаўлена",
+        lead: "Ваша замова выканана. Дзякуй за пакупку.",
+        lead_dated: "Ваша замова дастаўлена {date}.",
+        lead_return: "Тавары, якія падлягаюць вяртанню, можна вярнуць да {date}.",
+      },
+      cancelled: { title: "Замова адменена", lead: "Гэта замова адменена." },
+    },
+
+    credit_notes: {
+      title: "Крэдыт-ноты",
+      invoice: "Першапачатковы рахунак",
+      issued: "Выстаўлена {date}",
+      full: "Поўнае вяртанне сродкаў",
+      partial: "Частковае вяртанне сродкаў",
+      preview: "Праглядзець PDF",
+      preview_named: "Праглядзець PDF крэдыт-ноты {number}",
+      download: "Спампаваць PDF",
+      download_named: "Спампаваць PDF крэдыт-ноты {number}",
+      unavailable: "Не ўдалося загрузіць крэдыт-ноты.",
+      denied: "Крэдыт-ноты недаступныя з такім доступам да замовы.",
+      pdf_unavailable: "Не ўдалося адкрыць гэты PDF. Паспрабуйце яшчэ раз.",
+      retry: "Паўтарыць",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Аплата",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Мы атрымалі ваш плацёж, але ён яшчэ не быў зафіксаваны.",
       settle_the_earlier_bill_first: "Спачатку аплаціце папярэдні рахунак!",
+      total: "Усяго",
+      invoice_pdf: "Спампаваць рахунак (PDF)",
+      details: "Падрабязнасці аплаты",
+      subscribed: "Падпіска актыўная",
+      unsubscribed: "Падпіска скасавана",
+      not_paid_yet: "Яшчэ не аплачана",
+      by_subscription: "Па падпісцы",
+      portal: "Кіраваць падпіскай",
+      portal_note: "Гісторыя плацяжоў, бягучыя планы і захаваныя спосабы аплаты.",
+    },
+    billing: {
+      title: "Плацежныя даныя",
+      tax_id: "Падатковы нумар",
+    },
+    chat: {
+      empty: "Ёсць пытанні пра гэту замову? Напішыце прадаўцу тут.",
+      placeholder: "Напішыце паведамленне прадаўцу",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ход выканання паслугі",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Запыты на вяртанне",
+    },
+    files: {
+      scan_note: "Праверце спампаваныя файлы антывірусам, перш чым іх адкрываць.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Адмова ад замовы",
+      withdrawn: "Вы адмовіліся ад гэтай замовы.",
+      until: "Вы можаце адмовіцца ад гэтай замовы да {date}.",
+      expired: "Тэрмін адмовы ад гэтай замовы мінуў.",
+      expired_on: "Тэрмін адмовы ад гэтай замовы скончыўся {date}.",
+      no_auto_refund:
+        "Для гэтага спосабу аплаты аўтаматычнае вяртанне сродкаў не падтрымліваецца. Звярніцеся да прадаўца.",
+      action: "Адмовіцца ад замовы",
+      confirm_title: "Пацвердзіце адмову ад замовы",
+      confirm_message:
+        "Гэта дзеянне стварае запыт на поўнае аўтаматычнае вяртанне аплачанай сумы. Калі замова яшчэ не адпраўлена, яна будзе адменена аўтаматычна.",
+      confirm_check:
+        "Я пацвярджаю, што хачу адмовіцца ад гэтай замовы і атрымаць поўнае вяртанне сродкаў.",
+      confirm_action: "Пацвердзіць адмову",
+      submitted: "Адмова ад замовы адпраўлена.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Пацвердзіце атрыманне прадукту",
       confirm_received_info:
         "Націсніце кнопку пацверджання, калі вы атрымалі заказ. Пры неабходнасці вы зможаце адправіць накіраванне, калі атрымаеце пацверджанне.",
+      confirm_title: "Атрымалі замову?",
+      confirm_pickup_title: "Забралі замову?",
+      confirm_auto: "Інакш яна будзе завершана аўтаматычна {when}.",
       Recipient: "Атрымальнік",
       bill: "Рахунак-фактура",
       name: "Імя",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Час дастаўкі",
       tracking_code: "Код адсочвання",
       tracking_url: "URL адсочвання",
+      copy: "Капіяваць",
+      copied: "Скапіявана",
+      track_carrier: "Адсачыць на сайце перавозчыка",
+      delivered_on: "Дастаўлена {date}.",
+      picked_up_on: "Атрымана {date}.",
+      cancelled_before_ship:
+        "Гэта замова адменена да адпраўкі. Нічога не будзе дастаўлена.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Абнаўленні адпраўкі",
+        pickup_title: "Абнаўленні атрымання",
+        carrier: "Адпраўлена праз",
+        service: "Служба дастаўкі",
+        courier: "Кур’ер крамы",
+        store: "Дастаўка крамай",
+        call_courier: "Патэлефанаваць кур’еру",
+        waiting: "Даныя адсочвання з’явяцца тут пасля адпраўкі замовы.",
+        waiting_pickup:
+          "Тут з’явіцца паведамленне, калі замова будзе гатовая да выдачы.",
+        placed: "Замова аформлена",
+        scheduled: "Перавозчык запланаваў забор",
+        sent_service: "Перададзена перавозчыку {carrier}",
+        sent_courier: "Перададзена кур’еру",
+        sent_store: "Адпраўлена прадаўцом {seller}",
+        ready: "Гатова да выдачы",
+        ready_note: "Ваша замова чакае вас у пункце выдачы.",
+        transit: "У дарозе",
+        transit_service:
+          "Пасылку вязе {carrier}. Новыя абнаўленні ад перавозчыка будуць з’яўляцца тут.",
+        transit_courier: "Кур’ер {carrier} ужо вязе вашу замову.",
+        transit_store:
+          "{seller} дастаўляе гэту замову самастойна. Для гэтага спосабу няма адсочвання ў рэальным часе.",
+        scan: "Абнаўленне ад перавозчыка",
+        cod_paid: "Аплата атрымана пры дастаўцы",
+        delivered: "Дастаўлена",
+        delivered_note: "Перададзена атрымальніку",
+        picked_up: "Атрымана",
+        picked_up_note: "Атрымана ў пункце выдачы",
+        returned: "Вернута прадаўцу",
+        returned_note: "Пасылка была адпраўлена назад і не дайшла да вас.",
+        canceled: "Адпраўка адменена",
+        canceled_note: "Прадавец або перавозчык адмяніў гэту адпраўку.",
+        next_delivery: "Дастаўка",
+        next_pickup: "Атрыманне",
+      },
 
       notifications: {
         confirm_delivery: "Ваш заказ пацверджаны.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Гарантыя арыгінальнасці тавару",
       return: "Вяртанне",
+      return_item: "Вярнуць тавар",
+      customized: "Персаналізавана",
+      waiting_confirm: "Чакае пацверджання прадаўцом",
+      returnable_until: "Можна вярнуць да {date}",
+      return_requested: "Запыт на вяртанне адпраўлены",
+      view_request: "Праглядзець запыт",
       table: {
         product: "Назва прадукту",
         count: "Граф",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Зводка замовы",
+    bill_unavailable: "Не ўдалося разлічыць суму.",
+    retry_bill: "Паспрабаваць яшчэ раз",
     title: "Кошык",
     total_price: "Агульная колькасць",
     shipping: "Кошт дастаўкі",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Выберыце свой падатковы рэгіён",
     },
     same_billing_address: "Разліковая інфармацыя такая ж, як інфармацыя атрымальніка",
+    invoice_recipient: "Атрымальнік рахунку",
     same_billing_address_desc:
       "Адрас выстаўлення рахункаў супадае з адрасам дастаўкі.",
     custom_billing_info: "Розная плацежная інфармацыя",
     custom_billing_info_desc:
       "Вы можаце ўвесці свой падатковы нумар і ўсталяваць іншы адрас для выстаўлення рахункаў.",
     basket_empty: "Кошык пусты",
+    browse_products: "Працягнуць пакупкі",
     extra_shipping_count: "Вы атрымаеце {count} пакетаў.",
     select_location_error:
       "Знайдзіце на карце месца атрымання адпраўлення і націсніце на індыкатар у сярэдзіне карты, каб вызначыць дакладны адрас атрымальніка.",
 
     billing_business_desc: "Гэта бізнес-рахунак з падатковым нумарам.",
     billing_personal_desc: "Гэта асабісты рахунак.",
+    business_vat: {
+      enter_details: "Увядзіце плацежныя даныя",
+      street_address: "Вуліца і нумар дома",
+      number_hint: "Для праверкі ПДВ ЕС укажыце прэфікс краіны.",
+      verification_details:
+        "Пры праверцы ваш нумар плацельшчыка ПДВ і даныя кампаніі адпраўляюцца ў сістэму абмену інфармацыяй аб ПДВ ЕС (VIES).",
+      verify: "Праверыць нумар плацельшчыка ПДВ",
+      complete_details: "Для праверкі ўвядзіце зарэгістраваную назву кампаніі і поўны плацежны адрас.",
+      verified: "Нумар плацельшчыка ПДВ і даныя кампаніі правераны. Да гэтай замовы прымяняюцца стандартныя падатковыя правілы.",
+      reverse_charge: "ПДВ правераны. Да адпаведных тавараў у гэтай замове прымяняецца механізм зваротнага налічэння ПДВ.",
+      invalid: "Не ўдалося пацвердзіць нумар плацельшчыка ПДВ. Праверце нумар і краіну. Прымяняюцца стандартныя падатковыя правілы.",
+      unavailable: "Праверка ПДВ часова недаступная. Прымяняюцца стандартныя падатковыя правілы.",
+      identity_unconfirmed: "VIES не змагла пацвердзіць гэтыя даныя кампаніі. Праверце зарэгістраваную назву і адрас. Прымяняюцца стандартныя падатковыя правілы.",
+      not_eligible: "Гэта замова не падлягае праверцы ПДВ ЕС. Прымяняюцца стандартныя падатковыя правілы.",
+      save_failed: "Не ўдалося захаваць змены плацежных даных.",
+      retry_save: "Паспрабаваць захаваць яшчэ раз",
+    },
 
     no_billing_title: "Без выстаўлення рахункаў",
     no_billing_desc: "Пакіньце плацежны адрас пустым.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "х",
     lead_unit: "Гадзіна",
     count_input: "Граф",
+    edit_add_ons: "Змяніць дапаўненні",
 
     price_changed: "Кошт змяніўся. новая цана:",
     offer: "Атрымайце {count}x тавар са зніжкай на {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Выбраць купон",
     coupon_code: "Зніжкавы Код",
     add_coupon: "Дадаць купон",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Атрымаць знешні парадак",
     address_included: "Абагуліць тавары ў кошыку + адрас",
     address_excluded: "Падзяліцеся толькі прадметамі кошыка",
+    shared_cart_title: "Кошык, якім з вамі падзяліліся",
+    shared_cart_help: "Праглядзіце гэтыя тавары і дадайце іх у свой кошык, калі будзеце гатовыя.",
+    shared_cart_quantity: "Колькасць: {count}",
+    shared_cart_action: "Дадаць у мой кошык",
+    shared_cart_added: "Тавары дададзены ў ваш кошык",
+    shared_cart_add_failed: "Не ўдалося дадаць тавары. Паспрабуйце яшчэ раз.",
+    shared_cart_unavailable: "Гэта спасылка на кошык недаступная. Папрасіце краму даслаць новую спасылку.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Achte nan magazen an",
+    buy_handoff: "Kontinye nan magazen an pou fini acha ou.",
+    open_image: "Louvri imaj pwodwi a",
+    select_media: "Chwazi medya {number}",
+    previous_media: "Medya anvan an",
+    next_media: "Medya swivan an",
+    price_unavailable: "Pri a pa disponib",
+    price_unavailable_help: "Pri pou seleksyon sa a pa disponib. Louvri magazen an pou wè pri aktyèl la.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Trè pòv", "Pòv", "Nòmal", "Bon", "Ekselan"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Kantite ki fakture · {count} {unit}",
+    estimated_total: "Total estime",
+    enter_area: "Antre lajè ak longè",
+    enter_volume: "Antre lajè, longè ak wotè",
+    check_dimensions: "Verifye dimansyon ki make yo",
+    minimum_size: "Minimòm faktirasyon · {count} {unit}",
+    invalid_dimension: "Antre {range} {unit}",
+    min_dimension: "Omwen {min} {unit}",
+    max_dimension: "Pa plis pase {max} {unit}",
+    size_unavailable: "Gwosè sa a depase kantite ki disponib la. Verifye dimansyon yo.",
+    update_size: "Mete gwosè a ajou nan panye a",
     waiting_for_availability: "Ap tann disponiblite",
     inform_me_when_available: "Ap tann sa?",
     pay_buy: "Peye & Achte",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kòd postal / PIN",
     zip_pin_not_available_msg: "Pa disponib nan kote sa a!",
     zip_pin_placeholder: "Chwazi kòd postal/PIN...",
+    sales_location: "Ki kote w ap achte?",
+    sales_location_country: "Peyi",
+    sales_location_state: "Eta oswa rejyon",
+    sales_location_postal: "Kòd postal oswa ZIP",
+    sales_location_use: "Sèvi ak kote sa a",
+    sales_location_saved: "Kote a chwazi",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Magazen mwen yo",
       go_to_admin: "Jere {shop_name}",
       exit_from: "Dekonekte {shop_name}",
+      logout_failed: "Nou pa t kapab dekonekte ou. Tanpri eseye ankò.",
       chips: "{chips} jeton",
     },
     login_to_shop: "Konekte nan magazen an",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Lòd",
 
+    hero: {
+      placed: "Lòd pase {date}",
+      items: "{count} atik | {count} atik",
+      track: "Swiv pakè a",
+      cancel_countdown: "Tan ki rete anvan yo anile lòd sa a:",
+      pay: { title: "Fini peman ou", lead: "Lòd ou anrejistre. Peye kounye a epi n ap voye l bay machann nan." },
+      review: { title: "Lòd resevwa", lead: "Machann nan ap revize lòd ou epi l ap konfime l byento." },
+      confirmed: { title: "Lòd konfime", lead: "Machann nan konfime lòd ou epi l ap kòmanse prepare l." },
+      preparing: { title: "Y ap prepare lòd ou", lead: "Machann nan ap pare lòd ou." },
+      sent: { title: "Li sou wout pou vin jwenn ou", lead: "Lòd ou a voye. Swiv li ak detay swivi ki anba yo." },
+      pickup: { title: "Pare pou ranmase", lead: "Lòd ou ap tann ou nan pwen ranmasaj la." },
+      pickup_action: "Detay ranmasaj",
+      delivered: {
+        title: "Livre",
+        lead: "Lòd ou fini. Mèsi pou acha ou.",
+        lead_dated: "Lòd ou te livre {date}.",
+        lead_return: "Ou ka retounen atik ki kalifye yo jiska {date}.",
+      },
+      cancelled: { title: "Lòd anile", lead: "Yo te anile lòd sa a." },
+    },
+
+    credit_notes: {
+      title: "Nòt kredi",
+      invoice: "Fakti orijinal",
+      issued: "Emèt {date}",
+      full: "Ranbousman total",
+      partial: "Ranbousman pasyèl",
+      preview: "Wè PDF la",
+      preview_named: "Wè PDF nòt kredi {number}",
+      download: "Telechaje PDF la",
+      download_named: "Telechaje PDF nòt kredi {number}",
+      unavailable: "Nou pa t kapab chaje nòt kredi yo.",
+      denied: "Nòt kredi yo pa disponib ak aksè lòd sa a.",
+      pdf_unavailable: "Nou pa t kapab louvri PDF sa a. Eseye ankò.",
+      retry: "Eseye ankò",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Peman",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Nou resevwa peman ou, men li poko konfime nèt.",
       settle_the_earlier_bill_first: "Peye bòdwo anvan an an premye!",
+      total: "Total",
+      invoice_pdf: "Telechaje fakti a (PDF)",
+      details: "Detay peman",
+      subscribed: "Abònman aktif",
+      unsubscribed: "Abònman anile",
+      not_paid_yet: "Poko peye",
+      by_subscription: "Pa abònman",
+      portal: "Jere abònman",
+      portal_note: "Istorik faktirasyon, plan aktyèl ak metòd peman ki anrejistre.",
+    },
+    billing: {
+      title: "Detay faktirasyon",
+      tax_id: "Nimewo fiskal",
+    },
+    chat: {
+      empty: "Ou gen kesyon sou lòd sa a? Voye yon mesaj bay machann nan isit la.",
+      placeholder: "Ekri yon mesaj bay machann nan",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Pwogrè sèvis la",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Demann retou",
+    },
+    files: {
+      scan_note: "Analize fichye ou telechaje yo ak antivirus ou anvan ou louvri yo.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Retrè lòd",
+      withdrawn: "Lòd sa a retire.",
+      until: "Ou ka retire lòd sa a jiska {date}.",
+      expired: "Peryòd retrè pou lòd sa a fini.",
+      expired_on: "Peryòd retrè pou lòd sa a te fini {date}.",
+      no_auto_refund:
+        "Ranbousman otomatik pa disponib pou metòd peman sa a. Tanpri kontakte machann nan.",
+      action: "Retire lòd la",
+      confirm_title: "Konfime retrè lòd la",
+      confirm_message:
+        "Aksyon sa a mande yon ranbousman otomatik total pou kantite lajan ou peye a. Si lòd la poko voye, l ap anile otomatikman.",
+      confirm_check:
+        "Mwen konfime mwen vle retire lòd sa a epi mande yon ranbousman total.",
+      confirm_action: "Konfime retrè a",
+      submitted: "Demann retrè lòd la soumèt.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Konfime resi pwodwi",
       confirm_received_info:
         "Klike sou bouton konfimasyon an si ou te resevwa lòd la. Si sa nesesè, w ap kapab soumèt yon referans si w resevwa konfimasyon.",
+      confirm_title: "Ou resevwa lòd ou a?",
+      confirm_pickup_title: "Ou ranmase lòd ou a?",
+      confirm_auto: "Sinon l ap fini otomatikman {when}.",
       Recipient: "Moun k ap resevwa",
       bill: "Fakti",
       name: "Non",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Tan livrezon",
       tracking_code: "Kòd pou swiv",
       tracking_url: "URL swivi",
+      copy: "Kopye",
+      copied: "Li kopye",
+      track_carrier: "Swiv sou sit transpòtè a",
+      delivered_on: "Livre {date}.",
+      picked_up_on: "Ranmase {date}.",
+      cancelled_before_ship:
+        "Yo te anile lòd sa a anvan yo te voye l. Anyen p ap livre.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Mizajou livrezon",
+        pickup_title: "Mizajou ranmasaj",
+        carrier: "Voye ak",
+        service: "Sèvis livrezon",
+        courier: "Kourye magazen an",
+        store: "Livrezon pa magazen an",
+        call_courier: "Rele kourye a",
+        waiting: "Mizajou swivi yo ap parèt isit la yon fwa lòd la voye.",
+        waiting_pickup:
+          "W ap wè isit la lè lòd ou pare pou ranmase.",
+        placed: "Lòd pase",
+        scheduled: "Ranmasaj transpòtè a pwograme",
+        sent_service: "Remèt bay {carrier}",
+        sent_courier: "Remèt bay kourye a",
+        sent_store: "Voye pa {seller}",
+        ready: "Pare pou ranmase",
+        ready_note: "Lòd ou ap tann ou nan pwen ranmasaj la.",
+        transit: "Sou wout",
+        transit_service:
+          "{carrier} ap transpòte pakè ou a. Nouvo mizajou transpòtè a ap parèt isit la.",
+        transit_courier: "{carrier} sou wout ak lòd ou a.",
+        transit_store:
+          "{seller} livre lòd sa a li menm. Metòd sa a pa gen swivi an dirèk.",
+        scan: "Mizajou transpòtè",
+        cod_paid: "Peman kolekte nan livrezon",
+        delivered: "Livre",
+        delivered_note: "Remèt bay moun k ap resevwa a",
+        picked_up: "Ranmase",
+        picked_up_note: "Ranmase nan pwen ranmasaj la",
+        returned: "Retounen bay machann nan",
+        returned_note: "Pakè a te retounen e li pa t rive jwenn ou.",
+        canceled: "Livrezon anile",
+        canceled_note: "Machann nan oswa transpòtè a anile livrezon sa a.",
+        next_delivery: "Livrezon",
+        next_pickup: "Ranmasaj",
+      },
 
       notifications: {
         confirm_delivery: "Lòd ou a konfime.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanti orijinalite machandiz yo",
       return: "Retounen",
+      return_item: "Retounen atik",
+      customized: "Pèsonalize",
+      waiting_confirm: "N ap tann machann nan konfime atik sa a",
+      returnable_until: "Ka retounen jiska {date}",
+      return_requested: "Retou mande",
+      view_request: "Wè demann nan",
       table: {
         product: "Non pwodwi",
         count: "Konte",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Rezime lòd la",
+    bill_unavailable: "Nou pa t kapab kalkile total ou.",
+    retry_bill: "Eseye ankò",
     title: "Panier",
     total_price: "Kantite total",
     shipping: "Pri transpò",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Chwazi rejyon taks ou",
     },
     same_billing_address: "Enfòmasyon sou bòdwo yo menm jan ak enfòmasyon moun k ap resevwa yo",
+    invoice_recipient: "Moun ki resevwa fakti a",
     same_billing_address_desc:
       "Adrès bòdwo a se menm ak adrès anbake.",
     custom_billing_info: "Diferan enfòmasyon bòdwo",
     custom_billing_info_desc:
       "Ou ka antre nimewo TAX ou a epi mete yon lòt adrès pou voye bòdwo.",
     basket_empty: "Panyen vid",
+    browse_products: "Kontinye achte",
     extra_shipping_count: "Ou pral resevwa {count} pakè.",
     select_location_error:
       "Jwenn kote ou resevwa chajman an sou kat jeyografik la epi klike sou endikatè ki nan mitan kat la pou detèmine adrès egzak moun k ap resevwa a.",
 
     billing_business_desc: "Se yon kont biznis ki gen yon nimewo TAX.",
     billing_personal_desc: "Se yon kont pèsonèl.",
+    business_vat: {
+      enter_details: "Antre detay faktirasyon",
+      street_address: "Adrès lari",
+      number_hint: "Pou verifikasyon TVA UE, mete prefiks peyi a.",
+      verification_details:
+        "Verifikasyon an voye nimewo TVA ou ak detay biznis ou bay Sistèm Echanj Enfòmasyon TVA Inyon Ewopeyen an (VIES).",
+      verify: "Verifye nimewo TVA",
+      complete_details: "Antre non biznis ou anrejistre a ak adrès faktirasyon konplè a pou verifye.",
+      verified: "Nimewo TVA a ak detay biznis la verifye. Règ taks nòmal yo aplike pou lòd sa a.",
+      reverse_charge: "TVA verifye. Otolikidasyon TVA aplike pou atik ki kalifye nan lòd sa a.",
+      invalid: "Nou pa t kapab valide nimewo TVA a. Verifye nimewo a ak peyi a. Règ taks nòmal yo aplike.",
+      unavailable: "Verifikasyon TVA pa disponib pou kounye a. Règ taks nòmal yo aplike.",
+      identity_unconfirmed: "VIES pa t kapab konfime detay biznis sa yo. Verifye non ak adrès ou anrejistre yo. Règ taks nòmal yo aplike.",
+      not_eligible: "Lòd sa a pa kalifye pou verifikasyon TVA UE. Règ taks nòmal yo aplike.",
+      save_failed: "Nou pa t kapab anrejistre chanjman faktirasyon ou yo.",
+      retry_save: "Eseye anrejistre ankò",
+    },
 
     no_billing_title: "Pa gen bòdwo",
     no_billing_desc: "Kite adrès facturation vid.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Lè",
     count_input: "Konte",
+    edit_add_ons: "Modifye opsyon siplemantè yo",
 
     price_changed: "Pri te chanje. nouvo pri:",
     offer: "Jwenn {count}x atik pa {percent}% remise",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Chwazi koupon",
     coupon_code: "Kòd koupon",
     add_coupon: "Ajoute koupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Rekipere lòd ekstèn",
     address_included: "Pataje atik panyen + Adrès",
     address_excluded: "Pataje sèlman atik panyen yo",
+    shared_cart_title: "Panye yo pataje avè w",
+    shared_cart_help: "Revize pwodwi sa yo epi ajoute yo nan panye ou lè ou pare.",
+    shared_cart_quantity: "Kantite: {count}",
+    shared_cart_action: "Ajoute nan panye mwen",
+    shared_cart_added: "Atik yo ajoute nan panye ou",
+    shared_cart_add_failed: "Nou pa t kapab ajoute atik yo. Tanpri eseye ankò.",
+    shared_cart_unavailable: "Lyen panye sa a pa disponib. Mande magazen an voye yon nouvo lyen ba ou.",
   },
 
   /** {@see ProductVariantsView} **/

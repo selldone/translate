@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Ixtri mill-ħanut",
+    buy_handoff: "Kompli fil-ħanut biex tlesti x-xiri tiegħek.",
+    open_image: "Iftaħ l-istampa tal-prodott",
+    select_media: "Agħżel il-midja {number}",
+    previous_media: "Midja preċedenti",
+    next_media: "Midja li jmiss",
+    price_unavailable: "Prezz mhux disponibbli",
+    price_unavailable_help: "Il-prezz għal din l-għażla mhuwiex disponibbli. Iftaħ il-ħanut biex tara l-prezz attwali.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Fqira ħafna", "Miskin", "Normali", "Tajjeb", "Eċċellenti"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Kwantità ffatturata · {count} {unit}",
+    estimated_total: "Total stmat",
+    enter_area: "Daħħal il-wisa' u t-tul",
+    enter_volume: "Daħħal il-wisa', it-tul u l-għoli",
+    check_dimensions: "Iċċekkja d-dimensjonijiet immarkati",
+    minimum_size: "Minimu ta' fatturazzjoni · {count} {unit}",
+    invalid_dimension: "Daħħal {range} {unit}",
+    min_dimension: "Mill-inqas {min} {unit}",
+    max_dimension: "L-iktar {max} {unit}",
+    size_unavailable: "Dan id-daqs huwa barra mill-kwantità disponibbli. Iċċekkja d-dimensjonijiet.",
+    update_size: "Aġġorna d-daqs fil-karrettun",
     waiting_for_availability: "Stennija għad-disponibbiltà",
     inform_me_when_available: "Tistenna għal dan?",
     pay_buy: "Ħlas u Ixtri",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "Mhux disponibbli f’dan il-post!",
     zip_pin_placeholder: "Agħżel il-kodiċi ZIP/PIN...",
+    sales_location: "Minn fejn qed tixtri?",
+    sales_location_country: "Pajjiż",
+    sales_location_state: "Stat jew reġjun",
+    sales_location_postal: "Kodiċi postali",
+    sales_location_use: "Uża dan il-post",
+    sales_location_saved: "Post magħżul",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "L-Imħażen Tiegħi",
       go_to_admin: "Immaniġġja {shop_name}",
       exit_from: "Logħġja minn {shop_name}",
+      logout_failed: "Ma stajtx toħroġ. Erġa' pprova.",
       chips: "{chips} Ċipep",
     },
     login_to_shop: "Idħol fil-Aħżen",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ordni",
 
+    hero: {
+      placed: "Data tal-ordni: {date}",
+      items: "{count} oġġett | Oġġetti: {count}",
+      track: "Segwi l-pakkett",
+      cancel_countdown: "Il-ħin li fadal qabel ma tiġi kkanċellata din l-ordni:",
+      pay: { title: "Lesti l-ħlas tiegħek", lead: "L-ordni tiegħek ġiet salvata. Ħallas issa u nibagħtuha lill-bejjiegħ." },
+      review: { title: "Ordni riċevuta", lead: "Il-bejjiegħ qed jirrevedi l-ordni tiegħek u se jikkonfermaha dalwaqt." },
+      confirmed: { title: "Ordni kkonfermata", lead: "Il-bejjiegħ ikkonferma l-ordni tiegħek u se jibda jippreparaha." },
+      preparing: { title: "L-ordni tiegħek qed tiġi ppreparata", lead: "Il-bejjiegħ qed iħejji l-ordni tiegħek." },
+      sent: { title: "Fi triqitha lejk", lead: "L-ordni tiegħek intbagħtet. Segwiha bid-dettalji tat-traċċar hawn taħt." },
+      pickup: { title: "Lesta għall-ġbir", lead: "L-ordni tiegħek qed tistennik fil-punt tal-ġbir." },
+      pickup_action: "Dettalji tal-ġbir",
+      delivered: {
+        title: "Ikkunsinnata",
+        lead: "L-ordni tiegħek tlestiet. Grazzi tax-xiri tiegħek.",
+        lead_dated: "L-ordni tiegħek ġiet ikkunsinnata fid-data {date}.",
+        lead_return: "L-oġġetti eliġibbli jistgħu jintraddu sa {date}.",
+      },
+      cancelled: { title: "Ordni kkanċellata", lead: "Din l-ordni ġiet ikkanċellata." },
+    },
+
+    credit_notes: {
+      title: "Noti ta' kreditu",
+      invoice: "Fattura oriġinali",
+      issued: "Maħruġa fid-data {date}",
+      full: "Rifużjoni sħiħa",
+      partial: "Rifużjoni parzjali",
+      preview: "Ara l-PDF",
+      preview_named: "Ara l-PDF tan-nota ta' kreditu {number}",
+      download: "Niżżel il-PDF",
+      download_named: "Niżżel il-PDF tan-nota ta' kreditu {number}",
+      unavailable: "In-noti ta' kreditu ma setgħux jitgħabbew.",
+      denied: "In-noti ta' kreditu mhumiex disponibbli b'dan l-aċċess għall-ordni.",
+      pdf_unavailable: "Dan il-PDF ma setax jinfetaħ. Erġa' pprova.",
+      retry: "Erġa' pprova",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Ħlas",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Irċevejna l-ħlas tiegħek, iżda għadu ma ġiex ikkonfermat.",
       settle_the_earlier_bill_first: "Ħallas il-kont preċedenti l-ewwel!",
+      total: "Total",
+      invoice_pdf: "Niżżel il-fattura (PDF)",
+      details: "Dettalji tal-ħlas",
+      subscribed: "Abbonament attiv",
+      unsubscribed: "Abbonament ikkanċellat",
+      not_paid_yet: "Għadu mhux imħallas",
+      by_subscription: "B'abbonament",
+      portal: "Immaniġġja l-abbonament",
+      portal_note: "Storja tal-kontijiet, pjanijiet attwali u metodi ta' ħlas salvati.",
+    },
+    billing: {
+      title: "Dettalji tal-fatturazzjoni",
+      tax_id: "Numru tat-taxxa",
+    },
+    chat: {
+      empty: "Għandek mistoqsijiet dwar din l-ordni? Ibgħat messaġġ lill-bejjiegħ hawn.",
+      placeholder: "Ikteb messaġġ lill-bejjiegħ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Progress tas-servizz",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Talbiet ta' ritorn",
+    },
+    files: {
+      scan_note: "Skennja l-fajls imniżżla bl-antivirus tiegħek qabel ma tiftaħhom.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Irtirar mill-ordni",
+      withdrawn: "Din l-ordni ġiet irtirata.",
+      until: "Tista' tirtira din l-ordni sa {date}.",
+      expired: "Il-perjodu ta' rtirar għal din l-ordni skada.",
+      expired_on: "Il-perjodu ta' rtirar għal din l-ordni ntemm fid-data {date}.",
+      no_auto_refund:
+        "Ir-rifużjoni awtomatika mhijiex disponibbli għal dan il-metodu ta' ħlas. Jekk jogħġbok ikkuntattja lill-bejjiegħ.",
+      action: "Irtira l-ordni",
+      confirm_title: "Ikkonferma l-irtirar tal-ordni",
+      confirm_message:
+        "Din l-azzjoni titlob rifużjoni awtomatika sħiħa tal-ammont imħallas. Jekk l-ordni ma ntbagħtitx, se tiġi kkanċellata awtomatikament.",
+      confirm_check:
+        "Nikkonferma li rrid nirtira din l-ordni u nitlob rifużjoni sħiħa.",
+      confirm_action: "Ikkonferma l-irtirar",
+      submitted: "L-irtirar tal-ordni ntbagħat.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Ikkonferma l-Irċevuta tal-Prodott",
       confirm_received_info:
         "Ikklikkja l-buttuna ta 'konferma jekk irċevejt l-ordni. Jekk meħtieġ, tkun tista' tissottometti referenza jekk tirċievi konferma.",
+      confirm_title: "Irċevejt l-ordni tiegħek?",
+      confirm_pickup_title: "Ġbart l-ordni tiegħek?",
+      confirm_auto: "Inkella titlesta awtomatikament {when}.",
       Recipient: "Riċevitur",
       bill: "Fattura",
       name: "Isem",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Ħin tal-kunsinna",
       tracking_code: "Kodiċi tat-traċċar",
       tracking_url: "URL tat-Traċċar",
+      copy: "Ikkopja",
+      copied: "Ikkupjat",
+      track_carrier: "Segwi fis-sit tal-kurrier",
+      delivered_on: "Ikkunsinnata fid-data {date}.",
+      picked_up_on: "Inġabret fid-data {date}.",
+      cancelled_before_ship:
+        "Din l-ordni ġiet ikkanċellata qabel ma ntbagħtet. Xejn mhu se jiġi kkunsinnat.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Aġġornamenti tal-kunsinna",
+        pickup_title: "Aġġornamenti tal-ġbir",
+        carrier: "Mibgħuta permezz ta'",
+        service: "Servizz tat-tbaħħir",
+        courier: "Kurrier tal-ħanut",
+        store: "Kunsinna mill-ħanut",
+        call_courier: "Ċempel lill-kurrier",
+        waiting: "L-aġġornamenti tat-traċċar jidhru hawn ladarba l-ordni tintbagħat.",
+        waiting_pickup:
+          "Hawn tara meta l-ordni tiegħek tkun lesta għall-ġbir.",
+        placed: "Ordni magħmula",
+        scheduled: "Ġbir mill-kurrier skedat",
+        sent_service: "Mgħoddija lil {carrier}",
+        sent_courier: "Mgħoddija lill-kurrier",
+        sent_store: "Mibgħuta minn {seller}",
+        ready: "Lesta għall-ġbir",
+        ready_note: "L-ordni tiegħek qed tistennik fil-punt tal-ġbir.",
+        transit: "Fi tranżitu",
+        transit_service:
+          "{carrier} qed iġorr il-pakkett tiegħek. L-iskenjar il-ġdid tal-kurrier jidher hawn.",
+        transit_courier: "{carrier} qiegħed fit-triq bl-ordni tiegħek.",
+        transit_store:
+          "{seller} jikkunsinna din l-ordni hu stess. Dan il-metodu m'għandux traċċar dirett.",
+        scan: "Aġġornament mill-kurrier",
+        cod_paid: "Ħlas miġbur mal-kunsinna",
+        delivered: "Ikkunsinnata",
+        delivered_note: "Mgħoddija lir-riċevitur",
+        picked_up: "Inġabret",
+        picked_up_note: "Inġabret mill-punt tal-ġbir",
+        returned: "Mibgħuta lura lill-bejjiegħ",
+        returned_note: "Il-pakkett intbagħat lura u ma wasalx għandek.",
+        canceled: "Kunsinna kkanċellata",
+        canceled_note: "Il-bejjiegħ jew il-kurrier ikkanċella din il-kunsinna.",
+        next_delivery: "Kunsinna",
+        next_pickup: "Ġbir",
+      },
 
       notifications: {
         confirm_delivery: "L-ordni tiegħek hija kkonfermata.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanzija ta' l-oriġinalità ta' l-oġġetti",
       return: "Ritorn",
+      return_item: "Irritorna l-oġġett",
+      customized: "Personalizzat",
+      waiting_confirm: "Qed jistenna l-konferma tal-bejjiegħ għal dan l-oġġett",
+      returnable_until: "Jista' jintradd sa {date}",
+      return_requested: "Ritorn mitlub",
+      view_request: "Ara t-talba",
       table: {
         product: "Isem tal-Prodott",
         count: "Għadd",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Sommarju tal-ordni",
+    bill_unavailable: "Ma stajniex nikkalkulaw it-total tiegħek.",
+    retry_bill: "Erġa' pprova",
     title: "Karrettun tax-xiri",
     total_price: "Ammont totali",
     shipping: "Spiża tat-tbaħħir",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Agħżel ir-reġjun tat-taxxa tiegħek",
     },
     same_billing_address: "Informazzjoni dwar il-kontijiet l-istess bħall-informazzjoni tar-Riċevitur",
+    invoice_recipient: "Riċevitur tal-fattura",
     same_billing_address_desc:
       "L-indirizz tal-kontijiet huwa l-istess bħall-indirizz tat-tbaħħir.",
     custom_billing_info: "Informazzjoni differenti dwar il-kontijiet",
     custom_billing_info_desc:
       "Tista' ddaħħal in-numru tat-TAXXA tiegħek u tissettja indirizz differenti għall-kontijiet.",
     basket_empty: "Basket huwa vojt",
+    browse_products: "Kompli x-xiri",
     extra_shipping_count: "Inti ser tirċievi {count} pakketti.",
     select_location_error:
       "Sib il-post tal-wasla tal-konsenja fuq il-mappa u kklikkja fuq l-indikatur fin-nofs tal-mappa biex tiddetermina l-indirizz eżatt tar-riċevitur.",
 
     billing_business_desc: "Huwa kont tan-negozju b'numru tat-TAXXA.",
     billing_personal_desc: "Huwa kont personali.",
+    business_vat: {
+      enter_details: "Daħħal id-dettalji tal-fatturazzjoni",
+      street_address: "Indirizz tat-triq",
+      number_hint: "Għall-verifika tal-VAT tal-UE, inkludi l-prefiss tal-pajjiż.",
+      verification_details:
+        "Il-verifika tibgħat in-numru tal-VAT u d-dettalji tan-negozju tiegħek lis-Sistema ta' Skambju ta' Informazzjoni dwar il-VAT (VIES) tal-UE.",
+      verify: "Ivverifika n-numru tal-VAT",
+      complete_details: "Biex tivverifika, daħħal l-isem reġistrat tan-negozju u l-indirizz sħiħ tal-fatturazzjoni.",
+      verified: "In-numru tal-VAT u d-dettalji tan-negozju ġew ivverifikati. Għal din l-ordni japplikaw ir-regoli standard tat-taxxa.",
+      reverse_charge: "VAT ivverifikat. L-inverżjoni tal-ħlas tapplika għall-oġġetti eliġibbli f'din l-ordni.",
+      invalid: "In-numru tal-VAT ma setax jiġi vvalidat. Iċċekkja n-numru u l-pajjiż. Japplikaw ir-regoli standard tat-taxxa.",
+      unavailable: "Il-verifika tal-VAT mhijiex disponibbli temporanjament. Japplikaw ir-regoli standard tat-taxxa.",
+      identity_unconfirmed: "Il-VIES ma setax jikkonferma dawn id-dettalji tan-negozju. Iċċekkja l-isem u l-indirizz reġistrati. Japplikaw ir-regoli standard tat-taxxa.",
+      not_eligible: "Din l-ordni ma tikkwalifikax għall-verifika tal-VAT tal-UE. Japplikaw ir-regoli standard tat-taxxa.",
+      save_failed: "Il-bidliet fil-fatturazzjoni ma setgħux jiġu salvati.",
+      retry_save: "Erġa' pprova ssalva",
+    },
 
     no_billing_title: "Ebda kontijiet",
     no_billing_desc: "Ħalli l-indirizz tal-kontijiet vojt.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Siegha",
     count_input: "Għadd",
+    edit_add_ons: "Editja ż-żidiet",
 
     price_changed: "Il-prezz inbidel. prezz ġdid:",
     offer: "Ikseb {count}x oġġett bi skont ta' {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Agħżel kupun",
     coupon_code: "Kodiċi tal-kupun",
     add_coupon: "Żid il-kupun",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Irkupra ordni esterna",
     address_included: "Aqsam oġġetti tal-basket + Indirizz",
     address_excluded: "Aqsam biss oġġetti tal-basket",
+    shared_cart_title: "Il-karrettun maqsum tiegħek",
+    shared_cart_help: "Irrevedi dawn il-prodotti u żidhom mal-karrettun tiegħek meta tkun lest.",
+    shared_cart_quantity: "Kwantità: {count}",
+    shared_cart_action: "Żid mal-karrettun tiegħi",
+    shared_cart_added: "L-oġġetti żdiedu mal-karrettun tiegħek",
+    shared_cart_add_failed: "L-oġġetti ma setgħux jiżdiedu. Jekk jogħġbok erġa' pprova.",
+    shared_cart_unavailable: "Din il-link tal-karrettun mhijiex disponibbli. Itlob lill-ħanut jibagħtlek link ġdida.",
   },
 
   /** {@see ProductVariantsView} **/

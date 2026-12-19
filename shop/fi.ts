@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Osta kaupasta",
+    buy_handoff: "Siirry kauppaan ja viimeistele ostos.",
+    open_image: "Avaa tuotekuva",
+    select_media: "Valitse media {number}",
+    previous_media: "Edellinen media",
+    next_media: "Seuraava media",
+    price_unavailable: "Hinta ei saatavilla",
+    price_unavailable_help: "Tämän valinnan hinta ei ole saatavilla. Tarkista ajantasainen hinta kaupasta.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Erittäin huono", "Huono", "Normaali", "Hyvä", "Erinomainen"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Laskutettava määrä · {count} {unit}",
+    estimated_total: "Arvioitu kokonaissumma",
+    enter_area: "Syötä leveys ja pituus",
+    enter_volume: "Syötä leveys, pituus ja korkeus",
+    check_dimensions: "Tarkista merkityt mitat",
+    minimum_size: "Vähimmäislaskutus · {count} {unit}",
+    invalid_dimension: "Syötä {range} {unit}",
+    min_dimension: "Vähintään {min} {unit}",
+    max_dimension: "Enintään {max} {unit}",
+    size_unavailable: "Tämä koko ei mahdu saatavilla olevan määrän rajoihin. Tarkista mitat.",
+    update_size: "Päivitä koko ostoskoriin",
     waiting_for_availability: "Odotetaan saatavuutta",
     inform_me_when_available: "Odotatko tätä?",
     pay_buy: "Maksa ja osta",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Postinumero / PIN",
     zip_pin_not_available_msg: "Ei saatavilla tässä sijainnissa!",
     zip_pin_placeholder: "Valitse postinumero/PIN-koodi...",
+    sales_location: "Mistä ostat?",
+    sales_location_country: "Maa",
+    sales_location_state: "Osavaltio tai alue",
+    sales_location_postal: "Postinumero",
+    sales_location_use: "Käytä tätä sijaintia",
+    sales_location_saved: "Sijainti valittu",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Omat kaupat",
       go_to_admin: "Hallinnoi {shop_name}",
       exit_from: "Kirjaudu ulos {shop_name}",
+      logout_failed: "Uloskirjautuminen epäonnistui. Yritä uudelleen.",
       chips: "{chips} pelimerkkiä",
     },
     login_to_shop: "Kirjaudu kauppaan",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Tilaus",
 
+    hero: {
+      placed: "Tilattu {date}",
+      items: "{count} tuote | {count} tuotetta",
+      track: "Seuraa pakettia",
+      cancel_countdown: "Aikaa jäljellä ennen tilauksen peruuntumista:",
+      pay: { title: "Viimeistele maksu", lead: "Tilauksesi on tallennettu. Maksa nyt, niin välitämme sen myyjälle." },
+      review: { title: "Tilaus vastaanotettu", lead: "Myyjä tarkistaa tilauksesi ja vahvistaa sen pian." },
+      confirmed: { title: "Tilaus vahvistettu", lead: "Myyjä on vahvistanut tilauksesi ja alkaa valmistella sitä." },
+      preparing: { title: "Tilaustasi valmistellaan", lead: "Myyjä valmistelee tilaustasi." },
+      sent: { title: "Matkalla sinulle", lead: "Tilauksesi on lähetetty. Seuraa sitä alla olevien seurantatietojen avulla." },
+      pickup: { title: "Noudettavissa", lead: "Tilauksesi odottaa sinua noutopisteessä." },
+      pickup_action: "Noutotiedot",
+      delivered: {
+        title: "Toimitettu",
+        lead: "Tilauksesi on valmis. Kiitos ostoksestasi.",
+        lead_dated: "Tilauksesi toimitettiin {date}.",
+        lead_return: "Palautuskelpoiset tuotteet voi palauttaa {date} asti.",
+      },
+      cancelled: { title: "Tilaus peruttu", lead: "Tämä tilaus peruttiin." },
+    },
+
+    credit_notes: {
+      title: "Hyvityslaskut",
+      invoice: "Alkuperäinen lasku",
+      issued: "Päivätty {date}",
+      full: "Täysi hyvitys",
+      partial: "Osittainen hyvitys",
+      preview: "Näytä PDF",
+      preview_named: "Näytä hyvityslaskun {number} PDF",
+      download: "Lataa PDF",
+      download_named: "Lataa hyvityslaskun {number} PDF",
+      unavailable: "Hyvityslaskuja ei voitu ladata.",
+      denied: "Hyvityslaskut eivät ole saatavilla tällä tilauksen käyttöoikeudella.",
+      pdf_unavailable: "PDF-tiedostoa ei voitu avata. Yritä uudelleen.",
+      retry: "Yritä uudelleen",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Maksu",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Olemme vastaanottaneet maksusi, mutta sitä ei ole vielä vahvistettu.",
       settle_the_earlier_bill_first: "Maksa aiempi lasku ensin!",
+      total: "Yhteensä",
+      invoice_pdf: "Lataa lasku (PDF)",
+      details: "Maksutiedot",
+      subscribed: "Kestotilaus aktiivinen",
+      unsubscribed: "Kestotilaus peruttu",
+      not_paid_yet: "Ei vielä maksettu",
+      by_subscription: "Kestotilauksella",
+      portal: "Hallitse kestotilausta",
+      portal_note: "Laskutushistoria, nykyiset paketit ja tallennetut maksutavat.",
+    },
+    billing: {
+      title: "Laskutustiedot",
+      tax_id: "Verotunnus",
+    },
+    chat: {
+      empty: "Kysyttävää tilauksesta? Lähetä viesti myyjälle täällä.",
+      placeholder: "Kirjoita viesti myyjälle",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Palvelun eteneminen",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Palautuspyynnöt",
+    },
+    files: {
+      scan_note: "Tarkista ladatut tiedostot virustorjuntaohjelmalla ennen kuin avaat ne.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Peruuttamisoikeus",
+      withdrawn: "Tämä tilaus on peruttu.",
+      until: "Voit perua tämän tilauksen {date} asti.",
+      expired: "Tämän tilauksen peruutusaika on päättynyt.",
+      expired_on: "Tämän tilauksen peruutusaika päättyi {date}.",
+      no_auto_refund:
+        "Automaattista hyvitystä ei tueta tälle maksutavalle. Ota yhteyttä myyjään.",
+      action: "Peru tilaus",
+      confirm_title: "Vahvista tilauksen peruminen",
+      confirm_message:
+        "Tämä pyytää maksetusta summasta täyden automaattisen hyvityksen. Jos tilausta ei ole lähetetty, se perutaan automaattisesti.",
+      confirm_check:
+        "Vahvistan, että haluan perua tämän tilauksen ja pyytää täyttä hyvitystä.",
+      confirm_action: "Vahvista peruminen",
+      submitted: "Tilauksen peruminen on lähetetty.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Vahvista tuotteen kuitti",
       confirm_received_info:
         "Napsauta vahvistuspainiketta, jos olet vastaanottanut tilauksen. Tarvittaessa voit lähettää lähetteen, jos saat vahvistuksen.",
+      confirm_title: "Saitko tilauksesi?",
+      confirm_pickup_title: "Noudditko tilauksesi?",
+      confirm_auto: "Muuten tilaus merkitään valmiiksi automaattisesti {when}.",
       Recipient: "Vastaanottaja",
       bill: "Lasku",
       name: "Nimi",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Toimitusaika",
       tracking_code: "Seurantakoodi",
       tracking_url: "Seuranta-url",
+      copy: "Kopioi",
+      copied: "Kopioitu",
+      track_carrier: "Seuraa kuljetusyhtiön sivustolla",
+      delivered_on: "Toimitettu {date}.",
+      picked_up_on: "Noudettu {date}.",
+      cancelled_before_ship:
+        "Tämä tilaus peruttiin ennen lähetystä. Mitään ei toimiteta.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Lähetyksen seuranta",
+        pickup_title: "Noudon seuranta",
+        carrier: "Kuljetusyhtiö",
+        service: "Kuljetuspalvelu",
+        courier: "Kaupan lähetti",
+        store: "Kaupan oma toimitus",
+        call_courier: "Soita lähetille",
+        waiting: "Seurantapäivitykset näkyvät täällä, kun tilaus on lähetetty.",
+        waiting_pickup:
+          "Näet täältä, kun tilauksesi on noudettavissa.",
+        placed: "Tilaus tehty",
+        scheduled: "Kuljetusyhtiön nouto sovittu",
+        sent_service: "Luovutettu kuljetusyhtiölle {carrier}",
+        sent_courier: "Luovutettu lähetille",
+        sent_store: "Lähettäjä: {seller}",
+        ready: "Noudettavissa",
+        ready_note: "Tilauksesi odottaa sinua noutopisteessä.",
+        transit: "Kuljetuksessa",
+        transit_service:
+          "{carrier} kuljettaa pakettiasi. Uudet seurantatiedot näkyvät täällä.",
+        transit_courier: "{carrier} on matkalla tilauksesi kanssa.",
+        transit_store:
+          "{seller} toimittaa tämän tilauksen itse. Tällä toimitustavalla ei ole reaaliaikaista seurantaa.",
+        scan: "Kuljetusyhtiön päivitys",
+        cod_paid: "Maksu peritty toimituksen yhteydessä",
+        delivered: "Toimitettu",
+        delivered_note: "Luovutettu vastaanottajalle",
+        picked_up: "Noudettu",
+        picked_up_note: "Noudettu noutopisteestä",
+        returned: "Palautettu myyjälle",
+        returned_note: "Paketti palautettiin, eikä se tavoittanut sinua.",
+        canceled: "Lähetys peruttu",
+        canceled_note: "Myyjä tai kuljetusyhtiö perui tämän lähetyksen.",
+        next_delivery: "Toimitus",
+        next_pickup: "Nouto",
+      },
 
       notifications: {
         confirm_delivery: "Tilauksesi on vahvistettu.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Tavaran alkuperäisyyden takuu",
       return: "Palata",
+      return_item: "Palauta tuote",
+      customized: "Mukautettu",
+      waiting_confirm: "Odottaa myyjän vahvistusta tälle tuotteelle",
+      returnable_until: "Palautettavissa {date} asti",
+      return_requested: "Palautusta pyydetty",
+      view_request: "Näytä pyyntö",
       table: {
         product: "tuotteen nimi",
         count: "Kreivi",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Tilauksen yhteenveto",
+    bill_unavailable: "Kokonaissummaa ei voitu laskea.",
+    retry_bill: "Yritä uudelleen",
     title: "Ostoskärry",
     total_price: "Kokonaismäärä",
     shipping: "Toimituskulut",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Valitse veroalueesi",
     },
     same_billing_address: "Laskutustiedot samat kuin vastaanottajan tiedot",
+    invoice_recipient: "Laskun vastaanottaja",
     same_billing_address_desc:
       "Laskutusosoite on sama kuin toimitusosoite.",
     custom_billing_info: "Eri laskutustiedot",
     custom_billing_info_desc:
       "Voit syöttää TAX-numerosi ja asettaa toisen laskutusosoitteen.",
     basket_empty: "Kori on tyhjä",
+    browse_products: "Jatka ostoksia",
     extra_shipping_count: "Saat {count} pakettia.",
     select_location_error:
       "Etsi lähetyksen vastaanottopaikka kartalta ja napsauta kartan keskellä olevaa osoitinta saadaksesi tarkan vastaanottajan osoitteen.",
 
     billing_business_desc: "Se on yritystili, jolla on TAX-numero.",
     billing_personal_desc: "Se on henkilökohtainen tili.",
+    business_vat: {
+      enter_details: "Syötä laskutustiedot",
+      street_address: "Katuosoite",
+      number_hint: "Lisää maatunnus EU:n ALV-tarkistusta varten.",
+      verification_details:
+        "Tarkistuksessa ALV-numerosi ja yritystietosi lähetetään EU:n arvonlisäverotietojen vaihtojärjestelmään (VIES).",
+      verify: "Tarkista ALV-numero",
+      complete_details: "Syötä yrityksesi rekisteröity nimi ja täydellinen laskutusosoite tarkistusta varten.",
+      verified: "ALV-numero ja yritystiedot tarkistettu. Tilaukseen sovelletaan tavallisia verosääntöjä.",
+      reverse_charge: "ALV tarkistettu. Tilauksen soveltuviin tuotteisiin sovelletaan käännettyä verovelvollisuutta.",
+      invalid: "ALV-numeroa ei voitu vahvistaa. Tarkista numero ja maa. Tavallisia verosääntöjä sovelletaan.",
+      unavailable: "ALV-tarkistus ei ole tilapäisesti käytettävissä. Tavallisia verosääntöjä sovelletaan.",
+      identity_unconfirmed: "VIES ei voinut vahvistaa näitä yritystietoja. Tarkista rekisteröity nimi ja osoite. Tavallisia verosääntöjä sovelletaan.",
+      not_eligible: "Tämä tilaus ei ole oikeutettu EU:n ALV-tarkistukseen. Tavallisia verosääntöjä sovelletaan.",
+      save_failed: "Laskutustietojen muutoksia ei voitu tallentaa.",
+      retry_save: "Yritä tallentaa uudelleen",
+    },
 
     no_billing_title: "Ei laskutusta",
     no_billing_desc: "Jätä laskutusosoite tyhjäksi.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Tunnin",
     count_input: "Kreivi",
+    edit_add_ons: "Muokkaa lisävalintoja",
 
     price_changed: "Hinta on muuttunut. uusi hinta:",
     offer: "Saat {count}x tuotteen {percent}% alennuksella",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Valitse kuponki",
     coupon_code: "Kuponkikoodi",
     add_coupon: "Lisää kuponki",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Hae ulkoinen tilaus",
     address_included: "Jaa korituotteet + Osoite",
     address_excluded: "Jaa vain korituotteita",
+    shared_cart_title: "Jaettu ostoskorisi",
+    shared_cart_help: "Tarkista nämä tuotteet ja lisää ne ostoskoriisi, kun olet valmis.",
+    shared_cart_quantity: "Määrä: {count}",
+    shared_cart_action: "Lisää ostoskoriini",
+    shared_cart_added: "Tuotteet lisätty ostoskoriisi",
+    shared_cart_add_failed: "Tuotteita ei voitu lisätä. Yritä uudelleen.",
+    shared_cart_unavailable: "Tämä ostoskorilinkki ei ole käytettävissä. Pyydä kauppaa lähettämään sinulle uusi linkki.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Mağazada satın al",
+    buy_handoff: "Satın alma işleminizi tamamlamak için mağazaya devam edin.",
+    open_image: "Ürün görselini aç",
+    select_media: "{number}. medyayı seç",
+    previous_media: "Önceki medya",
+    next_media: "Sonraki medya",
+    price_unavailable: "Fiyat mevcut değil",
+    price_unavailable_help: "Bu seçimin fiyatı mevcut değil. Güncel fiyatı görmek için mağazayı açın.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Çok fakir", "Fakir", "Orta", "İyi", "Harika"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Faturalandırılan miktar · {count} {unit}",
+    estimated_total: "Tahmini toplam",
+    enter_area: "Genişlik ve uzunluğu girin",
+    enter_volume: "Genişlik, uzunluk ve yüksekliği girin",
+    check_dimensions: "İşaretli ölçüleri kontrol edin",
+    minimum_size: "Minimum faturalandırma · {count} {unit}",
+    invalid_dimension: "{range} {unit} girin",
+    min_dimension: "En az {min} {unit}",
+    max_dimension: "En fazla {max} {unit}",
+    size_unavailable: "Bu ölçü mevcut miktarın dışında. Ölçüleri kontrol edin.",
+    update_size: "Sepetteki ölçüyü güncelle",
     waiting_for_availability: "Müsaitlik bekleniyor",
     inform_me_when_available: "Bunun için bekliyor?",
     pay_buy: "Öde ve Satın Al",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Posta kodu / PIN",
     zip_pin_not_available_msg: "Bu lokasyonda mevcut değil!",
     zip_pin_placeholder: "Posta Kodu/PIN Kodunu Seçin...",
+    sales_location: "Nereden satın alıyorsunuz?",
+    sales_location_country: "Ülke",
+    sales_location_state: "Eyalet veya bölge",
+    sales_location_postal: "Posta kodu",
+    sales_location_use: "Bu konumu kullan",
+    sales_location_saved: "Konum seçildi",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mağazalarım",
       go_to_admin: "{shop_name}'yi yönetin",
       exit_from: "{shop_name} oturumunu kapat",
+      logout_failed: "Çıkış yapılamadı. Lütfen tekrar deneyin.",
       chips: "{chips} çip",
     },
     login_to_shop: "Mağazaya Giriş Yap",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Sipariş",
 
+    hero: {
+      placed: "Sipariş tarihi: {date}",
+      items: "{count} ürün | {count} ürün",
+      track: "Kargoyu takip et",
+      cancel_countdown: "Bu siparişin iptal edilmesine kalan süre:",
+      pay: { title: "Ödemenizi tamamlayın", lead: "Siparişiniz kaydedildi. Şimdi ödeyin, siparişinizi satıcıya iletelim." },
+      review: { title: "Sipariş alındı", lead: "Satıcı siparişinizi inceliyor ve kısa süre içinde onaylayacak." },
+      confirmed: { title: "Sipariş onaylandı", lead: "Satıcı siparişinizi onayladı ve hazırlamaya başlayacak." },
+      preparing: { title: "Siparişiniz hazırlanıyor", lead: "Satıcı siparişinizi hazırlıyor." },
+      sent: { title: "Siparişiniz yolda", lead: "Siparişiniz kargoya verildi. Aşağıdaki takip bilgileriyle izleyebilirsiniz." },
+      pickup: { title: "Teslim almaya hazır", lead: "Siparişiniz teslim alma noktasında sizi bekliyor." },
+      pickup_action: "Teslim alma bilgileri",
+      delivered: {
+        title: "Teslim edildi",
+        lead: "Siparişiniz tamamlandı. Bizi tercih ettiğiniz için teşekkür ederiz.",
+        lead_dated: "Siparişiniz {date} tarihinde teslim edildi.",
+        lead_return: "Uygun ürünler {date} tarihine kadar iade edilebilir.",
+      },
+      cancelled: { title: "Sipariş iptal edildi", lead: "Bu sipariş iptal edildi." },
+    },
+
+    credit_notes: {
+      title: "İade faturaları",
+      invoice: "Orijinal fatura",
+      issued: "Düzenlenme tarihi: {date}",
+      full: "Tam iade",
+      partial: "Kısmi iade",
+      preview: "PDF'yi görüntüle",
+      preview_named: "{number} numaralı iade faturasının PDF'sini görüntüle",
+      download: "PDF'yi indir",
+      download_named: "{number} numaralı iade faturasının PDF'sini indir",
+      unavailable: "İade faturaları yüklenemedi.",
+      denied: "Bu sipariş erişimiyle iade faturaları görüntülenemez.",
+      pdf_unavailable: "Bu PDF açılamadı. Tekrar deneyin.",
+      retry: "Tekrar dene",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Ödeme",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Ödemenizi aldık ancak henüz hesaba geçmedi.",
       settle_the_earlier_bill_first: "Önce önceki hesabı öde!",
+      total: "Toplam",
+      invoice_pdf: "Faturayı indir (PDF)",
+      details: "Ödeme ayrıntıları",
+      subscribed: "Abonelik etkin",
+      unsubscribed: "Abonelik iptal edildi",
+      not_paid_yet: "Henüz ödenmedi",
+      by_subscription: "Abonelikle",
+      portal: "Aboneliği yönet",
+      portal_note: "Fatura geçmişi, mevcut planlar ve kayıtlı ödeme yöntemleri.",
+    },
+    billing: {
+      title: "Fatura bilgileri",
+      tax_id: "Vergi numarası",
+    },
+    chat: {
+      empty: "Bu siparişle ilgili sorunuz mu var? Satıcıya buradan mesaj gönderin.",
+      placeholder: "Satıcıya bir mesaj yazın",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Hizmet ilerlemesi",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "İade talepleri",
+    },
+    files: {
+      scan_note: "İndirilen dosyaları açmadan önce antivirüs programınızla tarayın.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Siparişten cayma",
+      withdrawn: "Bu sipariş için cayma hakkı kullanıldı.",
+      until: "{date} tarihine kadar bu siparişten cayabilirsiniz.",
+      expired: "Bu siparişin cayma süresi doldu.",
+      expired_on: "Bu siparişin cayma süresi {date} tarihinde sona erdi.",
+      no_auto_refund:
+        "Bu ödeme yöntemi otomatik iadeyi desteklemiyor. Lütfen satıcıyla iletişime geçin.",
+      action: "Cayma hakkını kullan",
+      confirm_title: "Siparişten caymayı onaylayın",
+      confirm_message:
+        "Bu işlem, ödenen tutarın tamamı için otomatik iade talep eder. Sipariş henüz gönderilmediyse otomatik olarak iptal edilir.",
+      confirm_check:
+        "Bu siparişten caymak ve tam iade talep etmek istediğimi onaylıyorum.",
+      confirm_action: "Caymayı onayla",
+      submitted: "Cayma talebiniz gönderildi.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Ürün Fişini Onayla",
       confirm_received_info:
         "Siparişi aldıysanız onay düğmesine tıklayın. Gerekirse, onay alırsanız bir tavsiye gönderebileceksiniz.",
+      confirm_title: "Siparişinizi aldınız mı?",
+      confirm_pickup_title: "Siparişinizi teslim aldınız mı?",
+      confirm_auto: "Aksi takdirde {when} otomatik olarak tamamlanır.",
       Recipient: "alıcı",
       bill: "Fatura",
       name: "İsim",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Teslimat süresi",
       tracking_code: "İzleme kodu",
       tracking_url: "İzleme URL'si",
+      copy: "Kopyala",
+      copied: "Kopyalandı",
+      track_carrier: "Kargo firmasının sitesinde takip et",
+      delivered_on: "Teslim edildi: {date}.",
+      picked_up_on: "Teslim alındı: {date}.",
+      cancelled_before_ship:
+        "Bu sipariş gönderilmeden önce iptal edildi. Teslimat yapılmayacak.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Gönderi güncellemeleri",
+        pickup_title: "Teslim alma güncellemeleri",
+        carrier: "Kargo firması",
+        service: "Kargo hizmeti",
+        courier: "Mağaza kuryesi",
+        store: "Mağaza teslimatı",
+        call_courier: "Kuryeyi ara",
+        waiting: "Sipariş kargoya verildiğinde takip güncellemeleri burada görünür.",
+        waiting_pickup:
+          "Siparişiniz teslim almaya hazır olduğunda bunu burada göreceksiniz.",
+        placed: "Sipariş verildi",
+        scheduled: "Kargo alımı planlandı",
+        sent_service: "{carrier} firmasına teslim edildi",
+        sent_courier: "Kuryeye teslim edildi",
+        sent_store: "{seller} tarafından gönderildi",
+        ready: "Teslim almaya hazır",
+        ready_note: "Siparişiniz teslim alma noktasında sizi bekliyor.",
+        transit: "Yolda",
+        transit_service:
+          "Paketiniz {carrier} ile yolda. Yeni kargo hareketleri burada görünür.",
+        transit_courier: "{carrier} siparişinizi getiriyor.",
+        transit_store:
+          "{seller} bu siparişi kendisi teslim ediyor. Bu yöntemde canlı takip yoktur.",
+        scan: "Kargo hareketi",
+        cod_paid: "Ödeme teslimatta alındı",
+        delivered: "Teslim edildi",
+        delivered_note: "Alıcıya teslim edildi",
+        picked_up: "Teslim alındı",
+        picked_up_note: "Teslim alma noktasından alındı",
+        returned: "Satıcıya iade edildi",
+        returned_note: "Paket geri gönderildi ve size ulaşmadı.",
+        canceled: "Gönderi iptal edildi",
+        canceled_note: "Satıcı veya kargo firması bu gönderiyi iptal etti.",
+        next_delivery: "Teslimat",
+        next_pickup: "Teslim alma",
+      },
 
       notifications: {
         confirm_delivery: "Siparişiniz onaylandı.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Malların orijinallik garantisi",
       return: "Dönüş",
+      return_item: "Ürünü iade et",
+      customized: "Özelleştirilmiş",
+      waiting_confirm: "Satıcının bu ürünü onaylaması bekleniyor",
+      returnable_until: "{date} tarihine kadar iade edilebilir",
+      return_requested: "İade talep edildi",
+      view_request: "Talebi görüntüle",
       table: {
         product: "Ürün adı",
         count: "Saymak",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Sipariş özeti",
+    bill_unavailable: "Toplam tutarınızı hesaplayamadık.",
+    retry_bill: "Tekrar dene",
     title: "Alışveriş Sepeti",
     total_price: "Toplam tutar",
     shipping: "Nakliye maliyeti",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Vergi bölgenizi seçin",
     },
     same_billing_address: "Fatura bilgileri, Alıcı bilgileriyle aynı",
+    invoice_recipient: "Fatura alıcısı",
     same_billing_address_desc:
       "Fatura adresi kargo adresi ile aynıdır.",
     custom_billing_info: "Farklı fatura bilgileri",
     custom_billing_info_desc:
       "VERGİ numaranızı girebilir ve faturalandırma için farklı bir adres belirleyebilirsiniz.",
     basket_empty: "sepet boş",
+    browse_products: "Alışverişe devam et",
     extra_shipping_count: "{count} paket alacaksınız.",
     select_location_error:
       "Gönderinin alındığı yeri harita üzerinde bulun ve alıcının tam adresini belirlemek için haritanın ortasındaki göstergeye tıklayın.",
 
     billing_business_desc: "Bu, VERGİ numarasına sahip bir işletme hesabıdır.",
     billing_personal_desc: "Kişisel bir hesaptır.",
+    business_vat: {
+      enter_details: "Fatura bilgilerini girin",
+      street_address: "Sokak adresi",
+      number_hint: "AB KDV doğrulaması için ülke ön ekini ekleyin.",
+      verification_details:
+        "Doğrulama, KDV numaranızı ve işletme bilgilerinizi AB KDV Bilgi Değişim Sistemi'ne (VIES) gönderir.",
+      verify: "KDV numarasını doğrula",
+      complete_details: "Doğrulama için kayıtlı işletme adınızı ve eksiksiz fatura adresinizi girin.",
+      verified: "KDV numarası ve işletme bilgileri doğrulandı. Bu siparişe standart vergi kuralları uygulanır.",
+      reverse_charge: "KDV doğrulandı. Bu siparişteki uygun ürünlere tersine vergilendirme (reverse charge) uygulanır.",
+      invalid: "KDV numarası doğrulanamadı. Numarayı ve ülkeyi kontrol edin. Standart vergi kuralları uygulanır.",
+      unavailable: "KDV doğrulaması geçici olarak kullanılamıyor. Standart vergi kuralları uygulanır.",
+      identity_unconfirmed: "VIES bu işletme bilgilerini doğrulayamadı. Kayıtlı adınızı ve adresinizi kontrol edin. Standart vergi kuralları uygulanır.",
+      not_eligible: "Bu sipariş AB KDV doğrulaması için uygun değil. Standart vergi kuralları uygulanır.",
+      save_failed: "Fatura değişiklikleriniz kaydedilemedi.",
+      retry_save: "Kaydetmeyi tekrar dene",
+    },
 
     no_billing_title: "faturalandırma yok",
     no_billing_desc: "Fatura adresini boş bırakın.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Saat",
     count_input: "Saymak",
+    edit_add_ons: "Ek seçenekleri düzenle",
 
     price_changed: "Fiyat değişti. yeni fiyat:",
     offer: "%{percent} indirimle {count}x öğe alın",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kupon seç",
     coupon_code: "Kupon Kodu",
     add_coupon: "Kupon ekle",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Harici siparişi al",
     address_included: "Sepet öğelerini paylaş + Adres",
     address_excluded: "Sadece sepet ürünlerini paylaş",
+    shared_cart_title: "Paylaşılan sepetiniz",
+    shared_cart_help: "Bu ürünleri inceleyin ve hazır olduğunuzda sepetinize ekleyin.",
+    shared_cart_quantity: "Adet: {count}",
+    shared_cart_action: "Sepetime ekle",
+    shared_cart_added: "Ürünler sepetinize eklendi",
+    shared_cart_add_failed: "Ürünler eklenemedi. Lütfen tekrar deneyin.",
+    shared_cart_unavailable: "Bu sepet bağlantısı kullanılamıyor. Mağazadan size yeni bir bağlantı göndermesini isteyin.",
   },
 
   /** {@see ProductVariantsView} **/

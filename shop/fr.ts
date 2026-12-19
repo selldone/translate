@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Acheter sur la boutique",
+    buy_handoff: "Continuez sur la boutique pour finaliser votre achat.",
+    open_image: "Ouvrir l’image du produit",
+    select_media: "Sélectionner le média {number}",
+    previous_media: "Média précédent",
+    next_media: "Média suivant",
+    price_unavailable: "Prix indisponible",
+    price_unavailable_help: "Le prix de cette sélection est indisponible. Ouvrez la boutique pour consulter le prix actuel.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Très pauvre", "Pauvres", "Normal", "Bon", "Excellent"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Quantité facturée · {count} {unit}",
+    estimated_total: "Total estimé",
+    enter_area: "Saisissez la largeur et la longueur",
+    enter_volume: "Saisissez la largeur, la longueur et la hauteur",
+    check_dimensions: "Vérifiez les dimensions signalées",
+    minimum_size: "Minimum facturé · {count} {unit}",
+    invalid_dimension: "Saisissez {range} {unit}",
+    min_dimension: "Au moins {min} {unit}",
+    max_dimension: "Au plus {max} {unit}",
+    size_unavailable: "Cette taille dépasse la quantité disponible. Vérifiez les dimensions.",
+    update_size: "Mettre à jour la taille dans le panier",
     waiting_for_availability: "En attente de disponibilité",
     inform_me_when_available: "Vous attendez ça ?",
     pay_buy: "Payer et acheter",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Code postal / code PIN",
     zip_pin_not_available_msg: "Non disponible à cet endroit!",
     zip_pin_placeholder: "Sélectionnez le code postal/PIN...",
+    sales_location: "D’où achetez-vous ?",
+    sales_location_country: "Pays",
+    sales_location_state: "État ou région",
+    sales_location_postal: "Code postal",
+    sales_location_use: "Utiliser cet emplacement",
+    sales_location_saved: "Emplacement sélectionné",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mes magasins",
       go_to_admin: "Gérer {shop_name}",
       exit_from: "Déconnectez-vous {shop_name}",
+      logout_failed: "Impossible de vous déconnecter. Veuillez réessayer.",
       chips: "{chips} jetons",
     },
     login_to_shop: "Connectez-vous au magasin",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Commande",
 
+    hero: {
+      placed: "Commandée le {date}",
+      items: "{count} article | {count} articles",
+      track: "Suivre le colis",
+      cancel_countdown: "Temps restant avant l’annulation de cette commande :",
+      pay: { title: "Finalisez votre paiement", lead: "Votre commande est enregistrée. Payez maintenant et nous la transmettrons au vendeur." },
+      review: { title: "Commande reçue", lead: "Le vendeur examine votre commande et la confirmera sous peu." },
+      confirmed: { title: "Commande confirmée", lead: "Le vendeur a confirmé votre commande et va commencer à la préparer." },
+      preparing: { title: "Votre commande est en préparation", lead: "Le vendeur prépare votre commande." },
+      sent: { title: "En route vers vous", lead: "Votre commande a été expédiée. Suivez-la grâce aux informations de suivi ci-dessous." },
+      pickup: { title: "Prête à être retirée", lead: "Votre commande vous attend au point de retrait." },
+      pickup_action: "Détails du retrait",
+      delivered: {
+        title: "Livrée",
+        lead: "Votre commande est terminée. Merci pour votre achat.",
+        lead_dated: "Votre commande a été livrée le {date}.",
+        lead_return: "Les articles éligibles peuvent être retournés jusqu’au {date}.",
+      },
+      cancelled: { title: "Commande annulée", lead: "Cette commande a été annulée." },
+    },
+
+    credit_notes: {
+      title: "Avoirs",
+      invoice: "Facture d’origine",
+      issued: "Émis le {date}",
+      full: "Remboursement total",
+      partial: "Remboursement partiel",
+      preview: "Voir le PDF",
+      preview_named: "Voir le PDF de l’avoir {number}",
+      download: "Télécharger le PDF",
+      download_named: "Télécharger le PDF de l’avoir {number}",
+      unavailable: "Impossible de charger les avoirs.",
+      denied: "Les avoirs ne sont pas disponibles avec cet accès à la commande.",
+      pdf_unavailable: "Impossible d’ouvrir ce PDF. Réessayez.",
+      retry: "Réessayer",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Paiement",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Nous avons reçu votre paiement, mais il n'a pas encore été capturé.",
       settle_the_earlier_bill_first: "Réglez d’abord la facture précédente !",
+      total: "Total",
+      invoice_pdf: "Télécharger la facture (PDF)",
+      details: "Détails du paiement",
+      subscribed: "Abonnement actif",
+      unsubscribed: "Abonnement annulé",
+      not_paid_yet: "Pas encore payé",
+      by_subscription: "Par abonnement",
+      portal: "Gérer l’abonnement",
+      portal_note: "Historique de facturation, formules en cours et moyens de paiement enregistrés.",
+    },
+    billing: {
+      title: "Informations de facturation",
+      tax_id: "Numéro fiscal",
+    },
+    chat: {
+      empty: "Une question sur cette commande ? Écrivez au vendeur ici.",
+      placeholder: "Écrire un message au vendeur",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Avancement du service",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Demandes de retour",
+    },
+    files: {
+      scan_note: "Analysez les fichiers téléchargés avec votre antivirus avant de les ouvrir.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Rétractation de la commande",
+      withdrawn: "Cette commande a fait l’objet d’une rétractation.",
+      until: "Vous pouvez vous rétracter de cette commande jusqu’au {date}.",
+      expired: "Le délai de rétractation de cette commande a expiré.",
+      expired_on: "Le délai de rétractation de cette commande a pris fin le {date}.",
+      no_auto_refund:
+        "Le remboursement automatique n’est pas pris en charge pour ce moyen de paiement. Veuillez contacter le vendeur.",
+      action: "Me rétracter",
+      confirm_title: "Confirmer la rétractation",
+      confirm_message:
+        "Cette action demande le remboursement automatique intégral du montant payé. Si la commande n’a pas encore été expédiée, elle sera annulée automatiquement.",
+      confirm_check:
+        "Je confirme vouloir me rétracter de cette commande et demander un remboursement intégral.",
+      confirm_action: "Confirmer la rétractation",
+      submitted: "Votre demande de rétractation a été envoyée.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Confirmer la réception du produit",
       confirm_received_info:
         "Cliquez sur le bouton de confirmation si vous avez reçu la commande. Si nécessaire, vous pourrez soumettre une référence si vous recevez une confirmation.",
+      confirm_title: "Commande reçue ?",
+      confirm_pickup_title: "Commande retirée ?",
+      confirm_auto: "Sinon, elle sera finalisée automatiquement {when}.",
       Recipient: "Destinataire",
       bill: "Facturer",
       name: "Nom",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Délai de livraison",
       tracking_code: "Code de suivi",
       tracking_url: "URL de suivi",
+      copy: "Copier",
+      copied: "Copié",
+      track_carrier: "Suivre sur le site du transporteur",
+      delivered_on: "Livrée le {date}.",
+      picked_up_on: "Retirée le {date}.",
+      cancelled_before_ship:
+        "Cette commande a été annulée avant son expédition. Rien ne sera livré.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Suivi de l’envoi",
+        pickup_title: "Suivi du retrait",
+        carrier: "Expédié avec",
+        service: "Service d’expédition",
+        courier: "Livreur de la boutique",
+        store: "Livraison par la boutique",
+        call_courier: "Appeler le livreur",
+        waiting: "Les mises à jour de suivi s’afficheront ici dès l’expédition de la commande.",
+        waiting_pickup:
+          "Vous verrez ici quand votre commande sera prête à être retirée.",
+        placed: "Commande passée",
+        scheduled: "Enlèvement par le transporteur planifié",
+        sent_service: "Remis à {carrier}",
+        sent_courier: "Remis au livreur",
+        sent_store: "Expédié par {seller}",
+        ready: "Prête à être retirée",
+        ready_note: "Votre commande vous attend au point de retrait.",
+        transit: "En transit",
+        transit_service:
+          "{carrier} achemine votre colis. Les nouveaux scans du transporteur s’affichent ici.",
+        transit_courier: "{carrier} est en route avec votre commande.",
+        transit_store:
+          "{seller} livre lui-même cette commande. Ce mode de livraison n’offre pas de suivi en temps réel.",
+        scan: "Mise à jour du transporteur",
+        cod_paid: "Paiement encaissé à la livraison",
+        delivered: "Livré",
+        delivered_note: "Remis au destinataire",
+        picked_up: "Retiré",
+        picked_up_note: "Récupéré au point de retrait",
+        returned: "Retourné au vendeur",
+        returned_note: "Le colis a été renvoyé et ne vous est pas parvenu.",
+        canceled: "Envoi annulé",
+        canceled_note: "Le vendeur ou le transporteur a annulé cet envoi.",
+        next_delivery: "Livraison",
+        next_pickup: "Retrait",
+      },
 
       notifications: {
         confirm_delivery: "Votre commande est confirmée.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garantie d'originalité des marchandises",
       return: "Retourner",
+      return_item: "Retourner l’article",
+      customized: "Personnalisé",
+      waiting_confirm: "En attente de la confirmation du vendeur pour cet article",
+      returnable_until: "Retour possible jusqu’au {date}",
+      return_requested: "Retour demandé",
+      view_request: "Voir la demande",
       table: {
         product: "Nom du produit",
         count: "Compter",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Récapitulatif de la commande",
+    bill_unavailable: "Nous n’avons pas pu calculer votre total.",
+    retry_bill: "Réessayer",
     title: "Panier",
     total_price: "Montant total",
     shipping: "Frais de port",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Sélectionnez votre région fiscale",
     },
     same_billing_address: "Informations de facturation identiques à celles du destinataire",
+    invoice_recipient: "Destinataire de la facture",
     same_billing_address_desc:
       "L'adresse de facturation est la même que l'adresse de livraison.",
     custom_billing_info: "Informations de facturation différentes",
     custom_billing_info_desc:
       "Vous pouvez entrer votre numéro de taxe et définir une adresse différente pour la facturation.",
     basket_empty: "Le panier est vide",
+    browse_products: "Continuer mes achats",
     extra_shipping_count: "Vous recevrez {count} colis.",
     select_location_error:
       "Trouvez le lieu de réception de l'envoi sur la carte et cliquez sur l'indicateur au milieu de la carte pour déterminer l'adresse exacte du destinataire.",
 
     billing_business_desc: "Il s'agit d'un compte professionnel avec un numéro fiscal.",
     billing_personal_desc: "C'est un compte personnel.",
+    business_vat: {
+      enter_details: "Saisissez les informations de facturation",
+      street_address: "Numéro et nom de rue",
+      number_hint: "Pour la vérification de la TVA intracommunautaire, indiquez le préfixe du pays.",
+      verification_details:
+        "La vérification transmet votre numéro de TVA et les informations de votre entreprise au système d’échange d’informations sur la TVA de l’UE (VIES).",
+      verify: "Vérifier le numéro de TVA",
+      complete_details: "Pour la vérification, saisissez la raison sociale enregistrée et l’adresse de facturation complète.",
+      verified: "Numéro de TVA et informations de l’entreprise vérifiés. Les règles fiscales standard s’appliquent à cette commande.",
+      reverse_charge: "TVA vérifiée. L’autoliquidation s’applique aux articles éligibles de cette commande.",
+      invalid: "Le numéro de TVA n’a pas pu être validé. Vérifiez le numéro et le pays. Les règles fiscales standard s’appliquent.",
+      unavailable: "La vérification de la TVA est temporairement indisponible. Les règles fiscales standard s’appliquent.",
+      identity_unconfirmed: "VIES n’a pas pu confirmer les informations de cette entreprise. Vérifiez la raison sociale et l’adresse enregistrées. Les règles fiscales standard s’appliquent.",
+      not_eligible: "Cette commande n’est pas éligible à la vérification de la TVA intracommunautaire. Les règles fiscales standard s’appliquent.",
+      save_failed: "Vos modifications de facturation n’ont pas pu être enregistrées.",
+      retry_save: "Réessayer l’enregistrement",
+    },
 
     no_billing_title: "Pas de facturation",
     no_billing_desc: "Laissez l'adresse de facturation vide.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "X",
     lead_unit: "Heure",
     count_input: "Compter",
+    edit_add_ons: "Modifier les options",
 
     price_changed: "Le prix a changé. nouveau prix:",
     offer: "Obtenez {count} x articles avec {percent} % de réduction",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Choisir un coupon",
     coupon_code: "Code promo",
     add_coupon: "Ajouter un coupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Récupérer la commande externe",
     address_included: "Partager les articles du panier + Adresse",
     address_excluded: "Partager uniquement les articles du panier",
+    shared_cart_title: "Votre panier partagé",
+    shared_cart_help: "Consultez ces produits et ajoutez-les à votre panier quand vous le souhaitez.",
+    shared_cart_quantity: "Quantité : {count}",
+    shared_cart_action: "Ajouter à mon panier",
+    shared_cart_added: "Articles ajoutés à votre panier",
+    shared_cart_add_failed: "Impossible d’ajouter les articles. Veuillez réessayer.",
+    shared_cart_unavailable: "Ce lien de panier n’est pas disponible. Demandez à la boutique de vous envoyer un nouveau lien.",
   },
 
   /** {@see ProductVariantsView} **/

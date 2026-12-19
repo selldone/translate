@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Koop in die winkel",
+    buy_handoff: "Gaan voort na die winkel om jou aankoop te voltooi.",
+    open_image: "Maak produkbeeld oop",
+    select_media: "Kies media {number}",
+    previous_media: "Vorige media",
+    next_media: "Volgende media",
+    price_unavailable: "Prys nie beskikbaar nie",
+    price_unavailable_help: "Die prys vir hierdie keuse is nie beskikbaar nie. Maak die winkel oop om die huidige prys te sien.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Baie swak", "Arm", "Normaal", "Goed", "Uitstekend"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Gefaktureerde hoeveelheid · {count} {unit}",
+    estimated_total: "Geskatte totaal",
+    enter_area: "Voer breedte en lengte in",
+    enter_volume: "Voer breedte, lengte en hoogte in",
+    check_dimensions: "Kontroleer die gemerkte afmetings",
+    minimum_size: "Faktuurminimum · {count} {unit}",
+    invalid_dimension: "Voer {range} {unit} in",
+    min_dimension: "Minstens {min} {unit}",
+    max_dimension: "Hoogstens {max} {unit}",
+    size_unavailable: "Hierdie grootte val buite die beskikbare hoeveelheid. Kontroleer die afmetings.",
+    update_size: "Werk grootte in mandjie by",
     waiting_for_availability: "Wag vir beskikbaarheid",
     inform_me_when_available: "Wag jy hiervoor?",
     pay_buy: "Betaal & Koop",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Poskode / PIN",
     zip_pin_not_available_msg: "Nie in hierdie ligging beskikbaar nie!",
     zip_pin_placeholder: "Kies poskode/PIN...",
+    sales_location: "Waarvandaan koop jy?",
+    sales_location_country: "Land",
+    sales_location_state: "Provinsie of streek",
+    sales_location_postal: "Poskode of ZIP-kode",
+    sales_location_use: "Gebruik hierdie ligging",
+    sales_location_saved: "Ligging gekies",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "My Winkels",
       go_to_admin: "Bestuur {shop_name}",
       exit_from: "Meld uit {shop_name}",
+      logout_failed: "Kon nie afmeld nie. Probeer asseblief weer.",
       chips: "{chips} tekens",
     },
     login_to_shop: "Meld aan by Winkel",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Orde",
 
+    hero: {
+      placed: "Geplaas {date}",
+      items: "{count} artikel | {count} artikels",
+      track: "Spoor pakkie na",
+      cancel_countdown: "Tyd oor voordat hierdie bestelling gekanselleer word:",
+      pay: { title: "Voltooi jou betaling", lead: "Jou bestelling is gestoor. Betaal nou en ons stuur dit aan die verkoper." },
+      review: { title: "Bestelling ontvang", lead: "Die verkoper gaan jou bestelling na en sal dit binnekort bevestig." },
+      confirmed: { title: "Bestelling bevestig", lead: "Die verkoper het jou bestelling bevestig en sal dit begin voorberei." },
+      preparing: { title: "Jou bestelling word voorberei", lead: "Die verkoper maak jou bestelling gereed." },
+      sent: { title: "Op pad na jou", lead: "Jou bestelling is gestuur. Volg dit met die naspoorbesonderhede hieronder." },
+      pickup: { title: "Gereed vir afhaal", lead: "Jou bestelling wag vir jou by die afhaalpunt." },
+      pickup_action: "Afhaalbesonderhede",
+      delivered: {
+        title: "Afgelewer",
+        lead: "Jou bestelling is voltooi. Dankie vir jou aankoop.",
+        lead_dated: "Jou bestelling is op {date} afgelewer.",
+        lead_return: "Geskikte artikels kan tot {date} teruggestuur word.",
+      },
+      cancelled: { title: "Bestelling gekanselleer", lead: "Hierdie bestelling is gekanselleer." },
+    },
+
+    credit_notes: {
+      title: "Kredietnotas",
+      invoice: "Oorspronklike faktuur",
+      issued: "Uitgereik {date}",
+      full: "Volle terugbetaling",
+      partial: "Gedeeltelike terugbetaling",
+      preview: "Bekyk PDF",
+      preview_named: "Bekyk PDF vir kredietnota {number}",
+      download: "Laai PDF af",
+      download_named: "Laai PDF vir kredietnota {number} af",
+      unavailable: "Kredietnotas kon nie gelaai word nie.",
+      denied: "Kredietnotas is nie met hierdie bestellingstoegang beskikbaar nie.",
+      pdf_unavailable: "Hierdie PDF kon nie oopgemaak word nie. Probeer weer.",
+      retry: "Probeer weer",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Betaling",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Ons het jou betaling ontvang, maar dit is nog nie vasgelê nie.",
       settle_the_earlier_bill_first: "Vereffen eers die vorige rekening!",
+      total: "Totaal",
+      invoice_pdf: "Laai faktuur af (PDF)",
+      details: "Betalingsbesonderhede",
+      subscribed: "Intekening aktief",
+      unsubscribed: "Intekening gekanselleer",
+      not_paid_yet: "Nog nie betaal nie",
+      by_subscription: "Deur intekening",
+      portal: "Bestuur intekening",
+      portal_note: "Faktuurgeskiedenis, huidige planne en gestoorde betaalmetodes.",
+    },
+    billing: {
+      title: "Faktuurbesonderhede",
+      tax_id: "Belastingnommer",
+    },
+    chat: {
+      empty: "Vrae oor hierdie bestelling? Stuur die verkoper hier 'n boodskap.",
+      placeholder: "Skryf 'n boodskap aan die verkoper",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Diensvordering",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Terugsendversoeke",
+    },
+    files: {
+      scan_note: "Skandeer afgelaaide lêers met jou antivirus voordat jy dit oopmaak.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Herroeping van bestelling",
+      withdrawn: "Hierdie bestelling is herroep.",
+      until: "Jy kan hierdie bestelling tot {date} herroep.",
+      expired: "Die herroepingstydperk vir hierdie bestelling het verstryk.",
+      expired_on: "Die herroepingstydperk vir hierdie bestelling het op {date} geëindig.",
+      no_auto_refund:
+        "Outomatiese terugbetaling word nie vir hierdie betaalmetode ondersteun nie. Kontak asseblief die verkoper.",
+      action: "Herroep bestelling",
+      confirm_title: "Bevestig herroeping van bestelling",
+      confirm_message:
+        "Hierdie aksie versoek 'n volle outomatiese terugbetaling van die betaalde bedrag. As die bestelling nog nie gestuur is nie, word dit outomaties gekanselleer.",
+      confirm_check:
+        "Ek bevestig dat ek hierdie bestelling wil herroep en 'n volle terugbetaling versoek.",
+      confirm_action: "Bevestig herroeping",
+      submitted: "Herroeping van bestelling is ingedien.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Bevestig produkontvangs",
       confirm_received_info:
         "Klik op die bevestigingsknoppie as jy die bestelling ontvang het. Indien nodig, sal jy 'n verwysing kan indien as jy bevestiging ontvang.",
+      confirm_title: "Het jy jou bestelling ontvang?",
+      confirm_pickup_title: "Het jy jou bestelling afgehaal?",
+      confirm_auto: "Anders word dit outomaties {when} voltooi.",
       Recipient: "Ontvanger",
       bill: "Faktuur",
       name: "Naam",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Afleweringstyd",
       tracking_code: "Spoorkode",
       tracking_url: "Naspoor-url",
+      copy: "Kopieer",
+      copied: "Gekopieer",
+      track_carrier: "Spoor na op die vervoerder se webwerf",
+      delivered_on: "Afgelewer {date}.",
+      picked_up_on: "Afgehaal {date}.",
+      cancelled_before_ship:
+        "Hierdie bestelling is gekanselleer voordat dit gestuur is. Niks sal afgelewer word nie.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Versendingsopdaterings",
+        pickup_title: "Afhaalopdaterings",
+        carrier: "Gestuur met",
+        service: "Versendingsdiens",
+        courier: "Winkelkoerier",
+        store: "Winkelaflewering",
+        call_courier: "Bel koerier",
+        waiting: "Naspooropdaterings verskyn hier sodra die bestelling gestuur is.",
+        waiting_pickup:
+          "Jy sal hier sien wanneer jou bestelling gereed is vir afhaal.",
+        placed: "Bestelling geplaas",
+        scheduled: "Afhaal deur vervoerder geskeduleer",
+        sent_service: "Aan {carrier} oorhandig",
+        sent_courier: "Aan die koerier oorhandig",
+        sent_store: "Gestuur deur {seller}",
+        ready: "Gereed vir afhaal",
+        ready_note: "Jou bestelling wag vir jou by die afhaalpunt.",
+        transit: "Onderweg",
+        transit_service:
+          "{carrier} vervoer jou pakkie. Nuwe skanderings van die vervoerder verskyn hier.",
+        transit_courier: "{carrier} is op pad met jou bestelling.",
+        transit_store:
+          "{seller} lewer hierdie bestelling self af. Hierdie metode het geen regstreekse naspoor nie.",
+        scan: "Vervoerderopdatering",
+        cod_paid: "Betaling by aflewering ingevorder",
+        delivered: "Afgelewer",
+        delivered_note: "Aan die ontvanger oorhandig",
+        picked_up: "Afgehaal",
+        picked_up_note: "By die afhaalpunt afgehaal",
+        returned: "Na die verkoper teruggestuur",
+        returned_note: "Die pakkie is teruggestuur en het jou nie bereik nie.",
+        canceled: "Versending gekanselleer",
+        canceled_note: "Die verkoper of die vervoerder het hierdie versending gekanselleer.",
+        next_delivery: "Aflewering",
+        next_pickup: "Afhaal",
+      },
 
       notifications: {
         confirm_delivery: "Jou bestelling is bevestig.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Waarborg van oorspronklikheid van goedere",
       return: "Keer terug",
+      return_item: "Stuur artikel terug",
+      customized: "Pasgemaak",
+      waiting_confirm: "Wag vir die verkoper om hierdie artikel te bevestig",
+      returnable_until: "Terugstuurbaar tot {date}",
+      return_requested: "Terugsending versoek",
+      view_request: "Bekyk versoek",
       table: {
         product: "Produk Naam",
         count: "Telefoon",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Bestellingsopsomming",
+    bill_unavailable: "Ons kon nie jou totaal bereken nie.",
+    retry_bill: "Probeer weer",
     title: "Inkopiemandjie",
     total_price: "Totale bedrag",
     shipping: "Gestuurkoste",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Kies jou belastingstreek",
     },
     same_billing_address: "Faktureringinligting dieselfde as Ontvangerinligting",
+    invoice_recipient: "Faktuurontvanger",
     same_billing_address_desc:
       "Die faktuuradres is dieselfde as die afleweringsadres.",
     custom_billing_info: "Verskillende faktuurinligting",
     custom_billing_info_desc:
       "Jy kan jou BELASTINGnommer invoer en 'n ander adres vir fakturering stel.",
     basket_empty: "Mandjie is leeg",
+    browse_products: "Gaan voort met inkopies",
     extra_shipping_count: "Jy sal {count} pakkette ontvang.",
     select_location_error:
       "Vind die plek van ontvangs van die verskeping op die kaart en klik op die aanwyser in die middel van die kaart om die presiese adres van die ontvanger te bepaal.",
 
     billing_business_desc: "Dit is 'n besigheidsrekening met 'n BELASTINGnommer.",
     billing_personal_desc: "Dit is 'n persoonlike rekening.",
+    business_vat: {
+      enter_details: "Voer faktuurbesonderhede in",
+      street_address: "Straatadres",
+      number_hint: "Sluit die landvoorvoegsel in vir EU-BTW-verifikasie.",
+      verification_details:
+        "Verifikasie stuur jou BTW-nommer en besigheidsbesonderhede na die EU se BTW-inligtinguitruilstelsel (VIES).",
+      verify: "Verifieer BTW-nommer",
+      complete_details: "Voer jou geregistreerde besigheidsnaam en volledige faktuuradres in om te verifieer.",
+      verified: "BTW-nommer en besigheidsbesonderhede geverifieer. Standaard belastingreëls geld vir hierdie bestelling.",
+      reverse_charge: "BTW geverifieer. Omgekeerde heffing geld vir geskikte artikels in hierdie bestelling.",
+      invalid: "Die BTW-nommer kon nie gevalideer word nie. Kontroleer die nommer en land. Standaard belastingreëls geld.",
+      unavailable: "BTW-verifikasie is tydelik nie beskikbaar nie. Standaard belastingreëls geld.",
+      identity_unconfirmed: "VIES kon nie hierdie besigheidsbesonderhede bevestig nie. Kontroleer jou geregistreerde naam en adres. Standaard belastingreëls geld.",
+      not_eligible: "Hierdie bestelling kwalifiseer nie vir EU-BTW-verifikasie nie. Standaard belastingreëls geld.",
+      save_failed: "Jou faktuurveranderinge kon nie gestoor word nie.",
+      retry_save: "Probeer weer stoor",
+    },
 
     no_billing_title: "Geen faktuur nie",
     no_billing_desc: "Laat faktuuradres leeg.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Uur",
     count_input: "Telefoon",
+    edit_add_ons: "Wysig byvoegings",
 
     price_changed: "Prys het verander. nuwe prys:",
     offer: "Kry {count}x item met {percent}% afslag",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kies koepon",
     coupon_code: "Koepon kode",
     add_coupon: "Voeg koepon by",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Haal eksterne orde op",
     address_included: "Deel mandjie items + adres",
     address_excluded: "Deel slegs mandjie-items",
+    shared_cart_title: "Jou gedeelde mandjie",
+    shared_cart_help: "Gaan hierdie produkte na en voeg dit by jou mandjie wanneer jy gereed is.",
+    shared_cart_quantity: "Hoeveelheid: {count}",
+    shared_cart_action: "Voeg by my mandjie",
+    shared_cart_added: "Artikels by jou mandjie gevoeg",
+    shared_cart_add_failed: "Die artikels kon nie bygevoeg word nie. Probeer asseblief weer.",
+    shared_cart_unavailable: "Hierdie mandjieskakel is nie beskikbaar nie. Vra die winkel om jou 'n nuwe skakel te stuur.",
   },
 
   /** {@see ProductVariantsView} **/

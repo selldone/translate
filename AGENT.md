@@ -21,6 +21,9 @@ If a file, key, nested object, array item, or value exists in `en.ts` but is mis
 Extra content:
 Do not delete extra keys automatically. Report them separately.
 
+Storefront copy in every language:
+Shoppers see `shop` and the storefront sections of `global` (listed in `tests/storefront-catalogs.test.mjs`). When you add a key there in `en.ts`, add it to every other language file in the same change, translated. A key left only in `en.ts` and `fa.ts` shows English to shoppers and is missing from the merchant's language override editor. Run `npm test` (or `node --test`) in this folder before finishing.
+
 Keep Structure Consistent:
 Keep commenting / doc structure the same as reference 'en'. like "  /** {@see ProductType} **/"
 

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Cumpără din magazin",
+    buy_handoff: "Continuați în magazin pentru a finaliza achiziția.",
+    open_image: "Deschide imaginea produsului",
+    select_media: "Selectează elementul media {number}",
+    previous_media: "Elementul media anterior",
+    next_media: "Elementul media următor",
+    price_unavailable: "Preț indisponibil",
+    price_unavailable_help: "Prețul pentru această selecție nu este disponibil. Deschideți magazinul pentru a verifica prețul actual.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Foarte slab", "Slab", "Normal", "Bun", "Excelent"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Cantitate facturată · {count} {unit}",
+    estimated_total: "Total estimat",
+    enter_area: "Introduceți lățimea și lungimea",
+    enter_volume: "Introduceți lățimea, lungimea și înălțimea",
+    check_dimensions: "Verificați dimensiunile marcate",
+    minimum_size: "Minim facturat · {count} {unit}",
+    invalid_dimension: "Introduceți {range} {unit}",
+    min_dimension: "Cel puțin {min} {unit}",
+    max_dimension: "Cel mult {max} {unit}",
+    size_unavailable: "Această dimensiune nu se încadrează în cantitatea disponibilă. Verificați dimensiunile.",
+    update_size: "Actualizează dimensiunea în coș",
     waiting_for_availability: "În așteptare disponibilitate produs",
     inform_me_when_available: "Aștepți acest produs? Informează-mă când va fi disponibil.",
     pay_buy: "Cumpără",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Cod ZIP / PIN",
     zip_pin_not_available_msg: "Nu este disponibil în această locație!",
     zip_pin_placeholder: "Selectați codul ZIP/PIN...",
+    sales_location: "De unde cumpărați?",
+    sales_location_country: "Țară",
+    sales_location_state: "Stat sau regiune",
+    sales_location_postal: "Cod poștal",
+    sales_location_use: "Folosește această locație",
+    sales_location_saved: "Locație selectată",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Magazinele mele",
       go_to_admin: "Gestionați {shop_name}",
       exit_from: "Deconectați-vă de la {shop_name}",
+      logout_failed: "Deconectarea nu a reușit. Încercați din nou.",
       chips: "{chips} Chips-uri",
     },
     login_to_shop: "Conectați-vă la magazin",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Comandă",
 
+    hero: {
+      placed: "Plasată pe {date}",
+      items: "{count} articol | Articole: {count}",
+      track: "Urmărește coletul",
+      cancel_countdown: "Timp rămas până la anularea comenzii:",
+      pay: { title: "Finalizați plata", lead: "Comanda dvs. este salvată. Plătiți acum și o vom trimite vânzătorului." },
+      review: { title: "Comandă primită", lead: "Vânzătorul analizează comanda dvs. și o va confirma în curând." },
+      confirmed: { title: "Comandă confirmată", lead: "Vânzătorul v-a confirmat comanda și va începe să o pregătească." },
+      preparing: { title: "Comanda dvs. este în pregătire", lead: "Vânzătorul vă pregătește comanda." },
+      sent: { title: "Comanda este pe drum", lead: "Comanda dvs. a fost expediată. Urmăriți-o folosind detaliile de mai jos." },
+      pickup: { title: "Gata de ridicare", lead: "Comanda vă așteaptă la punctul de ridicare." },
+      pickup_action: "Detalii ridicare",
+      delivered: {
+        title: "Livrată",
+        lead: "Comanda dvs. este finalizată. Vă mulțumim pentru cumpărături.",
+        lead_dated: "Comanda dvs. a fost livrată pe {date}.",
+        lead_return: "Articolele eligibile pot fi returnate până la {date}.",
+      },
+      cancelled: { title: "Comandă anulată", lead: "Această comandă a fost anulată." },
+    },
+
+    credit_notes: {
+      title: "Note de credit",
+      invoice: "Factura originală",
+      issued: "Emisă pe {date}",
+      full: "Rambursare integrală",
+      partial: "Rambursare parțială",
+      preview: "Vezi PDF",
+      preview_named: "Vezi PDF-ul notei de credit {number}",
+      download: "Descarcă PDF",
+      download_named: "Descarcă PDF-ul notei de credit {number}",
+      unavailable: "Notele de credit nu au putut fi încărcate.",
+      denied: "Notele de credit nu sunt disponibile cu acest acces la comandă.",
+      pdf_unavailable: "Acest PDF nu a putut fi deschis. Încercați din nou.",
+      retry: "Reîncearcă",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Plată",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Am primit plata dvs., dar încă nu a fost încasată.",
       settle_the_earlier_bill_first: "Achitați mai întâi factura anterioară!",
+      total: "Total",
+      invoice_pdf: "Descarcă factura (PDF)",
+      details: "Detalii de plată",
+      subscribed: "Abonament activ",
+      unsubscribed: "Abonament anulat",
+      not_paid_yet: "Neplătit încă",
+      by_subscription: "Prin abonament",
+      portal: "Gestionează abonamentul",
+      portal_note: "Istoricul facturilor, planurile actuale și metodele de plată salvate.",
+    },
+    billing: {
+      title: "Detalii de facturare",
+      tax_id: "Cod fiscal",
+    },
+    chat: {
+      empty: "Aveți întrebări despre această comandă? Scrieți-i vânzătorului aici.",
+      placeholder: "Scrieți un mesaj vânzătorului",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Progresul serviciului",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Cereri de retur",
+    },
+    files: {
+      scan_note: "Scanați fișierele descărcate cu antivirusul înainte de a le deschide.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Retragerea din comandă",
+      withdrawn: "V-ați retras din această comandă.",
+      until: "Vă puteți retrage din această comandă până la {date}.",
+      expired: "Perioada de retragere pentru această comandă a expirat.",
+      expired_on: "Perioada de retragere pentru această comandă s-a încheiat pe {date}.",
+      no_auto_refund:
+        "Rambursarea automată nu este disponibilă pentru această metodă de plată. Contactați vânzătorul.",
+      action: "Retrage-te din comandă",
+      confirm_title: "Confirmați retragerea din comandă",
+      confirm_message:
+        "Această acțiune solicită rambursarea automată integrală a sumei plătite. Dacă comanda nu a fost expediată, va fi anulată automat.",
+      confirm_check:
+        "Confirm că doresc să mă retrag din această comandă și să solicit rambursarea integrală.",
+      confirm_action: "Confirmă retragerea",
+      submitted: "Cererea de retragere din comandă a fost trimisă.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Confirmați primirea produsului",
       confirm_received_info:
         "Faceți clic pe butonul de confirmare dacă ați primit comanda. Dacă doriți, veți putea trimite o recomandare după ce primiți confirmarea.",
+      confirm_title: "Ați primit comanda?",
+      confirm_pickup_title: "Ați ridicat comanda?",
+      confirm_auto: "În caz contrar, se finalizează automat {when}.",
       Recipient: "Destinatar",
       bill: "Factura fiscală",
       name: "Nume",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Timp de livrare",
       tracking_code: "Cod de urmărire",
       tracking_url: "URL de urmărire",
+      copy: "Copiază",
+      copied: "Copiat",
+      track_carrier: "Urmărește pe site-ul curierului",
+      delivered_on: "Livrată pe {date}.",
+      picked_up_on: "Ridicată pe {date}.",
+      cancelled_before_ship:
+        "Această comandă a fost anulată înainte de expediere. Nu se va livra nimic.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Actualizări expediere",
+        pickup_title: "Actualizări ridicare",
+        carrier: "Expediat prin",
+        service: "Serviciu de livrare",
+        courier: "Curierul magazinului",
+        store: "Livrare de către magazin",
+        call_courier: "Sună curierul",
+        waiting: "Actualizările de urmărire apar aici după expedierea comenzii.",
+        waiting_pickup:
+          "Veți vedea aici când comanda este gata de ridicare.",
+        placed: "Comandă plasată",
+        scheduled: "Preluare de către curier programată",
+        sent_service: "Predată către {carrier}",
+        sent_courier: "Predată curierului",
+        sent_store: "Expediată de {seller}",
+        ready: "Gata de ridicare",
+        ready_note: "Comanda vă așteaptă la punctul de ridicare.",
+        transit: "În tranzit",
+        transit_service:
+          "{carrier} transportă coletul dvs. Noile scanări ale curierului apar aici.",
+        transit_courier: "{carrier} este pe drum cu comanda dvs.",
+        transit_store:
+          "{seller} livrează singur această comandă. Această metodă nu are urmărire în timp real.",
+        scan: "Actualizare de la curier",
+        cod_paid: "Plată încasată la livrare",
+        delivered: "Livrată",
+        delivered_note: "Predată destinatarului",
+        picked_up: "Ridicată",
+        picked_up_note: "Ridicată de la punctul de ridicare",
+        returned: "Returnată vânzătorului",
+        returned_note: "Coletul a fost trimis înapoi și nu a ajuns la dvs.",
+        canceled: "Expediere anulată",
+        canceled_note: "Vânzătorul sau curierul a anulat această expediere.",
+        next_delivery: "Livrare",
+        next_pickup: "Ridicare",
+      },
 
       notifications: {
         confirm_delivery: "Comanda dvs. este confirmată.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanția originalității mărfurilor",
       return: "Înapoi",
+      return_item: "Returnează articolul",
+      customized: "Personalizat",
+      waiting_confirm: "Se așteaptă confirmarea vânzătorului pentru acest articol",
+      returnable_until: "Returnabil până la {date}",
+      return_requested: "Retur solicitat",
+      view_request: "Vezi cererea",
       table: {
         product: "Numele produsului",
         count: "Numără",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Sumarul comenzii",
+    bill_unavailable: "Nu am putut calcula totalul.",
+    retry_bill: "Încearcă din nou",
     title: "Coș de cumpărături",
     total_price: "Valoare totală",
     shipping: "Cost de livrare",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Selectați regiunea dvs. fiscală",
     },
     same_billing_address: "Informațiile de facturare sunt aceleași cu informațiile de livrare",
+    invoice_recipient: "Destinatarul facturii",
     same_billing_address_desc:
       "Adresa de facturare este aceeași cu adresa de expediere.",
     custom_billing_info: "Informații de facturare diferite",
     custom_billing_info_desc:
       "Puteți introduce numărul dvs. de taxe și puteți seta o altă adresă pentru facturare.",
     basket_empty: "Coșul este gol",
+    browse_products: "Continuă cumpărăturile",
     extra_shipping_count: "Veți primi {count} pachete.",
     select_location_error:
       "Găsiți locul de primire a expedierii pe hartă și faceți clic pe indicatorul din mijlocul hărții pentru a determina adresa exactă a destinatarului.",
 
     billing_business_desc: "Este un cont de afaceri cu un număr TAX.",
     billing_personal_desc: "Este un cont personal.",
+    business_vat: {
+      enter_details: "Introduceți datele de facturare",
+      street_address: "Stradă și număr",
+      number_hint: "Pentru verificarea codului de TVA UE, includeți prefixul țării.",
+      verification_details:
+        "Verificarea trimite codul dvs. de TVA și datele firmei către Sistemul de schimb de informații privind TVA (VIES) al UE.",
+      verify: "Verifică codul de TVA",
+      complete_details: "Pentru verificare, introduceți denumirea înregistrată a firmei și adresa completă de facturare.",
+      verified: "Codul de TVA și datele firmei au fost verificate. Pentru această comandă se aplică regulile fiscale standard.",
+      reverse_charge: "TVA verificat. Pentru articolele eligibile din această comandă se aplică taxarea inversă.",
+      invalid: "Codul de TVA nu a putut fi validat. Verificați codul și țara. Se aplică regulile fiscale standard.",
+      unavailable: "Verificarea TVA este temporar indisponibilă. Se aplică regulile fiscale standard.",
+      identity_unconfirmed: "VIES nu a putut confirma aceste date ale firmei. Verificați denumirea și adresa înregistrate. Se aplică regulile fiscale standard.",
+      not_eligible: "Această comandă nu este eligibilă pentru verificarea TVA UE. Se aplică regulile fiscale standard.",
+      save_failed: "Modificările datelor de facturare nu au putut fi salvate.",
+      retry_save: "Reîncearcă salvarea",
+    },
 
     no_billing_title: "Fără facturare",
     no_billing_desc: "Lăsați adresa de facturare goală.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "X",
     lead_unit: "Ore",
     count_input: "Numără",
+    edit_add_ons: "Editează opțiunile suplimentare",
 
     price_changed: "Prețul s-a schimbat. Preț nou:",
     offer: "Obțineți {count}x articol cu {percent}% reducere",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Alege cuponul",
     coupon_code: "Cod cupon",
     add_coupon: "Adăugați cupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Preluați comanda externă",
     address_included: "Distribuie articole din coș + Adresă",
     address_excluded: "Distribuiți numai articolele din coș",
+    shared_cart_title: "Coșul dvs. partajat",
+    shared_cart_help: "Verificați aceste produse și adăugați-le în coș când sunteți gata.",
+    shared_cart_quantity: "Cantitate: {count}",
+    shared_cart_action: "Adaugă în coșul meu",
+    shared_cart_added: "Articolele au fost adăugate în coș",
+    shared_cart_add_failed: "Articolele nu au putut fi adăugate. Încercați din nou.",
+    shared_cart_unavailable: "Acest link de coș nu este disponibil. Cereți magazinului să vă trimită un link nou.",
   },
 
   /** {@see ProductVariantsView} **/

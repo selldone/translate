@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Gura mu iduka",
+    buy_handoff: "Komeza ujye mu iduka urangize kugura.",
+    open_image: "Fungura ifoto y'igicuruzwa",
+    select_media: "Hitamo ifoto/videwo {number}",
+    previous_media: "Ifoto/videwo ibanza",
+    next_media: "Ifoto/videwo ikurikira",
+    price_unavailable: "Igiciro ntikiboneka",
+    price_unavailable_help: "Igiciro cy'ibyo wahisemo ntikiboneka. Fungura iduka urebe igiciro kiriho ubu.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Abakene cyane", "Abakene", "Bisanzwe", "Nibyiza", "Neza"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Ingano izishyurwa · {count} {unit}",
+    estimated_total: "Igiteranyo kigereranyijwe",
+    enter_area: "Andika ubugari n'uburebure",
+    enter_volume: "Andika ubugari, uburebure n'ubuhagarike",
+    check_dimensions: "Reba ibipimo byaranzwe",
+    minimum_size: "Ingano ntoya yishyurwa · {count} {unit}",
+    invalid_dimension: "Andika {range} {unit}",
+    min_dimension: "Nibura {min} {unit}",
+    max_dimension: "Ntibirenze {max} {unit}",
+    size_unavailable: "Iyi ngano irenze umubare uboneka. Reba ibipimo.",
+    update_size: "Vugurura ingano mu igare",
     waiting_for_availability: "Gutegereza kuboneka",
     inform_me_when_available: "Kurindira ibi?",
     pay_buy: "Kwishura & Kugura",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "Ntibiboneka muri aha hantu!",
     zip_pin_placeholder: "Hitamo kode ya ZIP/PIN...",
+    sales_location: "Uragurira he?",
+    sales_location_country: "Igihugu",
+    sales_location_state: "Intara cyangwa akarere",
+    sales_location_postal: "Kode ya ZIP cyangwa iy'iposita",
+    sales_location_use: "Koresha aha hantu",
+    sales_location_saved: "Ahantu hatoranyijwe",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Amaduka yanjye",
       go_to_admin: "Gucunga {shop_name}",
       exit_from: "Sohoka muri {shop_name}",
+      logout_failed: "Ntibyashobotse gusohoka. Ongera ugerageze.",
       chips: "{chips} chip",
     },
     login_to_shop: "Injira mububiko",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Tegeka",
 
+    hero: {
+      placed: "Ryakozwe {date}",
+      items: "ikintu {count} | ibintu {count}",
+      track: "Kurikirana ipaki",
+      cancel_countdown: "Igihe gisigaye mbere y'uko iri tumiza rihagarikwa:",
+      pay: { title: "Rangiza kwishyura", lead: "Itumiza ryawe ryabitswe. Ishyura ubu turyoherereze umugurisha." },
+      review: { title: "Itumiza ryakiriwe", lead: "Umugurisha arimo gusuzuma itumiza ryawe kandi araryemeza vuba." },
+      confirmed: { title: "Itumiza ryemejwe", lead: "Umugurisha yemeje itumiza ryawe kandi agiye gutangira kuritegura." },
+      preparing: { title: "Itumiza ryawe riri gutegurwa", lead: "Umugurisha arimo gutegura itumiza ryawe." },
+      sent: { title: "Riri mu nzira rikugana", lead: "Itumiza ryawe ryoherejwe. Rikurikirane ukoresheje amakuru yo gukurikirana ari hepfo." },
+      pickup: { title: "Riteguye ko urifata", lead: "Itumiza ryawe rigutegereje aho gufatira." },
+      pickup_action: "Amakuru y'aho gufatira",
+      delivered: {
+        title: "Ryakugejejweho",
+        lead: "Itumiza ryawe ryarangiye. Urakoze kugura.",
+        lead_dated: "Itumiza ryawe ryakugejejweho ku {date}.",
+        lead_return: "Ibintu byemerewe gusubizwa bishobora gusubizwa kugeza ku {date}.",
+      },
+      cancelled: { title: "Itumiza ryahagaritswe", lead: "Iri tumiza ryahagaritswe." },
+    },
+
+    credit_notes: {
+      title: "Inyandiko zo gusubizwa amafaranga",
+      invoice: "Inyemezabuguzi y'umwimerere",
+      issued: "Yatanzwe {date}",
+      full: "Gusubizwa amafaranga yose",
+      partial: "Gusubizwa igice cy'amafaranga",
+      preview: "Reba PDF",
+      preview_named: "Reba PDF y'inyandiko yo gusubizwa amafaranga {number}",
+      download: "Kuramo PDF",
+      download_named: "Kuramo PDF y'inyandiko yo gusubizwa amafaranga {number}",
+      unavailable: "Inyandiko zo gusubizwa amafaranga ntizashoboye gufunguka.",
+      denied: "Inyandiko zo gusubizwa amafaranga ntiziboneka ukoresheje ubu buryo bwo kugera kuri iri tumiza.",
+      pdf_unavailable: "Iyi PDF ntiyashoboye gufunguka. Ongera ugerageze.",
+      retry: "Ongera ugerageze",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Kwishura",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Twakiriye ubwishyu bwawe, ariko ntiburaremezwa burundu.",
       settle_the_earlier_bill_first: "Banza wishyure fagitire ya mbere!",
+      total: "Igiteranyo",
+      invoice_pdf: "Kuramo inyemezabuguzi (PDF)",
+      details: "Amakuru y'ubwishyu",
+      subscribed: "Ifatabuguzi rirakora",
+      unsubscribed: "Ifatabuguzi ryahagaritswe",
+      not_paid_yet: "Ntibirishyurwa",
+      by_subscription: "Binyuze mu ifatabuguzi",
+      portal: "Cunga ifatabuguzi",
+      portal_note: "Amateka y'ubwishyu, amafatabuguzi ariho n'uburyo bwo kwishyura bwabitswe.",
+    },
+    billing: {
+      title: "Amakuru yo kwishyuza",
+      tax_id: "Nomero y'umusoro",
+    },
+    chat: {
+      empty: "Ufite ikibazo kuri iri tumiza? Andikira umugurisha hano.",
+      placeholder: "Andikira umugurisha ubutumwa",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Aho serivisi igeze",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Ibisabwa byo gusubiza",
+    },
+    files: {
+      scan_note: "Suzuma dosiye wakuyemo ukoresheje antivirusi mbere yo kuzifungura.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Kwisubiraho ku itumiza",
+      withdrawn: "Wisubiyeho kuri iri tumiza.",
+      until: "Ushobora kwisubiraho kuri iri tumiza kugeza ku {date}.",
+      expired: "Igihe cyo kwisubiraho kuri iri tumiza cyarangiye.",
+      expired_on: "Igihe cyo kwisubiraho kuri iri tumiza cyarangiye ku {date}.",
+      no_auto_refund:
+        "Gusubizwa amafaranga mu buryo bwikora ntibikorwa kuri ubu buryo bwo kwishyura. Vugana n'umugurisha.",
+      action: "Isubireho ku itumiza",
+      confirm_title: "Emeza kwisubiraho ku itumiza",
+      confirm_message:
+        "Iki gikorwa gisaba ko usubizwa amafaranga yose wishyuye mu buryo bwikora. Niba itumiza ritaroherezwa, rizahagarikwa mu buryo bwikora.",
+      confirm_check:
+        "Ndemeza ko nshaka kwisubiraho kuri iri tumiza no gusaba gusubizwa amafaranga yose.",
+      confirm_action: "Emeza kwisubiraho",
+      submitted: "Icyifuzo cyo kwisubiraho ku itumiza cyoherejwe.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Emeza ibicuruzwa byakiriwe",
       confirm_received_info:
         "Kanda buto yo kwemeza niba wakiriye itegeko. Nibikenewe, uzashobora kohereza niba wakiriye ibyemezo.",
+      confirm_title: "Itumiza ryawe ryakugezeho?",
+      confirm_pickup_title: "Wafashe itumiza ryawe?",
+      confirm_auto: "Bitabaye ibyo, rizarangira ubwaryo {when}.",
       Recipient: "Uwakiriye",
       bill: "Inyemezabuguzi",
       name: "Izina",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Igihe cyo gutanga",
       tracking_code: "Kode yo gukurikirana",
       tracking_url: "Gukurikirana URL",
+      copy: "Koporora",
+      copied: "Byakoporowe",
+      track_carrier: "Kurikirana ku rubuga rw'ikigo cy'ubwikorezi",
+      delivered_on: "Ryakugejejweho {date}.",
+      picked_up_on: "Ryafashwe {date}.",
+      cancelled_before_ship:
+        "Iri tumiza ryahagaritswe mbere y'uko ryoherezwa. Nta kintu kizakugezwaho.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Amakuru y'ibyoherejwe",
+        pickup_title: "Amakuru yo gufata",
+        carrier: "Ryoherejwe na",
+        service: "Serivisi yo kohereza",
+        courier: "Intumwa y'iduka",
+        store: "Kugezwaho n'iduka",
+        call_courier: "Hamagara intumwa",
+        waiting: "Amakuru yo gukurikirana azagaragara hano itumiza nirimara koherezwa.",
+        waiting_pickup:
+          "Uzabona hano igihe itumiza ryawe riteguye ko urifata.",
+        placed: "Itumiza ryakozwe",
+        scheduled: "Igihe ikigo cy'ubwikorezi kizafatira ipaki cyateganyijwe",
+        sent_service: "Ryashyikirijwe {carrier}",
+        sent_courier: "Ryashyikirijwe intumwa",
+        sent_store: "Ryoherejwe na {seller}",
+        ready: "Riteguye gufatwa",
+        ready_note: "Itumiza ryawe rigutegereje aho gufatira.",
+        transit: "Riri mu nzira",
+        transit_service:
+          "Ipaki yawe itwawe na {carrier}. Amakuru mashya y'ikigo cy'ubwikorezi azagaragara hano.",
+        transit_courier: "Itumiza ryawe riri mu nzira rizanwa na {carrier}.",
+        transit_store:
+          "Iri tumiza rikugezwaho na {seller} ubwaryo. Ubu buryo ntibushobora gukurikiranwa ako kanya.",
+        scan: "Amakuru y'ikigo cy'ubwikorezi",
+        cod_paid: "Amafaranga yakiriwe igihe ryagezwaga",
+        delivered: "Ryagejejwe",
+        delivered_note: "Ryashyikirijwe uwakira",
+        picked_up: "Ryafashwe",
+        picked_up_note: "Ryafatiwe aho gufatira",
+        returned: "Ryasubijwe umugurisha",
+        returned_note: "Ipaki yasubijwe inyuma ntiyakugeraho.",
+        canceled: "Kohereza byahagaritswe",
+        canceled_note: "Umugurisha cyangwa ikigo cy'ubwikorezi yahagaritse kohereza iyi paki.",
+        next_delivery: "Kugezwaho",
+        next_pickup: "Gufata",
+      },
 
       notifications: {
         confirm_delivery: "Ibicuruzwa byawe byemejwe.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Ingwate yumwimerere wibicuruzwa",
       return: "Garuka",
+      return_item: "Subiza igicuruzwa",
+      customized: "Cyatunganyijwe ku bwawe",
+      waiting_confirm: "Dutegereje ko umugurisha yemeza iki gicuruzwa",
+      returnable_until: "Gishobora gusubizwa kugeza ku {date}",
+      return_requested: "Gusubiza byasabwe",
+      view_request: "Reba icyifuzo",
       table: {
         product: "izina RY'IGICURUZWA",
         count: "Kubara",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Incamake y'itumiza",
+    bill_unavailable: "Ntitwashoboye kubara igiteranyo cyawe.",
+    retry_bill: "Ongera ugerageze",
     title: "Ikarita yo Guhaha",
     total_price: "Umubare wose",
     shipping: "Igiciro cyo kohereza",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Hitamo akarere ka misoro",
     },
     same_billing_address: "Amakuru yo kwishyuza kimwe namakuru yakiriye",
+    invoice_recipient: "Uhabwa inyemezabuguzi",
     same_billing_address_desc:
       "Aderesi yo kwishyuza ni kimwe na aderesi yoherejwe.",
     custom_billing_info: "Amakuru atandukanye yo kwishyuza",
     custom_billing_info_desc:
       "Urashobora kwinjiza numero yawe ya TAX hanyuma ugashyiraho aderesi itandukanye yo kwishyuza.",
     basket_empty: "Igitebo kirimo ubusa",
+    browse_products: "Komeza guhaha",
     extra_shipping_count: "Uzakira {count} paki.",
     select_location_error:
       "Shakisha aho wakiriye ibyoherejwe ku ikarita hanyuma ukande ku kimenyetso kiri hagati yikarita kugirango umenye aderesi nyayo yuwahawe.",
 
     billing_business_desc: "Ni konti yubucuruzi ifite nimero ya TAX.",
     billing_personal_desc: "Ni konte yawe.",
+    business_vat: {
+      enter_details: "Andika amakuru yo kwishyuza",
+      street_address: "Aderesi y'umuhanda",
+      number_hint: "Kugira ngo TVA y'Ubumwe bw'u Burayi igenzurwe, tangiza nomero inyuguti z'igihugu.",
+      verification_details:
+        "Kugenzura byohereza nomero yawe ya TVA n'amakuru y'ubucuruzi bwawe kuri Sisitemu yo Guhanahana Amakuru ya TVA y'Ubumwe bw'u Burayi (VIES).",
+      verify: "Genzura nomero ya TVA",
+      complete_details: "Andika izina ry'ubucuruzi bwawe ryanditswe n'aderesi yuzuye yo kwishyuza kugira ngo ugenzure.",
+      verified: "Nomero ya TVA n'amakuru y'ubucuruzi byagenzuwe. Amategeko asanzwe y'umusoro akurikizwa kuri iri tumiza.",
+      reverse_charge: "TVA yagenzuwe. Ku bintu byemerewe muri iri tumiza, umuguzi ni we wiyishyurira TVA (reverse charge).",
+      invalid: "Nomero ya TVA ntiyashoboye kwemezwa. Reba nomero n'igihugu. Amategeko asanzwe y'umusoro arakurikizwa.",
+      unavailable: "Kugenzura TVA ntibiboneka by'agateganyo. Amategeko asanzwe y'umusoro arakurikizwa.",
+      identity_unconfirmed: "VIES ntiyashoboye kwemeza aya makuru y'ubucuruzi. Reba izina n'aderesi wanditse. Amategeko asanzwe y'umusoro arakurikizwa.",
+      not_eligible: "Iri tumiza ntiryemerewe kugenzurwa TVA y'Ubumwe bw'u Burayi. Amategeko asanzwe y'umusoro arakurikizwa.",
+      save_failed: "Impinduka z'amakuru yo kwishyuza ntizashoboye kubikwa.",
+      retry_save: "Ongera ugerageze kubika",
+    },
 
     no_billing_title: "Nta fagitire",
     no_billing_desc: "Kureka aderesi yubusa.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Isaha",
     count_input: "Kubara",
+    edit_add_ons: "Hindura inyongera",
 
     price_changed: "Igiciro cyarahindutse. igiciro gishya:",
     offer: "Kubona {count} x ikintu kuri {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Hitamo kuponi",
     coupon_code: "Kode ya kuponi",
     add_coupon: "Ongeraho kuponi",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Kuramo gahunda yo hanze",
     address_included: "Sangira ibintu by'agaseke + Aderesi",
     address_excluded: "Sangira gusa ibitebo",
+    shared_cart_title: "Igare wasangijwe",
+    shared_cart_help: "Suzuma ibi bicuruzwa maze ubyongere mu igare ryawe igihe witeguye.",
+    shared_cart_quantity: "Umubare: {count}",
+    shared_cart_action: "Ongera mu igare ryanjye",
+    shared_cart_added: "Ibintu byongewe mu igare ryawe",
+    shared_cart_add_failed: "Ibintu ntibyashoboye kongerwamo. Ongera ugerageze.",
+    shared_cart_unavailable: "Iri huza ry'igare ntiriboneka. Saba iduka rikoherereze irindi huza rishya.",
   },
 
   /** {@see ProductVariantsView} **/

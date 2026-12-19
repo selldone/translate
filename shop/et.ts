@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Osta poest",
+    buy_handoff: "Jätkake poes, et ost lõpule viia.",
+    open_image: "Ava tootepilt",
+    select_media: "Vali meedia {number}",
+    previous_media: "Eelmine meedia",
+    next_media: "Järgmine meedia",
+    price_unavailable: "Hind pole saadaval",
+    price_unavailable_help: "Selle valiku hind pole saadaval. Avage pood, et näha kehtivat hinda.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Väga halb", "Vaene", "Tavaline", "Hea", "Suurepärane"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Arveldatav kogus · {count} {unit}",
+    estimated_total: "Hinnanguline kogusumma",
+    enter_area: "Sisestage laius ja pikkus",
+    enter_volume: "Sisestage laius, pikkus ja kõrgus",
+    check_dimensions: "Kontrollige märgitud mõõte",
+    minimum_size: "Minimaalne arveldatav kogus · {count} {unit}",
+    invalid_dimension: "Sisestage {range} {unit}",
+    min_dimension: "Vähemalt {min} {unit}",
+    max_dimension: "Kuni {max} {unit}",
+    size_unavailable: "See suurus jääb saadaolevast kogusest välja. Kontrollige mõõte.",
+    update_size: "Uuenda suurust ostukorvis",
     waiting_for_availability: "Saadavuse ootel",
     inform_me_when_available: "Ootad seda?",
     pay_buy: "Maksa ja osta",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Postiindeks / PIN",
     zip_pin_not_available_msg: "Pole selles asukohas saadaval!",
     zip_pin_placeholder: "Vali postiindeks/PIN-kood...",
+    sales_location: "Kust te ostate?",
+    sales_location_country: "Riik",
+    sales_location_state: "Osariik või piirkond",
+    sales_location_postal: "Postiindeks",
+    sales_location_use: "Kasuta seda asukohta",
+    sales_location_saved: "Asukoht valitud",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Minu poed",
       go_to_admin: "{shop_name} haldamine",
       exit_from: "Logi välja {shop_name}",
+      logout_failed: "Väljalogimine ebaõnnestus. Proovige uuesti.",
       chips: "{chips} Laastud",
     },
     login_to_shop: "Logige poodi sisse",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Telli",
 
+    hero: {
+      placed: "Esitatud {date}",
+      items: "{count} toode | {count} toodet",
+      track: "Jälgi pakki",
+      cancel_countdown: "Aega jäänud tellimuse tühistamiseni:",
+      pay: { title: "Viige makse lõpule", lead: "Teie tellimus on salvestatud. Makske kohe ja me edastame selle müüjale." },
+      review: { title: "Tellimus vastu võetud", lead: "Müüja vaatab teie tellimuse üle ja kinnitab selle peagi." },
+      confirmed: { title: "Tellimus kinnitatud", lead: "Müüja kinnitas teie tellimuse ja alustab selle ettevalmistamist." },
+      preparing: { title: "Teie tellimust valmistatakse ette", lead: "Müüja valmistab teie tellimust ette." },
+      sent: { title: "Teel teie juurde", lead: "Teie tellimus on teele saadetud. Jälgige seda allolevate jälgimisandmete abil." },
+      pickup: { title: "Valmis järeletulemiseks", lead: "Teie tellimus ootab teid väljastuspunktis." },
+      pickup_action: "Kättesaamise teave",
+      delivered: {
+        title: "Kohale toimetatud",
+        lead: "Teie tellimus on täidetud. Täname ostu eest.",
+        lead_dated: "Teie tellimus toimetati kohale {date}.",
+        lead_return: "Tagastamisõigusega tooteid saab tagastada kuni {date}.",
+      },
+      cancelled: { title: "Tellimus tühistatud", lead: "See tellimus tühistati." },
+    },
+
+    credit_notes: {
+      title: "Kreeditarved",
+      invoice: "Algne arve",
+      issued: "Väljastatud {date}",
+      full: "Täielik tagasimakse",
+      partial: "Osaline tagasimakse",
+      preview: "Vaata PDF-i",
+      preview_named: "Vaata kreeditarve {number} PDF-i",
+      download: "Laadi PDF alla",
+      download_named: "Laadi kreeditarve {number} PDF alla",
+      unavailable: "Kreeditarveid ei õnnestunud laadida.",
+      denied: "Kreeditarved pole selle tellimuse juurdepääsuga saadaval.",
+      pdf_unavailable: "Seda PDF-i ei õnnestunud avada. Proovige uuesti.",
+      retry: "Proovi uuesti",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Makse",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Oleme teie makse kätte saanud, kuid seda pole veel lõplikult kinnitatud.",
       settle_the_earlier_bill_first: "Tasuge esmalt varasem arve!",
+      total: "Kokku",
+      invoice_pdf: "Laadi arve alla (PDF)",
+      details: "Makse üksikasjad",
+      subscribed: "Püsitellimus aktiivne",
+      unsubscribed: "Püsitellimus tühistatud",
+      not_paid_yet: "Pole veel makstud",
+      by_subscription: "Püsitellimusega",
+      portal: "Halda püsitellimust",
+      portal_note: "Arvelduste ajalugu, kehtivad paketid ja salvestatud makseviisid.",
+    },
+    billing: {
+      title: "Arveldusandmed",
+      tax_id: "Maksunumber",
+    },
+    chat: {
+      empty: "Küsimusi selle tellimuse kohta? Kirjutage müüjale siin.",
+      placeholder: "Kirjutage müüjale sõnum",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Teenuse edenemine",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Tagastustaotlused",
+    },
+    files: {
+      scan_note: "Kontrollige allalaaditud faile enne avamist viirusetõrjega.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Taganemisõigus",
+      withdrawn: "Sellest tellimusest on taganetud.",
+      until: "Saate sellest tellimusest taganeda kuni {date}.",
+      expired: "Selle tellimuse taganemisaeg on möödunud.",
+      expired_on: "Selle tellimuse taganemisaeg lõppes {date}.",
+      no_auto_refund:
+        "Selle makseviisi puhul automaatset tagasimakset ei toetata. Võtke ühendust müüjaga.",
+      action: "Tagane tellimusest",
+      confirm_title: "Kinnitage tellimusest taganemine",
+      confirm_message:
+        "Selle toiminguga taotletakse makstud summa täielikku automaatset tagasimakset. Kui tellimust pole veel välja saadetud, tühistatakse see automaatselt.",
+      confirm_check:
+        "Kinnitan, et soovin sellest tellimusest taganeda ja taotlen täielikku tagasimakset.",
+      confirm_action: "Kinnita taganemine",
+      submitted: "Tellimusest taganemise taotlus on esitatud.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Kinnitage toote kviitung",
       confirm_received_info:
         "Kui olete tellimuse kätte saanud, klõpsake kinnitusnupul. Vajadusel saate esitada saatekirja, kui saate kinnituse.",
+      confirm_title: "Kas saite tellimuse kätte?",
+      confirm_pickup_title: "Kas tõite tellimuse ära?",
+      confirm_auto: "Vastasel juhul lõpetatakse see automaatselt {when}.",
       Recipient: "Saaja",
       bill: "Arve",
       name: "Nimi",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Tarne aeg",
       tracking_code: "Jälgimiskood",
       tracking_url: "Jälgimise URL",
+      copy: "Kopeeri",
+      copied: "Kopeeritud",
+      track_carrier: "Jälgi vedaja veebisaidil",
+      delivered_on: "Kohale toimetatud {date}.",
+      picked_up_on: "Kätte saadud {date}.",
+      cancelled_before_ship:
+        "See tellimus tühistati enne väljasaatmist. Midagi ei toimetata kohale.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Saadetise olek",
+        pickup_title: "Kättesaamise olek",
+        carrier: "Vedaja",
+        service: "Saatmisteenus",
+        courier: "Poe kuller",
+        store: "Poe kohaletoimetamine",
+        call_courier: "Helista kullerile",
+        waiting: "Jälgimisinfo kuvatakse siin, kui tellimus on välja saadetud.",
+        waiting_pickup:
+          "Siit näete, millal teie tellimus on järeletulemiseks valmis.",
+        placed: "Tellimus esitatud",
+        scheduled: "Vedaja pealevõtmine planeeritud",
+        sent_service: "Üle antud vedajale {carrier}",
+        sent_courier: "Üle antud kullerile",
+        sent_store: "Saatja: {seller}",
+        ready: "Valmis järeletulemiseks",
+        ready_note: "Teie tellimus ootab teid väljastuspunktis.",
+        transit: "Teel",
+        transit_service:
+          "{carrier} veab teie pakki. Vedaja uued skaneeringud kuvatakse siin.",
+        transit_courier: "{carrier} on teie tellimusega teel.",
+        transit_store:
+          "{seller} toimetab selle tellimuse ise kohale. Sellel meetodil puudub reaalajas jälgimine.",
+        scan: "Vedaja uuendus",
+        cod_paid: "Makse kohaletoimetamisel kätte saadud",
+        delivered: "Kohale toimetatud",
+        delivered_note: "Üle antud saajale",
+        picked_up: "Kätte saadud",
+        picked_up_note: "Väljastuspunktist kätte saadud",
+        returned: "Tagastatud müüjale",
+        returned_note: "Pakk saadeti tagasi ega jõudnud teieni.",
+        canceled: "Saadetis tühistatud",
+        canceled_note: "Müüja või vedaja tühistas selle saadetise.",
+        next_delivery: "Kohaletoimetamine",
+        next_pickup: "Kättesaamine",
+      },
 
       notifications: {
         confirm_delivery: "Teie tellimus on kinnitatud.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Kauba originaalsuse garantii",
       return: "Tagasi",
+      return_item: "Tagasta toode",
+      customized: "Kohandatud",
+      waiting_confirm: "Ootab, et müüja selle toote kinnitaks",
+      returnable_until: "Tagastatav kuni {date}",
+      return_requested: "Tagastamist taotletud",
+      view_request: "Vaata taotlust",
       table: {
         product: "tootenimi",
         count: "Kogus",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Tellimuse kokkuvõte",
+    bill_unavailable: "Me ei saanud teie kogusummat arvutada.",
+    retry_bill: "Proovi uuesti",
     title: "Ostukorv",
     total_price: "Kogu summa",
     shipping: "Postikulu",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Valige oma maksupiirkond",
     },
     same_billing_address: "Arveldusteave on sama, mis saaja teave",
+    invoice_recipient: "Arve saaja",
     same_billing_address_desc:
       "Arveldusaadress on sama mis tarneaadress.",
     custom_billing_info: "Erinevad arveldusandmed",
     custom_billing_info_desc:
       "Saate sisestada oma TAX-numbri ja määrata arveldamiseks teise aadressi.",
     basket_empty: "Korv on tühi",
+    browse_products: "Jätka ostlemist",
     extra_shipping_count: "Saate {count} pakki.",
     select_location_error:
       "Leia kaardilt saadetise kättesaamise koht ja kliki kaardi keskel asuvale indikaatorile, et määrata saaja täpne aadress.",
 
     billing_business_desc: "See on TAX-numbriga ettevõttekonto.",
     billing_personal_desc: "See on isiklik konto.",
+    business_vat: {
+      enter_details: "Sisestage arveldusandmed",
+      street_address: "Tänav ja majanumber",
+      number_hint: "ELi käibemaksu kontrolliks lisage riigi eesliide.",
+      verification_details:
+        "Kontrollimisel saadetakse teie KMKR number ja ettevõtte andmed ELi käibemaksu teabevahetussüsteemi (VIES).",
+      verify: "Kontrolli KMKR numbrit",
+      complete_details: "Kontrollimiseks sisestage ettevõtte registreeritud nimi ja täielik arveldusaadress.",
+      verified: "KMKR number ja ettevõtte andmed on kontrollitud. Sellele tellimusele kehtivad tavalised maksureeglid.",
+      reverse_charge: "Käibemaks kontrollitud. Selle tellimuse nõuetele vastavatele toodetele kohaldatakse pöördmaksustamist.",
+      invalid: "KMKR numbrit ei õnnestunud kinnitada. Kontrollige numbrit ja riiki. Kehtivad tavalised maksureeglid.",
+      unavailable: "Käibemaksu kontroll pole ajutiselt saadaval. Kehtivad tavalised maksureeglid.",
+      identity_unconfirmed: "VIES ei suutnud neid ettevõtte andmeid kinnitada. Kontrollige registreeritud nime ja aadressi. Kehtivad tavalised maksureeglid.",
+      not_eligible: "See tellimus ei kvalifitseeru ELi käibemaksu kontrolliks. Kehtivad tavalised maksureeglid.",
+      save_failed: "Teie arveldusandmete muudatusi ei õnnestunud salvestada.",
+      retry_save: "Proovi uuesti salvestada",
+    },
 
     no_billing_title: "Ei mingit arveldust",
     no_billing_desc: "Jätke arveldusaadress tühjaks.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Tund",
     count_input: "Kogus",
+    edit_add_ons: "Muuda lisavalikuid",
 
     price_changed: "Hind on muutunud. uus hind:",
     offer: "Hankige {count}x üksus {percent}% soodsamalt",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Vali kupong",
     coupon_code: "Kupongi kood",
     add_coupon: "Lisa kupong",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Välise tellimuse toomine",
     address_included: "Jaga ostukorvi esemeid + aadress",
     address_excluded: "Jaga ainult ostukorvi tooteid",
+    shared_cart_title: "Teiega jagatud ostukorv",
+    shared_cart_help: "Vaadake need tooted üle ja lisage need oma ostukorvi, kui olete valmis.",
+    shared_cart_quantity: "Kogus: {count}",
+    shared_cart_action: "Lisa minu ostukorvi",
+    shared_cart_added: "Tooted lisati teie ostukorvi",
+    shared_cart_add_failed: "Tooteid ei õnnestunud lisada. Proovige uuesti.",
+    shared_cart_unavailable: "See ostukorvi link pole saadaval. Paluge poel saata teile uus link.",
   },
 
   /** {@see ProductVariantsView} **/

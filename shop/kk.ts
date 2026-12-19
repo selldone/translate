@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Дүкеннен сатып алу",
+    buy_handoff: "Сатып алуды аяқтау үшін дүкенге өтіңіз.",
+    open_image: "Тауар суретін ашу",
+    select_media: "{number}-медианы таңдау",
+    previous_media: "Алдыңғы медиа",
+    next_media: "Келесі медиа",
+    price_unavailable: "Баға қолжетімсіз",
+    price_unavailable_help: "Бұл таңдаудың бағасы қолжетімсіз. Ағымдағы бағаны білу үшін дүкенді ашыңыз.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Өте кедей", "Кедей", "Қалыпты", "Жақсы", "Өте жақсы"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Төленетін мөлшер · {count} {unit}",
+    estimated_total: "Болжамды жалпы сома",
+    enter_area: "Ені мен ұзындығын енгізіңіз",
+    enter_volume: "Енін, ұзындығын және биіктігін енгізіңіз",
+    check_dimensions: "Белгіленген өлшемдерді тексеріңіз",
+    minimum_size: "Ең аз төленетін мөлшер · {count} {unit}",
+    invalid_dimension: "{range} {unit} енгізіңіз",
+    min_dimension: "Кемінде {min} {unit}",
+    max_dimension: "Көп дегенде {max} {unit}",
+    size_unavailable: "Бұл өлшем қолжетімді мөлшерден тыс. Өлшемдерді тексеріңіз.",
+    update_size: "Себеттегі өлшемді жаңарту",
     waiting_for_availability: "Қолжетімділік күтілуде",
     inform_me_when_available: "Осыны күтіп жүрсіз бе?",
     pay_buy: "Төлеу және сатып алу",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Пошта индексі / PIN",
     zip_pin_not_available_msg: "Бұл жерде қолжетімді емес!",
     zip_pin_placeholder: "Пошта индексі/PIN кодын таңдаңыз...",
+    sales_location: "Қай жерден сатып аласыз?",
+    sales_location_country: "Ел",
+    sales_location_state: "Облыс немесе аймақ",
+    sales_location_postal: "Пошта индексі",
+    sales_location_use: "Осы орынды пайдалану",
+    sales_location_saved: "Орын таңдалды",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Менің дүкендерім",
       go_to_admin: "{shop_name} басқару",
       exit_from: "Шығу {shop_name}",
+      logout_failed: "Шығу мүмкін болмады. Қайталап көріңіз.",
       chips: "{chips} Чипсы",
     },
     login_to_shop: "Дүкенге кіріңіз",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Тапсырыс",
 
+    hero: {
+      placed: "Рәсімделді: {date}",
+      items: "{count} тауар | {count} тауар",
+      track: "Сәлемдемені бақылау",
+      cancel_countdown: "Бұл тапсырыстың күші жойылғанға дейін қалған уақыт:",
+      pay: { title: "Төлемді аяқтаңыз", lead: "Тапсырысыңыз сақталды. Қазір төлеңіз, біз оны сатушыға жібереміз." },
+      review: { title: "Тапсырыс қабылданды", lead: "Сатушы тапсырысыңызды қарап жатыр және жақын арада растайды." },
+      confirmed: { title: "Тапсырыс расталды", lead: "Сатушы тапсырысыңызды растады және оны дайындауды бастайды." },
+      preparing: { title: "Тапсырысыңыз дайындалуда", lead: "Сатушы тапсырысыңызды дайындап жатыр." },
+      sent: { title: "Сізге жолда", lead: "Тапсырысыңыз жөнелтілді. Оны төмендегі бақылау мәліметтері арқылы қадағалаңыз." },
+      pickup: { title: "Алып кетуге дайын", lead: "Тапсырысыңыз беру пунктінде сізді күтіп тұр." },
+      pickup_action: "Алып кету мәліметтері",
+      delivered: {
+        title: "Жеткізілді",
+        lead: "Тапсырысыңыз аяқталды. Сатып алғаныңыз үшін рақмет.",
+        lead_dated: "Тапсырысыңыздың жеткізілген күні: {date}.",
+        lead_return: "Талапқа сай тауарларды қайтарудың соңғы күні: {date}.",
+      },
+      cancelled: { title: "Тапсырыстың күші жойылды", lead: "Бұл тапсырыстың күші жойылды." },
+    },
+
+    credit_notes: {
+      title: "Кредиттік ноталар",
+      invoice: "Бастапқы шот-фактура",
+      issued: "Берілді: {date}",
+      full: "Толық қайтарым",
+      partial: "Ішінара қайтарым",
+      preview: "PDF көру",
+      preview_named: "{number} кредиттік нотасының PDF файлын көру",
+      download: "PDF жүктеп алу",
+      download_named: "{number} кредиттік нотасының PDF файлын жүктеп алу",
+      unavailable: "Кредиттік ноталарды жүктеу мүмкін болмады.",
+      denied: "Тапсырысқа осы кіру құқығымен кредиттік ноталар қолжетімсіз.",
+      pdf_unavailable: "Бұл PDF файлын ашу мүмкін болмады. Қайталап көріңіз.",
+      retry: "Қайталау",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Төлем",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Төлеміңізді алдық, бірақ ол әлі түпкілікті ұсталған жоқ.",
       settle_the_earlier_bill_first: "Алдымен бұрынғы шотты төлеңіз!",
+      total: "Барлығы",
+      invoice_pdf: "Шот-фактураны жүктеп алу (PDF)",
+      details: "Төлем мәліметтері",
+      subscribed: "Жазылым белсенді",
+      unsubscribed: "Жазылымның күші жойылды",
+      not_paid_yet: "Әлі төленбеген",
+      by_subscription: "Жазылым арқылы",
+      portal: "Жазылымды басқару",
+      portal_note: "Төлем тарихы, ағымдағы жоспарлар және сақталған төлем әдістері.",
+    },
+    billing: {
+      title: "Шот деректері",
+      tax_id: "Салық нөмірі",
+    },
+    chat: {
+      empty: "Бұл тапсырыс бойынша сұрағыңыз бар ма? Сатушыға осы жерден жазыңыз.",
+      placeholder: "Сатушыға хабарлама жазыңыз",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Қызмет барысы",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Қайтару сұраулары",
+    },
+    files: {
+      scan_note: "Жүктелген файлдарды ашпас бұрын антивируспен тексеріңіз.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Тапсырыстан бас тарту",
+      withdrawn: "Бұл тапсырыстан бас тартылды.",
+      until: "Бұл тапсырыстан бас тартудың соңғы күні: {date}.",
+      expired: "Бұл тапсырыстан бас тарту мерзімі өтіп кетті.",
+      expired_on: "Бұл тапсырыстан бас тарту мерзімі аяқталды: {date}.",
+      no_auto_refund:
+        "Бұл төлем әдісі үшін ақшаны автоматты түрде қайтаруға қолдау көрсетілмейді. Сатушыға хабарласыңыз.",
+      action: "Тапсырыстан бас тарту",
+      confirm_title: "Тапсырыстан бас тартуды растау",
+      confirm_message:
+        "Бұл әрекет төленген соманы толық әрі автоматты түрде қайтаруды сұрайды. Тапсырыс әлі жөнелтілмеген болса, оның күші автоматты түрде жойылады.",
+      confirm_check:
+        "Осы тапсырыстан бас тартып, ақшаны толық қайтаруды сұрайтынымды растаймын.",
+      confirm_action: "Бас тартуды растау",
+      submitted: "Тапсырыстан бас тарту туралы өтініш жіберілді.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Өнімді қабылдауды растаңыз",
       confirm_received_info:
         "Тапсырысты алсаңыз, растау түймесін басыңыз. Қажет болса, растауды алсаңыз, жолдаманы жібере аласыз.",
+      confirm_title: "Тапсырысыңызды алдыңыз ба?",
+      confirm_pickup_title: "Тапсырысыңызды алып кеттіңіз бе?",
+      confirm_auto: "Әйтпесе ол {when} автоматты түрде аяқталады.",
       Recipient: "Алушы",
       bill: "Шот-фактура",
       name: "Аты",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Жеткізілім мерзімі",
       tracking_code: "Бақылау коды",
       tracking_url: "Бақылау URL мекенжайы",
+      copy: "Көшіру",
+      copied: "Көшірілді",
+      track_carrier: "Тасымалдаушы сайтында бақылау",
+      delivered_on: "Жеткізілді: {date}.",
+      picked_up_on: "Алып кетілді: {date}.",
+      cancelled_before_ship:
+        "Бұл тапсырыстың күші жөнелтілмей тұрып жойылды. Ештеңе жеткізілмейді.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Жөнелтілім барысы",
+        pickup_title: "Алып кету барысы",
+        carrier: "Тасымалдаушы",
+        service: "Жеткізу қызметі",
+        courier: "Дүкен курьері",
+        store: "Дүкеннің өз жеткізуі",
+        call_courier: "Курьерге қоңырау шалу",
+        waiting: "Тапсырыс жөнелтілгеннен кейін бақылау мәліметтері осы жерде көрсетіледі.",
+        waiting_pickup:
+          "Тапсырысыңыз алып кетуге дайын болғанда, мұны осы жерден көресіз.",
+        placed: "Тапсырыс рәсімделді",
+        scheduled: "Тасымалдаушының алып кетуі жоспарланды",
+        sent_service: "{carrier} қызметіне тапсырылды",
+        sent_courier: "Курьерге тапсырылды",
+        sent_store: "Жөнелткен: {seller}",
+        ready: "Алып кетуге дайын",
+        ready_note: "Тапсырысыңыз беру пунктінде сізді күтіп тұр.",
+        transit: "Жолда",
+        transit_service:
+          "{carrier} сәлемдемеңізді жеткізіп келеді. Тасымалдаушының жаңа белгілері осы жерде көрсетіледі.",
+        transit_courier: "{carrier} тапсырысыңызбен жолда.",
+        transit_store:
+          "{seller} бұл тапсырысты өзі жеткізеді. Бұл әдісте тікелей бақылау жоқ.",
+        scan: "Тасымалдаушы жаңартуы",
+        cod_paid: "Төлем жеткізу кезінде алынды",
+        delivered: "Жеткізілді",
+        delivered_note: "Алушыға тапсырылды",
+        picked_up: "Алып кетілді",
+        picked_up_note: "Беру пунктінен алынды",
+        returned: "Сатушыға қайтарылды",
+        returned_note: "Сәлемдеме кері жіберілді және сізге жетпеді.",
+        canceled: "Жөнелтілімнің күші жойылды",
+        canceled_note: "Сатушы немесе тасымалдаушы бұл жөнелтілімнің күшін жойды.",
+        next_delivery: "Жеткізу",
+        next_pickup: "Алып кету",
+      },
 
       notifications: {
         confirm_delivery: "Тапсырысыңыз расталды.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Тауардың түпнұсқалығына кепілдік",
       return: "Қайту",
+      return_item: "Тауарды қайтару",
+      customized: "Жекелендірілген",
+      waiting_confirm: "Сатушының осы тауарды растауы күтілуде",
+      returnable_until: "Қайтарудың соңғы күні: {date}",
+      return_requested: "Қайтару сұралды",
+      view_request: "Сұрауды көру",
       table: {
         product: "Өнім атауы",
         count: "Санау",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Тапсырыс қорытындысы",
+    bill_unavailable: "Жалпы соманы есептей алмадық.",
+    retry_bill: "Қайталап көру",
     title: "Кәрзеңке",
     total_price: "Жалпы сома",
     shipping: "Жеткізу құны",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Салық аймағыңызды таңдаңыз",
     },
     same_billing_address: "Төлем ақпараты алушы туралы ақпаратпен бірдей",
+    invoice_recipient: "Шот алушы",
     same_billing_address_desc:
       "Төлем мекенжайы жеткізу мекенжайымен бірдей.",
     custom_billing_info: "Төлем туралы әртүрлі ақпарат",
     custom_billing_info_desc:
       "САЛЫҚ нөмірін енгізіп, шот жіберу үшін басқа мекенжай орнатуға болады.",
     basket_empty: "Себет бос",
+    browse_products: "Сатып алуды жалғастыру",
     extra_shipping_count: "Сіз {count} пакет аласыз.",
     select_location_error:
       "Картадан жөнелтілімді қабылдау орнын тауып, картаның ортасындағы индикаторды басып, алушының нақты мекенжайын анықтаңыз.",
 
     billing_business_desc: "Бұл САЛЫҚ нөмірі бар бизнес шоты.",
     billing_personal_desc: "Бұл жеке шот.",
+    business_vat: {
+      enter_details: "Шот деректерін енгізіңіз",
+      street_address: "Көше мекенжайы",
+      number_hint: "ЕО ҚҚС тексеруі үшін ел префиксін қосыңыз.",
+      verification_details:
+        "Тексеру кезінде ҚҚС нөміріңіз бен компания деректері ЕО ҚҚС ақпарат алмасу жүйесіне (VIES) жіберіледі.",
+      verify: "ҚҚС нөмірін тексеру",
+      complete_details: "Тексеру үшін компанияның тіркелген атауын және толық шот мекенжайын енгізіңіз.",
+      verified: "ҚҚС нөмірі мен компания деректері расталды. Бұл тапсырысқа стандартты салық ережелері қолданылады.",
+      reverse_charge: "ҚҚС расталды. Бұл тапсырыстағы талапқа сай тауарларға ҚҚС-ты кері есептеу қолданылады.",
+      invalid: "ҚҚС нөмірін растау мүмкін болмады. Нөмір мен елді тексеріңіз. Стандартты салық ережелері қолданылады.",
+      unavailable: "ҚҚС тексеруі уақытша қолжетімсіз. Стандартты салық ережелері қолданылады.",
+      identity_unconfirmed: "VIES бұл компания деректерін растай алмады. Тіркелген атау мен мекенжайды тексеріңіз. Стандартты салық ережелері қолданылады.",
+      not_eligible: "Бұл тапсырыс ЕО ҚҚС тексеруіне жатпайды. Стандартты салық ережелері қолданылады.",
+      save_failed: "Шот деректеріндегі өзгерістер сақталмады.",
+      retry_save: "Қайта сақтау",
+    },
 
     no_billing_title: "Есепшот жоқ",
     no_billing_desc: "Төлем мекенжайын бос қалдырыңыз.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Сағат",
     count_input: "Санау",
+    edit_add_ons: "Қосымшаларды өңдеу",
 
     price_changed: "Бағасы өзгерді. жаңа баға:",
     offer: "{count}x тауарды {percent}% жеңілдікпен алыңыз",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Купонды таңдау",
     coupon_code: "Купон коды",
     add_coupon: "Купон қосыңыз",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Сыртқы тапсырысты шығарып алыңыз",
     address_included: "Себет элементтерін бөлісіңіз + Мекенжай",
     address_excluded: "Тек себет элементтерін бөлісіңіз",
+    shared_cart_title: "Сізбен бөлісілген себет",
+    shared_cart_help: "Осы тауарларды қарап шығып, дайын болғанда себетіңізге қосыңыз.",
+    shared_cart_quantity: "Саны: {count}",
+    shared_cart_action: "Менің себетіме қосу",
+    shared_cart_added: "Тауарлар себетіңізге қосылды",
+    shared_cart_add_failed: "Тауарларды қосу мүмкін болмады. Қайталап көріңіз.",
+    shared_cart_unavailable: "Бұл себет сілтемесі қолжетімсіз. Дүкеннен жаңа сілтеме жіберуін сұраңыз.",
   },
 
   /** {@see ProductVariantsView} **/

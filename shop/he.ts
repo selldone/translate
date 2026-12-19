@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "קנייה בחנות",
+    buy_handoff: "המשך לחנות כדי להשלים את הרכישה.",
+    open_image: "פתח את תמונת המוצר",
+    select_media: "בחר מדיה {number}",
+    previous_media: "המדיה הקודמת",
+    next_media: "המדיה הבאה",
+    price_unavailable: "המחיר אינו זמין",
+    price_unavailable_help: "המחיר עבור בחירה זו אינו זמין. פתח את החנות כדי לבדוק את המחיר העדכני.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["גרוע מאוד", "עני", "נוֹרמָלִי", "טוֹב", "מְעוּלֶה"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "כמות לחיוב · {count} {unit}",
+    estimated_total: "סכום משוער",
+    enter_area: "הזן רוחב ואורך",
+    enter_volume: "הזן רוחב, אורך וגובה",
+    check_dimensions: "בדוק את המידות המסומנות",
+    minimum_size: "מינימום לחיוב · {count} {unit}",
+    invalid_dimension: "הזן {range} {unit}",
+    min_dimension: "לפחות {min} {unit}",
+    max_dimension: "לכל היותר {max} {unit}",
+    size_unavailable: "מידה זו חורגת מהכמות הזמינה. בדוק את המידות.",
+    update_size: "עדכן מידה בעגלה",
     waiting_for_availability: "מחכה לזמינות",
     inform_me_when_available: "מחכה לזה?",
     pay_buy: "שלם וקנה",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "מיקוד / PIN",
     zip_pin_not_available_msg: "לא זמין במיקום זה!",
     zip_pin_placeholder: "בחרו קוד מיקוד/PIN...",
+    sales_location: "מאיפה אתה קונה?",
+    sales_location_country: "מדינה",
+    sales_location_state: "מחוז או אזור",
+    sales_location_postal: "מיקוד",
+    sales_location_use: "השתמש במיקום זה",
+    sales_location_saved: "המיקום נבחר",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "החנויות שלי",
       go_to_admin: "נהל את {shop_name}",
       exit_from: "התנתק {shop_name}",
+      logout_failed: "לא ניתן היה להתנתק. נסה שוב.",
       chips: "{chips} אסימונים",
     },
     login_to_shop: "התחבר לחנות",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "להזמין",
 
+    hero: {
+      placed: "בוצעה ב-{date}",
+      items: "{count} פריט | {count} פריטים",
+      track: "מעקב אחר החבילה",
+      cancel_countdown: "הזמן שנותר עד לביטול ההזמנה:",
+      pay: { title: "השלם את התשלום", lead: "ההזמנה שלך נשמרה. שלם עכשיו ואנחנו נעביר אותה למוכר." },
+      review: { title: "ההזמנה התקבלה", lead: "המוכר בודק את ההזמנה שלך ויאשר אותה בקרוב." },
+      confirmed: { title: "ההזמנה אושרה", lead: "המוכר אישר את ההזמנה שלך ויתחיל להכין אותה." },
+      preparing: { title: "ההזמנה שלך בהכנה", lead: "המוכר מכין את ההזמנה שלך." },
+      sent: { title: "בדרך אליך", lead: "ההזמנה שלך נשלחה. עקוב אחריה באמצעות פרטי המעקב שלמטה." },
+      pickup: { title: "מוכנה לאיסוף", lead: "ההזמנה שלך ממתינה לך בנקודת האיסוף." },
+      pickup_action: "פרטי האיסוף",
+      delivered: {
+        title: "נמסרה",
+        lead: "ההזמנה שלך הושלמה. תודה על הרכישה.",
+        lead_dated: "ההזמנה שלך נמסרה ב-{date}.",
+        lead_return: "ניתן להחזיר פריטים מתאימים עד {date}.",
+      },
+      cancelled: { title: "ההזמנה בוטלה", lead: "הזמנה זו בוטלה." },
+    },
+
+    credit_notes: {
+      title: "הודעות זיכוי",
+      invoice: "החשבונית המקורית",
+      issued: "הונפקה ב-{date}",
+      full: "החזר מלא",
+      partial: "החזר חלקי",
+      preview: "הצג PDF",
+      preview_named: "הצג PDF של הודעת זיכוי {number}",
+      download: "הורד PDF",
+      download_named: "הורד PDF של הודעת זיכוי {number}",
+      unavailable: "לא ניתן היה לטעון את הודעות הזיכוי.",
+      denied: "הודעות הזיכוי אינן זמינות בגישה זו להזמנה.",
+      pdf_unavailable: "לא ניתן היה לפתוח את קובץ ה-PDF. נסה שוב.",
+      retry: "נסה שוב",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "תַשְׁלוּם",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "קיבלנו את התשלום שלך, אך הוא עדיין לא נקלט סופית.",
       settle_the_earlier_bill_first: "יש להסדיר קודם את החשבון הקודם!",
+      total: "סה״כ",
+      invoice_pdf: "הורד חשבונית (PDF)",
+      details: "פרטי התשלום",
+      subscribed: "המנוי פעיל",
+      unsubscribed: "המנוי בוטל",
+      not_paid_yet: "טרם שולם",
+      by_subscription: "באמצעות מנוי",
+      portal: "ניהול המנוי",
+      portal_note: "היסטוריית חיובים, תוכניות נוכחיות ואמצעי תשלום שמורים.",
+    },
+    billing: {
+      title: "פרטי חיוב",
+      tax_id: "מספר מזהה מס",
+    },
+    chat: {
+      empty: "יש לך שאלות על ההזמנה? שלח כאן הודעה למוכר.",
+      placeholder: "כתוב הודעה למוכר",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "התקדמות השירות",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "בקשות החזרה",
+    },
+    files: {
+      scan_note: "סרוק קבצים שהורדת באנטי-וירוס לפני שתפתח אותם.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ביטול עסקה",
+      withdrawn: "בוצע ביטול עסקה להזמנה זו.",
+      until: "ניתן לבטל את העסקה עד {date}.",
+      expired: "תקופת ביטול העסקה להזמנה זו הסתיימה.",
+      expired_on: "תקופת ביטול העסקה להזמנה זו הסתיימה ב-{date}.",
+      no_auto_refund:
+        "אמצעי תשלום זה אינו תומך בהחזר אוטומטי. פנה למוכר.",
+      action: "בטל עסקה",
+      confirm_title: "אישור ביטול עסקה",
+      confirm_message:
+        "פעולה זו מבקשת החזר אוטומטי מלא של הסכום ששולם. אם ההזמנה טרם נשלחה, היא תבוטל אוטומטית.",
+      confirm_check:
+        "אני מאשר שברצוני לבטל הזמנה זו ולבקש החזר מלא.",
+      confirm_action: "אשר ביטול",
+      submitted: "בקשת ביטול העסקה נשלחה.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "אשר את קבלת המוצר",
       confirm_received_info:
         "לחץ על כפתור האישור אם קיבלת את ההזמנה. במידת הצורך, תוכל להגיש הפניה אם תקבל אישור.",
+      confirm_title: "קיבלת את ההזמנה?",
+      confirm_pickup_title: "אספת את ההזמנה?",
+      confirm_auto: "אחרת היא תושלם אוטומטית {when}.",
       Recipient: "מקבל",
       bill: "חשבונית",
       name: "שֵׁם",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "זמן משלוח",
       tracking_code: "קוד מעקב",
       tracking_url: "כתובת אתר למעקב",
+      copy: "העתק",
+      copied: "הועתק",
+      track_carrier: "מעקב באתר חברת השילוח",
+      delivered_on: "נמסרה ב-{date}.",
+      picked_up_on: "נאספה ב-{date}.",
+      cancelled_before_ship:
+        "הזמנה זו בוטלה לפני שנשלחה. דבר לא יימסר.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "עדכוני משלוח",
+        pickup_title: "עדכוני איסוף",
+        carrier: "נשלח באמצעות",
+        service: "שירות משלוחים",
+        courier: "שליח החנות",
+        store: "משלוח על ידי החנות",
+        call_courier: "התקשר לשליח",
+        waiting: "עדכוני המעקב יופיעו כאן לאחר שההזמנה תישלח.",
+        waiting_pickup:
+          "כאן תראה מתי ההזמנה שלך מוכנה לאיסוף.",
+        placed: "ההזמנה בוצעה",
+        scheduled: "נקבע איסוף על ידי חברת השילוח",
+        sent_service: "נמסרה ל-{carrier}",
+        sent_courier: "נמסרה לשליח",
+        sent_store: "נשלחה על ידי {seller}",
+        ready: "מוכנה לאיסוף",
+        ready_note: "ההזמנה שלך ממתינה לך בנקודת האיסוף.",
+        transit: "בדרך",
+        transit_service:
+          "{carrier} מוביל את החבילה שלך. סריקות חדשות של חברת השילוח יופיעו כאן.",
+        transit_courier: "{carrier} בדרך אליך עם ההזמנה.",
+        transit_store:
+          "{seller} מוסר את ההזמנה בעצמו. לשיטה זו אין מעקב בזמן אמת.",
+        scan: "עדכון מחברת השילוח",
+        cod_paid: "התשלום נגבה במסירה",
+        delivered: "נמסרה",
+        delivered_note: "נמסרה לנמען",
+        picked_up: "נאספה",
+        picked_up_note: "נאספה בנקודת האיסוף",
+        returned: "הוחזרה למוכר",
+        returned_note: "החבילה הוחזרה ולא הגיעה אליך.",
+        canceled: "המשלוח בוטל",
+        canceled_note: "המוכר או חברת השילוח ביטלו את המשלוח.",
+        next_delivery: "מסירה",
+        next_pickup: "איסוף",
+      },
 
       notifications: {
         confirm_delivery: "ההזמנה שלך מאושרת.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "הבטחה למקוריות הסחורה",
       return: "לַחֲזוֹר",
+      return_item: "החזר פריט",
+      customized: "מותאם אישית",
+      waiting_confirm: "ממתין לאישור המוכר לפריט זה",
+      returnable_until: "ניתן להחזרה עד {date}",
+      return_requested: "התבקשה החזרה",
+      view_request: "הצג בקשה",
       table: {
         product: "שם מוצר",
         count: "לספור",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "סיכום הזמנה",
+    bill_unavailable: "לא הצלחנו לחשב את הסכום הכולל.",
+    retry_bill: "נסה שוב",
     title: "עגלת קניות",
     total_price: "הכמות הכוללת",
     shipping: "מחיר משלוח",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "בחר את אזור המס שלך",
     },
     same_billing_address: "פרטי חיוב זהים לפרטי הנמען",
+    invoice_recipient: "נמען החשבונית",
     same_billing_address_desc:
       "הכתובת לחיוב זהה לכתובת המשלוח.",
     custom_billing_info: "פרטי חיוב שונים",
     custom_billing_info_desc:
       "אתה יכול להזין את מספר המס שלך ולהגדיר כתובת אחרת לחיוב.",
     basket_empty: "הסל ריק",
+    browse_products: "המשך בקניות",
     extra_shipping_count: "תקבל {count} חבילות.",
     select_location_error:
       "מצא את מקום קבלת המשלוח במפה ולחץ על המחוון באמצע המפה כדי לקבוע את כתובתו המדויקת של הנמען.",
 
     billing_business_desc: "זה חשבון עסקי עם מספר מס.",
     billing_personal_desc: "זה חשבון אישי.",
+    business_vat: {
+      enter_details: "הזן פרטי חיוב",
+      street_address: "כתובת רחוב",
+      number_hint: "לאימות מע״מ באיחוד האירופי, כלול את קידומת המדינה.",
+      verification_details:
+        "האימות שולח את מספר המע״מ ופרטי העסק שלך למערכת חילופי המידע על מע״מ של האיחוד האירופי (VIES).",
+      verify: "אמת מספר מע״מ",
+      complete_details: "הזן את השם הרשום של העסק ואת כתובת החיוב המלאה כדי לבצע אימות.",
+      verified: "מספר המע״מ ופרטי העסק אומתו. על הזמנה זו חלים כללי המס הרגילים.",
+      reverse_charge: "המע״מ אומת. מנגנון החיוב ההפוך חל על הפריטים הזכאים בהזמנה זו.",
+      invalid: "לא ניתן היה לאמת את מספר המע״מ. בדוק את המספר ואת המדינה. חלים כללי המס הרגילים.",
+      unavailable: "אימות מע״מ אינו זמין כרגע. חלים כללי המס הרגילים.",
+      identity_unconfirmed: "מערכת VIES לא הצליחה לאשר את פרטי העסק. בדוק את השם והכתובת הרשומים. חלים כללי המס הרגילים.",
+      not_eligible: "הזמנה זו אינה זכאית לאימות מע״מ באיחוד האירופי. חלים כללי המס הרגילים.",
+      save_failed: "לא ניתן היה לשמור את השינויים בפרטי החיוב.",
+      retry_save: "נסה לשמור שוב",
+    },
 
     no_billing_title: "אין חיוב",
     no_billing_desc: "השאר את כתובת החיוב ריקה.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "איקס",
     lead_unit: "שָׁעָה",
     count_input: "לספור",
+    edit_add_ons: "ערוך תוספות",
 
     price_changed: "המחיר השתנה. מחיר חדש:",
     offer: "קבל {count}x פריט ב-%{percent} הנחה",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "בחר קופון",
     coupon_code: "קוד קופון",
     add_coupon: "הוסף קופון",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "אחזר הזמנה חיצונית",
     address_included: "שתף פריטי סל + כתובת",
     address_excluded: "שתף רק פריטי סל",
+    shared_cart_title: "העגלה ששותפה איתך",
+    shared_cart_help: "עיין במוצרים אלה והוסף אותם לעגלה שלך כשתהיה מוכן.",
+    shared_cart_quantity: "כמות: {count}",
+    shared_cart_action: "הוסף לעגלה שלי",
+    shared_cart_added: "הפריטים נוספו לעגלה שלך",
+    shared_cart_add_failed: "לא ניתן היה להוסיף את הפריטים. נסה שוב.",
+    shared_cart_unavailable: "קישור העגלה הזה אינו זמין. בקש מהחנות לשלוח לך קישור חדש.",
   },
 
   /** {@see ProductVariantsView} **/

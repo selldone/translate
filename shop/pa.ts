@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "ਸਟੋਰ ਵਿੱਚ ਖਰੀਦੋ",
+    buy_handoff: "ਆਪਣੀ ਖਰੀਦ ਪੂਰੀ ਕਰਨ ਲਈ ਸਟੋਰ ’ਤੇ ਜਾਓ।",
+    open_image: "ਉਤਪਾਦ ਦੀ ਤਸਵੀਰ ਖੋਲ੍ਹੋ",
+    select_media: "ਮੀਡੀਆ {number} ਚੁਣੋ",
+    previous_media: "ਪਿਛਲਾ ਮੀਡੀਆ",
+    next_media: "ਅਗਲਾ ਮੀਡੀਆ",
+    price_unavailable: "ਕੀਮਤ ਉਪਲਬਧ ਨਹੀਂ",
+    price_unavailable_help: "ਇਸ ਚੋਣ ਦੀ ਕੀਮਤ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਮੌਜੂਦਾ ਕੀਮਤ ਦੇਖਣ ਲਈ ਸਟੋਰ ਖੋਲ੍ਹੋ।",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["ਬਹੁਤ ਗਰੀਬ", "ਗਰੀਬ", "ਸਧਾਰਣ", "ਚੰਗਾ", "ਸ਼ਾਨਦਾਰ"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "ਬਿੱਲ ਕੀਤੀ ਜਾਣ ਵਾਲੀ ਮਾਤਰਾ · {count} {unit}",
+    estimated_total: "ਅੰਦਾਜ਼ਨ ਕੁੱਲ",
+    enter_area: "ਚੌੜਾਈ ਅਤੇ ਲੰਬਾਈ ਦਰਜ ਕਰੋ",
+    enter_volume: "ਚੌੜਾਈ, ਲੰਬਾਈ ਅਤੇ ਉਚਾਈ ਦਰਜ ਕਰੋ",
+    check_dimensions: "ਨਿਸ਼ਾਨਬੱਧ ਮਾਪ ਜਾਂਚੋ",
+    minimum_size: "ਘੱਟੋ-ਘੱਟ ਬਿਲਿੰਗ · {count} {unit}",
+    invalid_dimension: "{range} {unit} ਦਰਜ ਕਰੋ",
+    min_dimension: "ਘੱਟੋ-ਘੱਟ {min} {unit}",
+    max_dimension: "ਵੱਧ ਤੋਂ ਵੱਧ {max} {unit}",
+    size_unavailable: "ਇਹ ਆਕਾਰ ਉਪਲਬਧ ਮਾਤਰਾ ਤੋਂ ਬਾਹਰ ਹੈ। ਮਾਪ ਜਾਂਚੋ।",
+    update_size: "ਕਾਰਟ ਵਿੱਚ ਆਕਾਰ ਅੱਪਡੇਟ ਕਰੋ",
     waiting_for_availability: "ਉਪਲਬਧਤਾ ਦੀ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ",
     inform_me_when_available: "ਇਸ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹੋ?",
     pay_buy: "ਭੁਗਤਾਨ ਕਰੋ ਅਤੇ ਖਰੀਦੋ",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "ਇਸ ਸਥਾਨ ’ਤੇ ਉਪਲਬਧ ਨਹੀਂ!",
     zip_pin_placeholder: "ZIP/PIN ਕੋਡ ਚੁਣੋ...",
+    sales_location: "ਤੁਸੀਂ ਕਿੱਥੋਂ ਖਰੀਦ ਰਹੇ ਹੋ?",
+    sales_location_country: "ਦੇਸ਼",
+    sales_location_state: "ਰਾਜ ਜਾਂ ਖੇਤਰ",
+    sales_location_postal: "ਪਿੰਨ ਜਾਂ ਪੋਸਟਲ ਕੋਡ",
+    sales_location_use: "ਇਹ ਟਿਕਾਣਾ ਵਰਤੋ",
+    sales_location_saved: "ਟਿਕਾਣਾ ਚੁਣਿਆ ਗਿਆ",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "ਮੇਰੇ ਸਟੋਰ",
       go_to_admin: "{shop_name} ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
       exit_from: "ਲੌਗਆਊਟ {shop_name}",
+      logout_failed: "ਲੌਗ ਆਊਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
       chips: "{chips} ਚਿਪਸ",
     },
     login_to_shop: "ਸਟੋਰ ਵਿੱਚ ਲੌਗਇਨ ਕਰੋ",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "ਆਰਡਰ",
 
+    hero: {
+      placed: "{date} ਨੂੰ ਆਰਡਰ ਕੀਤਾ",
+      items: "{count} ਆਈਟਮ | {count} ਆਈਟਮਾਂ",
+      track: "ਪੈਕੇਜ ਟ੍ਰੈਕ ਕਰੋ",
+      cancel_countdown: "ਇਹ ਆਰਡਰ ਰੱਦ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਬਾਕੀ ਸਮਾਂ:",
+      pay: { title: "ਆਪਣਾ ਭੁਗਤਾਨ ਪੂਰਾ ਕਰੋ", lead: "ਤੁਹਾਡਾ ਆਰਡਰ ਸੁਰੱਖਿਅਤ ਹੋ ਗਿਆ ਹੈ। ਹੁਣੇ ਭੁਗਤਾਨ ਕਰੋ ਅਤੇ ਅਸੀਂ ਇਸਨੂੰ ਵਿਕਰੇਤਾ ਨੂੰ ਭੇਜ ਦਿਆਂਗੇ।" },
+      review: { title: "ਆਰਡਰ ਪ੍ਰਾਪਤ ਹੋਇਆ", lead: "ਵਿਕਰੇਤਾ ਤੁਹਾਡੇ ਆਰਡਰ ਦੀ ਸਮੀਖਿਆ ਕਰ ਰਿਹਾ ਹੈ ਅਤੇ ਜਲਦੀ ਹੀ ਇਸਦੀ ਪੁਸ਼ਟੀ ਕਰੇਗਾ।" },
+      confirmed: { title: "ਆਰਡਰ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ", lead: "ਵਿਕਰੇਤਾ ਨੇ ਤੁਹਾਡੇ ਆਰਡਰ ਦੀ ਪੁਸ਼ਟੀ ਕਰ ਦਿੱਤੀ ਹੈ ਅਤੇ ਇਸਨੂੰ ਤਿਆਰ ਕਰਨਾ ਸ਼ੁਰੂ ਕਰੇਗਾ।" },
+      preparing: { title: "ਤੁਹਾਡਾ ਆਰਡਰ ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ", lead: "ਵਿਕਰੇਤਾ ਤੁਹਾਡਾ ਆਰਡਰ ਤਿਆਰ ਕਰ ਰਿਹਾ ਹੈ।" },
+      sent: { title: "ਤੁਹਾਡੇ ਵੱਲ ਆ ਰਿਹਾ ਹੈ", lead: "ਤੁਹਾਡਾ ਆਰਡਰ ਭੇਜ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਹੇਠਾਂ ਦਿੱਤੇ ਟ੍ਰੈਕਿੰਗ ਵੇਰਵਿਆਂ ਨਾਲ ਇਸਨੂੰ ਟ੍ਰੈਕ ਕਰੋ।" },
+      pickup: { title: "ਪਿਕਅੱਪ ਲਈ ਤਿਆਰ", lead: "ਤੁਹਾਡਾ ਆਰਡਰ ਪਿਕਅੱਪ ਪੁਆਇੰਟ ’ਤੇ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ।" },
+      pickup_action: "ਪਿਕਅੱਪ ਵੇਰਵੇ",
+      delivered: {
+        title: "ਡਿਲੀਵਰ ਹੋ ਗਿਆ",
+        lead: "ਤੁਹਾਡਾ ਆਰਡਰ ਪੂਰਾ ਹੋ ਗਿਆ ਹੈ। ਖਰੀਦਦਾਰੀ ਲਈ ਧੰਨਵਾਦ।",
+        lead_dated: "ਤੁਹਾਡਾ ਆਰਡਰ {date} ਨੂੰ ਡਿਲੀਵਰ ਹੋਇਆ।",
+        lead_return: "ਯੋਗ ਆਈਟਮਾਂ {date} ਤੱਕ ਵਾਪਸ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।",
+      },
+      cancelled: { title: "ਆਰਡਰ ਰੱਦ ਹੋਇਆ", lead: "ਇਹ ਆਰਡਰ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ ਸੀ।" },
+    },
+
+    credit_notes: {
+      title: "ਕ੍ਰੈਡਿਟ ਨੋਟ",
+      invoice: "ਮੂਲ ਇਨਵੌਇਸ",
+      issued: "{date} ਨੂੰ ਜਾਰੀ",
+      full: "ਪੂਰਾ ਰਿਫੰਡ",
+      partial: "ਅੰਸ਼ਕ ਰਿਫੰਡ",
+      preview: "PDF ਦੇਖੋ",
+      preview_named: "ਕ੍ਰੈਡਿਟ ਨੋਟ {number} ਦੀ PDF ਦੇਖੋ",
+      download: "PDF ਡਾਊਨਲੋਡ ਕਰੋ",
+      download_named: "ਕ੍ਰੈਡਿਟ ਨੋਟ {number} ਦੀ PDF ਡਾਊਨਲੋਡ ਕਰੋ",
+      unavailable: "ਕ੍ਰੈਡਿਟ ਨੋਟ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੇ।",
+      denied: "ਇਸ ਆਰਡਰ ਪਹੁੰਚ ਨਾਲ ਕ੍ਰੈਡਿਟ ਨੋਟ ਉਪਲਬਧ ਨਹੀਂ ਹਨ।",
+      pdf_unavailable: "ਇਹ PDF ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+      retry: "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ਭੁਗਤਾਨ",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "ਸਾਨੂੰ ਤੁਹਾਡਾ ਭੁਗਤਾਨ ਮਿਲ ਗਿਆ ਹੈ, ਪਰ ਇਹ ਹਾਲੇ ਪੁਸ਼ਟੀਤ ਨਹੀਂ ਹੋਇਆ।",
       settle_the_earlier_bill_first: "ਪਹਿਲਾਂ ਪਿਛਲਾ ਬਿੱਲ ਨਿਪਟਾਓ!",
+      total: "ਕੁੱਲ",
+      invoice_pdf: "ਇਨਵੌਇਸ ਡਾਊਨਲੋਡ ਕਰੋ (PDF)",
+      details: "ਭੁਗਤਾਨ ਵੇਰਵੇ",
+      subscribed: "ਗਾਹਕੀ ਸਰਗਰਮ",
+      unsubscribed: "ਗਾਹਕੀ ਰੱਦ",
+      not_paid_yet: "ਅਜੇ ਭੁਗਤਾਨ ਨਹੀਂ ਹੋਇਆ",
+      by_subscription: "ਗਾਹਕੀ ਰਾਹੀਂ",
+      portal: "ਗਾਹਕੀ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
+      portal_note: "ਬਿਲਿੰਗ ਇਤਿਹਾਸ, ਮੌਜੂਦਾ ਪਲਾਨ ਅਤੇ ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਭੁਗਤਾਨ ਤਰੀਕੇ।",
+    },
+    billing: {
+      title: "ਬਿਲਿੰਗ ਵੇਰਵੇ",
+      tax_id: "ਟੈਕਸ ID",
+    },
+    chat: {
+      empty: "ਇਸ ਆਰਡਰ ਬਾਰੇ ਸਵਾਲ ਹਨ? ਇੱਥੇ ਵਿਕਰੇਤਾ ਨੂੰ ਸੁਨੇਹਾ ਭੇਜੋ।",
+      placeholder: "ਵਿਕਰੇਤਾ ਨੂੰ ਸੁਨੇਹਾ ਲਿਖੋ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "ਸੇਵਾ ਦੀ ਪ੍ਰਗਤੀ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "ਵਾਪਸੀ ਬੇਨਤੀਆਂ",
+    },
+    files: {
+      scan_note: "ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹਨਾਂ ਨੂੰ ਆਪਣੇ ਐਂਟੀਵਾਇਰਸ ਨਾਲ ਸਕੈਨ ਕਰੋ।",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ਆਰਡਰ ਵਾਪਸ ਲੈਣਾ",
+      withdrawn: "ਇਹ ਆਰਡਰ ਵਾਪਸ ਲੈ ਲਿਆ ਗਿਆ ਹੈ।",
+      until: "ਤੁਸੀਂ {date} ਤੱਕ ਇਹ ਆਰਡਰ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ।",
+      expired: "ਇਸ ਆਰਡਰ ਨੂੰ ਵਾਪਸ ਲੈਣ ਦੀ ਮਿਆਦ ਖਤਮ ਹੋ ਗਈ ਹੈ।",
+      expired_on: "ਇਸ ਆਰਡਰ ਨੂੰ ਵਾਪਸ ਲੈਣ ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੋ ਗਈ।",
+      no_auto_refund:
+        "ਇਸ ਭੁਗਤਾਨ ਤਰੀਕੇ ਲਈ ਆਟੋਮੈਟਿਕ ਰਿਫੰਡ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਵਿਕਰੇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+      action: "ਆਰਡਰ ਵਾਪਸ ਲਓ",
+      confirm_title: "ਆਰਡਰ ਵਾਪਸ ਲੈਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+      confirm_message:
+        "ਇਸ ਨਾਲ ਭੁਗਤਾਨ ਕੀਤੀ ਰਕਮ ਦੇ ਪੂਰੇ ਆਟੋਮੈਟਿਕ ਰਿਫੰਡ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਜਾਵੇਗੀ। ਜੇਕਰ ਆਰਡਰ ਅਜੇ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ, ਤਾਂ ਇਹ ਆਪਣੇ-ਆਪ ਰੱਦ ਹੋ ਜਾਵੇਗਾ।",
+      confirm_check:
+        "ਹਾਂ, ਮੈਨੂੰ ਇਹ ਆਰਡਰ ਵਾਪਸ ਲੈਣਾ ਹੈ ਅਤੇ ਪੂਰੇ ਰਿਫੰਡ ਦੀ ਬੇਨਤੀ ਕਰਨੀ ਹੈ।",
+      confirm_action: "ਵਾਪਸ ਲੈਣ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+      submitted: "ਆਰਡਰ ਵਾਪਸ ਲੈਣ ਦੀ ਬੇਨਤੀ ਦਰਜ ਹੋ ਗਈ ਹੈ।",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "ਉਤਪਾਦ ਦੀ ਰਸੀਦ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
       confirm_received_info:
         "ਜੇਕਰ ਤੁਹਾਨੂੰ ਆਰਡਰ ਪ੍ਰਾਪਤ ਹੋਇਆ ਹੈ ਤਾਂ ਪੁਸ਼ਟੀਕਰਨ ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ। ਜੇਕਰ ਲੋੜ ਹੋਵੇ, ਤਾਂ ਤੁਸੀਂ ਪੁਸ਼ਟੀਕਰਨ ਪ੍ਰਾਪਤ ਕਰਨ 'ਤੇ ਇੱਕ ਰੈਫਰਲ ਜਮ੍ਹਾ ਕਰ ਸਕੋਗੇ।",
+      confirm_title: "ਤੁਹਾਨੂੰ ਆਪਣਾ ਆਰਡਰ ਮਿਲ ਗਿਆ?",
+      confirm_pickup_title: "ਆਪਣਾ ਆਰਡਰ ਲੈ ਲਿਆ?",
+      confirm_auto: "ਨਹੀਂ ਤਾਂ ਇਹ {when} ਆਪਣੇ-ਆਪ ਪੂਰਾ ਹੋ ਜਾਵੇਗਾ।",
       Recipient: "ਪ੍ਰਾਪਤਕਰਤਾ",
       bill: "ਚਲਾਨ",
       name: "ਨਾਮ",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "ਅਦਾਇਗੀ ਸਮਾਂ",
       tracking_code: "ਟਰੈਕਿੰਗ ਕੋਡ",
       tracking_url: "ਟਰੈਕਿੰਗ ਯੂਆਰਐਲ",
+      copy: "ਕਾਪੀ ਕਰੋ",
+      copied: "ਕਾਪੀ ਹੋ ਗਿਆ",
+      track_carrier: "ਕੈਰੀਅਰ ਦੀ ਸਾਈਟ ’ਤੇ ਟ੍ਰੈਕ ਕਰੋ",
+      delivered_on: "{date} ਨੂੰ ਡਿਲੀਵਰ ਹੋਇਆ।",
+      picked_up_on: "{date} ਨੂੰ ਲਿਆ ਗਿਆ।",
+      cancelled_before_ship:
+        "ਇਹ ਆਰਡਰ ਭੇਜੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ ਸੀ। ਕੁਝ ਵੀ ਡਿਲੀਵਰ ਨਹੀਂ ਕੀਤਾ ਜਾਵੇਗਾ।",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "ਸ਼ਿਪਮੈਂਟ ਅੱਪਡੇਟ",
+        pickup_title: "ਪਿਕਅੱਪ ਅੱਪਡੇਟ",
+        carrier: "ਸ਼ਿਪਿੰਗ ਕੈਰੀਅਰ",
+        service: "ਸ਼ਿਪਿੰਗ ਸੇਵਾ",
+        courier: "ਸਟੋਰ ਕੋਰੀਅਰ",
+        store: "ਸਟੋਰ ਡਿਲੀਵਰੀ",
+        call_courier: "ਕੋਰੀਅਰ ਨੂੰ ਕਾਲ ਕਰੋ",
+        waiting: "ਆਰਡਰ ਭੇਜੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਟ੍ਰੈਕਿੰਗ ਅੱਪਡੇਟ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ।",
+        waiting_pickup:
+          "ਜਦੋਂ ਤੁਹਾਡਾ ਆਰਡਰ ਪਿਕਅੱਪ ਲਈ ਤਿਆਰ ਹੋਵੇਗਾ, ਤੁਸੀਂ ਇੱਥੇ ਦੇਖ ਸਕੋਗੇ।",
+        placed: "ਆਰਡਰ ਕੀਤਾ ਗਿਆ",
+        scheduled: "ਕੈਰੀਅਰ ਪਿਕਅੱਪ ਤੈਅ",
+        sent_service: "{carrier} ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ",
+        sent_courier: "ਕੋਰੀਅਰ ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ",
+        sent_store: "{seller} ਵੱਲੋਂ ਭੇਜਿਆ ਗਿਆ",
+        ready: "ਪਿਕਅੱਪ ਲਈ ਤਿਆਰ",
+        ready_note: "ਤੁਹਾਡਾ ਆਰਡਰ ਪਿਕਅੱਪ ਪੁਆਇੰਟ ’ਤੇ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ।",
+        transit: "ਰਸਤੇ ਵਿੱਚ",
+        transit_service:
+          "{carrier} ਤੁਹਾਡਾ ਪੈਕੇਜ ਲਿਆ ਰਿਹਾ ਹੈ। ਕੈਰੀਅਰ ਦੇ ਨਵੇਂ ਸਕੈਨ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ।",
+        transit_courier: "{carrier} ਤੁਹਾਡਾ ਆਰਡਰ ਲੈ ਕੇ ਰਸਤੇ ਵਿੱਚ ਹੈ।",
+        transit_store:
+          "{seller} ਇਹ ਆਰਡਰ ਖੁਦ ਡਿਲੀਵਰ ਕਰਦਾ ਹੈ। ਇਸ ਤਰੀਕੇ ਵਿੱਚ ਲਾਈਵ ਟ੍ਰੈਕਿੰਗ ਨਹੀਂ ਹੈ।",
+        scan: "ਕੈਰੀਅਰ ਅੱਪਡੇਟ",
+        cod_paid: "ਡਿਲੀਵਰੀ ’ਤੇ ਭੁਗਤਾਨ ਲਿਆ ਗਿਆ",
+        delivered: "ਡਿਲੀਵਰ ਹੋ ਗਿਆ",
+        delivered_note: "ਪ੍ਰਾਪਤਕਰਤਾ ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ",
+        picked_up: "ਲੈ ਲਿਆ ਗਿਆ",
+        picked_up_note: "ਪਿਕਅੱਪ ਪੁਆਇੰਟ ਤੋਂ ਲਿਆ ਗਿਆ",
+        returned: "ਵਿਕਰੇਤਾ ਨੂੰ ਵਾਪਸ ਭੇਜਿਆ ਗਿਆ",
+        returned_note: "ਪੈਕੇਜ ਵਾਪਸ ਭੇਜ ਦਿੱਤਾ ਗਿਆ ਅਤੇ ਤੁਹਾਡੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਿਆ।",
+        canceled: "ਸ਼ਿਪਮੈਂਟ ਰੱਦ",
+        canceled_note: "ਵਿਕਰੇਤਾ ਜਾਂ ਕੈਰੀਅਰ ਨੇ ਇਹ ਸ਼ਿਪਮੈਂਟ ਰੱਦ ਕਰ ਦਿੱਤੀ।",
+        next_delivery: "ਡਿਲੀਵਰੀ",
+        next_pickup: "ਪਿਕਅੱਪ",
+      },
 
       notifications: {
         confirm_delivery: "ਤੁਹਾਡੇ ਆਰਡਰ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ ਹੈ।",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "ਮਾਲ ਦੀ ਮੌਲਿਕਤਾ ਦੀ ਗਰੰਟੀ",
       return: "ਵਾਪਸੀ",
+      return_item: "ਆਈਟਮ ਵਾਪਸ ਕਰੋ",
+      customized: "ਕਸਟਮਾਈਜ਼ ਕੀਤਾ",
+      waiting_confirm: "ਵਿਕਰੇਤਾ ਵੱਲੋਂ ਇਸ ਆਈਟਮ ਦੀ ਪੁਸ਼ਟੀ ਦੀ ਉਡੀਕ",
+      returnable_until: "{date} ਤੱਕ ਵਾਪਸੀਯੋਗ",
+      return_requested: "ਵਾਪਸੀ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਗਈ",
+      view_request: "ਬੇਨਤੀ ਦੇਖੋ",
       table: {
         product: "ਉਤਪਾਦ ਦਾ ਨਾਮ",
         count: "ਗਿਣਤੀ",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "ਆਰਡਰ ਦਾ ਸਾਰ",
+    bill_unavailable: "ਅਸੀਂ ਤੁਹਾਡੇ ਕੁੱਲ ਦੀ ਗਣਨਾ ਨਹੀਂ ਕਰ ਸਕੇ।",
+    retry_bill: "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
     title: "ਖਰੀਦਾਰੀ ਠੇਲ੍ਹਾ",
     total_price: "ਕੁੱਲ ਮਾਤਰਾ",
     shipping: "ਸ਼ਿਪਿੰਗ ਦੀ ਲਾਗਤ",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "ਆਪਣਾ ਟੈਕਸ ਖੇਤਰ ਚੁਣੋ",
     },
     same_billing_address: "ਬਿਲਿੰਗ ਜਾਣਕਾਰੀ ਪ੍ਰਾਪਤਕਰਤਾ ਦੀ ਜਾਣਕਾਰੀ ਦੇ ਸਮਾਨ ਹੈ",
+    invoice_recipient: "ਇਨਵੌਇਸ ਪ੍ਰਾਪਤਕਰਤਾ",
     same_billing_address_desc:
       "ਬਿਲਿੰਗ ਪਤਾ ਸ਼ਿਪਿੰਗ ਪਤੇ ਦੇ ਸਮਾਨ ਹੈ।",
     custom_billing_info: "ਵੱਖਰੀ ਬਿਲਿੰਗ ਜਾਣਕਾਰੀ",
     custom_billing_info_desc:
       "ਤੁਸੀਂ ਆਪਣਾ ਟੈਕਸ ਨੰਬਰ ਦਰਜ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਬਿਲਿੰਗ ਲਈ ਇੱਕ ਵੱਖਰਾ ਪਤਾ ਸੈੱਟ ਕਰ ਸਕਦੇ ਹੋ।",
     basket_empty: "ਟੋਕਰੀ ਖਾਲੀ ਹੈ",
+    browse_products: "ਖਰੀਦਦਾਰੀ ਜਾਰੀ ਰੱਖੋ",
     extra_shipping_count: "ਤੁਹਾਨੂੰ {count} ਪੈਕੇਜ ਪ੍ਰਾਪਤ ਹੋਣਗੇ।",
     select_location_error:
       "ਨਕਸ਼ੇ 'ਤੇ ਮਾਲ ਦੀ ਰਸੀਦ ਦਾ ਸਥਾਨ ਲੱਭੋ ਅਤੇ ਪ੍ਰਾਪਤਕਰਤਾ ਦਾ ਸਹੀ ਪਤਾ ਨਿਰਧਾਰਤ ਕਰਨ ਲਈ ਨਕਸ਼ੇ ਦੇ ਵਿਚਕਾਰ ਸੂਚਕ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
 
     billing_business_desc: "ਇਹ ਟੈਕਸ ਨੰਬਰ ਵਾਲਾ ਕਾਰੋਬਾਰੀ ਖਾਤਾ ਹੈ।",
     billing_personal_desc: "ਇਹ ਇੱਕ ਨਿੱਜੀ ਖਾਤਾ ਹੈ।",
+    business_vat: {
+      enter_details: "ਬਿਲਿੰਗ ਵੇਰਵੇ ਦਰਜ ਕਰੋ",
+      street_address: "ਗਲੀ ਦਾ ਪਤਾ",
+      number_hint: "EU ਵੈਟ ਤਸਦੀਕ ਲਈ ਦੇਸ਼ ਦਾ ਪ੍ਰੀਫਿਕਸ ਸ਼ਾਮਲ ਕਰੋ।",
+      verification_details:
+        "ਤਸਦੀਕ ਕਰਨ ’ਤੇ ਤੁਹਾਡਾ ਵੈਟ ਨੰਬਰ ਅਤੇ ਕਾਰੋਬਾਰੀ ਵੇਰਵੇ EU ਵੈਟ ਜਾਣਕਾਰੀ ਵਟਾਂਦਰਾ ਪ੍ਰਣਾਲੀ (VIES) ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ।",
+      verify: "ਵੈਟ ਨੰਬਰ ਦੀ ਤਸਦੀਕ ਕਰੋ",
+      complete_details: "ਤਸਦੀਕ ਲਈ ਆਪਣੇ ਕਾਰੋਬਾਰ ਦਾ ਰਜਿਸਟਰਡ ਨਾਮ ਅਤੇ ਪੂਰਾ ਬਿਲਿੰਗ ਪਤਾ ਦਰਜ ਕਰੋ।",
+      verified: "ਵੈਟ ਨੰਬਰ ਅਤੇ ਕਾਰੋਬਾਰੀ ਵੇਰਵਿਆਂ ਦੀ ਤਸਦੀਕ ਹੋ ਗਈ। ਇਸ ਆਰਡਰ ’ਤੇ ਮਿਆਰੀ ਟੈਕਸ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+      reverse_charge: "ਵੈਟ ਦੀ ਤਸਦੀਕ ਹੋ ਗਈ। ਇਸ ਆਰਡਰ ਦੀਆਂ ਯੋਗ ਆਈਟਮਾਂ ’ਤੇ ਰਿਵਰਸ ਚਾਰਜ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।",
+      invalid: "ਵੈਟ ਨੰਬਰ ਪ੍ਰਮਾਣਿਤ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਨੰਬਰ ਅਤੇ ਦੇਸ਼ ਜਾਂਚੋ। ਮਿਆਰੀ ਟੈਕਸ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+      unavailable: "ਵੈਟ ਤਸਦੀਕ ਅਸਥਾਈ ਤੌਰ ’ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਮਿਆਰੀ ਟੈਕਸ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+      identity_unconfirmed: "VIES ਇਹਨਾਂ ਕਾਰੋਬਾਰੀ ਵੇਰਵਿਆਂ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਆਪਣਾ ਰਜਿਸਟਰਡ ਨਾਮ ਅਤੇ ਪਤਾ ਜਾਂਚੋ। ਮਿਆਰੀ ਟੈਕਸ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+      not_eligible: "ਇਹ ਆਰਡਰ EU ਵੈਟ ਤਸਦੀਕ ਲਈ ਯੋਗ ਨਹੀਂ ਹੈ। ਮਿਆਰੀ ਟੈਕਸ ਨਿਯਮ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।",
+      save_failed: "ਤੁਹਾਡੀਆਂ ਬਿਲਿੰਗ ਤਬਦੀਲੀਆਂ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਹੋ ਸਕੀਆਂ।",
+      retry_save: "ਦੁਬਾਰਾ ਸੁਰੱਖਿਅਤ ਕਰੋ",
+    },
 
     no_billing_title: "ਕੋਈ ਬਿਲਿੰਗ ਨਹੀਂ",
     no_billing_desc: "ਬਿਲਿੰਗ ਪਤਾ ਖਾਲੀ ਛੱਡੋ।",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ਘੰਟਾ",
     count_input: "ਗਿਣਤੀ",
+    edit_add_ons: "ਐਡ-ਆਨ ਸੋਧੋ",
 
     price_changed: "ਕੀਮਤ ਬਦਲ ਗਈ ਹੈ। ਨਵੀਂ ਕੀਮਤ:",
     offer: "{count}x ਆਈਟਮ ਨੂੰ {percent}% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "ਕੂਪਨ ਚੁਣੋ",
     coupon_code: "ਕੂਪਨ ਕੋਡ",
     add_coupon: "ਕੂਪਨ ਸ਼ਾਮਲ ਕਰੋ",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "ਬਾਹਰੀ ਆਰਡਰ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ",
     address_included: "ਟੋਕਰੀ ਦੀਆਂ ਚੀਜ਼ਾਂ + ਪਤਾ ਸਾਂਝਾ ਕਰੋ",
     address_excluded: "ਸਿਰਫ਼ ਟੋਕਰੀ ਦੀਆਂ ਚੀਜ਼ਾਂ ਸਾਂਝੀਆਂ ਕਰੋ",
+    shared_cart_title: "ਤੁਹਾਡਾ ਸਾਂਝਾ ਕੀਤਾ ਕਾਰਟ",
+    shared_cart_help: "ਇਹਨਾਂ ਉਤਪਾਦਾਂ ਨੂੰ ਦੇਖੋ ਅਤੇ ਤਿਆਰ ਹੋਣ ’ਤੇ ਇਹਨਾਂ ਨੂੰ ਆਪਣੇ ਕਾਰਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ।",
+    shared_cart_quantity: "ਮਾਤਰਾ: {count}",
+    shared_cart_action: "ਮੇਰੇ ਕਾਰਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+    shared_cart_added: "ਆਈਟਮਾਂ ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਗਈਆਂ",
+    shared_cart_add_failed: "ਆਈਟਮਾਂ ਸ਼ਾਮਲ ਨਹੀਂ ਹੋ ਸਕੀਆਂ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    shared_cart_unavailable: "ਇਹ ਕਾਰਟ ਲਿੰਕ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਸਟੋਰ ਨੂੰ ਨਵਾਂ ਲਿੰਕ ਭੇਜਣ ਲਈ ਕਹੋ।",
   },
 
   /** {@see ProductVariantsView} **/

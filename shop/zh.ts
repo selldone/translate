@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "前往商店购买",
+    buy_handoff: "前往商店完成购买。",
+    open_image: "打开商品图片",
+    select_media: "选择媒体 {number}",
+    previous_media: "上一个媒体",
+    next_media: "下一个媒体",
+    price_unavailable: "暂无价格",
+    price_unavailable_help: "所选规格的价格暂不可用。请前往商店查看当前价格。",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["非常差", "差", "一般", "好", "非常好"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "计费数量 · {count} {unit}",
+    estimated_total: "预估总额",
+    enter_area: "请输入宽度和长度",
+    enter_volume: "请输入宽度、长度和高度",
+    check_dimensions: "请检查标记的尺寸",
+    minimum_size: "最低计费 · {count} {unit}",
+    invalid_dimension: "请输入 {range} {unit}",
+    min_dimension: "至少 {min} {unit}",
+    max_dimension: "最多 {max} {unit}",
+    size_unavailable: "此尺寸超出可购买数量范围。请检查尺寸。",
+    update_size: "更新购物车中的尺寸",
     waiting_for_availability: "等待上架",
     inform_me_when_available: "在等这个商品吗？",
     pay_buy: "支付并购买",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "邮政编码/区号",
     zip_pin_not_available_msg: "该地区暂不支持！",
     zip_pin_placeholder: "选择邮政编码/区号...",
+    sales_location: "您从哪里购买？",
+    sales_location_country: "国家/地区",
+    sales_location_state: "州/省/地区",
+    sales_location_postal: "邮政编码",
+    sales_location_use: "使用此位置",
+    sales_location_saved: "已选择位置",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "我的店铺",
       go_to_admin: "管理 {shop_name}",
       exit_from: "退出 {shop_name}",
+      logout_failed: "无法退出登录，请重试。",
       chips: "{chips} 积分",
     },
     login_to_shop: "登录店铺",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "订单",
 
+    hero: {
+      placed: "下单时间：{date}",
+      items: "{count} 件商品 | {count} 件商品",
+      track: "跟踪包裹",
+      cancel_countdown: "距离此订单自动取消还剩：",
+      pay: { title: "请完成付款", lead: "您的订单已保存。立即付款后，我们会将订单发送给卖家。" },
+      review: { title: "订单已收到", lead: "卖家正在审核您的订单，很快就会确认。" },
+      confirmed: { title: "订单已确认", lead: "卖家已确认您的订单，即将开始备货。" },
+      preparing: { title: "您的订单正在备货", lead: "卖家正在为您准备订单。" },
+      sent: { title: "正在配送途中", lead: "您的订单已发货。可通过下方的物流信息跟踪。" },
+      pickup: { title: "可以取货", lead: "您的订单已在取货点等您领取。" },
+      pickup_action: "取货详情",
+      delivered: {
+        title: "已送达",
+        lead: "您的订单已完成。感谢您的购买。",
+        lead_dated: "您的订单已于 {date} 送达。",
+        lead_return: "符合条件的商品可在 {date} 前退货。",
+      },
+      cancelled: { title: "订单已取消", lead: "此订单已取消。" },
+    },
+
+    credit_notes: {
+      title: "退款凭证",
+      invoice: "原始发票",
+      issued: "开具日期：{date}",
+      full: "全额退款",
+      partial: "部分退款",
+      preview: "查看 PDF",
+      preview_named: "查看退款凭证 {number} 的 PDF",
+      download: "下载 PDF",
+      download_named: "下载退款凭证 {number} 的 PDF",
+      unavailable: "无法加载退款凭证。",
+      denied: "当前订单访问权限无法查看退款凭证。",
+      pdf_unavailable: "无法打开此 PDF，请重试。",
+      retry: "重试",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "支付",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "我们已收到您的付款,但尚未完成确认。",
       settle_the_earlier_bill_first: "请先结清之前的账单！",
+      total: "总计",
+      invoice_pdf: "下载发票（PDF）",
+      details: "付款详情",
+      subscribed: "订阅生效中",
+      unsubscribed: "订阅已取消",
+      not_paid_yet: "尚未付款",
+      by_subscription: "通过订阅支付",
+      portal: "管理订阅",
+      portal_note: "账单记录、当前方案和已保存的付款方式。",
+    },
+    billing: {
+      title: "账单信息",
+      tax_id: "税号",
+    },
+    chat: {
+      empty: "对此订单有疑问？在这里给卖家发消息。",
+      placeholder: "输入发给卖家的消息",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "服务进度",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "退货申请",
+    },
+    files: {
+      scan_note: "打开下载的文件前，请先用杀毒软件扫描。",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "撤回订单",
+      withdrawn: "此订单已撤回。",
+      until: "您可以在 {date} 前撤回此订单。",
+      expired: "此订单的撤回期限已过。",
+      expired_on: "此订单的撤回期限已于 {date} 结束。",
+      no_auto_refund:
+        "此付款方式不支持自动退款。请联系卖家。",
+      action: "撤回订单",
+      confirm_title: "确认撤回订单",
+      confirm_message:
+        "此操作将为已付金额申请全额自动退款。如果订单尚未发货，将自动取消。",
+      confirm_check:
+        "我确认要撤回此订单并申请全额退款。",
+      confirm_action: "确认撤回",
+      submitted: "撤回订单申请已提交。",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "确认收货",
       confirm_received_info:
         "如果您已收到订单,请点击确认按钮。如果需要,您可以在确认收货后提交索赔申请。",
+      confirm_title: "收到订单了吗？",
+      confirm_pickup_title: "已经取货了吗？",
+      confirm_auto: "否则将于{when}自动完成。",
       Recipient: "收件人",
       bill: "发票",
       name: "姓名",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "送达时间",
       tracking_code: "追踪单号",
       tracking_url: "跟踪网址",
+      copy: "复制",
+      copied: "已复制",
+      track_carrier: "在承运商网站上跟踪",
+      delivered_on: "已于 {date} 送达。",
+      picked_up_on: "已于 {date} 取货。",
+      cancelled_before_ship:
+        "此订单在发货前已取消，不会进行配送。",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "物流动态",
+        pickup_title: "取货动态",
+        carrier: "承运商",
+        service: "配送服务",
+        courier: "商店配送员",
+        store: "商店自行配送",
+        call_courier: "致电配送员",
+        waiting: "订单发货后，物流动态将显示在这里。",
+        waiting_pickup:
+          "订单可以取货时，会在这里显示。",
+        placed: "已下单",
+        scheduled: "已预约承运商揽收",
+        sent_service: "已交给{carrier}",
+        sent_courier: "已交给配送员",
+        sent_store: "由{seller}发货",
+        ready: "可以取货",
+        ready_note: "您的订单已在取货点等您领取。",
+        transit: "运输中",
+        transit_service:
+          "{carrier}正在运送您的包裹。最新的物流扫描记录会显示在这里。",
+        transit_courier: "{carrier}正在为您配送订单。",
+        transit_store:
+          "此订单由{seller}自行配送。此方式不提供实时跟踪。",
+        scan: "承运商更新",
+        cod_paid: "已货到付款",
+        delivered: "已送达",
+        delivered_note: "已交给收件人",
+        picked_up: "已取货",
+        picked_up_note: "已在取货点领取",
+        returned: "已退回卖家",
+        returned_note: "包裹已退回，未送达您手中。",
+        canceled: "配送已取消",
+        canceled_note: "卖家或承运商已取消此次配送。",
+        next_delivery: "配送",
+        next_pickup: "取货",
+      },
 
       notifications: {
         confirm_delivery: "您的订单已确认收货。",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "商品正品保证",
       return: "退货",
+      return_item: "退货",
+      customized: "已定制",
+      waiting_confirm: "等待卖家确认此商品",
+      returnable_until: "{date} 前可退货",
+      return_requested: "已申请退货",
+      view_request: "查看申请",
       table: {
         product: "产品名称",
         count: "数量",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "订单摘要",
+    bill_unavailable: "无法计算总金额。",
+    retry_bill: "重试",
     title: "购物车",
     total_price: "总金额",
     shipping: "运费",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "选择您的税务区域",
     },
     same_billing_address: "账单地址同收货地址",
+    invoice_recipient: "发票抬头",
     same_billing_address_desc:
       "账单地址与送货地址相同。",
     custom_billing_info: "填写不同账单地址",
     custom_billing_info_desc:
       "您可以输入您的税号并设置不同的帐单地址。",
     basket_empty: "购物车是空的",
+    browse_products: "继续购物",
     extra_shipping_count: "您将收到 {count} 个包裹。",
     select_location_error:
       "请在地图上选中收货地址的定位点,以确定准确的收货地址。",
 
     billing_business_desc: "这是一个带有税号的企业帐户。",
     billing_personal_desc: "这是一个个人帐户。",
+    business_vat: {
+      enter_details: "填写账单信息",
+      street_address: "街道地址",
+      number_hint: "进行欧盟增值税验证时，请包含国家前缀。",
+      verification_details:
+        "验证时，您的增值税号和企业信息将发送至欧盟增值税信息交换系统（VIES）。",
+      verify: "验证增值税号",
+      complete_details: "请输入注册的企业名称和完整的账单地址以进行验证。",
+      verified: "增值税号和企业信息已验证。此订单适用标准税务规则。",
+      reverse_charge: "增值税号已验证。此订单中符合条件的商品适用反向征税。",
+      invalid: "无法验证该增值税号。请检查号码和国家/地区。将适用标准税务规则。",
+      unavailable: "增值税验证暂时不可用。将适用标准税务规则。",
+      identity_unconfirmed: "VIES 无法确认这些企业信息。请检查您的注册名称和地址。将适用标准税务规则。",
+      not_eligible: "此订单不符合欧盟增值税验证条件。将适用标准税务规则。",
+      save_failed: "无法保存您的账单信息更改。",
+      retry_save: "重新保存",
+    },
 
     no_billing_title: "无需账单",
     no_billing_desc: "将账单地址留空。",
@@ -451,6 +638,7 @@ export default {
     items_unit: "件",
     lead_unit: "小时",
     count_input: "数量",
+    edit_add_ons: "编辑附加选项",
 
     price_changed: "价格已变更,新价格：",
     offer: "购买 {count} 件享 {percent}% 折扣",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "选择优惠券",
     coupon_code: "优惠券代码",
     add_coupon: "添加优惠券",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "检索外部订单",
     address_included: "分享购物车商品 + 地址",
     address_excluded: "仅分享购物车商品",
+    shared_cart_title: "分享给您的购物车",
+    shared_cart_help: "查看这些商品，准备好后即可加入购物车。",
+    shared_cart_quantity: "数量：{count}",
+    shared_cart_action: "加入我的购物车",
+    shared_cart_added: "商品已加入您的购物车",
+    shared_cart_add_failed: "无法添加商品，请重试。",
+    shared_cart_unavailable: "此购物车链接不可用。请让商店重新发送链接。",
   },
 
   /** {@see ProductVariantsView} **/

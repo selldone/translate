@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Ceannaigh sa siopa",
+    buy_handoff: "Lean ar aghaidh chuig an siopa chun do cheannach a chríochnú.",
+    open_image: "Oscail íomhá an táirge",
+    select_media: "Roghnaigh meán {number}",
+    previous_media: "An meán roimhe seo",
+    next_media: "An chéad mheán eile",
+    price_unavailable: "Níl an praghas ar fáil",
+    price_unavailable_help: "Níl an praghas don rogha seo ar fáil. Oscail an siopa chun an praghas reatha a sheiceáil.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["An-bhocht", "bocht", "Gnáth", "Maith", "Ar fheabhas"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Cainníocht billeáilte · {count} {unit}",
+    estimated_total: "Iomlán measta",
+    enter_area: "Cuir isteach an leithead agus an fad",
+    enter_volume: "Cuir isteach an leithead, an fad agus an airde",
+    check_dimensions: "Seiceáil na toisí marcáilte",
+    minimum_size: "Íosmhéid billeála · {count} {unit}",
+    invalid_dimension: "Cuir isteach {range} {unit}",
+    min_dimension: "{min} {unit} ar a laghad",
+    max_dimension: "{max} {unit} ar a mhéad",
+    size_unavailable: "Tá an méid seo lasmuigh den chainníocht atá ar fáil. Seiceáil na toisí.",
+    update_size: "Nuashonraigh an méid sa chairt",
     waiting_for_availability: "Ag fanacht le hinfhaighteacht",
     inform_me_when_available: "Ag fanacht le seo?",
     pay_buy: "Íoc & Ceannaigh",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Cód poist / PIN",
     zip_pin_not_available_msg: "Níl sé ar fáil san áit seo!",
     zip_pin_placeholder: "Roghnaigh cód poist/PIN...",
+    sales_location: "Cá as a bhfuil tú ag ceannach?",
+    sales_location_country: "Tír",
+    sales_location_state: "Stát nó réigiún",
+    sales_location_postal: "Cód poist",
+    sales_location_use: "Úsáid an suíomh seo",
+    sales_location_saved: "Suíomh roghnaithe",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mo Stórais",
       go_to_admin: "Bainistigh {shop_name}",
       exit_from: "Lógó amach {shop_name}",
+      logout_failed: "Níorbh fhéidir logáil amach. Bain triail eile as.",
       chips: "{chips} Sceallóga",
     },
     login_to_shop: "Logáil isteach sa siopa",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ordú",
 
+    hero: {
+      placed: "Curtha isteach: {date}",
+      items: "Mír: {count} | Míreanna: {count}",
+      track: "Rianaigh an pacáiste",
+      cancel_countdown: "Am fágtha sula gcuirfear an t-ordú seo ar ceal:",
+      pay: { title: "Críochnaigh d’íocaíocht", lead: "Tá d’ordú sábháilte. Íoc anois agus seolfaimid chuig an díoltóir é." },
+      review: { title: "Ordú faighte", lead: "Tá an díoltóir ag athbhreithniú d’ordaithe agus deimhneoidh sé go luath é." },
+      confirmed: { title: "Ordú deimhnithe", lead: "Dheimhnigh an díoltóir d’ordú agus tosóidh sé á ullmhú." },
+      preparing: { title: "Tá d’ordú á ullmhú", lead: "Tá an díoltóir ag ullmhú d’ordaithe." },
+      sent: { title: "Ar a bhealach chugat", lead: "Seoladh d’ordú. Lean é leis na sonraí rianaithe thíos." },
+      pickup: { title: "Réidh le bailiú", lead: "Tá d’ordú ag fanacht leat ag an bpointe bailithe." },
+      pickup_action: "Sonraí bailithe",
+      delivered: {
+        title: "Seachadta",
+        lead: "Tá d’ordú críochnaithe. Go raibh maith agat as do cheannach.",
+        lead_dated: "Seachadadh d’ordú ar {date}.",
+        lead_return: "Is féidir míreanna incháilithe a thabhairt ar ais go dtí {date}.",
+      },
+      cancelled: { title: "Ordú curtha ar ceal", lead: "Cuireadh an t-ordú seo ar ceal." },
+    },
+
+    credit_notes: {
+      title: "Nótaí creidmheasa",
+      invoice: "Sonrasc bunaidh",
+      issued: "Eisithe ar {date}",
+      full: "Aisíocaíocht iomlán",
+      partial: "Aisíocaíocht pháirteach",
+      preview: "Féach ar an PDF",
+      preview_named: "Féach ar PDF an nóta creidmheasa {number}",
+      download: "Íoslódáil PDF",
+      download_named: "Íoslódáil PDF an nóta creidmheasa {number}",
+      unavailable: "Níorbh fhéidir na nótaí creidmheasa a lódáil.",
+      denied: "Níl nótaí creidmheasa ar fáil leis an rochtain ordaithe seo.",
+      pdf_unavailable: "Níorbh fhéidir an PDF seo a oscailt. Bain triail eile as.",
+      retry: "Atriail",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Íocaíocht",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Tá d’íocaíocht faighte againn, ach níl sí gafa fós.",
       settle_the_earlier_bill_first: "Íoc an bille roimhe seo ar dtús!",
+      total: "Iomlán",
+      invoice_pdf: "Íoslódáil an sonrasc (PDF)",
+      details: "Sonraí íocaíochta",
+      subscribed: "Síntiús gníomhach",
+      unsubscribed: "Síntiús curtha ar ceal",
+      not_paid_yet: "Gan íoc fós",
+      by_subscription: "Trí shíntiús",
+      portal: "Bainistigh an síntiús",
+      portal_note: "Stair bhilleála, pleananna reatha agus modhanna íocaíochta sábháilte.",
+    },
+    billing: {
+      title: "Sonraí billeála",
+      tax_id: "Uimhir chánach",
+    },
+    chat: {
+      empty: "Ceisteanna faoin ordú seo? Seol teachtaireacht chuig an díoltóir anseo.",
+      placeholder: "Scríobh teachtaireacht chuig an díoltóir",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Dul chun cinn na seirbhíse",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Iarratais ar fhilleadh",
+    },
+    files: {
+      scan_note: "Scan na comhaid íoslódáilte le bogearraí frithvíreas sula n-osclaíonn tú iad.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Tarraingt siar ón ordú",
+      withdrawn: "Tarraingíodh siar an t-ordú seo.",
+      until: "Is féidir leat an t-ordú seo a tharraingt siar go dtí {date}.",
+      expired: "Tá an tréimhse tarraingthe siar don ordú seo caite.",
+      expired_on: "Chríochnaigh an tréimhse tarraingthe siar don ordú seo ar {date}.",
+      no_auto_refund:
+        "Ní thacaítear le haisíocaíocht uathoibríoch don mhodh íocaíochta seo. Déan teagmháil leis an díoltóir.",
+      action: "Tarraing siar an t-ordú",
+      confirm_title: "Deimhnigh tarraingt siar an ordaithe",
+      confirm_message:
+        "Iarrann an gníomh seo aisíocaíocht uathoibríoch iomlán ar an méid a íocadh. Mura bhfuil an t-ordú seolta, cuirfear ar ceal go huathoibríoch é.",
+      confirm_check:
+        "Deimhním gur mian liom an t-ordú seo a tharraingt siar agus aisíocaíocht iomlán a iarraidh.",
+      confirm_action: "Deimhnigh an tarraingt siar",
+      submitted: "Cuireadh isteach tarraingt siar an ordaithe.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Deimhnigh Admháil Táirge",
       confirm_received_info:
         "Cliceáil ar an gcnaipe deimhnithe má fuair tú an t-ordú. Más gá, beidh tú in ann atreorú a chur isteach má fhaigheann tú deimhniú.",
+      confirm_title: "An bhfuair tú d’ordú?",
+      confirm_pickup_title: "Ar bhailigh tú d’ordú?",
+      confirm_auto: "Seachas sin, críochnófar go huathoibríoch é {when}.",
       Recipient: "Faighteoir",
       bill: "Sonrasc",
       name: "Ainm",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Am seachadta",
       tracking_code: "Cóid rianaithe",
       tracking_url: "URL Rianaithe",
+      copy: "Cóipeáil",
+      copied: "Cóipeáilte",
+      track_carrier: "Rianaigh ar shuíomh an iompróra",
+      delivered_on: "Seachadta ar {date}.",
+      picked_up_on: "Bailithe ar {date}.",
+      cancelled_before_ship:
+        "Cuireadh an t-ordú seo ar ceal sular seoladh é. Ní sheachadfar aon rud.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Nuashonruithe lastais",
+        pickup_title: "Nuashonruithe bailithe",
+        carrier: "Seolta le",
+        service: "Seirbhís loingseoireachta",
+        courier: "Cúiréir an tsiopa",
+        store: "Seachadadh ón siopa",
+        call_courier: "Glaoigh ar an gcúiréir",
+        waiting: "Taispeánfar nuashonruithe rianaithe anseo nuair a sheolfar an t-ordú.",
+        waiting_pickup:
+          "Feicfidh tú anseo nuair a bheidh d’ordú réidh le bailiú.",
+        placed: "Ordú curtha isteach",
+        scheduled: "Bailiú ag an iompróir sceidealaithe",
+        sent_service: "Tugtha do {carrier}",
+        sent_courier: "Tugtha don chúiréir",
+        sent_store: "Seolta ag {seller}",
+        ready: "Réidh le bailiú",
+        ready_note: "Tá d’ordú ag fanacht leat ag an bpointe bailithe.",
+        transit: "Faoi bhealach",
+        transit_service:
+          "Tá do phacáiste á iompar ag {carrier}. Taispeánfar scananna nua an iompróra anseo.",
+        transit_courier: "Tá {carrier} ar an mbealach le d’ordú.",
+        transit_store:
+          "Seachadann {seller} an t-ordú seo é féin. Níl rianú beo ag an modh seo.",
+        scan: "Nuashonrú ón iompróir",
+        cod_paid: "Íocaíocht bailithe ar sheachadadh",
+        delivered: "Seachadta",
+        delivered_note: "Tugtha don fhaighteoir",
+        picked_up: "Bailithe",
+        picked_up_note: "Bailithe ag an bpointe bailithe",
+        returned: "Curtha ar ais chuig an díoltóir",
+        returned_note: "Seoladh an pacáiste ar ais agus níor shroich sé thú.",
+        canceled: "Lastas curtha ar ceal",
+        canceled_note: "Chuir an díoltóir nó an t-iompróir an lastas seo ar ceal.",
+        next_delivery: "Seachadadh",
+        next_pickup: "Bailiú",
+      },
 
       notifications: {
         confirm_delivery: "Deimhnítear d’ordú.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Úrnuacht earraí a ráthú",
       return: "Fill ar ais",
+      return_item: "Tabhair an mhír ar ais",
+      customized: "Saincheaptha",
+      waiting_confirm: "Ag fanacht leis an díoltóir an mhír seo a dheimhniú",
+      returnable_until: "Is féidir í a thabhairt ar ais go dtí {date}",
+      return_requested: "Iarradh filleadh",
+      view_request: "Féach ar an iarratas",
       table: {
         product: "Ainm Táirge",
         count: "Áireamh",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Achoimre ordaithe",
+    bill_unavailable: "Níorbh fhéidir linn d’iomlán a ríomh.",
+    retry_bill: "Bain triail eile as",
     title: "Cairt siopadóireachta",
     total_price: "Iomlán",
     shipping: "Costas loingseoireachta",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Roghnaigh do réigiún cánach",
     },
     same_billing_address: "Faisnéis bhilleála mar an gcéanna le faisnéis Faighteoir",
+    invoice_recipient: "Faighteoir an tsonraisc",
     same_billing_address_desc:
       "Tá an seoladh billeála mar an gcéanna leis an seoladh loingseoireachta.",
     custom_billing_info: "Faisnéis billeála éagsúla",
     custom_billing_info_desc:
       "Is féidir leat d’uimhir CÁNACH a chur isteach agus seoladh difriúil a shocrú le haghaidh billeála.",
     basket_empty: "Tá an ciseán folamh",
+    browse_products: "Lean ort ag siopadóireacht",
     extra_shipping_count: "Gheobhaidh tú {count} pacáiste.",
     select_location_error:
       "Faigh áit a bhfuarthas an loingsiú ar an léarscáil agus cliceáil ar an táscaire i lár an léarscáil chun seoladh cruinn an fhaighteora a chinneadh.",
 
     billing_business_desc: "Is cuntas gnó é a bhfuil uimhir CÁNACH aige.",
     billing_personal_desc: "Is cuntas pearsanta é.",
+    business_vat: {
+      enter_details: "Cuir isteach sonraí billeála",
+      street_address: "Seoladh sráide",
+      number_hint: "Le haghaidh fíorú CBL an AE, cuir réimír na tíre san áireamh.",
+      verification_details:
+        "Nuair a fhíoraíonn tú, seoltar d’uimhir CBL agus sonraí do ghnó chuig Córas Malartaithe Faisnéise CBL (VIES) an AE.",
+      verify: "Fíoraigh an uimhir CBL",
+      complete_details: "Cuir isteach ainm cláraithe do ghnó agus an seoladh billeála iomlán le fíorú.",
+      verified: "Fíoraíodh an uimhir CBL agus sonraí an ghnó. Beidh feidhm ag na gnáthrialacha cánach maidir leis an ordú seo.",
+      reverse_charge: "CBL fíoraithe. Tá feidhm ag an muirear droim ar ais maidir le míreanna incháilithe san ordú seo.",
+      invalid: "Níorbh fhéidir an uimhir CBL a bhailíochtú. Seiceáil an uimhir agus an tír. Beidh feidhm ag na gnáthrialacha cánach.",
+      unavailable: "Níl fíorú CBL ar fáil faoi láthair. Beidh feidhm ag na gnáthrialacha cánach.",
+      identity_unconfirmed: "Níorbh fhéidir le VIES na sonraí gnó seo a dheimhniú. Seiceáil an t-ainm agus an seoladh cláraithe. Beidh feidhm ag na gnáthrialacha cánach.",
+      not_eligible: "Níl an t-ordú seo incháilithe le haghaidh fíorú CBL an AE. Beidh feidhm ag na gnáthrialacha cánach.",
+      save_failed: "Níorbh fhéidir d’athruithe billeála a shábháil.",
+      retry_save: "Bain triail eile as an sábháil",
+    },
 
     no_billing_title: "Gan aon bhilleáil",
     no_billing_desc: "Fág an seoladh billeála folamh.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Uair",
     count_input: "Áireamh",
+    edit_add_ons: "Cuir na breiseáin in eagar",
 
     price_changed: "Tá an praghas athraithe. praghas nua:",
     offer: "Faigh {count}x mír faoi {percent}% as",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Roghnaigh cúpón",
     coupon_code: "Cóid cúpón",
     add_coupon: "Cuir cúpón leis",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Faigh ordú seachtrach",
     address_included: "Comhroinn míreanna ciseán + Seoladh",
     address_excluded: "Roinn míreanna ciseán amháin",
+    shared_cart_title: "Do chairt chomhroinnte",
+    shared_cart_help: "Athbhreithnigh na táirgí seo agus cuir le do chairt iad nuair a bheidh tú réidh.",
+    shared_cart_quantity: "Cainníocht: {count}",
+    shared_cart_action: "Cuir le mo chairt",
+    shared_cart_added: "Cuireadh na míreanna le do chairt",
+    shared_cart_add_failed: "Níorbh fhéidir na míreanna a chur leis. Bain triail eile as.",
+    shared_cart_unavailable: "Níl an nasc cairte seo ar fáil. Iarr ar an siopa nasc nua a sheoladh chugat.",
   },
 
   /** {@see ProductVariantsView} **/

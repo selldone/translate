@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "වෙළඳසැලෙන් මිලදී ගන්න",
+    buy_handoff: "ඔබේ මිලදී ගැනීම සම්පූර්ණ කිරීමට වෙළඳසැලට යන්න.",
+    open_image: "නිෂ්පාදන රූපය විවෘත කරන්න",
+    select_media: "මාධ්‍ය {number} තෝරන්න",
+    previous_media: "පෙර මාධ්‍ය",
+    next_media: "ඊළඟ මාධ්‍ය",
+    price_unavailable: "මිල ලබා ගත නොහැක",
+    price_unavailable_help: "මෙම තේරීම සඳහා මිල ලබා ගත නොහැක. වත්මන් මිල බැලීමට වෙළඳසැල විවෘත කරන්න.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["ඉතා දුප්පත්", "දුප්පත්", "සාමාන්ය", "හොඳ", "විශිෂ්ටයි"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "බිල්පත් කරන ප්‍රමාණය · {count} {unit}",
+    estimated_total: "ඇස්තමේන්තුගත එකතුව",
+    enter_area: "පළල සහ දිග ඇතුළත් කරන්න",
+    enter_volume: "පළල, දිග සහ උස ඇතුළත් කරන්න",
+    check_dimensions: "සලකුණු කළ මිනුම් පරීක්ෂා කරන්න",
+    minimum_size: "අවම බිල්පත් ප්‍රමාණය · {count} {unit}",
+    invalid_dimension: "{range} {unit} ඇතුළත් කරන්න",
+    min_dimension: "අවම වශයෙන් {min} {unit}",
+    max_dimension: "උපරිම {max} {unit}",
+    size_unavailable: "මෙම ප්‍රමාණය ලබා ගත හැකි තොගය ඉක්මවයි. මිනුම් පරීක්ෂා කරන්න.",
+    update_size: "කරත්තයේ ප්‍රමාණය යාවත්කාලීන කරන්න",
     waiting_for_availability: "ලබා ගැනීම සඳහා රැඳී සිටිමින්",
     inform_me_when_available: "මේ සඳහා බලා සිටිනවාද?",
     pay_buy: "ගෙවා මිලදී ගන්න",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "මෙම ස්ථානයේ ලබා ගත නොහැක!",
     zip_pin_placeholder: "ZIP/PIN කේතය තෝරන්න...",
+    sales_location: "ඔබ මිලදී ගන්නේ කොහේ සිටද?",
+    sales_location_country: "රට",
+    sales_location_state: "පළාත හෝ කලාපය",
+    sales_location_postal: "ZIP හෝ තැපැල් කේතය",
+    sales_location_use: "මෙම ස්ථානය භාවිත කරන්න",
+    sales_location_saved: "ස්ථානය තෝරා ඇත",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "මගේ වෙළඳසැල්",
       go_to_admin: "{shop_name} කළමනාකරණය කරන්න",
       exit_from: "පිටවීම {shop_name}",
+      logout_failed: "ඉවත් වීමට නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
       chips: "{chips} චිප්ස්",
     },
     login_to_shop: "ගබඩාවට ලොගින් වන්න",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "නියෝග",
 
+    hero: {
+      placed: "{date} දින ඇණවුම් කරන ලදී",
+      items: "අයිතම {count} | අයිතම {count}",
+      track: "පැකේජය ලුහුබඳින්න",
+      cancel_countdown: "මෙම ඇණවුම අවලංගු වීමට පෙර ඉතිරි කාලය:",
+      pay: { title: "ඔබේ ගෙවීම සම්පූර්ණ කරන්න", lead: "ඔබේ ඇණවුම සුරකින ලදී. දැන් ගෙවන්න, අපි එය විකුණුම්කරු වෙත යවන්නෙමු." },
+      review: { title: "ඇණවුම ලැබුණි", lead: "විකුණුම්කරු ඔබේ ඇණවුම සමාලෝචනය කරමින් සිටින අතර ඉක්මනින් තහවුරු කරනු ඇත." },
+      confirmed: { title: "ඇණවුම තහවුරු කරන ලදී", lead: "විකුණුම්කරු ඔබේ ඇණවුම තහවුරු කළ අතර එය සූදානම් කිරීම ආරම්භ කරනු ඇත." },
+      preparing: { title: "ඔබේ ඇණවුම සූදානම් කරමින් පවතී", lead: "විකුණුම්කරු ඔබේ ඇණවුම සූදානම් කරමින් සිටී." },
+      sent: { title: "ඔබ වෙත පැමිණෙමින්", lead: "ඔබේ ඇණවුම යවා ඇත. පහත ලුහුබැඳීමේ විස්තර සමඟ එය අනුගමනය කරන්න." },
+      pickup: { title: "ලබා ගැනීමට සූදානම්", lead: "ඔබේ ඇණවුම ලබා ගැනීමේ ස්ථානයේ ඔබ එනතුරු රැඳී ඇත." },
+      pickup_action: "ලබා ගැනීමේ විස්තර",
+      delivered: {
+        title: "භාර දෙන ලදී",
+        lead: "ඔබේ ඇණවුම සම්පූර්ණයි. ඔබේ මිලදී ගැනීමට ස්තූතියි.",
+        lead_dated: "ඔබේ ඇණවුම {date} දින භාර දෙන ලදී.",
+        lead_return: "සුදුසුකම් ලත් අයිතම {date} දක්වා ආපසු ලබා දිය හැක.",
+      },
+      cancelled: { title: "ඇණවුම අවලංගු කරන ලදී", lead: "මෙම ඇණවුම අවලංගු කරන ලදී." },
+    },
+
+    credit_notes: {
+      title: "බැර සටහන්",
+      invoice: "මුල් ඉන්වොයිසිය",
+      issued: "{date} දින නිකුත් කරන ලදී",
+      full: "සම්පූර්ණ මුදල් ආපසු ගෙවීම",
+      partial: "අර්ධ මුදල් ආපසු ගෙවීම",
+      preview: "PDF බලන්න",
+      preview_named: "බැර සටහන {number} හි PDF බලන්න",
+      download: "PDF බාගන්න",
+      download_named: "බැර සටහන {number} හි PDF බාගන්න",
+      unavailable: "බැර සටහන් පූරණය කළ නොහැකි විය.",
+      denied: "මෙම ඇණවුම් ප්‍රවේශය සමඟ බැර සටහන් ලබා ගත නොහැක.",
+      pdf_unavailable: "මෙම PDF විවෘත කළ නොහැකි විය. නැවත උත්සාහ කරන්න.",
+      retry: "නැවත උත්සාහ කරන්න",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ගෙවීම",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "අපි ඔබගේ ගෙවීම ලබාගෙන ඇත, නමුත් එය තවමත් තහවුරු කර නොමැත.",
       settle_the_earlier_bill_first: "පෙර බිල පළමුව ගෙවන්න!",
+      total: "එකතුව",
+      invoice_pdf: "ඉන්වොයිසිය බාගන්න (PDF)",
+      details: "ගෙවීම් විස්තර",
+      subscribed: "දායකත්වය සක්‍රියයි",
+      unsubscribed: "දායකත්වය අවලංගු කරන ලදී",
+      not_paid_yet: "තවමත් ගෙවා නැත",
+      by_subscription: "දායකත්වය මගින්",
+      portal: "දායකත්වය කළමනාකරණය කරන්න",
+      portal_note: "බිල්පත් ඉතිහාසය, වත්මන් සැලසුම් සහ සුරැකි ගෙවීම් ක්‍රම.",
+    },
+    billing: {
+      title: "බිල්පත් විස්තර",
+      tax_id: "බදු හැඳුනුම් අංකය",
+    },
+    chat: {
+      empty: "මෙම ඇණවුම ගැන ප්‍රශ්න තිබේද? මෙහි විකුණුම්කරුට පණිවිඩයක් යවන්න.",
+      placeholder: "විකුණුම්කරුට පණිවිඩයක් ලියන්න",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "සේවා ප්‍රගතිය",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "ආපසු ලබා දීමේ ඉල්ලීම්",
+    },
+    files: {
+      scan_note: "බාගත් ගොනු විවෘත කිරීමට පෙර ඔබේ ප්‍රතිවයිරසයෙන් පරිලෝකනය කරන්න.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ඇණවුමෙන් ඉවත් වීම",
+      withdrawn: "මෙම ඇණවුමෙන් ඉවත් වී ඇත.",
+      until: "ඔබට {date} දක්වා මෙම ඇණවුමෙන් ඉවත් විය හැක.",
+      expired: "මෙම ඇණවුමෙන් ඉවත් වීමේ කාලය අවසන් වී ඇත.",
+      expired_on: "මෙම ඇණවුමෙන් ඉවත් වීමේ කාලය {date} දින අවසන් විය.",
+      no_auto_refund:
+        "මෙම ගෙවීම් ක්‍රමය සඳහා ස්වයංක්‍රීය මුදල් ආපසු ගෙවීම සහාය නොදක්වයි. කරුණාකර විකුණුම්කරු අමතන්න.",
+      action: "ඇණවුමෙන් ඉවත් වන්න",
+      confirm_title: "ඇණවුමෙන් ඉවත් වීම තහවුරු කරන්න",
+      confirm_message:
+        "මෙම ක්‍රියාව ගෙවූ මුදල සඳහා සම්පූර්ණ ස්වයංක්‍රීය මුදල් ආපසු ගෙවීමක් ඉල්ලා සිටී. ඇණවුම තවම යවා නොමැති නම්, එය ස්වයංක්‍රීයව අවලංගු වේ.",
+      confirm_check:
+        "මම මෙම ඇණවුමෙන් ඉවත් වී සම්පූර්ණ මුදල් ආපසු ගෙවීමක් ඉල්ලීමට කැමති බව තහවුරු කරමි.",
+      confirm_action: "ඉවත් වීම තහවුරු කරන්න",
+      submitted: "ඇණවුමෙන් ඉවත් වීම ඉදිරිපත් කරන ලදී.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "නිෂ්පාදන රිසිට්පත තහවුරු කරන්න",
       confirm_received_info:
         "ඔබට ඇණවුම ලැබුනේ නම් තහවුරු කිරීමේ බොත්තම ක්ලික් කරන්න. අවශ්‍ය නම්, ඔබට තහවුරු කිරීමක් ලැබුණහොත් ඔබට යොමු කිරීමක් ඉදිරිපත් කිරීමට හැකි වනු ඇත.",
+      confirm_title: "ඔබේ ඇණවුම ලැබුණාද?",
+      confirm_pickup_title: "ඔබේ ඇණවුම ලබා ගත්තාද?",
+      confirm_auto: "නැතහොත් එය {when} ස්වයංක්‍රීයව සම්පූර්ණ වේ.",
       Recipient: "ලබන්නා",
       bill: "ඉන්වොයිසිය",
       name: "නම",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "බෙදාහැරීමේ කාලය",
       tracking_code: "ලුහුබැඳීමේ කේතය",
       tracking_url: "යූආර්එල් ලුහුබැඳීම",
+      copy: "පිටපත් කරන්න",
+      copied: "පිටපත් කළා",
+      track_carrier: "වාහක අඩවියේ ලුහුබඳින්න",
+      delivered_on: "{date} දින භාර දෙන ලදී.",
+      picked_up_on: "{date} දින ලබා ගන්නා ලදී.",
+      cancelled_before_ship:
+        "මෙම ඇණවුම යැවීමට පෙර අවලංගු කරන ලදී. කිසිවක් භාර දෙනු නොලැබේ.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "පැකේජ යාවත්කාලීන",
+        pickup_title: "ලබා ගැනීමේ යාවත්කාලීන",
+        carrier: "යැවූ ආයතනය",
+        service: "යැවීමේ සේවාව",
+        courier: "වෙළඳසැලේ කුරියර්",
+        store: "වෙළඳසැල් බෙදාහැරීම",
+        call_courier: "කුරියර් අමතන්න",
+        waiting: "ඇණවුම යැවූ පසු ලුහුබැඳීමේ යාවත්කාලීන මෙහි දිස් වේ.",
+        waiting_pickup:
+          "ඔබේ ඇණවුම ලබා ගැනීමට සූදානම් වූ විට ඔබට මෙහි දැකිය හැක.",
+        placed: "ඇණවුම් කරන ලදී",
+        scheduled: "වාහකයා ලබා ගැනීම සැලසුම් කර ඇත",
+        sent_service: "{carrier} වෙත භාර දෙන ලදී",
+        sent_courier: "කුරියර් වෙත භාර දෙන ලදී",
+        sent_store: "{seller} විසින් යවන ලදී",
+        ready: "ලබා ගැනීමට සූදානම්",
+        ready_note: "ඔබේ ඇණවුම ලබා ගැනීමේ ස්ථානයේ ඔබ එනතුරු රැඳී ඇත.",
+        transit: "ප්‍රවාහනයේ",
+        transit_service:
+          "{carrier} ඔබේ පැකේජය රැගෙන එයි. නව වාහක පරිලෝකන මෙහි දිස් වේ.",
+        transit_courier: "{carrier} ඔබේ ඇණවුම සමඟ පැමිණෙමින් සිටී.",
+        transit_store:
+          "{seller} මෙම ඇණවුම තමන්ම භාර දෙයි. මෙම ක්‍රමයට සජීවී ලුහුබැඳීමක් නැත.",
+        scan: "වාහක යාවත්කාලීනය",
+        cod_paid: "භාර දීමේදී ගෙවීම එකතු කරන ලදී",
+        delivered: "භාර දෙන ලදී",
+        delivered_note: "ලබන්නාට භාර දෙන ලදී",
+        picked_up: "ලබා ගන්නා ලදී",
+        picked_up_note: "ලබා ගැනීමේ ස්ථානයෙන් එකතු කරන ලදී",
+        returned: "විකුණුම්කරු වෙත ආපසු යවන ලදී",
+        returned_note: "පැකේජය ආපසු යවන ලද අතර ඔබ වෙත ළඟා නොවීය.",
+        canceled: "යැවීම අවලංගු කරන ලදී",
+        canceled_note: "විකුණුම්කරු හෝ වාහකයා මෙම යැවීම අවලංගු කළේය.",
+        next_delivery: "භාරදීම",
+        next_pickup: "ලබා ගැනීම",
+      },
 
       notifications: {
         confirm_delivery: "ඔබගේ ඇණවුම තහවුරු කර ඇත.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "භාණ්ඩවල මුල් පිටපත සහතික කිරීම",
       return: "ආපසු",
+      return_item: "අයිතමය ආපසු දෙන්න",
+      customized: "අභිරුචිකරණය කළ",
+      waiting_confirm: "විකුණුම්කරු මෙම අයිතමය තහවුරු කරන තෙක් රැඳී සිටී",
+      returnable_until: "{date} දක්වා ආපසු දිය හැක",
+      return_requested: "ආපසු දීම ඉල්ලා ඇත",
+      view_request: "ඉල්ලීම බලන්න",
       table: {
         product: "නිෂ්පාදන නාමය",
         count: "ගණන් කරන්න",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "ඇණවුම් සාරාංශය",
+    bill_unavailable: "ඔබේ එකතුව ගණනය කිරීමට අපට නොහැකි විය.",
+    retry_bill: "නැවත උත්සාහ කරන්න",
     title: "සාප්පු ට්රොලිය",
     total_price: "මුලු වටිනාකම",
     shipping: "නැව්ගත කිරීමේ පිරිවැය",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "ඔබේ බදු කලාපය තෝරන්න",
     },
     same_billing_address: "බිල්පත් තොරතුරු ලබන්නාගේ තොරතුරු වලට සමානයි",
+    invoice_recipient: "ඉන්වොයිසි ලබන්නා",
     same_billing_address_desc:
       "බිල්පත් ලිපිනය නැව්ගත කිරීමේ ලිපිනයට සමාන වේ.",
     custom_billing_info: "විවිධ බිල්පත් තොරතුරු",
     custom_billing_info_desc:
       "ඔබට ඔබේ බදු අංකය ඇතුළත් කර බිල්පත් කිරීම සඳහා වෙනත් ලිපිනයක් සැකසිය හැක.",
     basket_empty: "කූඩය හිස් ය",
+    browse_products: "දිගටම සාප්පු සවාරි යන්න",
     extra_shipping_count: "ඔබට {count} පැකේජ ලැබෙනු ඇත.",
     select_location_error:
       "සිතියමේ නැව්ගත කිරීම ලැබුණු ස්ථානය සොයාගන්න සහ ලබන්නාගේ නිවැරදි ලිපිනය තීරණය කිරීම සඳහා සිතියමේ මැද ඇති දර්ශකය මත ක්ලික් කරන්න.",
 
     billing_business_desc: "එය බදු අංකයක් සහිත ව්‍යාපාරික ගිණුමකි.",
     billing_personal_desc: "එය පුද්ගලික ගිණුමකි.",
+    business_vat: {
+      enter_details: "බිල්පත් විස්තර ඇතුළත් කරන්න",
+      street_address: "වීදි ලිපිනය",
+      number_hint: "යුරෝපා සංගම් VAT සත්‍යාපනය සඳහා, රටේ උපසර්ගය ඇතුළත් කරන්න.",
+      verification_details:
+        "සත්‍යාපනය කිරීමේදී ඔබේ VAT අංකය සහ ව්‍යාපාර විස්තර යුරෝපා සංගම් VAT තොරතුරු හුවමාරු පද්ධතියට (VIES) යවනු ලැබේ.",
+      verify: "VAT අංකය සත්‍යාපනය කරන්න",
+      complete_details: "සත්‍යාපනය සඳහා ඔබේ ලියාපදිංචි ව්‍යාපාර නාමය සහ සම්පූර්ණ බිල්පත් ලිපිනය ඇතුළත් කරන්න.",
+      verified: "VAT අංකය සහ ව්‍යාපාර විස්තර සත්‍යාපනය කරන ලදී. මෙම ඇණවුමට සම්මත බදු නීති අදාළ වේ.",
+      reverse_charge: "VAT සත්‍යාපනය කරන ලදී. මෙම ඇණවුමේ සුදුසුකම් ලත් අයිතමවලට ප්‍රතිලෝම අය කිරීම අදාළ වේ.",
+      invalid: "VAT අංකය වලංගු කළ නොහැකි විය. අංකය සහ රට පරීක්ෂා කරන්න. සම්මත බදු නීති අදාළ වේ.",
+      unavailable: "VAT සත්‍යාපනය තාවකාලිකව ලබා ගත නොහැක. සම්මත බදු නීති අදාළ වේ.",
+      identity_unconfirmed: "VIES හට මෙම ව්‍යාපාර විස්තර තහවුරු කළ නොහැකි විය. ඔබේ ලියාපදිංචි නම සහ ලිපිනය පරීක්ෂා කරන්න. සම්මත බදු නීති අදාළ වේ.",
+      not_eligible: "මෙම ඇණවුම යුරෝපා සංගම් VAT සත්‍යාපනය සඳහා සුදුසුකම් නොලබයි. සම්මත බදු නීති අදාළ වේ.",
+      save_failed: "ඔබේ බිල්පත් වෙනස්කම් සුරැකිය නොහැකි විය.",
+      retry_save: "නැවත සුරකින්න",
+    },
 
     no_billing_title: "බිල්පත් නැත",
     no_billing_desc: "බිල්පත් ලිපිනය හිස්ව තබන්න.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "පැය",
     count_input: "ගණන් කරන්න",
+    edit_add_ons: "අමතර අංග සංස්කරණය කරන්න",
 
     price_changed: "මිල වෙනස් වී ඇත. නව මිල:",
     offer: "{count}x අයිතමයට {percent}% අඩුවෙන් ලබා ගන්න",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "කූපනය තෝරන්න",
     coupon_code: "කූපන් කේතය",
     add_coupon: "කූපනය එකතු කරන්න",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "බාහිර ඇණවුම ලබා ගන්න",
     address_included: "බාස්කට් අයිතම + ලිපිනය බෙදා ගන්න",
     address_excluded: "බාස්කට් අයිතම පමණක් බෙදා ගන්න",
+    shared_cart_title: "ඔබ සමඟ බෙදාගත් කරත්තය",
+    shared_cart_help: "මෙම නිෂ්පාදන සමාලෝචනය කර, ඔබ සූදානම් වූ විට ඒවා ඔබේ කරත්තයට එක් කරන්න.",
+    shared_cart_quantity: "ප්‍රමාණය: {count}",
+    shared_cart_action: "මගේ කරත්තයට එක් කරන්න",
+    shared_cart_added: "අයිතම ඔබේ කරත්තයට එක් කරන ලදී",
+    shared_cart_add_failed: "අයිතම එක් කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+    shared_cart_unavailable: "මෙම කරත්ත සබැඳිය ලබා ගත නොහැක. නව සබැඳියක් එවන ලෙස වෙළඳසැලෙන් ඉල්ලන්න.",
   },
 
   /** {@see ProductVariantsView} **/

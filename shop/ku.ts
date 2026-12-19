@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Ji firoşgehê bikirin",
+    buy_handoff: "Ji bo temamkirina kirîna xwe biçin firoşgehê.",
+    open_image: "Wêneyê hilberê vekin",
+    select_media: "Medyaya {number} hilbijêrin",
+    previous_media: "Medyaya berê",
+    next_media: "Medyaya din",
+    price_unavailable: "Biha ne berdest e",
+    price_unavailable_help: "Bihayê vê hilbijartinê ne berdest e. Ji bo dîtina bihayê niha firoşgehê vekin.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Pirr feqîr e", "Belengaz", "Asayî", "Baş", "Pirrbidilî"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Hejmara ku tê hesabkirin · {count} {unit}",
+    estimated_total: "Giştiya texmînî",
+    enter_area: "Firehî û dirêjiyê binivîsin",
+    enter_volume: "Firehî, dirêjî û bilindiyê binivîsin",
+    check_dimensions: "Pîvanên nîşankirî kontrol bikin",
+    minimum_size: "Kêmtirîn ji bo hesabkirinê · {count} {unit}",
+    invalid_dimension: "{range} {unit} binivîsin",
+    min_dimension: "Herî kêm {min} {unit}",
+    max_dimension: "Herî zêde {max} {unit}",
+    size_unavailable: "Ev mezinahî ji hejmara berdest derdikeve. Pîvanan kontrol bikin.",
+    update_size: "Mezinahiyê di selikê de nû bikin",
     waiting_for_availability: "Li benda hebûna",
     inform_me_when_available: "Li benda vê yekê ne?",
     pay_buy: "Bidin & Bikirin",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kodeya postê / PIN",
     zip_pin_not_available_msg: "Li vê cihê berdest nîne!",
     zip_pin_placeholder: "Kodeya postê/PIN hilbijêre...",
+    sales_location: "Hûn ji ku dikirin?",
+    sales_location_country: "Welat",
+    sales_location_state: "Herêm an parêzgeh",
+    sales_location_postal: "Koda postê",
+    sales_location_use: "Vî cihî bikar bînin",
+    sales_location_saved: "Cih hate hilbijartin",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Dikanan min",
       go_to_admin: "Birêvebirina {shop_name}",
       exit_from: "Derketin {shop_name}",
+      logout_failed: "Derketin pêk nehat. Ji kerema xwe dîsa biceribînin.",
       chips: "{chips} Çîp",
     },
     login_to_shop: "Têkeve Dikanê",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Emir",
 
+    hero: {
+      placed: "Siparîş hate dayîn: {date}",
+      items: "{count} tişt | {count} tişt",
+      track: "Pakêtê bişopînin",
+      cancel_countdown: "Dema mayî heta betalkirina vê siparîşê:",
+      pay: { title: "Dayîna xwe temam bikin", lead: "Siparîşa we hate tomarkirin. Niha bidin û em ê wê ji firotkar re bişînin." },
+      review: { title: "Siparîş hate wergirtin", lead: "Firotkar siparîşa we dinirxîne û dê di demek nêz de piştrast bike." },
+      confirmed: { title: "Siparîş hate piştrastkirin", lead: "Firotkar siparîşa we piştrast kir û dê dest bi amadekirina wê bike." },
+      preparing: { title: "Siparîşa we tê amadekirin", lead: "Firotkar siparîşa we amade dike." },
+      sent: { title: "Ber bi we ve di rê de ye", lead: "Siparîşa we hate şandin. Bi agahiyên şopandinê yên li jêr wê bişopînin." },
+      pickup: { title: "Ji bo wergirtinê amade ye", lead: "Siparîşa we li xala wergirtinê li benda we ye." },
+      pickup_action: "Agahiyên wergirtinê",
+      delivered: {
+        title: "Hate radestkirin",
+        lead: "Siparîşa we temam bû. Spas ji bo kirîna we.",
+        lead_dated: "Siparîşa we di {date} de hate radestkirin.",
+        lead_return: "Tiştên guncav heta {date} dikarin werin vegerandin.",
+      },
+      cancelled: { title: "Siparîş hate betalkirin", lead: "Ev siparîş hate betalkirin." },
+    },
+
+    credit_notes: {
+      title: "Notên krediyê",
+      invoice: "Fatûreya orîjînal",
+      issued: "Hate derxistin: {date}",
+      full: "Vegerandina tevahî ya pereyan",
+      partial: "Vegerandina beşî ya pereyan",
+      preview: "PDF-ê bibînin",
+      preview_named: "PDF-a nota krediyê {number} bibînin",
+      download: "PDF-ê daxin",
+      download_named: "PDF-a nota krediyê {number} daxin",
+      unavailable: "Notên krediyê nehatin barkirin.",
+      denied: "Bi vê gihîştina siparîşê notên krediyê ne berdest in.",
+      pdf_unavailable: "Ev PDF nehate vekirin. Dîsa biceribînin.",
+      retry: "Dîsa biceribînin",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Diravdanî",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Me dayîna we wergirt, lê hîn nehatiye girtin.",
       settle_the_earlier_bill_first: "Pêşî fatûreya berê bidin!",
+      total: "Giştî",
+      invoice_pdf: "Fatûreyê daxin (PDF)",
+      details: "Agahiyên dayînê",
+      subscribed: "Abonetî çalak e",
+      unsubscribed: "Abonetî hate betalkirin",
+      not_paid_yet: "Hîn nehatiye dayîn",
+      by_subscription: "Bi abonetiyê",
+      portal: "Abonetiyê birêve bibin",
+      portal_note: "Dîroka fatûreyan, planên niha û rêbazên dayînê yên tomarkirî.",
+    },
+    billing: {
+      title: "Agahiyên fatûreyê",
+      tax_id: "Nasnameya bacê",
+    },
+    chat: {
+      empty: "Pirsên we li ser vê siparîşê hene? Li vir ji firotkar re peyamê bişînin.",
+      placeholder: "Ji firotkar re peyamekê binivîsin",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Pêşketina xizmetê",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Daxwazên vegerandinê",
+    },
+    files: {
+      scan_note: "Pelên daxistî berî vekirinê bi antîvîrûsa xwe kontrol bikin.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Vekişîna ji siparîşê",
+      withdrawn: "Ji vê siparîşê hate vekişîn.",
+      until: "Hûn dikarin heta {date} ji vê siparîşê vekişin.",
+      expired: "Dema vekişînê ya vê siparîşê qediya.",
+      expired_on: "Dema vekişînê ya vê siparîşê di {date} de qediya.",
+      no_auto_refund:
+        "Ji bo vê rêbaza dayînê vegerandina otomatîk a pereyan nayê piştgirîkirin. Ji kerema xwe bi firotkar re têkilî daynin.",
+      action: "Ji siparîşê vekişin",
+      confirm_title: "Vekişîna ji siparîşê piştrast bikin",
+      confirm_message:
+        "Ev çalakî ji bo mîqdara hatî dayîn daxwaza vegerandina tevahî û otomatîk a pereyan dike. Heke siparîş hîn nehatibe şandin, ew ê bixweber were betalkirin.",
+      confirm_check:
+        "Ez piştrast dikim ku ez dixwazim ji vê siparîşê vekişim û daxwaza vegerandina tevahî ya pereyan bikim.",
+      confirm_action: "Vekişînê piştrast bikin",
+      submitted: "Daxwaza vekişîna ji siparîşê hate şandin.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Pejirandina Hilberê piştrast bikin",
       confirm_received_info:
         "Ger we ferman wergirt, bişkoja pejirandinê bikirtînin. Ger hewce be, heke hûn pejirandinê bistînin hûn ê bikarin referansek bişînin.",
+      confirm_title: "Siparîşa we gihîşt?",
+      confirm_pickup_title: "We siparîşa xwe wergirt?",
+      confirm_auto: "Wekî din ew ê {when} bixweber temam bibe.",
       Recipient: "Girtevan",
       bill: "Biha",
       name: "Nav",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Dema teslîmkirinê",
       tracking_code: "Koda şopandinê",
       tracking_url: "Şopandina URL",
+      copy: "Kopî bikin",
+      copied: "Hate kopîkirin",
+      track_carrier: "Li ser malpera kargoyê bişopînin",
+      delivered_on: "Di {date} de hate radestkirin.",
+      picked_up_on: "Di {date} de hate wergirtin.",
+      cancelled_before_ship:
+        "Ev siparîş berî şandinê hate betalkirin. Tiştek nayê radestkirin.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Nûkirinên şandinê",
+        pickup_title: "Nûkirinên wergirtinê",
+        carrier: "Hate şandin bi",
+        service: "Xizmeta şandinê",
+        courier: "Kuryeyê firoşgehê",
+        store: "Radestkirina firoşgehê",
+        call_courier: "Telefonî kuryeyê bikin",
+        waiting: "Dema ku siparîş were şandin, nûkirinên şopandinê dê li vir xuya bibin.",
+        waiting_pickup:
+          "Dema ku siparîşa we ji bo wergirtinê amade be, hûn ê li vir bibînin.",
+        placed: "Siparîş hate dayîn",
+        scheduled: "Wergirtina ji aliyê kargoyê ve hate plankirin",
+        sent_service: "Radestî {carrier} hate kirin",
+        sent_courier: "Radestî kuryeyê hate kirin",
+        sent_store: "Ji aliyê {seller} ve hate şandin",
+        ready: "Ji bo wergirtinê amade ye",
+        ready_note: "Siparîşa we li xala wergirtinê li benda we ye.",
+        transit: "Di rê de",
+        transit_service:
+          "{carrier} pakêta we dibe. Skenên nû yên kargoyê li vir xuya dibin.",
+        transit_courier: "{carrier} bi siparîşa we re di rê de ye.",
+        transit_store:
+          "{seller} vê siparîşê bi xwe radest dike. Ji bo vê rêbazê şopandina zindî tune ye.",
+        scan: "Nûkirina kargoyê",
+        cod_paid: "Pere di radestkirinê de hate berhevkirin",
+        delivered: "Hate radestkirin",
+        delivered_note: "Radestî wergir hate kirin",
+        picked_up: "Hate wergirtin",
+        picked_up_note: "Ji xala wergirtinê hate standin",
+        returned: "Ji firotkar re hate vegerandin",
+        returned_note: "Pakêt paş ve hate şandin û negihîşt we.",
+        canceled: "Şandin hate betalkirin",
+        canceled_note: "Firotkar an kargo ev şandin betal kir.",
+        next_delivery: "Radestkirin",
+        next_pickup: "Wergirtin",
+      },
 
       notifications: {
         confirm_delivery: "Fermana we tê pejirandin.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garantiya orîjînaliya tiştan",
       return: "Vegerr",
+      return_item: "Tiştî vegerînin",
+      customized: "Taybetkirî",
+      waiting_confirm: "Li benda piştrastkirina firotkar ji bo vî tiştî ye",
+      returnable_until: "Heta {date} dikare were vegerandin",
+      return_requested: "Daxwaza vegerandinê hate kirin",
+      view_request: "Daxwazê bibînin",
       table: {
         product: "Navê hilberê",
         count: "Jimartin",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Kurteya siparîşê",
+    bill_unavailable: "Me nikarî giştiya we hesab bike.",
+    retry_bill: "Dîsa biceribînin",
     title: "Selika kirînê",
     total_price: "Hejmara tevahî",
     shipping: "Nirxê barkirinê",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Herêma baca xwe hilbijêrin",
     },
     same_billing_address: "Agahdariya fatûreyê wekî agahdariya wergir",
+    invoice_recipient: "Wergirê fatûreyê",
     same_billing_address_desc:
       "Navnîşana fatureyê heman navnîşana şandinê ye.",
     custom_billing_info: "Agahiyên cuda yên fatureyê",
     custom_billing_info_desc:
       "Hûn dikarin jimara TAX-a xwe têkevin û navnîşek cûda ji bo fatûreyê destnîşan bikin.",
     basket_empty: "Basket vala ye",
+    browse_products: "Kirînê berdewam bikin",
     extra_shipping_count: "Hûn dê {count} pakêtan bistînin.",
     select_location_error:
       "Li ser nexşeyê cîhê wergirtina barkirinê bibînin û li ser nîşana li nîvê nexşeyê bikirtînin da ku navnîşana rastîn a wergir diyar bikin.",
 
     billing_business_desc: "Ew hesabek karsaziyek bi jimareyek TAX-ê ye.",
     billing_personal_desc: "Ew hesabek kesane ye.",
+    business_vat: {
+      enter_details: "Agahiyên fatûreyê binivîsin",
+      street_address: "Navnîşana kolanê",
+      number_hint: "Ji bo piştrastkirina VAT ya YE, pêşgira welêt jî binivîsin.",
+      verification_details:
+        "Piştrastkirin hejmara VAT û agahiyên karsaziya we dişîne Pergala Pevguhertina Agahiyên VAT ya Yekîtiya Ewropayê (VIES).",
+      verify: "Hejmara VAT piştrast bikin",
+      complete_details: "Ji bo piştrastkirinê navê tomarkirî yê karsaziya xwe û navnîşana fatûreyê ya tevahî binivîsin.",
+      verified: "Hejmara VAT û agahiyên karsaziyê hatin piştrastkirin. Qaîdeyên bacê yên standard li ser vê siparîşê derbas dibin.",
+      reverse_charge: "VAT hate piştrastkirin. Mekanîzmaya baca berevajî li ser tiştên guncav ên vê siparîşê derbas dibe.",
+      invalid: "Hejmara VAT nehate piştrastkirin. Hejmar û welêt kontrol bikin. Qaîdeyên bacê yên standard derbas dibin.",
+      unavailable: "Piştrastkirina VAT demkî ne berdest e. Qaîdeyên bacê yên standard derbas dibin.",
+      identity_unconfirmed: "VIES nikarî van agahiyên karsaziyê piştrast bike. Nav û navnîşana xwe ya tomarkirî kontrol bikin. Qaîdeyên bacê yên standard derbas dibin.",
+      not_eligible: "Ev siparîş ji bo piştrastkirina VAT ya YE ne guncav e. Qaîdeyên bacê yên standard derbas dibin.",
+      save_failed: "Guhertinên we yên fatûreyê nehatin tomarkirin.",
+      retry_save: "Dîsa tomar bikin",
+    },
 
     no_billing_title: "Bê faktûre",
     no_billing_desc: "Navnîşana fatûreyê vala bihêle.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Seet",
     count_input: "Jimartin",
+    edit_add_ons: "Pêvekan biguherînin",
 
     price_changed: "Biha hatiye guhertin. bihayê nû:",
     offer: "{count}x tişt bi kêmaniya {percent}% bistînin",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kuponê hilbijêrin",
     coupon_code: "Koda kuponê",
     add_coupon: "Kuponê zêde bikin",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Fermana derveyî bistînin",
     address_included: "Tiştên selikê + Navnîşan parve bikin",
     address_excluded: "Tenê tiştên selikê parve bikin",
+    shared_cart_title: "Selika we ya parvekirî",
+    shared_cart_help: "Van hilberan binirxînin û dema ku hûn amade bin wan têxin selika xwe.",
+    shared_cart_quantity: "Hejmar: {count}",
+    shared_cart_action: "Têxe selika min",
+    shared_cart_added: "Tişt li selika we hatin zêdekirin",
+    shared_cart_add_failed: "Tişt nehatin zêdekirin. Ji kerema xwe dîsa biceribînin.",
+    shared_cart_unavailable: "Ev girêdana selikê ne berdest e. Ji firoşgehê bixwazin ku girêdaneke nû ji we re bişîne.",
   },
 
   /** {@see ProductVariantsView} **/

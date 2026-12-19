@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "स्टोरमा किन्नुहोस्",
+    buy_handoff: "आफ्नो खरिद पूरा गर्न स्टोरमा जानुहोस्।",
+    open_image: "उत्पादनको तस्बिर खोल्नुहोस्",
+    select_media: "मिडिया {number} छान्नुहोस्",
+    previous_media: "अघिल्लो मिडिया",
+    next_media: "अर्को मिडिया",
+    price_unavailable: "मूल्य उपलब्ध छैन",
+    price_unavailable_help: "यो छनोटको मूल्य उपलब्ध छैन। हालको मूल्य हेर्न स्टोर खोल्नुहोस्।",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["धेरै गरिब", "गरिब", "सामान्य", "राम्रो", "उत्कृष्ट"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "बिल गरिने परिमाण · {count} {unit}",
+    estimated_total: "अनुमानित जम्मा",
+    enter_area: "चौडाइ र लम्बाइ लेख्नुहोस्",
+    enter_volume: "चौडाइ, लम्बाइ र उचाइ लेख्नुहोस्",
+    check_dimensions: "चिन्ह लगाइएका नापहरू जाँच्नुहोस्",
+    minimum_size: "न्यूनतम बिलिङ · {count} {unit}",
+    invalid_dimension: "{range} {unit} लेख्नुहोस्",
+    min_dimension: "कम्तीमा {min} {unit}",
+    max_dimension: "बढीमा {max} {unit}",
+    size_unavailable: "यो साइज उपलब्ध परिमाणभन्दा बाहिर छ। नापहरू जाँच्नुहोस्।",
+    update_size: "कार्टमा साइज अपडेट गर्नुहोस्",
     waiting_for_availability: "उपलब्धता को लागी प्रतिक्षा गर्दै",
     inform_me_when_available: "यसका लागि कुर्दै हुनुहुन्छ?",
     pay_buy: "तिर्नुहोस् र किन्नुहोस्",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "यो स्थानमा उपलब्ध छैन!",
     zip_pin_placeholder: "ZIP/PIN कोड चयन गर्नुहोस्...",
+    sales_location: "तपाईं कहाँबाट किन्दै हुनुहुन्छ?",
+    sales_location_country: "देश",
+    sales_location_state: "प्रदेश वा क्षेत्र",
+    sales_location_postal: "ZIP वा हुलाक कोड",
+    sales_location_use: "यो स्थान प्रयोग गर्नुहोस्",
+    sales_location_saved: "स्थान छानियो",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "मेरो स्टोरहरू",
       go_to_admin: "{shop_name} व्यवस्थापन गर्नुहोस्",
       exit_from: "लगआउट {shop_name}",
+      logout_failed: "लग आउट गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
       chips: "{chips} चिप्स",
     },
     login_to_shop: "स्टोरमा लगइन गर्नुहोस्",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "अर्डर",
 
+    hero: {
+      placed: "{date} मा अर्डर गरिएको",
+      items: "{count} वस्तु | {count} वस्तुहरू",
+      track: "प्याकेज ट्र्याक गर्नुहोस्",
+      cancel_countdown: "यो अर्डर रद्द हुन बाँकी समय:",
+      pay: { title: "आफ्नो भुक्तानी पूरा गर्नुहोस्", lead: "तपाईंको अर्डर सुरक्षित गरिएको छ। अहिले भुक्तानी गर्नुहोस्, हामी यसलाई विक्रेतालाई पठाउनेछौं।" },
+      review: { title: "अर्डर प्राप्त भयो", lead: "विक्रेता तपाईंको अर्डरको समीक्षा गर्दैछ र छिट्टै पुष्टि गर्नेछ।" },
+      confirmed: { title: "अर्डर पुष्टि भयो", lead: "विक्रेताले तपाईंको अर्डर पुष्टि गरेको छ र यसलाई तयार गर्न सुरु गर्नेछ।" },
+      preparing: { title: "तपाईंको अर्डर तयार हुँदैछ", lead: "विक्रेता तपाईंको अर्डर तयार गर्दैछ।" },
+      sent: { title: "तपाईंतर्फ आउँदैछ", lead: "तपाईंको अर्डर पठाइएको छ। तलका ट्र्याकिङ विवरणबाट यसलाई ट्र्याक गर्नुहोस्।" },
+      pickup: { title: "पिकअपका लागि तयार", lead: "तपाईंको अर्डर पिकअप पोइन्टमा तपाईंको प्रतीक्षामा छ।" },
+      pickup_action: "पिकअप विवरण",
+      delivered: {
+        title: "डेलिभर भयो",
+        lead: "तपाईंको अर्डर पूरा भयो। खरिदका लागि धन्यवाद।",
+        lead_dated: "तपाईंको अर्डर {date} मा डेलिभर भयो।",
+        lead_return: "योग्य वस्तुहरू {date} सम्म फिर्ता गर्न सकिन्छ।",
+      },
+      cancelled: { title: "अर्डर रद्द भयो", lead: "यो अर्डर रद्द गरिएको थियो।" },
+    },
+
+    credit_notes: {
+      title: "क्रेडिट नोटहरू",
+      invoice: "मूल इनभ्वाइस",
+      issued: "{date} मा जारी",
+      full: "पूरा रकम फिर्ता",
+      partial: "आंशिक रकम फिर्ता",
+      preview: "PDF हेर्नुहोस्",
+      preview_named: "क्रेडिट नोट {number} को PDF हेर्नुहोस्",
+      download: "PDF डाउनलोड गर्नुहोस्",
+      download_named: "क्रेडिट नोट {number} को PDF डाउनलोड गर्नुहोस्",
+      unavailable: "क्रेडिट नोटहरू लोड गर्न सकिएन।",
+      denied: "यो अर्डर पहुँचमा क्रेडिट नोटहरू उपलब्ध छैनन्।",
+      pdf_unavailable: "यो PDF खोल्न सकिएन। फेरि प्रयास गर्नुहोस्।",
+      retry: "फेरि प्रयास गर्नुहोस्",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "भुक्तानी",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "हामीले तपाईंको भुक्तानी प्राप्त गरेका छौँ, तर यो अझै क्याप्चर गरिएको छैन।",
       settle_the_earlier_bill_first: "पहिले अघिल्लो बिल मिलाउनुहोस्!",
+      total: "जम्मा",
+      invoice_pdf: "इनभ्वाइस डाउनलोड गर्नुहोस् (PDF)",
+      details: "भुक्तानी विवरण",
+      subscribed: "सदस्यता सक्रिय",
+      unsubscribed: "सदस्यता रद्द",
+      not_paid_yet: "अझै भुक्तानी भएको छैन",
+      by_subscription: "सदस्यतामार्फत",
+      portal: "सदस्यता व्यवस्थापन गर्नुहोस्",
+      portal_note: "बिलिङ इतिहास, हालका योजनाहरू र सुरक्षित भुक्तानी विधिहरू।",
+    },
+    billing: {
+      title: "बिलिङ विवरण",
+      tax_id: "कर परिचय नम्बर",
+    },
+    chat: {
+      empty: "यो अर्डरबारे प्रश्न छ? यहाँ विक्रेतालाई सन्देश पठाउनुहोस्।",
+      placeholder: "विक्रेतालाई सन्देश लेख्नुहोस्",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "सेवाको प्रगति",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "फिर्ता अनुरोधहरू",
+    },
+    files: {
+      scan_note: "डाउनलोड गरिएका फाइलहरू खोल्नुअघि आफ्नो एन्टिभाइरसले स्क्यान गर्नुहोस्।",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "अर्डर फिर्ता लिने",
+      withdrawn: "यो अर्डर फिर्ता लिइएको छ।",
+      until: "तपाईं {date} सम्म यो अर्डर फिर्ता लिन सक्नुहुन्छ।",
+      expired: "यो अर्डर फिर्ता लिने अवधि सकिएको छ।",
+      expired_on: "यो अर्डर फिर्ता लिने अवधि {date} मा सकियो।",
+      no_auto_refund:
+        "यो भुक्तानी विधिमा स्वचालित रकम फिर्ता उपलब्ध छैन। कृपया विक्रेतालाई सम्पर्क गर्नुहोस्।",
+      action: "अर्डर फिर्ता लिनुहोस्",
+      confirm_title: "अर्डर फिर्ता लिने पुष्टि गर्नुहोस्",
+      confirm_message:
+        "यसले तिरिएको रकमको पूरा स्वचालित फिर्ताको अनुरोध गर्छ। अर्डर नपठाइएको भए, यो स्वतः रद्द हुनेछ।",
+      confirm_check:
+        "म यो अर्डर फिर्ता लिन र पूरा रकम फिर्ताको अनुरोध गर्न चाहन्छु भनी पुष्टि गर्छु।",
+      confirm_action: "फिर्ता लिने पुष्टि गर्नुहोस्",
+      submitted: "अर्डर फिर्ता लिने अनुरोध पेश गरियो।",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "उत्पादन रसिद पुष्टि गर्नुहोस्",
       confirm_received_info:
         "यदि तपाईंले अर्डर प्राप्त गर्नुभयो भने पुष्टिकरण बटनमा क्लिक गर्नुहोस्। यदि आवश्यक भएमा, यदि तपाइँ पुष्टिकरण प्राप्त गर्नुहुन्छ भने तपाइँ एक रेफरल पेश गर्न सक्षम हुनुहुनेछ।",
+      confirm_title: "अर्डर पाउनुभयो?",
+      confirm_pickup_title: "अर्डर लिनुभयो?",
+      confirm_auto: "नत्र यो {when} स्वतः पूरा हुनेछ।",
       Recipient: "प्रापक",
       bill: "इनभ्वाइस",
       name: "नाम",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "डेलिभरी समय",
       tracking_code: "ट्र्याकिङ कोड",
       tracking_url: "ट्र्याकिङ URL",
+      copy: "कपी गर्नुहोस्",
+      copied: "कपी भयो",
+      track_carrier: "क्यारियरको साइटमा ट्र्याक गर्नुहोस्",
+      delivered_on: "{date} मा डेलिभर भयो।",
+      picked_up_on: "{date} मा लगियो।",
+      cancelled_before_ship:
+        "यो अर्डर पठाउनुअघि नै रद्द गरिएको थियो। केही पनि डेलिभर गरिने छैन।",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "ढुवानी अपडेटहरू",
+        pickup_title: "पिकअप अपडेटहरू",
+        carrier: "ढुवानी कम्पनी",
+        service: "ढुवानी सेवा",
+        courier: "स्टोर कुरियर",
+        store: "स्टोर डेलिभरी",
+        call_courier: "कुरियरलाई कल गर्नुहोस्",
+        waiting: "अर्डर पठाएपछि ट्र्याकिङ अपडेटहरू यहाँ देखिनेछन्।",
+        waiting_pickup:
+          "तपाईंको अर्डर पिकअपका लागि तयार भएपछि यहाँ देख्नुहुनेछ।",
+        placed: "अर्डर गरियो",
+        scheduled: "क्यारियर पिकअप तय भयो",
+        sent_service: "{carrier} लाई हस्तान्तरण गरियो",
+        sent_courier: "कुरियरलाई हस्तान्तरण गरियो",
+        sent_store: "{seller} ले पठायो",
+        ready: "पिकअपका लागि तयार",
+        ready_note: "तपाईंको अर्डर पिकअप पोइन्टमा तपाईंको प्रतीक्षामा छ।",
+        transit: "बाटोमा",
+        transit_service:
+          "{carrier} ले तपाईंको प्याकेज ल्याउँदैछ। क्यारियरका नयाँ स्क्यानहरू यहाँ देखिनेछन्।",
+        transit_courier: "{carrier} तपाईंको अर्डर लिएर आउँदैछ।",
+        transit_store:
+          "{seller} आफैं यो अर्डर डेलिभर गर्छ। यो विधिमा लाइभ ट्र्याकिङ छैन।",
+        scan: "क्यारियर अपडेट",
+        cod_paid: "डेलिभरीमा भुक्तानी लिइयो",
+        delivered: "डेलिभर भयो",
+        delivered_note: "प्रापकलाई हस्तान्तरण गरियो",
+        picked_up: "लगियो",
+        picked_up_note: "पिकअप पोइन्टबाट लगियो",
+        returned: "विक्रेतालाई फिर्ता पठाइयो",
+        returned_note: "प्याकेज फिर्ता पठाइयो र तपाईंसम्म पुगेन।",
+        canceled: "ढुवानी रद्द",
+        canceled_note: "विक्रेता वा क्यारियरले यो ढुवानी रद्द गर्‍यो।",
+        next_delivery: "डेलिभरी",
+        next_pickup: "पिकअप",
+      },
 
       notifications: {
         confirm_delivery: "तपाईंको अर्डर पुष्टि भयो।",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "सामानको मौलिकताको ग्यारेन्टी",
       return: "फर्किनु",
+      return_item: "वस्तु फिर्ता गर्नुहोस्",
+      customized: "अनुकूलित",
+      waiting_confirm: "विक्रेताले यो वस्तु पुष्टि गर्ने प्रतीक्षामा",
+      returnable_until: "{date} सम्म फिर्ता गर्न सकिने",
+      return_requested: "फिर्ता अनुरोध गरियो",
+      view_request: "अनुरोध हेर्नुहोस्",
       table: {
         product: "उत्पादनको नाम",
         count: "गणना गर्नुहोस्",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "अर्डर सारांश",
+    bill_unavailable: "हामीले तपाईंको जम्मा रकम हिसाब गर्न सकेनौं।",
+    retry_bill: "फेरि प्रयास गर्नुहोस्",
     title: "किनमेल कार्ट",
     total_price: "कुल रकम",
     shipping: "ढुवानी लागत",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "आफ्नो कर क्षेत्र चयन गर्नुहोस्",
     },
     same_billing_address: "प्राप्तकर्ता जानकारी जस्तै बिलिङ जानकारी",
+    invoice_recipient: "इनभ्वाइस प्रापक",
     same_billing_address_desc:
       "बिलिङ ठेगाना ढुवानी ठेगाना जस्तै हो।",
     custom_billing_info: "फरक बिलिङ जानकारी",
     custom_billing_info_desc:
       "तपाईंले आफ्नो कर नम्बर प्रविष्ट गर्न सक्नुहुन्छ र बिलिङको लागि फरक ठेगाना सेट गर्न सक्नुहुन्छ।",
     basket_empty: "टोकरी खाली छ",
+    browse_products: "किनमेल जारी राख्नुहोस्",
     extra_shipping_count: "तपाईंले {count} प्याकेजहरू प्राप्त गर्नुहुनेछ।",
     select_location_error:
       "नक्सामा ढुवानी प्राप्त गर्ने ठाउँ पत्ता लगाउनुहोस् र प्राप्तकर्ताको सही ठेगाना निर्धारण गर्न नक्साको बीचमा रहेको सूचकमा क्लिक गर्नुहोस्।",
 
     billing_business_desc: "यो कर नम्बर भएको व्यापार खाता हो।",
     billing_personal_desc: "यो एक व्यक्तिगत खाता हो।",
+    business_vat: {
+      enter_details: "बिलिङ विवरण लेख्नुहोस्",
+      street_address: "सडक ठेगाना",
+      number_hint: "EU भ्याट प्रमाणीकरणका लागि देशको उपसर्ग समावेश गर्नुहोस्।",
+      verification_details:
+        "प्रमाणीकरण गर्दा तपाईंको भ्याट नम्बर र व्यवसाय विवरण EU भ्याट सूचना आदानप्रदान प्रणाली (VIES) मा पठाइन्छ।",
+      verify: "भ्याट नम्बर प्रमाणित गर्नुहोस्",
+      complete_details: "प्रमाणित गर्न आफ्नो व्यवसायको दर्ता नाम र पूरा बिलिङ ठेगाना लेख्नुहोस्।",
+      verified: "भ्याट नम्बर र व्यवसाय विवरण प्रमाणित भयो। यो अर्डरमा सामान्य कर नियम लागू हुन्छन्।",
+      reverse_charge: "भ्याट प्रमाणित भयो। यो अर्डरका योग्य वस्तुहरूमा रिभर्स चार्ज लागू हुन्छ।",
+      invalid: "भ्याट नम्बर मान्य गर्न सकिएन। नम्बर र देश जाँच्नुहोस्। सामान्य कर नियम लागू हुन्छन्।",
+      unavailable: "भ्याट प्रमाणीकरण अस्थायी रूपमा उपलब्ध छैन। सामान्य कर नियम लागू हुन्छन्।",
+      identity_unconfirmed: "VIES ले यी व्यवसाय विवरण पुष्टि गर्न सकेन। आफ्नो दर्ता नाम र ठेगाना जाँच्नुहोस्। सामान्य कर नियम लागू हुन्छन्।",
+      not_eligible: "यो अर्डर EU भ्याट प्रमाणीकरणका लागि योग्य छैन। सामान्य कर नियम लागू हुन्छन्।",
+      save_failed: "तपाईंका बिलिङ परिवर्तनहरू सुरक्षित गर्न सकिएन।",
+      retry_save: "फेरि सुरक्षित गर्नुहोस्",
+    },
 
     no_billing_title: "कुनै बिलिङ छैन",
     no_billing_desc: "बिलिङ ठेगाना खाली छोड्नुहोस्।",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "घण्टा",
     count_input: "गणना गर्नुहोस्",
+    edit_add_ons: "एड-अनहरू सम्पादन गर्नुहोस्",
 
     price_changed: "मूल्य परिवर्तन भएको छ। नयाँ मूल्य:",
     offer: "{count}x वस्तुमा {percent}% छुट पाउनुहोस्",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "कुपन छान्नुहोस्",
     coupon_code: "कुपन कोड",
     add_coupon: "कुपन थप्नुहोस्",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "बाह्य अर्डर पुन: प्राप्त गर्नुहोस्",
     address_included: "टोकरी वस्तुहरू + ठेगाना साझेदारी गर्नुहोस्",
     address_excluded: "टोकरी वस्तुहरू मात्र साझेदारी गर्नुहोस्",
+    shared_cart_title: "तपाईंको साझा कार्ट",
+    shared_cart_help: "यी उत्पादनहरू हेर्नुहोस् र तयार हुँदा आफ्नो कार्टमा थप्नुहोस्।",
+    shared_cart_quantity: "परिमाण: {count}",
+    shared_cart_action: "मेरो कार्टमा थप्नुहोस्",
+    shared_cart_added: "वस्तुहरू तपाईंको कार्टमा थपिए",
+    shared_cart_add_failed: "वस्तुहरू थप्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
+    shared_cart_unavailable: "यो कार्ट लिङ्क उपलब्ध छैन। स्टोरलाई नयाँ लिङ्क पठाउन भन्नुहोस्।",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Erosi dendan",
+    buy_handoff: "Jarraitu dendara erosketa osatzeko.",
+    open_image: "Ireki produktuaren irudia",
+    select_media: "Hautatu {number}. multimedia-elementua",
+    previous_media: "Aurreko multimedia-elementua",
+    next_media: "Hurrengo multimedia-elementua",
+    price_unavailable: "Prezioa ez dago erabilgarri",
+    price_unavailable_help: "Hautapen honen prezioa ez dago erabilgarri. Ireki denda uneko prezioa egiaztatzeko.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Oso pobrea", "Pobrea", "Normala", "Ona", "Bikaina"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Fakturatutako kantitatea · {count} {unit}",
+    estimated_total: "Zenbatetsitako guztizkoa",
+    enter_area: "Sartu zabalera eta luzera",
+    enter_volume: "Sartu zabalera, luzera eta altuera",
+    check_dimensions: "Egiaztatu markatutako neurriak",
+    minimum_size: "Fakturazio-gutxienekoa · {count} {unit}",
+    invalid_dimension: "Sartu {range} {unit}",
+    min_dimension: "Gutxienez {min} {unit}",
+    max_dimension: "Gehienez {max} {unit}",
+    size_unavailable: "Tamaina hau erabilgarri dagoen kantitatetik kanpo dago. Egiaztatu neurriak.",
+    update_size: "Eguneratu tamaina saskian",
     waiting_for_availability: "Erabilgarritasunaren zain",
     inform_me_when_available: "Honen zain?",
     pay_buy: "Ordaindu eta Erosi",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Posta-kodea / PIN",
     zip_pin_not_available_msg: "Ez dago erabilgarri kokapen honetan!",
     zip_pin_placeholder: "Hautatu posta-kodea/PIN kodea...",
+    sales_location: "Nondik erosten ari zara?",
+    sales_location_country: "Herrialdea",
+    sales_location_state: "Estatua edo eskualdea",
+    sales_location_postal: "Posta-kodea",
+    sales_location_use: "Erabili kokapen hau",
+    sales_location_saved: "Kokapena hautatuta",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Nire dendak",
       go_to_admin: "Kudeatu {shop_name}",
       exit_from: "Amaitu saioa {shop_name}",
+      logout_failed: "Ezin izan da saioa itxi. Saiatu berriro.",
       chips: "{chips} Txipak",
     },
     login_to_shop: "Hasi saioa dendan",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Agindu",
 
+    hero: {
+      placed: "Egina: {date}",
+      items: "{count} artikulu | {count} artikulu",
+      track: "Egin paketearen jarraipena",
+      cancel_countdown: "Eskaera hau bertan behera geratu arte geratzen den denbora:",
+      pay: { title: "Osatu ordainketa", lead: "Zure eskaera gorde da. Ordaindu orain eta saltzaileari bidaliko diogu." },
+      review: { title: "Eskaera jasota", lead: "Saltzailea zure eskaera berrikusten ari da eta laster berretsiko du." },
+      confirmed: { title: "Eskaera berretsita", lead: "Saltzaileak zure eskaera berretsi du eta prestatzen hasiko da." },
+      preparing: { title: "Zure eskaera prestatzen ari dira", lead: "Saltzailea zure eskaera prestatzen ari da." },
+      sent: { title: "Bidean da", lead: "Zure eskaera bidali da. Egin haren jarraipena beheko datuekin." },
+      pickup: { title: "Jasotzeko prest", lead: "Zure eskaera jasotze-puntuan zain duzu." },
+      pickup_action: "Jasotzeko xehetasunak",
+      delivered: {
+        title: "Entregatuta",
+        lead: "Zure eskaera osatu da. Eskerrik asko erosteagatik.",
+        lead_dated: "Zure eskaera {date} egunean entregatu zen.",
+        lead_return: "Artikulu egokiak {date} arte itzul daitezke.",
+      },
+      cancelled: { title: "Eskaera bertan behera utzita", lead: "Eskaera hau bertan behera utzi da." },
+    },
+
+    credit_notes: {
+      title: "Faktura zuzentzaileak",
+      invoice: "Jatorrizko faktura",
+      issued: "Igorpen-data: {date}",
+      full: "Diru-itzulketa osoa",
+      partial: "Diru-itzulketa partziala",
+      preview: "Ikusi PDFa",
+      preview_named: "Ikusi {number} faktura zuzentzailearen PDFa",
+      download: "Deskargatu PDFa",
+      download_named: "Deskargatu {number} faktura zuzentzailearen PDFa",
+      unavailable: "Ezin izan dira faktura zuzentzaileak kargatu.",
+      denied: "Faktura zuzentzaileak ez daude erabilgarri eskaerarako sarbide honekin.",
+      pdf_unavailable: "Ezin izan da PDF hau ireki. Saiatu berriro.",
+      retry: "Saiatu berriro",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Ordainketa",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Zure ordainketa jaso dugu, baina oraindik ez da behin betiko kobratu.",
       settle_the_earlier_bill_first: "Lehenik, kitatu aurreko faktura!",
+      total: "Guztira",
+      invoice_pdf: "Deskargatu faktura (PDF)",
+      details: "Ordainketaren xehetasunak",
+      subscribed: "Harpidetza aktibo",
+      unsubscribed: "Harpidetza bertan behera utzita",
+      not_paid_yet: "Oraindik ordaindu gabe",
+      by_subscription: "Harpidetza bidez",
+      portal: "Kudeatu harpidetza",
+      portal_note: "Fakturazio-historia, uneko planak eta gordetako ordainketa-metodoak.",
+    },
+    billing: {
+      title: "Fakturazio-datuak",
+      tax_id: "IFZ",
+    },
+    chat: {
+      empty: "Eskaera honi buruzko galderarik? Idatzi saltzaileari hemen.",
+      placeholder: "Idatzi mezu bat saltzaileari",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Zerbitzuaren aurrerapena",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Itzulketa-eskaerak",
+    },
+    files: {
+      scan_note: "Aztertu deskargatutako fitxategiak antibirusarekin ireki aurretik.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Eskaeran atzera egitea",
+      withdrawn: "Eskaera honetan atzera egin da.",
+      until: "Eskaera honetan atzera egin dezakezu {date} arte.",
+      expired: "Eskaera honetan atzera egiteko epea amaitu da.",
+      expired_on: "Eskaera honetan atzera egiteko epea {date} egunean amaitu zen.",
+      no_auto_refund:
+        "Ordainketa-metodo honek ez du diru-itzulketa automatikoa onartzen. Jarri harremanetan saltzailearekin.",
+      action: "Egin atzera eskaeran",
+      confirm_title: "Berretsi eskaeran atzera egitea",
+      confirm_message:
+        "Ekintza honek ordaindutako zenbatekoaren diru-itzulketa automatiko osoa eskatzen du. Eskaera oraindik bidali ez bada, automatikoki bertan behera geratuko da.",
+      confirm_check:
+        "Berresten dut eskaera honetan atzera egin eta diru-itzulketa osoa eskatu nahi dudala.",
+      confirm_action: "Berretsi atzera egitea",
+      submitted: "Eskaeran atzera egiteko eskaera bidali da.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Berretsi produktuaren ordainagiria",
       confirm_received_info:
         "Egin klik berrespen botoian eskaera jaso baduzu. Behar izanez gero, erreferentzia bat bidali ahal izango duzu berrespena jasotzen baduzu.",
+      confirm_title: "Jaso duzu zure eskaera?",
+      confirm_pickup_title: "Jaso duzu eskaera jasotze-puntuan?",
+      confirm_auto: "Bestela, automatikoki osatuko da {when}.",
       Recipient: "Hartzailea",
       bill: "Faktura",
       name: "Izena",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Entregatzeko epea",
       tracking_code: "Jarraipen kodea",
       tracking_url: "Jarraipenaren URLa",
+      copy: "Kopiatu",
+      copied: "Kopiatuta",
+      track_carrier: "Egin jarraipena garraiolariaren webgunean",
+      delivered_on: "Entregatuta: {date}.",
+      picked_up_on: "Jasota: {date}.",
+      cancelled_before_ship:
+        "Eskaera hau bidali aurretik bertan behera utzi zen. Ez da ezer entregatuko.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Bidalketaren berriak",
+        pickup_title: "Jasotzearen berriak",
+        carrier: "Garraiolaria",
+        service: "Bidalketa-zerbitzua",
+        courier: "Dendaren banatzailea",
+        store: "Dendaren entrega",
+        call_courier: "Deitu banatzaileari",
+        waiting: "Jarraipenaren berriak hemen agertuko dira eskaera bidaltzen denean.",
+        waiting_pickup:
+          "Hemen ikusiko duzu zure eskaera jasotzeko prest dagoenean.",
+        placed: "Eskaera eginda",
+        scheduled: "Garraiolariaren bilketa programatuta",
+        sent_service: "Garraiolariari emana: {carrier}",
+        sent_courier: "Banatzaileari emana",
+        sent_store: "Bidaltzailea: {seller}",
+        ready: "Jasotzeko prest",
+        ready_note: "Zure eskaera jasotze-puntuan zain duzu.",
+        transit: "Bidean",
+        transit_service:
+          "{carrier} zure paketea garraiatzen ari da. Garraiolariaren erregistro berriak hemen agertuko dira.",
+        transit_courier: "{carrier} bidean da zure eskaerarekin.",
+        transit_store:
+          "{seller} dendak berak entregatzen du eskaera hau. Metodo honek ez du zuzeneko jarraipenik.",
+        scan: "Garraiolariaren berria",
+        cod_paid: "Ordainketa entregan kobratuta",
+        delivered: "Entregatuta",
+        delivered_note: "Hartzaileari emana",
+        picked_up: "Jasota",
+        picked_up_note: "Jasotze-puntuan jasota",
+        returned: "Saltzaileari itzulia",
+        returned_note: "Paketea itzuli egin da eta ez zaizu iritsi.",
+        canceled: "Bidalketa bertan behera utzita",
+        canceled_note: "Saltzaileak edo garraiolariak bidalketa hau bertan behera utzi du.",
+        next_delivery: "Entrega",
+        next_pickup: "Jasotzea",
+      },
 
       notifications: {
         confirm_delivery: "Zure eskaera berretsi da.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Ondasunen originaltasunaren bermea",
       return: "Itzuli",
+      return_item: "Itzuli artikulua",
+      customized: "Pertsonalizatua",
+      waiting_confirm: "Saltzaileak artikulu hau berresteko zain",
+      returnable_until: "{date} arte itzul daiteke",
+      return_requested: "Itzulketa eskatuta",
+      view_request: "Ikusi itzulketa-eskaera",
       table: {
         product: "produktuaren izena",
         count: "zenbaketa",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Eskaeraren laburpena",
+    bill_unavailable: "Ezin izan dugu guztizkoa kalkulatu.",
+    retry_bill: "Saiatu berriro",
     title: "Erosketa saskia",
     total_price: "Kopuru osoa",
     shipping: "Bidalketa kostua",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Hautatu zure zerga-eskualdea",
     },
     same_billing_address: "Fakturazio-informazioa Hartzailearen informazio bera",
+    invoice_recipient: "Fakturaren hartzailea",
     same_billing_address_desc:
       "Fakturazio helbidea bidalketa helbidearen berdina da.",
     custom_billing_info: "Fakturazio-informazio desberdinak",
     custom_billing_info_desc:
       "Zure FAX zenbakia sar dezakezu eta beste helbide bat ezar dezakezu fakturaziorako.",
     basket_empty: "Saskia hutsik dago",
+    browse_products: "Jarraitu erosten",
     extra_shipping_count: "{count} pakete jasoko dituzu.",
     select_location_error:
       "Bilatu mapan bidalketa jaso duen lekua eta egin klik maparen erdiko adierazlean hartzailearen helbide zehatza zehazteko.",
 
     billing_business_desc: "FAX zenbakia duen negozio kontu bat da.",
     billing_personal_desc: "Kontu pertsonala da.",
+    business_vat: {
+      enter_details: "Sartu fakturazio-datuak",
+      street_address: "Kalea eta zenbakia",
+      number_hint: "EBko BEZa egiaztatzeko, sartu herrialdearen aurrizkia.",
+      verification_details:
+        "Egiaztatzean, zure BEZ zenbakia eta enpresaren datuak EBko BEZari buruzko Informazio Trukerako Sistemara (VIES) bidaltzen dira.",
+      verify: "Egiaztatu BEZ zenbakia",
+      complete_details: "Egiaztatzeko, sartu enpresaren izen erregistratua eta fakturazio-helbide osoa.",
+      verified: "BEZ zenbakia eta enpresaren datuak egiaztatuta. Zerga-arau arruntak aplikatzen zaizkio eskaera honi.",
+      reverse_charge: "BEZa egiaztatuta. Subjektu pasiboaren inbertsioa aplikatzen zaie eskaera honetako artikulu egokiei.",
+      invalid: "Ezin izan da BEZ zenbakia balioztatu. Egiaztatu zenbakia eta herrialdea. Zerga-arau arruntak aplikatzen dira.",
+      unavailable: "BEZaren egiaztapena ez dago erabilgarri aldi baterako. Zerga-arau arruntak aplikatzen dira.",
+      identity_unconfirmed: "VIESek ezin izan ditu enpresaren datu hauek berretsi. Egiaztatu izen eta helbide erregistratuak. Zerga-arau arruntak aplikatzen dira.",
+      not_eligible: "Eskaera honek ez ditu EBko BEZaren egiaztapenerako baldintzak betetzen. Zerga-arau arruntak aplikatzen dira.",
+      save_failed: "Ezin izan dira fakturazio-aldaketak gorde.",
+      retry_save: "Saiatu berriro gordetzen",
+    },
 
     no_billing_title: "Fakturaziorik ez",
     no_billing_desc: "Utzi fakturazio helbidea hutsik.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Ordua",
     count_input: "zenbaketa",
+    edit_add_ons: "Editatu osagarriak",
 
     price_changed: "Prezioa aldatu da. prezio berria:",
     offer: "Lortu {count}x elementu deskontu % {percent}",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Aukeratu kupoia",
     coupon_code: "Kupoi kodea",
     add_coupon: "Gehitu kupoia",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Berreskuratu kanpoko ordena",
     address_included: "Partekatu saskirako elementuak + Helbidea",
     address_excluded: "Partekatu saskiko elementuak soilik",
+    shared_cart_title: "Zurekin partekatutako saskia",
+    shared_cart_help: "Berrikusi produktu hauek eta gehitu zure saskira prest zaudenean.",
+    shared_cart_quantity: "Kantitatea: {count}",
+    shared_cart_action: "Gehitu nire saskira",
+    shared_cart_added: "Artikuluak zure saskira gehitu dira",
+    shared_cart_add_failed: "Ezin izan dira artikuluak gehitu. Saiatu berriro.",
+    shared_cart_unavailable: "Saskiaren esteka hau ez dago erabilgarri. Eskatu dendari esteka berri bat bidaltzeko.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Купить в магазине",
+    buy_handoff: "Перейдите в магазин, чтобы завершить покупку.",
+    open_image: "Открыть изображение товара",
+    select_media: "Выбрать медиафайл {number}",
+    previous_media: "Предыдущий медиафайл",
+    next_media: "Следующий медиафайл",
+    price_unavailable: "Цена недоступна",
+    price_unavailable_help: "Цена для этого варианта недоступна. Откройте магазин, чтобы узнать актуальную цену.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Очень бедный", "Бедных", "Нормальный", "Хорошо", "Превосходно"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Оплачиваемое количество · {count} {unit}",
+    estimated_total: "Предварительная сумма",
+    enter_area: "Введите ширину и длину",
+    enter_volume: "Введите ширину, длину и высоту",
+    check_dimensions: "Проверьте отмеченные размеры",
+    minimum_size: "Минимум к оплате · {count} {unit}",
+    invalid_dimension: "Введите {range} {unit}",
+    min_dimension: "Не менее {min} {unit}",
+    max_dimension: "Не более {max} {unit}",
+    size_unavailable: "Этот размер выходит за пределы доступного количества. Проверьте размеры.",
+    update_size: "Обновить размер в корзине",
     waiting_for_availability: "Ожидание доступности",
     inform_me_when_available: "Ждать этого?",
     pay_buy: "Оплатить и купить",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Индекс / PIN",
     zip_pin_not_available_msg: "Недоступно в этом регионе!",
     zip_pin_placeholder: "Выберите ZIP/PIN-код...",
+    sales_location: "Откуда вы покупаете?",
+    sales_location_country: "Страна",
+    sales_location_state: "Регион или область",
+    sales_location_postal: "Почтовый индекс",
+    sales_location_use: "Использовать это местоположение",
+    sales_location_saved: "Местоположение выбрано",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Мои магазины",
       go_to_admin: "Управление {shop_name}",
       exit_from: "Выйти {shop_name}",
+      logout_failed: "Не удалось выйти. Попробуйте еще раз.",
       chips: "{chips} фишек",
     },
     login_to_shop: "Войти в магазин",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "порядок",
 
+    hero: {
+      placed: "Оформлен {date}",
+      items: "Товаров: {count} | Товаров: {count}",
+      track: "Отследить посылку",
+      cancel_countdown: "До отмены заказа осталось:",
+      pay: { title: "Завершите оплату", lead: "Ваш заказ сохранен. Оплатите его сейчас, и мы передадим его продавцу." },
+      review: { title: "Заказ получен", lead: "Продавец проверяет ваш заказ и скоро его подтвердит." },
+      confirmed: { title: "Заказ подтвержден", lead: "Продавец подтвердил ваш заказ и приступит к его подготовке." },
+      preparing: { title: "Ваш заказ готовится", lead: "Продавец собирает ваш заказ." },
+      sent: { title: "Заказ в пути", lead: "Ваш заказ отправлен. Отслеживайте его по данным ниже." },
+      pickup: { title: "Готов к выдаче", lead: "Ваш заказ ждет вас в пункте выдачи." },
+      pickup_action: "Информация о получении",
+      delivered: {
+        title: "Доставлен",
+        lead: "Ваш заказ выполнен. Спасибо за покупку.",
+        lead_dated: "Ваш заказ доставлен {date}.",
+        lead_return: "Товары, подлежащие возврату, можно вернуть до {date}.",
+      },
+      cancelled: { title: "Заказ отменен", lead: "Этот заказ был отменен." },
+    },
+
+    credit_notes: {
+      title: "Корректировочные счета",
+      invoice: "Исходный счет",
+      issued: "Выставлен {date}",
+      full: "Полный возврат",
+      partial: "Частичный возврат",
+      preview: "Просмотреть PDF",
+      preview_named: "Просмотреть PDF корректировочного счета {number}",
+      download: "Скачать PDF",
+      download_named: "Скачать PDF корректировочного счета {number}",
+      unavailable: "Не удалось загрузить корректировочные счета.",
+      denied: "С таким доступом к заказу корректировочные счета недоступны.",
+      pdf_unavailable: "Не удалось открыть этот PDF. Попробуйте еще раз.",
+      retry: "Повторить",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Оплата",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Мы получили ваш платеж, но он еще не был подтвержден.",
       settle_the_earlier_bill_first: "Сначала оплатите предыдущий счет!",
+      total: "Итого",
+      invoice_pdf: "Скачать счет (PDF)",
+      details: "Детали оплаты",
+      subscribed: "Подписка активна",
+      unsubscribed: "Подписка отменена",
+      not_paid_yet: "Еще не оплачено",
+      by_subscription: "По подписке",
+      portal: "Управление подпиской",
+      portal_note: "История платежей, текущие тарифы и сохраненные способы оплаты.",
+    },
+    billing: {
+      title: "Платежные данные",
+      tax_id: "Налоговый номер",
+    },
+    chat: {
+      empty: "Есть вопросы по заказу? Напишите продавцу здесь.",
+      placeholder: "Напишите сообщение продавцу",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ход выполнения услуги",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Запросы на возврат",
+    },
+    files: {
+      scan_note: "Проверьте скачанные файлы антивирусом, прежде чем открывать их.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Отказ от заказа",
+      withdrawn: "Вы отказались от этого заказа.",
+      until: "Вы можете отказаться от этого заказа до {date}.",
+      expired: "Срок отказа от этого заказа истек.",
+      expired_on: "Срок отказа от этого заказа истек {date}.",
+      no_auto_refund:
+        "Для этого способа оплаты автоматический возврат средств не поддерживается. Свяжитесь с продавцом.",
+      action: "Отказаться от заказа",
+      confirm_title: "Подтвердите отказ от заказа",
+      confirm_message:
+        "Будет запрошен полный автоматический возврат оплаченной суммы. Если заказ еще не отправлен, он будет отменен автоматически.",
+      confirm_check:
+        "Я подтверждаю, что хочу отказаться от этого заказа и запросить полный возврат средств.",
+      confirm_action: "Подтвердить отказ",
+      submitted: "Отказ от заказа отправлен.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Подтвердите получение продукта",
       confirm_received_info:
         "Нажмите кнопку подтверждения, если вы получили заказ. При необходимости вы сможете отправить реферала, если получите подтверждение.",
+      confirm_title: "Получили заказ?",
+      confirm_pickup_title: "Забрали заказ?",
+      confirm_auto: "Иначе заказ будет завершен автоматически {when}.",
       Recipient: "Получатель",
       bill: "Счет",
       name: "Имя",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Срок поставки",
       tracking_code: "Код отслеживания",
       tracking_url: "URL отслеживания",
+      copy: "Копировать",
+      copied: "Скопировано",
+      track_carrier: "Отследить на сайте перевозчика",
+      delivered_on: "Доставлен {date}.",
+      picked_up_on: "Получен {date}.",
+      cancelled_before_ship:
+        "Этот заказ был отменен до отправки. Доставки не будет.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Статус отправления",
+        pickup_title: "Статус получения",
+        carrier: "Перевозчик",
+        service: "Служба доставки",
+        courier: "Курьер магазина",
+        store: "Доставка магазином",
+        call_courier: "Позвонить курьеру",
+        waiting: "Данные отслеживания появятся здесь после отправки заказа.",
+        waiting_pickup:
+          "Здесь появится отметка, когда заказ будет готов к выдаче.",
+        placed: "Заказ оформлен",
+        scheduled: "Забор перевозчиком запланирован",
+        sent_service: "Передано перевозчику {carrier}",
+        sent_courier: "Передано курьеру",
+        sent_store: "Отправлено магазином {seller}",
+        ready: "Готов к выдаче",
+        ready_note: "Ваш заказ ждет вас в пункте выдачи.",
+        transit: "В пути",
+        transit_service:
+          "{carrier} доставляет вашу посылку. Новые отметки перевозчика появятся здесь.",
+        transit_courier: "{carrier} уже везет ваш заказ.",
+        transit_store:
+          "{seller} доставляет этот заказ самостоятельно. Для этого способа нет отслеживания в реальном времени.",
+        scan: "Обновление от перевозчика",
+        cod_paid: "Оплата получена при доставке",
+        delivered: "Доставлено",
+        delivered_note: "Вручено получателю",
+        picked_up: "Получено",
+        picked_up_note: "Получено в пункте выдачи",
+        returned: "Возвращено продавцу",
+        returned_note: "Посылка была отправлена обратно и не дошла до вас.",
+        canceled: "Отправление отменено",
+        canceled_note: "Продавец или перевозчик отменил это отправление.",
+        next_delivery: "Доставка",
+        next_pickup: "Выдача",
+      },
 
       notifications: {
         confirm_delivery: "Ваш заказ подтвержден.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Гарантия оригинальности товара",
       return: "Возврат",
+      return_item: "Вернуть товар",
+      customized: "Персонализировано",
+      waiting_confirm: "Ожидает подтверждения продавцом",
+      returnable_until: "Можно вернуть до {date}",
+      return_requested: "Запрошен возврат",
+      view_request: "Посмотреть запрос",
       table: {
         product: "наименование товара",
         count: "Считать",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Сводка заказа",
+    bill_unavailable: "Не удалось рассчитать итоговую сумму.",
+    retry_bill: "Попробовать снова",
     title: "Корзина",
     total_price: "Общая сумма",
     shipping: "Стоимость доставки",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Выберите свой налоговый регион",
     },
     same_billing_address: "Платежная информация такая же, как и информация о получателе",
+    invoice_recipient: "Получатель счета",
     same_billing_address_desc:
       "Платежный адрес совпадает с адресом доставки.",
     custom_billing_info: "Разная платежная информация",
     custom_billing_info_desc:
       "Вы можете ввести свой налоговый номер и указать другой адрес для выставления счетов.",
     basket_empty: "Корзина пуста",
+    browse_products: "Продолжить покупки",
     extra_shipping_count: "Вы получите {count} посылок.",
     select_location_error:
       "Найдите на карте место получения отправления и нажмите на индикатор в середине карты, чтобы определить точный адрес получателя.",
 
     billing_business_desc: "Это бизнес-аккаунт с налоговым номером.",
     billing_personal_desc: "Это личный кабинет.",
+    business_vat: {
+      enter_details: "Введите платежные данные",
+      street_address: "Улица и номер дома",
+      number_hint: "Для проверки номера плательщика НДС в ЕС укажите префикс страны.",
+      verification_details:
+        "При проверке ваш номер плательщика НДС и данные компании передаются в систему обмена информацией о НДС ЕС (VIES).",
+      verify: "Проверить номер НДС",
+      complete_details: "Для проверки укажите зарегистрированное название компании и полный платежный адрес.",
+      verified: "Номер НДС и данные компании подтверждены. К этому заказу применяются стандартные налоговые правила.",
+      reverse_charge: "НДС подтвержден. К соответствующим товарам в этом заказе применяется механизм обратного начисления НДС.",
+      invalid: "Не удалось подтвердить номер НДС. Проверьте номер и страну. Применяются стандартные налоговые правила.",
+      unavailable: "Проверка НДС временно недоступна. Применяются стандартные налоговые правила.",
+      identity_unconfirmed: "Системе VIES не удалось подтвердить данные компании. Проверьте зарегистрированное название и адрес. Применяются стандартные налоговые правила.",
+      not_eligible: "Этот заказ не подлежит проверке НДС ЕС. Применяются стандартные налоговые правила.",
+      save_failed: "Не удалось сохранить изменения платежных данных.",
+      retry_save: "Повторить сохранение",
+    },
 
     no_billing_title: "Без выставления счетов",
     no_billing_desc: "Оставьте платежный адрес пустым.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "Икс",
     lead_unit: "Час",
     count_input: "Считать",
+    edit_add_ons: "Изменить дополнения",
 
     price_changed: "Цена изменилась. новая цена:",
     offer: "Получите {count}x товара со скидкой {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Выбрать купон",
     coupon_code: "Код купона",
     add_coupon: "Добавить купон",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Получить внешний заказ",
     address_included: "Поделиться элементами корзины + Адрес",
     address_excluded: "Поделиться только элементами корзины",
+    shared_cart_title: "Корзина, которой с вами поделились",
+    shared_cart_help: "Просмотрите эти товары и добавьте их в свою корзину, когда будете готовы.",
+    shared_cart_quantity: "Количество: {count}",
+    shared_cart_action: "Добавить в мою корзину",
+    shared_cart_added: "Товары добавлены в корзину",
+    shared_cart_add_failed: "Не удалось добавить товары. Попробуйте еще раз.",
+    shared_cart_unavailable: "Эта ссылка на корзину недоступна. Попросите магазин прислать новую ссылку.",
   },
 
   /** {@see ProductVariantsView} **/

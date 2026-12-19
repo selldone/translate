@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Reka lebenkeleng",
+    buy_handoff: "Tsoela pele lebenkeleng ho phethela theko ea hau.",
+    open_image: "Bula setšoantšo sa sehlahisoa",
+    select_media: "Khetha media {number}",
+    previous_media: "Media e fetileng",
+    next_media: "Media e latelang",
+    price_unavailable: "Theko ha e fumanehe",
+    price_unavailable_help: "Theko ea khetho ena ha e fumanehe. Bula lebenkele ho sheba theko ea hajoale.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["E futsanehileng haholo", "Mafutsana", "Tloaelehileng", "E ntle", "E kgabane"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Bongata bo lefisoang · {count} {unit}",
+    estimated_total: "Kakaretso e hakanyetsoang",
+    enter_area: "Kenya bophara le bolelele",
+    enter_volume: "Kenya bophara, bolelele le bophahamo",
+    check_dimensions: "Hlahloba litekanyo tse tšoailoeng",
+    minimum_size: "Bonyane bo lefisoang · {count} {unit}",
+    invalid_dimension: "Kenya {range} {unit}",
+    min_dimension: "Bonyane {min} {unit}",
+    max_dimension: "Ho se fete {max} {unit}",
+    size_unavailable: "Boholo bona bo kantle ho bongata bo fumanehang. Hlahloba litekanyo.",
+    update_size: "Nchafatsa boholo kariking",
     waiting_for_availability: "E emetse ho fumaneha",
     inform_me_when_available: "U emetse see?",
     pay_buy: "Lefa & Reka",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Khoutu ea ZIP / PIN",
     zip_pin_not_available_msg: "Ha e fumanehe sebakeng sena!",
     zip_pin_placeholder: "Khetha khoutu ea ZIP/PIN...",
+    sales_location: "U reka u le kae?",
+    sales_location_country: "Naha",
+    sales_location_state: "Profinse kapa setereke",
+    sales_location_postal: "Khoutu ea poso kapa ZIP",
+    sales_location_use: "Sebelisa sebaka sena",
+    sales_location_saved: "Sebaka se khethiloe",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mabenkele a Ka",
       go_to_admin: "Laola {shop_name}",
       exit_from: "Tsoha {shop_name}",
+      logout_failed: "Ha rea ka ra khona ho u ntša. Ka kopo leka hape.",
       chips: "{chips} Li-chips",
     },
     login_to_shop: "Kena lebenkeleng",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Taelo",
 
+    hero: {
+      placed: "E entsoe {date}",
+      items: "{count} ntho | {count} lintho",
+      track: "Latela sephutheloana",
+      cancel_countdown: "Nako e setseng pele odara ena e hlakoloa:",
+      pay: { title: "Phethela tefo ea hau", lead: "Odara ea hau e bolokiloe. Lefa hona joale 'me re tla e romela ho morekisi." },
+      review: { title: "Odara e amohetsoe", lead: "Morekisi o hlahloba odara ea hau 'me o tla e netefatsa haufinyane." },
+      confirmed: { title: "Odara e netefalitsoe", lead: "Morekisi o netefalitse odara ea hau 'me o tla qala ho e lokisa." },
+      preparing: { title: "Odara ea hau ea lokisoa", lead: "Morekisi o lokisa odara ea hau." },
+      sent: { title: "E tseleng e tla ho uena", lead: "Odara ea hau e rometsoe. E latele ka lintlha tsa ho latela tse ka tlase." },
+      pickup: { title: "E loketse ho latoa", lead: "Odara ea hau e u emetse sebakeng sa ho lata." },
+      pickup_action: "Lintlha tsa ho lata",
+      delivered: {
+        title: "E fihlile",
+        lead: "Odara ea hau e phethehile. Re leboha theko ea hau.",
+        lead_dated: "Odara ea hau e fihlile ka {date}.",
+        lead_return: "Lintho tse tšoanelehang li ka khutlisoa ho fihlela {date}.",
+      },
+      cancelled: { title: "Odara e hlakotsoe", lead: "Odara ena e hlakotsoe." },
+    },
+
+    credit_notes: {
+      title: "Lingolo tsa puseletso",
+      invoice: "Inivoisi ea mantlha",
+      issued: "E fanoe ka {date}",
+      full: "Puseletso e feletseng",
+      partial: "Puseletso e sa fellang",
+      preview: "Sheba PDF",
+      preview_named: "Sheba PDF ea lengolo la puseletso {number}",
+      download: "Jarolla PDF",
+      download_named: "Jarolla PDF ea lengolo la puseletso {number}",
+      unavailable: "Lingolo tsa puseletso ha lia ka tsa khona ho bontšoa.",
+      denied: "Lingolo tsa puseletso ha li fumanehe ka phihlello ena ea odara.",
+      pdf_unavailable: "PDF ena ha ea ka ea khona ho buloa. Leka hape.",
+      retry: "Leka hape",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Tefo",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Re amohetse tefo ea hau, empa ha e so tšoaroe.",
       settle_the_earlier_bill_first: "Lefa sekoloto sa pele pele!",
+      total: "Kakaretso",
+      invoice_pdf: "Jarolla inivoisi (PDF)",
+      details: "Lintlha tsa tefo",
+      subscribed: "Peeletso e sebetsa",
+      unsubscribed: "Peeletso e hlakotsoe",
+      not_paid_yet: "Ha e so lefshoe",
+      by_subscription: "Ka peeletso",
+      portal: "Laola peeletso",
+      portal_note: "Histori ea litefiso, merero ea hajoale le mekhoa ea tefo e bolokiloeng.",
+    },
+    billing: {
+      title: "Lintlha tsa tefiso",
+      tax_id: "Nomoro ea lekhetho",
+    },
+    chat: {
+      empty: "U na le lipotso ka odara ena? Romela morekisi molaetsa mona.",
+      placeholder: "Ngolla morekisi molaetsa",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Tsoelo-pele ea tšebeletso",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Likopo tsa ho khutlisa",
+    },
+    files: {
+      scan_note: "Hlahloba lifaele tse jarollotsoeng ka antivirus ea hau pele u li bula.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Ho hula odara",
+      withdrawn: "Odara ena e huliloe.",
+      until: "U ka hula odara ena ho fihlela {date}.",
+      expired: "Nako ea ho hula odara ena e fetile.",
+      expired_on: "Nako ea ho hula odara ena e felile ka {date}.",
+      no_auto_refund:
+        "Puseletso ea boiketsetso ha e tšehetsoe bakeng sa mokhoa ona oa tefo. Ka kopo ikopanye le morekisi.",
+      action: "Hula odara",
+      confirm_title: "Netefatsa ho hula odara",
+      confirm_message:
+        "Ketso ena e kopa puseletso e feletseng ea boiketsetso ea chelete e lefshoeng. Haeba odara e so romeloe, e tla hlakoloa ka boiketsetso.",
+      confirm_check:
+        "Ke netefatsa hore ke batla ho hula odara ena le ho kopa puseletso e feletseng.",
+      confirm_action: "Netefatsa ho hula",
+      submitted: "Kopo ea ho hula odara e rometsoe.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Netefatsa kamohelo ea sehlahisoa",
       confirm_received_info:
         "Tobetsa konopo ea tiiso haeba u fumane taelo. Haeba ho hlokahala, o tla khona ho fana ka lengolo-tsoibila haeba o fumana netefatso.",
+      confirm_title: "Na u fumane odara ea hau?",
+      confirm_pickup_title: "Na u latile odara ea hau?",
+      confirm_auto: "Ho seng joalo e tla phethoa ka boiketsetso {when}.",
       Recipient: "Moamohedi",
       bill: "Faktura",
       name: "Lebitso",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Nako ea thomello",
       tracking_code: "Khoutu ea ho sala morao",
       tracking_url: "Ho latela URL",
+      copy: "Kopitsa",
+      copied: "E kopitsitsoe",
+      track_carrier: "Latela websaeteng ea k'hamphani ea thomello",
+      delivered_on: "E fihlile ka {date}.",
+      picked_up_on: "E latiloe ka {date}.",
+      cancelled_before_ship:
+        "Odara ena e hlakotsoe pele e romeloa. Ha ho letho le tla tlisoa.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Lintlha tse ncha tsa thomello",
+        pickup_title: "Lintlha tse ncha tsa ho lata",
+        carrier: "E rometsoe ka",
+        service: "Tšebeletso ea thomello",
+        courier: "Moromuoa oa lebenkele",
+        store: "Thomello ea lebenkele",
+        call_courier: "Letsetsa moromuoa",
+        waiting: "Lintlha tsa ho latela li tla hlaha mona hang ha odara e romeloa.",
+        waiting_pickup:
+          "U tla bona mona ha odara ea hau e loketse ho latoa.",
+        placed: "Odara e entsoe",
+        scheduled: "Ho lata ha k'hamphani ea thomello ho hlophisitsoe",
+        sent_service: "E fuoe {carrier}",
+        sent_courier: "E fuoe moromuoa",
+        sent_store: "E rometsoe ke {seller}",
+        ready: "E loketse ho latoa",
+        ready_note: "Odara ea hau e u emetse sebakeng sa ho lata.",
+        transit: "E tseleng",
+        transit_service:
+          "{carrier} e jere sephutheloana sa hau. Lintlha tse ncha tsa k'hamphani ea thomello li tla hlaha mona.",
+        transit_courier: "{carrier} o tseleng le odara ea hau.",
+        transit_store:
+          "{seller} o tlisa odara ena ka boeena. Mokhoa ona ha o na ho latela ka nako ea 'nete.",
+        scan: "Ntlafatso ea k'hamphani ea thomello",
+        cod_paid: "Tefo e nkuoe ha ho tlisoa",
+        delivered: "E fihlile",
+        delivered_note: "E fuoe moamohedi",
+        picked_up: "E latiloe",
+        picked_up_note: "E latiloe sebakeng sa ho lata",
+        returned: "E khutlisetsoe ho morekisi",
+        returned_note: "Sephutheloana se khutlisitsoe 'me ha sea ka sa fihla ho uena.",
+        canceled: "Thomello e hlakotsoe",
+        canceled_note: "Thomello ena e hlakotsoe ke morekisi kapa k'hamphani ea thomello.",
+        next_delivery: "Thomello",
+        next_pickup: "Ho lata",
+      },
 
       notifications: {
         confirm_delivery: "Odara ea hau e netefalitsoe.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Tiisetso ea hore thepa ke ea mantlha",
       return: "Kgutla",
+      return_item: "Khutlisa ntho",
+      customized: "E fetotsoe ka tlhoko",
+      waiting_confirm: "E emetse hore morekisi a netefatse ntho ena",
+      returnable_until: "E ka khutlisoa ho fihlela {date}",
+      return_requested: "Ho khutlisa ho kopiloe",
+      view_request: "Sheba kopo",
       table: {
         product: "Lebitso la Sehlahiswa",
         count: "Bala",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Kakaretso ea odara",
+    bill_unavailable: "Ha rea ka ra khona ho bala kakaretso ea hau.",
+    retry_bill: "Leka hape",
     title: "Koloana ea ho reka",
     total_price: "Kakaretso",
     shipping: "Litšenyehelo tsa ho romella",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Khetha sebaka sa hau sa lekhetho",
     },
     same_billing_address: "Litaba tsa tefiso li tšoana le tsa Moamoheli",
+    invoice_recipient: "Moamohedi oa inivoisi",
     same_billing_address_desc:
       "Aterese ea tefiso e tšoana le aterese ea thomello.",
     custom_billing_info: "Lintlha tse fapaneng tsa litefiso",
     custom_billing_info_desc:
       "U ka kenya nomoro ea hau ea lekhetho 'me ua seta aterese e fapaneng bakeng sa tefo.",
     basket_empty: "Kariki ha e na letho",
+    browse_products: "Tsoela pele ho reka",
     extra_shipping_count: "U tla fumana liphutheloana tse {count}.",
     select_location_error:
       "Fumana sebaka seo thomello e romelloang ho sona 'mapeng, 'me u tobetse sesupo se bohareng ba 'mapa ho fumana aterese e nepahetseng ea moamoheli.",
 
     billing_business_desc: "Ke ak'haonte ea khoebo e nang le nomoro ea lekhetho.",
     billing_personal_desc: "Ke ak'haonte ea hau.",
+    business_vat: {
+      enter_details: "Kenya lintlha tsa tefiso",
+      street_address: "Aterese ea seterata",
+      number_hint: "Bakeng sa netefatso ea VAT ea EU, kenyelletsa khoutu ea naha ka pele.",
+      verification_details:
+        "Ho netefatsa ho romela nomoro ea hau ea VAT le lintlha tsa khoebo ho Sistimi ea EU ea Phapanyetsano ea Tlhahisoleseling ea VAT (VIES).",
+      verify: "Netefatsa nomoro ea VAT",
+      complete_details: "Kenya lebitso la khoebo le ngolisitsoeng le aterese e feletseng ea tefiso ho netefatsa.",
+      verified: "Nomoro ea VAT le lintlha tsa khoebo li netefalitsoe. Melao e tloaelehileng ea lekhetho e sebetsa odareng ena.",
+      reverse_charge: "VAT e netefalitsoe. Tefiso e khutlisetsoang ho moreki (reverse charge) e sebetsa linthong tse tšoanelehang odareng ena.",
+      invalid: "Nomoro ea VAT ha ea ka ea khona ho netefatsoa. Hlahloba nomoro le naha. Melao e tloaelehileng ea lekhetho ea sebetsa.",
+      unavailable: "Netefatso ea VAT ha e fumanehe ka nakoana. Melao e tloaelehileng ea lekhetho ea sebetsa.",
+      identity_unconfirmed: "VIES ha ea ka ea khona ho netefatsa lintlha tsena tsa khoebo. Hlahloba lebitso le aterese ea hau e ngolisitsoeng. Melao e tloaelehileng ea lekhetho ea sebetsa.",
+      not_eligible: "Odara ena ha e tšoanelehe bakeng sa netefatso ea VAT ea EU. Melao e tloaelehileng ea lekhetho ea sebetsa.",
+      save_failed: "Liphetoho tsa hau tsa tefiso ha lia ka tsa bolokoa.",
+      retry_save: "Leka ho boloka hape",
+    },
 
     no_billing_title: "Ha ho tefiso",
     no_billing_desc: "Tlohela aterese ea tefiso e se na letho.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Hora",
     count_input: "Bala",
+    edit_add_ons: "Fetola lintho tse ekelitsoeng",
 
     price_changed: "Theko e fetohile. theko e ncha:",
     offer: "Fumana phokoletso ea {count}x ka {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Khetha kupone",
     coupon_code: "Setlankane khoutu",
     add_coupon: "Kenya setlankane",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Fumana odara ea kantle",
     address_included: "Arolelana lintho tsa baskete + Aterese",
     address_excluded: "Arolelana feela lintho tsa baskete",
+    shared_cart_title: "Kariki e arolelanoeng le uena",
+    shared_cart_help: "Hlahloba lihlahisoa tsena 'me u li kenye karikeng ea hau ha u se u loketse.",
+    shared_cart_quantity: "Bongata: {count}",
+    shared_cart_action: "Kenya karikeng ea ka",
+    shared_cart_added: "Lintho li kentsoe karikeng ea hau",
+    shared_cart_add_failed: "Lintho ha lia ka tsa khona ho kenngoa. Ka kopo leka hape.",
+    shared_cart_unavailable: "Sehokelo sena sa kariki ha se fumanehe. Kopa lebenkele hore le u romele sehokelo se secha.",
   },
 
   /** {@see ProductVariantsView} **/

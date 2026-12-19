@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Dükanda satyn alyň",
+    buy_handoff: "Satyn alyşy tamamlamak üçin dükana geçiň.",
+    open_image: "Haryt suratyny açmak",
+    select_media: "Media saýlamak: {number}",
+    previous_media: "Öňki media",
+    next_media: "Indiki media",
+    price_unavailable: "Bahasy elýeterli däl",
+    price_unavailable_help: "Bu saýlaw üçin baha elýeterli däl. Häzirki bahany bilmek üçin dükany açyň.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Örän garyp", "Garyp", "Adaty", "Gowy", "Gowy"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Hasaplanýan mukdar · {count} {unit}",
+    estimated_total: "Çaklanýan jemi",
+    enter_area: "Inini we uzynlygyny giriziň",
+    enter_volume: "Inini, uzynlygyny we beýikligini giriziň",
+    check_dimensions: "Bellenen ölçegleri barlaň",
+    minimum_size: "Iň az hasaplanýan mukdar · {count} {unit}",
+    invalid_dimension: "{range} {unit} giriziň",
+    min_dimension: "Iň az {min} {unit}",
+    max_dimension: "Iň köp {max} {unit}",
+    size_unavailable: "Bu ölçeg elýeterli mukdardan daşarda. Ölçegleri barlaň.",
+    update_size: "Sebetdäki ölçegi täzelemek",
     waiting_for_availability: "Elýeterlilige garaşmak",
     inform_me_when_available: "Muňa garaşýarsyňyzmy?",
     pay_buy: "Töleg we satyn almak",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN kody",
     zip_pin_not_available_msg: "Bu ýerde elýeterli däl!",
     zip_pin_placeholder: "ZIP/PIN koduny saýlaň...",
+    sales_location: "Nireden satyn alýarsyňyz?",
+    sales_location_country: "Ýurt",
+    sales_location_state: "Welaýat ýa-da sebit",
+    sales_location_postal: "Poçta indeksi",
+    sales_location_use: "Bu ýerleşişi ulanmak",
+    sales_location_saved: "Ýerleşiş saýlandy",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Dükanlarym",
       go_to_admin: "{shop_name} dolandyryň",
       exit_from: "Çykyş {shop_name}",
+      logout_failed: "Çykyp bolmady. Gaýtadan synanyşyň.",
       chips: "{chips} Çipler",
     },
     login_to_shop: "Dükana giriň",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Sargyt",
 
+    hero: {
+      placed: "Berlen senesi: {date}",
+      items: "{count} haryt | {count} haryt",
+      track: "Bukjany yzarlamak",
+      cancel_countdown: "Bu sargyt ýatyrylýança galan wagt:",
+      pay: { title: "Tölegi tamamlaň", lead: "Sargydyňyz saklandy. Häzir töläň, biz ony satyja ibereris." },
+      review: { title: "Sargyt kabul edildi", lead: "Satyjy sargydyňyzy gözden geçirýär we ýakyn wagtda tassyklar." },
+      confirmed: { title: "Sargyt tassyklandy", lead: "Satyjy sargydyňyzy tassyklady we ony taýýarlap başlar." },
+      preparing: { title: "Sargydyňyz taýýarlanýar", lead: "Satyjy sargydyňyzy taýýarlaýar." },
+      sent: { title: "Size tarap ýolda", lead: "Sargydyňyz iberildi. Ony aşakdaky yzarlama maglumatlary arkaly yzarlaň." },
+      pickup: { title: "Alyp gitmäge taýýar", lead: "Sargydyňyz alyş nokadynda size garaşýar." },
+      pickup_action: "Alyş maglumatlary",
+      delivered: {
+        title: "Gowşuryldy",
+        lead: "Sargydyňyz tamamlandy. Satyn alanyňyz üçin sag boluň.",
+        lead_dated: "Sargydyňyzyň gowşurylan senesi: {date}.",
+        lead_return: "Talaplara laýyk harytlary gaýtarmagyň soňky senesi: {date}.",
+      },
+      cancelled: { title: "Sargyt ýatyryldy", lead: "Bu sargyt ýatyryldy." },
+    },
+
+    credit_notes: {
+      title: "Kredit-notalar",
+      invoice: "Asyl hasap-faktura",
+      issued: "Berlen senesi: {date}",
+      full: "Doly pul gaýtarma",
+      partial: "Bölekleýin pul gaýtarma",
+      preview: "PDF-i görmek",
+      preview_named: "{number} belgili kredit-notanyň PDF faýlyny görmek",
+      download: "PDF-i ýüklemek",
+      download_named: "{number} belgili kredit-notanyň PDF faýlyny ýüklemek",
+      unavailable: "Kredit-notalary ýükläp bolmady.",
+      denied: "Sargyda bu giriş hukugy bilen kredit-notalar elýeterli däl.",
+      pdf_unavailable: "Bu PDF faýly açyp bolmady. Gaýtadan synanyşyň.",
+      retry: "Gaýtadan synanyşmak",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Töleg",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Tölegiňizi aldyk, ýöne ol entek tassyklanmady.",
       settle_the_earlier_bill_first: "Ilki öňki hasaby töläň!",
+      total: "Jemi",
+      invoice_pdf: "Hasap-fakturany ýüklemek (PDF)",
+      details: "Töleg maglumatlary",
+      subscribed: "Abuna işjeň",
+      unsubscribed: "Abuna ýatyryldy",
+      not_paid_yet: "Entek tölenmedi",
+      by_subscription: "Abuna arkaly",
+      portal: "Abunany dolandyrmak",
+      portal_note: "Töleg taryhy, häzirki meýilnamalar we saklanan töleg usullary.",
+    },
+    billing: {
+      title: "Hasaplaşyk maglumatlary",
+      tax_id: "Salgyt belgisi",
+    },
+    chat: {
+      empty: "Bu sargyt barada soragyňyz barmy? Satyja şu ýerde ýazyň.",
+      placeholder: "Satyja hat ýazyň",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Hyzmatyň ýagdaýy",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Gaýtarma haýyşlary",
+    },
+    files: {
+      scan_note: "Ýüklenen faýllary açmazdan öň antiwirus bilen barlaň.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Sargytdan ýüz öwürmek",
+      withdrawn: "Bu sargytdan ýüz öwrüldi.",
+      until: "Bu sargytdan ýüz öwürmegiň soňky senesi: {date}.",
+      expired: "Bu sargytdan ýüz öwürmegiň möhleti geçdi.",
+      expired_on: "Bu sargytdan ýüz öwürmegiň möhleti gutardy: {date}.",
+      no_auto_refund:
+        "Bu töleg usuly üçin puly awtomatik gaýtarmak goldanylmaýar. Satyjy bilen habarlaşyň.",
+      action: "Sargytdan ýüz öwürmek",
+      confirm_title: "Sargytdan ýüz öwürmegi tassyklamak",
+      confirm_message:
+        "Bu hereket tölenen möçberiň doly we awtomatik gaýtarylmagyny soraýar. Eger sargyt entek iberilmedik bolsa, ol awtomatik ýatyrylar.",
+      confirm_check:
+        "Bu sargytdan ýüz öwürip, puluň doly gaýtarylmagyny soraýandygymy tassyklaýaryn.",
+      confirm_action: "Ýüz öwürmegi tassyklamak",
+      submitted: "Sargytdan ýüz öwürmek haýyşy iberildi.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Önümiň kwitansiýasyny tassyklaň",
       confirm_received_info:
         "Sargyt alan bolsaňyz tassyklamak düwmesine basyň. Zerur bolsa, tassyklama alsaňyz, ugrukdyrma iberip bilersiňiz.",
+      confirm_title: "Sargydyňyzy aldyňyzmy?",
+      confirm_pickup_title: "Sargydyňyzy alyp gitdiňizmi?",
+      confirm_auto: "Bolmasa ol {when} awtomatik tamamlanar.",
       Recipient: "Alyjy",
       bill: "Hasap-faktura",
       name: "Ady",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Eltip bermegiň wagty",
       tracking_code: "Gözleg kody",
       tracking_url: "URL yzarlamak",
+      copy: "Göçürmek",
+      copied: "Göçürildi",
+      track_carrier: "Daşaýjynyň saýtynda yzarlamak",
+      delivered_on: "Gowşuryldy: {date}.",
+      picked_up_on: "Alyp gidildi: {date}.",
+      cancelled_before_ship:
+        "Bu sargyt iberilmezden öň ýatyryldy. Hiç zat gowşurylmaz.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Ugradyşyň ýagdaýy",
+        pickup_title: "Alyşyň ýagdaýy",
+        carrier: "Daşaýjy",
+        service: "Eltip beriş hyzmaty",
+        courier: "Dükanyň kurýeri",
+        store: "Dükanyň öz eltip bermegi",
+        call_courier: "Kurýere jaň etmek",
+        waiting: "Sargyt iberilenden soň yzarlama maglumatlary şu ýerde görüner.",
+        waiting_pickup:
+          "Sargydyňyz alyp gitmäge taýýar bolanda, muny şu ýerde görersiňiz.",
+        placed: "Sargyt berildi",
+        scheduled: "Daşaýjynyň alyp gitmegi meýilleşdirildi",
+        sent_service: "{carrier} hyzmatyna tabşyryldy",
+        sent_courier: "Kurýere tabşyryldy",
+        sent_store: "Iberen: {seller}",
+        ready: "Alyp gitmäge taýýar",
+        ready_note: "Sargydyňyz alyş nokadynda size garaşýar.",
+        transit: "Ýolda",
+        transit_service:
+          "{carrier} bukjaňyzy getirýär. Daşaýjynyň täze bellikleri şu ýerde görüner.",
+        transit_courier: "{carrier} sargydyňyz bilen ýolda.",
+        transit_store:
+          "{seller} bu sargydy özi eltip berýär. Bu usulda göni yzarlama ýok.",
+        scan: "Daşaýjydan täzelik",
+        cod_paid: "Töleg gowşurylanda alyndy",
+        delivered: "Gowşuryldy",
+        delivered_note: "Alyja tabşyryldy",
+        picked_up: "Alyp gidildi",
+        picked_up_note: "Alyş nokadyndan alyndy",
+        returned: "Satyja gaýtaryldy",
+        returned_note: "Bukja yzyna iberildi we size gelip ýetmedi.",
+        canceled: "Ugradyş ýatyryldy",
+        canceled_note: "Satyjy ýa-da daşaýjy bu ugradyşy ýatyrdy.",
+        next_delivery: "Eltip bermek",
+        next_pickup: "Alyp gitmek",
+      },
 
       notifications: {
         confirm_delivery: "Sargydyňyz tassyklandy",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Harytlaryň özboluşlylygynyň kepilligi",
       return: "Yzyna dolan",
+      return_item: "Harydy gaýtarmak",
+      customized: "Şahsylaşdyrylan",
+      waiting_confirm: "Satyjynyň bu harydy tassyklamagyna garaşylýar",
+      returnable_until: "Gaýtarmagyň soňky senesi: {date}",
+      return_requested: "Gaýtarma soraldy",
+      view_request: "Haýyşy görmek",
       table: {
         product: "Önümiň ady",
         count: "Hasapla",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Sargydyň jemi",
+    bill_unavailable: "Jemi möçberi hasaplap bilmedik.",
+    retry_bill: "Gaýtadan synanyşmak",
     title: "Söwda sebedi",
     total_price: "Jemi mukdar",
     shipping: "Ibermegiň bahasy",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Salgyt sebitiňizi saýlaň",
     },
     same_billing_address: "Hasaplaşyk maglumatlary alyjynyň maglumatlary bilen deňdir",
+    invoice_recipient: "Hasap-fakturany alyjy",
     same_billing_address_desc:
       "Hasaplaşyk salgysy, iberiş salgysy bilen deňdir.",
     custom_billing_info: "Dürli hasaplaşyk maglumatlary",
     custom_billing_info_desc:
       "Salgyt belgiňizi girizip, hasaplaşyk üçin başga adresi düzüp bilersiňiz.",
     basket_empty: "Sebet boş",
+    browse_products: "Söwdany dowam etmek",
     extra_shipping_count: "{count} paketlerini alarsyňyz.",
     select_location_error:
       "Iberilen ýeriň kartasyny tapyň we alyjynyň takyk salgysyny kesgitlemek üçin kartanyň ortasyndaky görkezijä basyň.",
 
     billing_business_desc: "Bu salgyt belgili iş hasaby.",
     billing_personal_desc: "Bu şahsy hasap.",
+    business_vat: {
+      enter_details: "Hasaplaşyk maglumatlaryny giriziň",
+      street_address: "Köçe salgysy",
+      number_hint: "ÝB GBS barlagy üçin ýurduň prefiksini goşuň.",
+      verification_details:
+        "Barlag wagtynda GBS belgiňiz we kompaniýanyň maglumatlary ÝB-niň GBS maglumat alyş-çalyş ulgamyna (VIES) iberilýär.",
+      verify: "GBS belgisini barlamak",
+      complete_details: "Barlamak üçin kompaniýanyň hasaba alnan adyny we doly hasaplaşyk salgysyny giriziň.",
+      verified: "GBS belgisi we kompaniýanyň maglumatlary tassyklandy. Bu sargyda adaty salgyt düzgünleri ulanylýar.",
+      reverse_charge: "GBS tassyklandy. Bu sargytdaky laýyk harytlara GBS-niň ters hasaplanyşy ulanylýar.",
+      invalid: "GBS belgisini tassyklap bolmady. Belgini we ýurdy barlaň. Adaty salgyt düzgünleri ulanylýar.",
+      unavailable: "GBS barlagy wagtlaýyn elýeterli däl. Adaty salgyt düzgünleri ulanylýar.",
+      identity_unconfirmed: "VIES bu kompaniýanyň maglumatlaryny tassyklap bilmedi. Hasaba alnan adyňyzy we salgyňyzy barlaň. Adaty salgyt düzgünleri ulanylýar.",
+      not_eligible: "Bu sargyt ÝB GBS barlagyna laýyk gelmeýär. Adaty salgyt düzgünleri ulanylýar.",
+      save_failed: "Hasaplaşyk maglumatlaryndaky üýtgeşmeleri saklap bolmady.",
+      retry_save: "Gaýtadan saklamak",
+    },
 
     no_billing_title: "Hasaplaşyk ýok",
     no_billing_desc: "Hasaplaşyk salgysyny boş goýuň.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Sagat",
     count_input: "Hasapla",
+    edit_add_ons: "Goşmaçalary üýtgetmek",
 
     price_changed: "Bahalar üýtgedi. täze baha:",
     offer: "{count} elementini {percent}% arzanladyň",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kupon saýlamak",
     coupon_code: "Talon kody",
     add_coupon: "Talon goşuň",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Daşarky tertibi alyň",
     address_included: "Sebet elementlerini + Salgyny paýlaşyň",
     address_excluded: "Diňe sebet zatlaryny paýlaşyň",
+    shared_cart_title: "Siziň bilen paýlaşylan sebet",
+    shared_cart_help: "Bu harytlary gözden geçiriň we taýýar bolanyňyzda sebediňize goşuň.",
+    shared_cart_quantity: "Mukdary: {count}",
+    shared_cart_action: "Sebedime goşmak",
+    shared_cart_added: "Harytlar sebediňize goşuldy",
+    shared_cart_add_failed: "Harytlary goşup bolmady. Gaýtadan synanyşyň.",
+    shared_cart_unavailable: "Bu sebet salgylanmasy elýeterli däl. Dükandan size täze salgylanma ibermegini haýyş ediň.",
   },
 
   /** {@see ProductVariantsView} **/

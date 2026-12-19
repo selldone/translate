@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "前往商店購買",
+    buy_handoff: "前往商店完成購買。",
+    open_image: "開啟商品圖片",
+    select_media: "選擇媒體 {number}",
+    previous_media: "上一個媒體",
+    next_media: "下一個媒體",
+    price_unavailable: "暫無價格",
+    price_unavailable_help: "所選規格的價格暫時無法顯示。請前往商店查看目前價格。",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["非常差", "差", "普通", "好", "優秀"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "計費數量 · {count} {unit}",
+    estimated_total: "預估總額",
+    enter_area: "請輸入寬度和長度",
+    enter_volume: "請輸入寬度、長度和高度",
+    check_dimensions: "請檢查標示的尺寸",
+    minimum_size: "最低計費 · {count} {unit}",
+    invalid_dimension: "請輸入 {range} {unit}",
+    min_dimension: "至少 {min} {unit}",
+    max_dimension: "最多 {max} {unit}",
+    size_unavailable: "此尺寸超出可購買數量範圍。請檢查尺寸。",
+    update_size: "更新購物車中的尺寸",
     waiting_for_availability: "等待可用性",
     inform_me_when_available: "還在等這個？",
     pay_buy: "支付和購買",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "郵遞區號 / PIN",
     zip_pin_not_available_msg: "此位置不可用！",
     zip_pin_placeholder: "選擇郵遞區號/PIN 碼...",
+    sales_location: "您從哪裡購買？",
+    sales_location_country: "國家/地區",
+    sales_location_state: "州/省/地區",
+    sales_location_postal: "郵遞區號",
+    sales_location_use: "使用此位置",
+    sales_location_saved: "已選擇位置",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "我的商店",
       go_to_admin: "管理 {shop_name}",
       exit_from: "退出 {shop_name}",
+      logout_failed: "無法登出，請再試一次。",
       chips: "{chips} 積分",
     },
     login_to_shop: "登錄商店",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "命令",
 
+    hero: {
+      placed: "下單時間：{date}",
+      items: "{count} 件商品 | {count} 件商品",
+      track: "追蹤包裹",
+      cancel_countdown: "距離此訂單自動取消還剩：",
+      pay: { title: "請完成付款", lead: "您的訂單已儲存。立即付款後，我們會將訂單傳送給賣家。" },
+      review: { title: "已收到訂單", lead: "賣家正在審核您的訂單，很快就會確認。" },
+      confirmed: { title: "訂單已確認", lead: "賣家已確認您的訂單，即將開始備貨。" },
+      preparing: { title: "您的訂單正在備貨", lead: "賣家正在為您準備訂單。" },
+      sent: { title: "正在配送途中", lead: "您的訂單已出貨。可透過下方的物流資訊追蹤。" },
+      pickup: { title: "可以取貨", lead: "您的訂單已在取貨點等您領取。" },
+      pickup_action: "取貨詳情",
+      delivered: {
+        title: "已送達",
+        lead: "您的訂單已完成。感謝您的購買。",
+        lead_dated: "您的訂單已於 {date} 送達。",
+        lead_return: "符合條件的商品可在 {date} 前退貨。",
+      },
+      cancelled: { title: "訂單已取消", lead: "此訂單已取消。" },
+    },
+
+    credit_notes: {
+      title: "折讓單",
+      invoice: "原始發票",
+      issued: "開立日期：{date}",
+      full: "全額退款",
+      partial: "部分退款",
+      preview: "檢視 PDF",
+      preview_named: "檢視折讓單 {number} 的 PDF",
+      download: "下載 PDF",
+      download_named: "下載折讓單 {number} 的 PDF",
+      unavailable: "無法載入折讓單。",
+      denied: "目前的訂單存取權限無法查看折讓單。",
+      pdf_unavailable: "無法開啟此 PDF，請再試一次。",
+      retry: "重試",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "支付",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "我們已收到您的付款，但尚未完成扣款。",
       settle_the_earlier_bill_first: "請先結清先前的帳單！",
+      total: "總計",
+      invoice_pdf: "下載發票（PDF）",
+      details: "付款詳情",
+      subscribed: "訂閱中",
+      unsubscribed: "訂閱已取消",
+      not_paid_yet: "尚未付款",
+      by_subscription: "透過訂閱付款",
+      portal: "管理訂閱",
+      portal_note: "帳單紀錄、目前方案和已儲存的付款方式。",
+    },
+    billing: {
+      title: "帳單資訊",
+      tax_id: "稅務編號",
+    },
+    chat: {
+      empty: "對這筆訂單有疑問嗎？在這裡傳訊息給賣家。",
+      placeholder: "輸入要傳給賣家的訊息",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "服務進度",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "退貨申請",
+    },
+    files: {
+      scan_note: "開啟下載的檔案前，請先用防毒軟體掃描。",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "撤回訂單",
+      withdrawn: "此訂單已撤回。",
+      until: "您可以在 {date} 前撤回此訂單。",
+      expired: "此訂單的撤回期限已過。",
+      expired_on: "此訂單的撤回期限已於 {date} 結束。",
+      no_auto_refund:
+        "此付款方式不支援自動退款。請聯絡賣家。",
+      action: "撤回訂單",
+      confirm_title: "確認撤回訂單",
+      confirm_message:
+        "此操作會為已付金額申請全額自動退款。若訂單尚未出貨，將自動取消。",
+      confirm_check:
+        "我確認要撤回此訂單並申請全額退款。",
+      confirm_action: "確認撤回",
+      submitted: "撤回訂單申請已送出。",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "確認收貨",
       confirm_received_info:
         "如果您收到訂單，請單擊確認按鈕。如果需要，如果您收到確認，您將能夠提交推薦。",
+      confirm_title: "收到訂單了嗎？",
+      confirm_pickup_title: "已經取貨了嗎？",
+      confirm_auto: "否則將於{when}自動完成。",
       Recipient: "接受者",
       bill: "發票",
       name: "姓名",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "交貨時間",
       tracking_code: "跟踪代碼",
       tracking_url: "跟踪網址",
+      copy: "複製",
+      copied: "已複製",
+      track_carrier: "到物流業者網站追蹤",
+      delivered_on: "已於 {date} 送達。",
+      picked_up_on: "已於 {date} 取貨。",
+      cancelled_before_ship:
+        "此訂單在出貨前已取消，不會進行配送。",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "物流動態",
+        pickup_title: "取貨動態",
+        carrier: "物流業者",
+        service: "配送服務",
+        courier: "商店配送員",
+        store: "商店自行配送",
+        call_courier: "致電配送員",
+        waiting: "訂單出貨後，物流動態會顯示在這裡。",
+        waiting_pickup:
+          "訂單可以取貨時，會在這裡顯示。",
+        placed: "已下單",
+        scheduled: "已預約物流業者收件",
+        sent_service: "已交給{carrier}",
+        sent_courier: "已交給配送員",
+        sent_store: "由{seller}出貨",
+        ready: "可以取貨",
+        ready_note: "您的訂單已在取貨點等您領取。",
+        transit: "運送中",
+        transit_service:
+          "{carrier}正在運送您的包裹。最新的物流掃描紀錄會顯示在這裡。",
+        transit_courier: "{carrier}正在為您配送訂單。",
+        transit_store:
+          "此訂單由{seller}自行配送。此方式不提供即時追蹤。",
+        scan: "物流業者更新",
+        cod_paid: "已貨到付款",
+        delivered: "已送達",
+        delivered_note: "已交給收件人",
+        picked_up: "已取貨",
+        picked_up_note: "已在取貨點領取",
+        returned: "已退回賣家",
+        returned_note: "包裹已退回，未送達您手中。",
+        canceled: "配送已取消",
+        canceled_note: "賣家或物流業者已取消此次配送。",
+        next_delivery: "配送",
+        next_pickup: "取貨",
+      },
 
       notifications: {
         confirm_delivery: "您的訂單已確認。",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "商品原創性保證",
       return: "返回",
+      return_item: "退貨",
+      customized: "已客製化",
+      waiting_confirm: "等待賣家確認此商品",
+      returnable_until: "{date} 前可退貨",
+      return_requested: "已申請退貨",
+      view_request: "查看申請",
       table: {
         product: "產品名稱",
         count: "數數",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "訂單摘要",
+    bill_unavailable: "無法計算總金額。",
+    retry_bill: "再試一次",
     title: "購物車",
     total_price: "總金額",
     shipping: "運輸費",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "選擇您的稅務區域",
     },
     same_billing_address: "帳單信息與收件人信息相同",
+    invoice_recipient: "發票抬頭",
     same_billing_address_desc:
       "賬單地址與送貨地址相同。",
     custom_billing_info: "不同的帳單信息",
     custom_billing_info_desc:
       "您可以輸入您的稅號並設置不同的帳單地址。",
     basket_empty: "籃子是空的",
+    browse_products: "繼續購物",
     extra_shipping_count: "您將收到 {count} 個包裹。",
     select_location_error:
       "在地圖上找到收貨地點，點擊地圖中間的指示符，確定收貨人的準確地址。",
 
     billing_business_desc: "這是一個帶有稅號的企業帳戶。",
     billing_personal_desc: "這是一個個人帳戶。",
+    business_vat: {
+      enter_details: "填寫帳單資訊",
+      street_address: "街道地址",
+      number_hint: "進行歐盟加值稅驗證時，請包含國家代碼前綴。",
+      verification_details:
+        "驗證時，您的加值稅號與公司資訊將傳送至歐盟加值稅資訊交換系統（VIES）。",
+      verify: "驗證加值稅號",
+      complete_details: "請輸入登記的公司名稱和完整的帳單地址以進行驗證。",
+      verified: "加值稅號與公司資訊已驗證。此訂單適用一般稅務規則。",
+      reverse_charge: "加值稅號已驗證。此訂單中符合條件的商品適用反向課稅。",
+      invalid: "無法驗證此加值稅號。請檢查號碼和國家/地區。將適用一般稅務規則。",
+      unavailable: "加值稅驗證暫時無法使用。將適用一般稅務規則。",
+      identity_unconfirmed: "VIES 無法確認這些公司資訊。請檢查您的登記名稱和地址。將適用一般稅務規則。",
+      not_eligible: "此訂單不符合歐盟加值稅驗證條件。將適用一般稅務規則。",
+      save_failed: "無法儲存您的帳單資訊變更。",
+      retry_save: "重新儲存",
+    },
 
     no_billing_title: "無計費",
     no_billing_desc: "將賬單地址留空。",
@@ -451,6 +638,7 @@ export default {
     items_unit: "件",
     lead_unit: "小時",
     count_input: "數數",
+    edit_add_ons: "編輯加購選項",
 
     price_changed: "價格變了。新的價格：",
     offer: "購買 {count} 件商品可享 {percent}% 折扣",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "選擇優惠券",
     coupon_code: "優惠券代碼",
     add_coupon: "添加優惠券",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "檢索外部訂單",
     address_included: "分享籃子物品+地址",
     address_excluded: "僅分享購物籃物品",
+    shared_cart_title: "分享給您的購物車",
+    shared_cart_help: "查看這些商品，準備好後即可加入購物車。",
+    shared_cart_quantity: "數量：{count}",
+    shared_cart_action: "加入我的購物車",
+    shared_cart_added: "商品已加入您的購物車",
+    shared_cart_add_failed: "無法加入商品，請再試一次。",
+    shared_cart_unavailable: "此購物車連結無法使用。請向商店索取新的連結。",
   },
 
   /** {@see ProductVariantsView} **/

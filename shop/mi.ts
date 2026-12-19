@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Hokona i te toa",
+    buy_handoff: "Haere tonu ki te toa kia oti ai tō hokonga.",
+    open_image: "Whakatuwherahia te whakaahua o te hua",
+    select_media: "Tīpakohia te pāpāho {number}",
+    previous_media: "Pāpāho o mua",
+    next_media: "Pāpāho e whai ake nei",
+    price_unavailable: "Kāore te utu e wātea ana",
+    price_unavailable_help: "Kāore e wātea ana te utu mō tēnei kōwhiringa. Whakatuwherahia te toa kia kite i te utu o nāianei.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Tino rawakore", "Pohara", "Pūnoa", "Pai", "Tino pai"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Te rahinga ka nama · {count} {unit}",
+    estimated_total: "Tapeke whakatau tata",
+    enter_area: "Whakaurua te whānui me te roa",
+    enter_volume: "Whakaurua te whānui, te roa me te teitei",
+    check_dimensions: "Tirohia ngā inenga kua tohua",
+    minimum_size: "Te iti rawa ka nama · {count} {unit}",
+    invalid_dimension: "Whakaurua he {range} {unit}",
+    min_dimension: "Te iti rawa {min} {unit}",
+    max_dimension: "Te nui rawa {max} {unit}",
+    size_unavailable: "Kei tua atu tēnei rahi i te rahinga e wātea ana. Tirohia ngā inenga.",
+    update_size: "Whakahoutia te rahi i te kaata",
     waiting_for_availability: "E tatari ana mo te waatea",
     inform_me_when_available: "Kei te tatari mo tenei?",
     pay_buy: "Utu & Hokona",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Waehere poutāpeta / PIN",
     zip_pin_not_available_msg: "Kāore e wātea ana ki tēnei wāhi!",
     zip_pin_placeholder: "Kōwhiria te waehere poutāpeta/PIN...",
+    sales_location: "Kei hea koe e hoko ana?",
+    sales_location_country: "Whenua",
+    sales_location_state: "Rohe, kāwanatanga rānei",
+    sales_location_postal: "Waehere poutāpeta, ZIP rānei",
+    sales_location_use: "Whakamahia tēnei wāhi",
+    sales_location_saved: "Kua tīpakohia te wāhi",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Aku Toa",
       go_to_admin: "Whakahaere {shop_name}",
       exit_from: "Takiputa {shop_name}",
+      logout_failed: "Kāore i taea te takiputa. Me ngana anō.",
       chips: "{chips} Tipi",
     },
     login_to_shop: "Takiuru ki te Toa",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ota",
 
+    hero: {
+      placed: "I tukuna {date}",
+      items: "{count} tūemi | {count} tūemi",
+      track: "Aroturukihia te pākete",
+      cancel_countdown: "Te wā e toe ana i mua i te whakakorenga o tēnei ota:",
+      pay: { title: "Whakaotihia tō utu", lead: "Kua tiakina tō ota. Utua ināianei, ā, ka tukuna e mātou ki te kaihoko." },
+      review: { title: "Kua riro mai te ota", lead: "Kei te arotake te kaihoko i tō ota, ā, ka whakaū wawe ia." },
+      confirmed: { title: "Kua whakaūngia te ota", lead: "Kua whakaū te kaihoko i tō ota, ā, ka tīmata ia ki te whakarite." },
+      preparing: { title: "Kei te whakaritea tō ota", lead: "Kei te whakarite te kaihoko i tō ota." },
+      sent: { title: "Kei te haere mai ki a koe", lead: "Kua tukuna tō ota. Aroturukihia mā ngā taipitopito aroturuki i raro nei." },
+      pickup: { title: "Kua rite mō te tiki", lead: "Kei te tatari tō ota ki a koe i te wāhi tiki." },
+      pickup_action: "Ngā taipitopito tiki",
+      delivered: {
+        title: "Kua tae",
+        lead: "Kua oti tō ota. Ngā mihi mō tō hokonga.",
+        lead_dated: "I tae tō ota i te {date}.",
+        lead_return: "Ka taea te whakahoki i ngā tūemi e āhei ana tae noa ki te {date}.",
+      },
+      cancelled: { title: "Kua whakakorea te ota", lead: "I whakakorea tēnei ota." },
+    },
+
+    credit_notes: {
+      title: "Ngā pire whakahoki moni",
+      invoice: "Nama taketake",
+      issued: "I tukuna {date}",
+      full: "Whakahoki moni katoa",
+      partial: "Whakahoki moni wāhanga",
+      preview: "Tirohia te PDF",
+      preview_named: "Tirohia te PDF mō te pire whakahoki moni {number}",
+      download: "Tikiake te PDF",
+      download_named: "Tikiake te PDF mō te pire whakahoki moni {number}",
+      unavailable: "Kāore i taea te uta i ngā pire whakahoki moni.",
+      denied: "Kāore e wātea ana ngā pire whakahoki moni i tēnei urunga ota.",
+      pdf_unavailable: "Kāore i taea te whakatuwhera i tēnei PDF. Me ngana anō.",
+      retry: "Ngana anō",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Utu",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Kua riro mai tō utu, engari kāore anō kia whakaūngia.",
       settle_the_earlier_bill_first: "Whakatauria te nama o mua i te tuatahi!",
+      total: "Tapeke",
+      invoice_pdf: "Tikiake te nama (PDF)",
+      details: "Ngā taipitopito utu",
+      subscribed: "Kei te hohe te ohaurunga",
+      unsubscribed: "Kua whakakorea te ohaurunga",
+      not_paid_yet: "Kāore anō kia utua",
+      by_subscription: "Mā te ohaurunga",
+      portal: "Whakahaere ohaurunga",
+      portal_note: "Te hītori nama, ngā mahere o nāianei me ngā tikanga utu kua tiakina.",
+    },
+    billing: {
+      title: "Ngā taipitopito nama",
+      tax_id: "Nama tāke",
+    },
+    chat: {
+      empty: "He pātai mō tēnei ota? Tukuna he karere ki te kaihoko i konei.",
+      placeholder: "Tuhia he karere ki te kaihoko",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Te ahu whakamua o te ratonga",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Ngā tono whakahoki",
+    },
+    files: {
+      scan_note: "Matawaitia ngā kōnae kua tikiake mā tō pūmanawa ārai huaketo i mua i te whakatuwhera.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Te unu i te ota",
+      withdrawn: "Kua unuhia tēnei ota.",
+      until: "Ka taea e koe te unu i tēnei ota tae noa ki te {date}.",
+      expired: "Kua pau te wā unu mō tēnei ota.",
+      expired_on: "I mutu te wā unu mō tēnei ota i te {date}.",
+      no_auto_refund:
+        "Kāore e tautokona te whakahoki moni aunoa mō tēnei tikanga utu. Whakapā atu ki te kaihoko.",
+      action: "Unuhia te ota",
+      confirm_title: "Whakaūngia te unu i te ota",
+      confirm_message:
+        "Ka tono tēnei mahi kia whakahokia aunoatia te katoa o te moni kua utua. Ki te kore anō te ota kia tukuna, ka whakakorea aunoatia.",
+      confirm_check:
+        "E whakaū ana ahau e hiahia ana ahau ki te unu i tēnei ota me te tono kia whakahokia katoatia te moni.",
+      confirm_action: "Whakaū te unu",
+      submitted: "Kua tukuna te unu i te ota.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Whakaūhia te Rihiti Hua",
       confirm_received_info:
         "Patohia te paatene whakamana mena kua riro mai i a koe te ota. Mena e hiahiatia ana, ka taea e koe te tuku korero mena ka whiwhi koe i te whakau.",
+      confirm_title: "Kua riro mai tō ota?",
+      confirm_pickup_title: "Kua tikina e koe tō ota?",
+      confirm_auto: "Ki te kore, ka oti aunoa {when}.",
       Recipient: "Kaiwhiwhi",
       bill: "nama",
       name: "Ingoa",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Te wa tuku",
       tracking_code: "Waehere aroturuki",
       tracking_url: "URL Aroturuki",
+      copy: "Tāruatia",
+      copied: "Kua tāruatia",
+      track_carrier: "Aroturuki i te paetukutuku o te kaikawe",
+      delivered_on: "I tae {date}.",
+      picked_up_on: "I tikina {date}.",
+      cancelled_before_ship:
+        "I whakakorea tēnei ota i mua i tōna tukunga. Kāore he mea e tukuna.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Ngā whakahou tuku",
+        pickup_title: "Ngā whakahou tiki",
+        carrier: "I tukuna mā",
+        service: "Ratonga tuku",
+        courier: "Kaikawe a te toa",
+        store: "Tuku a te toa",
+        call_courier: "Waea atu ki te kaikawe",
+        waiting: "Ka puta mai ngā whakahou aroturuki ki konei ina tukuna te ota.",
+        waiting_pickup:
+          "Ka kite koe i konei ina rite tō ota mō te tiki.",
+        placed: "Kua tukuna te ota",
+        scheduled: "Kua whakaritea te tiki a te kaikawe",
+        sent_service: "Kua hoatu ki a {carrier}",
+        sent_courier: "Kua hoatu ki te kaikawe",
+        sent_store: "I tukuna e {seller}",
+        ready: "Kua rite mō te tiki",
+        ready_note: "Kei te tatari tō ota ki a koe i te wāhi tiki.",
+        transit: "Kei te ara",
+        transit_service:
+          "Kei te kawe a {carrier} i tō pākete. Ka puta mai ngā matawai hou a te kaikawe ki konei.",
+        transit_courier: "Kei te ara a {carrier} me tō ota.",
+        transit_store:
+          "Mā {seller} anō tēnei ota e tuku. Kāore he aroturuki ora mō tēnei tikanga.",
+        scan: "Whakahou a te kaikawe",
+        cod_paid: "I utua i te wā tuku",
+        delivered: "Kua tae",
+        delivered_note: "Kua hoatu ki te kaiwhiwhi",
+        picked_up: "Kua tikina",
+        picked_up_note: "I tikina i te wāhi tiki",
+        returned: "Kua whakahokia ki te kaihoko",
+        returned_note: "I whakahokia te pākete, kāore i tae atu ki a koe.",
+        canceled: "Kua whakakorea te tuku",
+        canceled_note: "Nā te kaihoko, nā te kaikawe rānei tēnei tuku i whakakore.",
+        next_delivery: "Tuku",
+        next_pickup: "Tiki",
+      },
 
       notifications: {
         confirm_delivery: "Kua whakamanahia to ota.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Te whakamana i te taketake o nga taonga",
       return: "Hoki mai",
+      return_item: "Whakahokia te tūemi",
+      customized: "Kua whakaritea motuhake",
+      waiting_confirm: "E tatari ana kia whakaūngia tēnei tūemi e te kaihoko",
+      returnable_until: "Ka taea te whakahoki tae noa ki te {date}",
+      return_requested: "Kua tonoa te whakahoki",
+      view_request: "Tirohia te tono",
       table: {
         product: "Ingoa Hua",
         count: "Tatau",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Whakarāpopototanga ota",
+    bill_unavailable: "Kāore i taea e mātou te tātai i tō tapeke.",
+    retry_bill: "Ngana anō",
     title: "Kete Hoko",
     total_price: "Tapeke moni",
     shipping: "Utu kaipuke",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Tīpakohia to rohe taake",
     },
     same_billing_address: "He rite tonu nga korero nama ki nga korero a te Kaiwhiwhi",
+    invoice_recipient: "Te kaiwhiwhi nama",
     same_billing_address_desc:
       "He rite te wahitau nama ki te wahitau tuku.",
     custom_billing_info: "Nga korero putea rereke",
     custom_billing_info_desc:
       "Ka taea e koe te whakauru i to nama TAX me te whakarite i tetahi wahitau rereke mo te nama.",
     basket_empty: "Kei te putua te kete",
+    browse_products: "Haere tonu ki te hoko",
     extra_shipping_count: "Ka whiwhi koe i nga putea {count}.",
     select_location_error:
       "Kimihia te waahi o te whiwhinga o te tuku i runga i te mapi ka paato i te tohu tohu kei waenganui o te mapi hei whakatau i te wahitau tika o te kaiwhiwhi.",
 
     billing_business_desc: "He putea pakihi me te nama TAX.",
     billing_personal_desc: "He pūkete whaiaro.",
+    business_vat: {
+      enter_details: "Whakaurua ngā taipitopito nama",
+      street_address: "Wāhitau tiriti",
+      number_hint: "Mō te manatoko VAT o te EU, whakaurua te kuhimua o te whenua.",
+      verification_details:
+        "Mā te manatoko ka tukuna tō nama VAT me ngā taipitopito o tō pakihi ki te Pūnaha Whakawhiti Mōhiohio VAT o te EU (VIES).",
+      verify: "Manatoko te nama VAT",
+      complete_details: "Whakaurua te ingoa rēhita o tō pakihi me te wāhitau nama katoa hei manatoko.",
+      verified: "Kua manatokona te nama VAT me ngā taipitopito pakihi. Ka pā ngā ture tāke noa ki tēnei ota.",
+      reverse_charge: "Kua manatokona te VAT. Ka pā te utu whakamuri ki ngā tūemi e āhei ana i tēnei ota.",
+      invalid: "Kāore i taea te whakamana i te nama VAT. Tirohia te nama me te whenua. Ka pā ngā ture tāke noa.",
+      unavailable: "Kāore e wātea ana te manatoko VAT mō tēnei wā. Ka pā ngā ture tāke noa.",
+      identity_unconfirmed: "Kāore i taea e VIES te whakaū i ēnei taipitopito pakihi. Tirohia tō ingoa me tō wāhitau rēhita. Ka pā ngā ture tāke noa.",
+      not_eligible: "Kāore tēnei ota e āhei ki te manatoko VAT o te EU. Ka pā ngā ture tāke noa.",
+      save_failed: "Kāore i taea te tiaki i ō huringa nama.",
+      retry_save: "Ngana anō ki te tiaki",
+    },
 
     no_billing_title: "Kaore he nama",
     no_billing_desc: "Waiho kia noho kau te wahitau nama.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Haora",
     count_input: "Tatau",
+    edit_add_ons: "Whakatika ngā tāpiringa",
 
     price_changed: "Kua rereke te utu. utu hou:",
     offer: "Tikina te {count}x tūemi me te {percent}% hekenga",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Tīpakohia he kūpona",
     coupon_code: "Waehere coupon",
     add_coupon: "Tāpiri tīkitipati",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Tikina te raupapa o waho",
     address_included: "Tiria nga taonga kete + Wāhitau",
     address_excluded: "Tiria noa nga taonga kete",
+    shared_cart_title: "Tō kaata kua tiritiria",
+    shared_cart_help: "Arotakehia ēnei hua, ka tāpiri ai ki tō kaata ina rite koe.",
+    shared_cart_quantity: "Rahinga: {count}",
+    shared_cart_action: "Tāpiri ki taku kaata",
+    shared_cart_added: "Kua tāpirihia ngā tūemi ki tō kaata",
+    shared_cart_add_failed: "Kāore i taea te tāpiri i ngā tūemi. Me ngana anō.",
+    shared_cart_unavailable: "Kāore e wātea ana tēnei hononga kaata. Tonoa te toa kia tukuna he hononga hou ki a koe.",
   },
 
   /** {@see ProductVariantsView} **/

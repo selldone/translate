@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Zụta n'ụlọ ahịa",
+    buy_handoff: "Gaa n'ụlọ ahịa ka ị mechaa ịzụ ihe gị.",
+    open_image: "Mepee foto ngwaahịa",
+    select_media: "Họrọ foto/vidiyo {number}",
+    previous_media: "Foto/vidiyo gara aga",
+    next_media: "Foto/vidiyo na-esote",
+    price_unavailable: "Ọnụahịa adịghị",
+    price_unavailable_help: "Ọnụahịa nhọrọ a adịghị. Mepee ụlọ ahịa ka ị hụ ọnụahịa ugbu a.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Ogbenye nke ukwuu", "Ogbenye", "Nkịtị", "Ọ dị mma", "Magburu onwe"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Ọnụọgụ a ga-akwụ ụgwọ · {count} {unit}",
+    estimated_total: "Mkpokọta e mere atụmatụ",
+    enter_area: "Tinye obosara na ogologo",
+    enter_volume: "Tinye obosara, ogologo na ịdị elu",
+    check_dimensions: "Lelee nha ndị e debere akara",
+    minimum_size: "Opekempe a ga-akwụ ụgwọ · {count} {unit}",
+    invalid_dimension: "Tinye {range} {unit}",
+    min_dimension: "Opekata mpe {min} {unit}",
+    max_dimension: "Kacha elu {max} {unit}",
+    size_unavailable: "Nha a karịrị ọnụọgụ dị. Lelee nha ndị ahụ.",
+    update_size: "Melite nha na nkata",
     waiting_for_availability: "Na-eche maka nnweta",
     inform_me_when_available: "Na-eche ihe a?",
     pay_buy: "Kwụọ & Zụrụ",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Koodu ZIP / PIN",
     zip_pin_not_available_msg: "Ọ dịghị na ebe a!",
     zip_pin_placeholder: "Họrọ koodu ZIP/PIN...",
+    sales_location: "Ebee ka ị na-azụ ahịa?",
+    sales_location_country: "Mba",
+    sales_location_state: "Steeti ma ọ bụ mpaghara",
+    sales_location_postal: "Koodu ZIP ma ọ bụ koodu nzi ozi",
+    sales_location_use: "Jiri ebe a",
+    sales_location_saved: "Ahọrọla ebe",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Ụlọ ahịa m",
       go_to_admin: "Jikwaa {shop_name}",
       exit_from: "Wepụ {shop_name}",
+      logout_failed: "Enweghị ike ịpụ. Biko nwaa ọzọ.",
       chips: "{chips} ibe",
     },
     login_to_shop: "Nbanye na Ụlọ Ahịa",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Nye iwu",
 
+    hero: {
+      placed: "E nyere iwu {date}",
+      items: "ihe {count} | ihe {count}",
+      track: "Soro ngwugwu",
+      cancel_countdown: "Oge fọdụrụ tupu a kagbuo iwu a:",
+      pay: { title: "Mechaa ịkwụ ụgwọ gị", lead: "Echekwala iwu gị. Kwụọ ugbu a, anyị ga-ezigara onye na-ere ahịa ya." },
+      review: { title: "Anatala iwu", lead: "Onye na-ere ahịa na-enyocha iwu gị, ọ ga-akwado ya n'oge na-adịghị anya." },
+      confirmed: { title: "Akwadola iwu", lead: "Onye na-ere ahịa akwadola iwu gị, ọ ga-amalite ịkwadebe ya." },
+      preparing: { title: "A na-akwadebe iwu gị", lead: "Onye na-ere ahịa na-akwadebe iwu gị." },
+      sent: { title: "Ọ na-abịakwute gị", lead: "Ezipụla iwu gị. Soro ya site na nkọwa nsochi dị n'okpuru." },
+      pickup: { title: "Ọ dị njikere ka ị bịa were ya", lead: "Iwu gị na-eche gị n'ebe a na-anara ya." },
+      pickup_action: "Nkọwa ebe a na-anara ya",
+      delivered: {
+        title: "Ebunyela",
+        lead: "Iwu gị agwụla. Daalụ maka ịzụ ihe n'aka anyị.",
+        lead_dated: "E bunyere iwu gị na {date}.",
+        lead_return: "Ị nwere ike iweghachi ihe ndị ruru eru ruo {date}.",
+      },
+      cancelled: { title: "Akagbuola iwu", lead: "Akagbuola iwu a." },
+    },
+
+    credit_notes: {
+      title: "Akwụkwọ nkwụghachi ego",
+      invoice: "Akwụkwọ ọnụahịa mbụ",
+      issued: "E nyere ya {date}",
+      full: "Nkwụghachi ego zuru ezu",
+      partial: "Nkwụghachi ego nke ụfọdụ",
+      preview: "Lee PDF",
+      preview_named: "Lee PDF nke akwụkwọ nkwụghachi ego {number}",
+      download: "Budata PDF",
+      download_named: "Budata PDF nke akwụkwọ nkwụghachi ego {number}",
+      unavailable: "Enweghị ike igosi akwụkwọ nkwụghachi ego.",
+      denied: "Akwụkwọ nkwụghachi ego adịghị site n'ụzọ nnweta iwu a.",
+      pdf_unavailable: "Enweghị ike imepe PDF a. Nwaa ọzọ.",
+      retry: "Nwaa ọzọ",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Ịkwụ ụgwọ",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Anyị anatala ụgwọ gị, mana akwadobeghị ya kpamkpam.",
       settle_the_earlier_bill_first: "Kwụọ ụgwọ mbụ ahụ tupu!",
+      total: "Mkpokọta",
+      invoice_pdf: "Budata akwụkwọ ọnụahịa (PDF)",
+      details: "Nkọwa ịkwụ ụgwọ",
+      subscribed: "Ndebanye aha na-arụ ọrụ",
+      unsubscribed: "Akagbuola ndebanye aha",
+      not_paid_yet: "Akwụbeghị ụgwọ",
+      by_subscription: "Site na ndebanye aha",
+      portal: "Jikwaa ndebanye aha",
+      portal_note: "Akụkọ ịkwụ ụgwọ, atụmatụ ndị dị ugbu a na ụzọ ịkwụ ụgwọ echekwara.",
+    },
+    billing: {
+      title: "Ozi ịgba ụgwọ",
+      tax_id: "Nọmba ụtụ isi",
+    },
+    chat: {
+      empty: "Ị nwere ajụjụ gbasara iwu a? Zitere onye na-ere ahịa ozi ebe a.",
+      placeholder: "Dee ozi nye onye na-ere ahịa",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ọganihu ọrụ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Arịrịọ nloghachi",
+    },
+    files: {
+      scan_note: "Jiri antivirus nyochaa faịlụ ndị ị budatara tupu ị mepee ha.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Iwepụ iwu",
+      withdrawn: "Ewepụla iwu a.",
+      until: "Ị nwere ike iwepụ iwu a ruo {date}.",
+      expired: "Oge iwepụ iwu a agafeela.",
+      expired_on: "Oge iwepụ iwu a gwụrụ na {date}.",
+      no_auto_refund:
+        "Ụzọ ịkwụ ụgwọ a anaghị akwado nkwụghachi ego na-akpaghị aka. Biko kpọtụrụ onye na-ere ahịa.",
+      action: "Wepụ iwu",
+      confirm_title: "Kwado iwepụ iwu",
+      confirm_message:
+        "Omume a na-arịọ ka akwụghachi gị ego niile ị kwụrụ na-akpaghị aka. Ọ bụrụ na ezipụbeghị iwu ahụ, a ga-akagbu ya na-akpaghị aka.",
+      confirm_check:
+        "Ana m akwado na achọrọ m iwepụ iwu a ma rịọ ka akwụghachi m ego niile.",
+      confirm_action: "Kwado iwepụ",
+      submitted: "Ezitela arịrịọ iwepụ iwu.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Kwenye akwụkwọ nnata ngwaahịa",
       confirm_received_info:
         "Pịa bọtịnụ nkwenye ma ọ bụrụ na ị nwetara usoro ahụ. Ọ bụrụ na ọ dị mkpa, ị ga-enwe ike ịnye ntugharị aka ma ọ bụrụ na ịnweta nkwenye.",
+      confirm_title: "Ị nwetala iwu gị?",
+      confirm_pickup_title: "Ị naraala iwu gị?",
+      confirm_auto: "Ma ọ bụghị ya, ọ ga-agwụ n'onwe ya {when}.",
       Recipient: "onye nnata",
       bill: "Akwụkwọ ọnụahịa",
       name: "Aha",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Oge Mbuga ozi",
       tracking_code: "Koodu nsochi",
       tracking_url: "Ndepụta URL",
+      copy: "Detuo",
+      copied: "Edetuola",
+      track_carrier: "Soro ya na saịtị onye mbupu",
+      delivered_on: "E bunyere ya {date}.",
+      picked_up_on: "E nara ya {date}.",
+      cancelled_before_ship:
+        "Akagbuola iwu a tupu e zipụ ya. Ọ dịghị ihe a ga-ebunye.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Mmelite mbupu",
+        pickup_title: "Mmelite nnara",
+        carrier: "E zipụrụ ya site na",
+        service: "Ọrụ mbupu",
+        courier: "Onye nnyefe ụlọ ahịa",
+        store: "Nnyefe site n'ụlọ ahịa",
+        call_courier: "Kpọọ onye nnyefe",
+        waiting: "Mmelite nsochi ga-apụta ebe a ozugbo e zipụrụ iwu ahụ.",
+        waiting_pickup:
+          "Ị ga-ahụ ebe a mgbe iwu gị dị njikere ka a nara ya.",
+        placed: "E nyere iwu",
+        scheduled: "Ahaziela oge onye mbupu ga-abịa were ya",
+        sent_service: "E nyefere ya {carrier}",
+        sent_courier: "E nyefere ya onye nnyefe",
+        sent_store: "{seller} zipụrụ ya",
+        ready: "Ọ dị njikere ka a nara ya",
+        ready_note: "Iwu gị na-eche gị n'ebe a na-anara ya.",
+        transit: "Ọ nọ n'ụzọ",
+        transit_service:
+          "{carrier} na-ebu ngwugwu gị. Mmelite ọhụrụ sitere n'aka onye mbupu ga-apụta ebe a.",
+        transit_courier: "{carrier} nọ n'ụzọ na iwu gị.",
+        transit_store:
+          "{seller} na-ebunye iwu a n'onwe ya. Ụzọ a enweghị nsochi ozugbo.",
+        scan: "Mmelite onye mbupu",
+        cod_paid: "Anatara ụgwọ mgbe e bunyere ya",
+        delivered: "Ebunyela",
+        delivered_note: "E nyefere ya onye nnata",
+        picked_up: "E nara ya",
+        picked_up_note: "E weere ya n'ebe a na-anara ya",
+        returned: "Eweghachiri ya n'aka onye na-ere ahịa",
+        returned_note: "E zighachiri ngwugwu ahụ, ọ rughịkwa gị aka.",
+        canceled: "Akagbuola mbupu",
+        canceled_note: "Onye na-ere ahịa ma ọ bụ onye mbupu kagburu mbupu a.",
+        next_delivery: "Nnyefe",
+        next_pickup: "Nnara",
+      },
 
       notifications: {
         confirm_delivery: "Ekwenyere iwu gị.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Nkwenye nke mbido ngwa ahịa",
       return: "laghachi",
+      return_item: "Weghachi ihe",
+      customized: "Ahaziri ya maka gị",
+      waiting_confirm: "Na-eche ka onye na-ere ahịa kwado ihe a",
+      returnable_until: "Enwere ike iweghachi ya ruo {date}",
+      return_requested: "Arịọla nloghachi",
+      view_request: "Lee arịrịọ",
       table: {
         product: "Aha ngwaahịa",
         count: "Gụọ",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Nchịkọta iwu",
+    bill_unavailable: "Anyị enweghị ike ịgbakọ mkpokọta gị.",
+    retry_bill: "Nwaa ọzọ",
     title: "Ụgbọ ibu azụmahịa",
     total_price: "Mkpokọta ọnụego",
     shipping: "Ọnụ ego mbupu",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Họrọ mpaghara ụtụ isi gị",
     },
     same_billing_address: "Ozi ịgba ụgwọ dị ka ozi nnata",
+    invoice_recipient: "Onye na-anata akwụkwọ ọnụahịa",
     same_billing_address_desc:
       "Adreesị ịgba ụgwọ bụ otu adreesị mbupu.",
     custom_billing_info: "Ozi ịgba ụgwọ dị iche iche",
     custom_billing_info_desc:
       "Ị nwere ike tinye nọmba TAX gị wee tọọ adreesị dị iche maka ịgba ụgwọ.",
     basket_empty: "Nkata tọgbọrọ chakoo",
+    browse_products: "Gaa n'ihu ịzụ ahịa",
     extra_shipping_count: "Ị ga-enweta ngwugwu {count}.",
     select_location_error:
       "Chọta ebe nnata nke mbupu na map wee pịa akara ngosi dị n'etiti map ahụ iji chọpụta kpọmkwem adreesị onye nnata ahụ.",
 
     billing_business_desc: "Ọ bụ akaụntụ azụmahịa nwere nọmba TAX.",
     billing_personal_desc: "Ọ bụ akaụntụ nkeonwe.",
+    business_vat: {
+      enter_details: "Tinye ozi ịgba ụgwọ",
+      street_address: "Adreesị okporo ụzọ",
+      number_hint: "Maka nyocha VAT nke EU, bido nọmba ahụ na mkpụrụedemede mba.",
+      verification_details:
+        "Nyocha na-ezigara nọmba VAT gị na ozi azụmahịa gị na Sistemụ Mgbanwe Ozi VAT nke EU (VIES).",
+      verify: "Nyochaa nọmba VAT",
+      complete_details: "Tinye aha azụmahịa gị e debanyere aha na adreesị ịgba ụgwọ zuru ezu ka ị nyochaa.",
+      verified: "E nyochala nọmba VAT na ozi azụmahịa. Usoro ụtụ isi nkịtị dị maka iwu a.",
+      reverse_charge: "E nyochala VAT. Maka ihe ndị ruru eru n'iwu a, onye na-azụ ga-akwụ VAT n'onwe ya (reverse charge).",
+      invalid: "Enweghị ike ịkwado nọmba VAT ahụ. Lelee nọmba na mba ahụ. Usoro ụtụ isi nkịtị ga-adị.",
+      unavailable: "Nyocha VAT adịghị nwa oge. Usoro ụtụ isi nkịtị ga-adị.",
+      identity_unconfirmed: "VIES enweghị ike ịkwado ozi azụmahịa ndị a. Lelee aha na adreesị gị e debanyere aha. Usoro ụtụ isi nkịtị ga-adị.",
+      not_eligible: "Iwu a erughị eru maka nyocha VAT nke EU. Usoro ụtụ isi nkịtị ga-adị.",
+      save_failed: "Enweghị ike ichekwa mgbanwe ịgba ụgwọ gị.",
+      retry_save: "Nwaa ichekwa ọzọ",
+    },
 
     no_billing_title: "Enweghị ụgwọ ịgba ụgwọ",
     no_billing_desc: "Hapụ adreesị ịgba ụgwọ efu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Oge awa",
     count_input: "Gụọ",
+    edit_add_ons: "Dezie ihe mgbakwunye",
 
     price_changed: "Ọnụ ahịa agbanweela. ọnụ ahịa ọhụrụ:",
     offer: "Nweta {count}x item site na {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Họrọ kupọn",
     coupon_code: "Koodu ndenye ego",
     add_coupon: "Tinye coupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Weghachite usoro mpụga",
     address_included: "Kekọrịta ihe nkata + adreesị",
     address_excluded: "Kekọrịta naanị ihe nkata",
+    shared_cart_title: "Nkata e kesara gị",
+    shared_cart_help: "Lelee ngwaahịa ndị a ma tinye ha na nkata gị mgbe ị dị njikere.",
+    shared_cart_quantity: "Ọnụọgụ: {count}",
+    shared_cart_action: "Tinye na nkata m",
+    shared_cart_added: "Etinyela ihe ndị ahụ na nkata gị",
+    shared_cart_add_failed: "Enweghị ike itinye ihe ndị ahụ. Biko nwaa ọzọ.",
+    shared_cart_unavailable: "Njikọ nkata a adịghị. Rịọ ụlọ ahịa ka o zitere gị njikọ ọhụrụ.",
   },
 
   /** {@see ProductVariantsView} **/

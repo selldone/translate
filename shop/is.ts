@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Kaupa í versluninni",
+    buy_handoff: "Haltu áfram í verslunina til að ljúka kaupunum.",
+    open_image: "Opna vörumynd",
+    select_media: "Velja miðil {number}",
+    previous_media: "Fyrri miðill",
+    next_media: "Næsti miðill",
+    price_unavailable: "Verð ekki tiltækt",
+    price_unavailable_help: "Verð fyrir þetta val er ekki tiltækt. Opnaðu verslunina til að sjá núverandi verð.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Mjög fátækur", "Aumingja", "Eðlilegt", "Góður", "Æðislegt"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Reiknað magn · {count} {unit}",
+    estimated_total: "Áætluð heildarupphæð",
+    enter_area: "Sláðu inn breidd og lengd",
+    enter_volume: "Sláðu inn breidd, lengd og hæð",
+    check_dimensions: "Athugaðu merktu málin",
+    minimum_size: "Lágmarksmagn til reiknings · {count} {unit}",
+    invalid_dimension: "Sláðu inn {range} {unit}",
+    min_dimension: "Að minnsta kosti {min} {unit}",
+    max_dimension: "Að hámarki {max} {unit}",
+    size_unavailable: "Þessi stærð er utan tiltæks magns. Athugaðu málin.",
+    update_size: "Uppfæra stærð í körfu",
     waiting_for_availability: "Beðið eftir framboði",
     inform_me_when_available: "Ertu að bíða eftir þessu?",
     pay_buy: "Borgaðu & Kauptu",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Póstnúmer / PIN",
     zip_pin_not_available_msg: "Ekki í boði á þessum stað!",
     zip_pin_placeholder: "Veldu póstnúmer/PIN-kóða...",
+    sales_location: "Hvaðan ertu að kaupa?",
+    sales_location_country: "Land",
+    sales_location_state: "Fylki eða svæði",
+    sales_location_postal: "Póstnúmer",
+    sales_location_use: "Nota þessa staðsetningu",
+    sales_location_saved: "Staðsetning valin",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Verslanir mínar",
       go_to_admin: "Stjórna {shop_name}",
       exit_from: "Útskrá {shop_name}",
+      logout_failed: "Ekki tókst að skrá út. Reyndu aftur.",
       chips: "{chips} Flögur",
     },
     login_to_shop: "Skráðu þig inn í verslun",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Panta",
 
+    hero: {
+      placed: "Pantað {date}",
+      items: "{count} vara | {count} vörur",
+      track: "Rekja sendingu",
+      cancel_countdown: "Tími eftir þar til þessi pöntun verður afturkölluð:",
+      pay: { title: "Ljúktu greiðslunni", lead: "Pöntunin þín hefur verið vistuð. Greiddu núna og við sendum hana til seljandans." },
+      review: { title: "Pöntun móttekin", lead: "Seljandinn er að fara yfir pöntunina þína og staðfestir hana fljótlega." },
+      confirmed: { title: "Pöntun staðfest", lead: "Seljandinn hefur staðfest pöntunina þína og byrjar að undirbúa hana." },
+      preparing: { title: "Verið er að undirbúa pöntunina þína", lead: "Seljandinn er að gera pöntunina þína tilbúna." },
+      sent: { title: "Á leiðinni til þín", lead: "Pöntunin þín hefur verið send. Fylgstu með henni með rakningarupplýsingunum hér fyrir neðan." },
+      pickup: { title: "Tilbúin til að sækja", lead: "Pöntunin þín bíður þín á afhendingarstaðnum." },
+      pickup_action: "Upplýsingar um afhendingarstað",
+      delivered: {
+        title: "Afhent",
+        lead: "Pöntuninni þinni er lokið. Takk fyrir kaupin.",
+        lead_dated: "Pöntunin þín var afhent {date}.",
+        lead_return: "Hægt er að skila gjaldgengum vörum til og með {date}.",
+      },
+      cancelled: { title: "Pöntun afturkölluð", lead: "Þessi pöntun var afturkölluð." },
+    },
+
+    credit_notes: {
+      title: "Kreditreikningar",
+      invoice: "Upprunalegur reikningur",
+      issued: "Gefinn út {date}",
+      full: "Full endurgreiðsla",
+      partial: "Endurgreiðsla að hluta",
+      preview: "Skoða PDF",
+      preview_named: "Skoða PDF fyrir kreditreikning {number}",
+      download: "Sækja PDF",
+      download_named: "Sækja PDF fyrir kreditreikning {number}",
+      unavailable: "Ekki tókst að hlaða kreditreikningum.",
+      denied: "Kreditreikningar eru ekki tiltækir með þessum aðgangi að pöntuninni.",
+      pdf_unavailable: "Ekki tókst að opna þessa PDF-skrá. Reyndu aftur.",
+      retry: "Reyna aftur",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Greiðsla",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Við höfum móttekið greiðsluna þína, en hún hefur ekki verið innheimt enn.",
       settle_the_earlier_bill_first: "Gerðu fyrst upp eldri reikninginn!",
+      total: "Samtals",
+      invoice_pdf: "Sækja reikning (PDF)",
+      details: "Greiðsluupplýsingar",
+      subscribed: "Áskrift virk",
+      unsubscribed: "Áskrift felld niður",
+      not_paid_yet: "Ekki greitt enn",
+      by_subscription: "Með áskrift",
+      portal: "Stjórna áskrift",
+      portal_note: "Greiðslusaga, núverandi áskriftarleiðir og vistaðir greiðslumátar.",
+    },
+    billing: {
+      title: "Reikningsupplýsingar",
+      tax_id: "Kennitala",
+    },
+    chat: {
+      empty: "Spurningar um þessa pöntun? Sendu seljandanum skilaboð hér.",
+      placeholder: "Skrifaðu skilaboð til seljandans",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Framvinda þjónustu",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Skilabeiðnir",
+    },
+    files: {
+      scan_note: "Skannaðu niðurhalaðar skrár með vírusvörn áður en þú opnar þær.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Réttur til að falla frá kaupum",
+      withdrawn: "Fallið hefur verið frá þessari pöntun.",
+      until: "Þú getur fallið frá þessari pöntun til og með {date}.",
+      expired: "Frestur til að falla frá þessari pöntun er liðinn.",
+      expired_on: "Frestur til að falla frá þessari pöntun rann út {date}.",
+      no_auto_refund:
+        "Sjálfvirk endurgreiðsla er ekki studd fyrir þennan greiðslumáta. Hafðu samband við seljandann.",
+      action: "Falla frá pöntun",
+      confirm_title: "Staðfesta að fallið sé frá pöntun",
+      confirm_message:
+        "Með þessu er óskað eftir fullri sjálfvirkri endurgreiðslu á greiddri upphæð. Ef pöntunin hefur ekki verið send verður hún afturkölluð sjálfkrafa.",
+      confirm_check:
+        "Ég staðfesti að ég vil falla frá þessari pöntun og óska eftir fullri endurgreiðslu.",
+      confirm_action: "Staðfesta og falla frá",
+      submitted: "Beiðni um að falla frá pöntun hefur verið send.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Staðfestu vörukvittun",
       confirm_received_info:
         "Smelltu á staðfestingarhnappinn ef þú fékkst pöntunina. Ef þörf krefur munt þú geta sent inn tilvísun ef þú færð staðfestingu.",
+      confirm_title: "Fékkstu pöntunina?",
+      confirm_pickup_title: "Sóttirðu pöntunina?",
+      confirm_auto: "Annars lýkur henni sjálfkrafa {when}.",
       Recipient: "Viðtakandi",
       bill: "Reikningur",
       name: "Nafn",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Sendingartími",
       tracking_code: "Rakningarkóði",
       tracking_url: "Rekja vefslóð",
+      copy: "Afrita",
+      copied: "Afritað",
+      track_carrier: "Rekja á vef flutningsaðila",
+      delivered_on: "Afhent {date}.",
+      picked_up_on: "Sótt {date}.",
+      cancelled_before_ship:
+        "Þessi pöntun var afturkölluð áður en hún var send. Ekkert verður afhent.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Uppfærslur á sendingu",
+        pickup_title: "Uppfærslur á afhendingarstað",
+        carrier: "Sent með",
+        service: "Sendingarþjónusta",
+        courier: "Sendill verslunar",
+        store: "Heimsending verslunar",
+        call_courier: "Hringja í sendil",
+        waiting: "Rakningaruppfærslur birtast hér þegar pöntunin hefur verið send.",
+        waiting_pickup:
+          "Hér sérðu þegar pöntunin þín er tilbúin til að sækja.",
+        placed: "Pöntun gerð",
+        scheduled: "Sókn flutningsaðila skipulögð",
+        sent_service: "Afhent flutningsaðilanum {carrier}",
+        sent_courier: "Afhent sendlinum",
+        sent_store: "Sent af {seller}",
+        ready: "Tilbúin til að sækja",
+        ready_note: "Pöntunin þín bíður þín á afhendingarstaðnum.",
+        transit: "Á leiðinni",
+        transit_service:
+          "{carrier} flytur sendinguna þína. Nýjar skannanir flutningsaðila birtast hér.",
+        transit_courier: "{carrier} er á leiðinni með pöntunina þína.",
+        transit_store:
+          "Þessi pöntun er afhent beint af {seller}. Þessi aðferð býður ekki upp á rakningu í rauntíma.",
+        scan: "Uppfærsla frá flutningsaðila",
+        cod_paid: "Greitt við afhendingu",
+        delivered: "Afhent",
+        delivered_note: "Afhent viðtakanda",
+        picked_up: "Sótt",
+        picked_up_note: "Sótt á afhendingarstað",
+        returned: "Skilað til seljanda",
+        returned_note: "Sendingin var send til baka og barst þér ekki.",
+        canceled: "Sending afturkölluð",
+        canceled_note: "Seljandinn eða flutningsaðilinn afturkallaði þessa sendingu.",
+        next_delivery: "Afhending",
+        next_pickup: "Sækja",
+      },
 
       notifications: {
         confirm_delivery: "Pöntun þín er staðfest.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Ábyrgð á frumleika vöru",
       return: "Til baka",
+      return_item: "Skila vöru",
+      customized: "Sérsniðin",
+      waiting_confirm: "Bíður eftir að seljandinn staðfesti þessa vöru",
+      returnable_until: "Hægt að skila til og með {date}",
+      return_requested: "Óskað eftir skilum",
+      view_request: "Skoða beiðni",
       table: {
         product: "vöru Nafn",
         count: "Telja",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Yfirlit pöntunar",
+    bill_unavailable: "Ekki tókst að reikna út heildarupphæðina.",
+    retry_bill: "Reyna aftur",
     title: "Innkaupakerra",
     total_price: "Heildarupphæð",
     shipping: "Flutningskostnaður",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Veldu skattsvæði þitt",
     },
     same_billing_address: "Innheimtuupplýsingar þær sömu og upplýsingar um viðtakanda",
+    invoice_recipient: "Viðtakandi reiknings",
     same_billing_address_desc:
       "Innheimtuheimilisfangið er það sama og sendingarheimilisfangið.",
     custom_billing_info: "Mismunandi innheimtuupplýsingar",
     custom_billing_info_desc:
       "Þú getur slegið inn skattnúmerið þitt og stillt annað heimilisfang fyrir innheimtu.",
     basket_empty: "Karfan er tóm",
+    browse_products: "Halda áfram að versla",
     extra_shipping_count: "Þú færð {count} pakka.",
     select_location_error:
       "Finndu móttökustað sendingarinnar á kortinu og smelltu á vísirinn á miðju kortinu til að ákvarða nákvæmlega heimilisfang viðtakandans.",
 
     billing_business_desc: "Það er viðskiptareikningur með skattnúmeri.",
     billing_personal_desc: "Það er persónulegur reikningur.",
+    business_vat: {
+      enter_details: "Sláðu inn reikningsupplýsingar",
+      street_address: "Götuheiti og húsnúmer",
+      number_hint: "Hafðu landsforskeytið með fyrir staðfestingu á VSK-númeri í ESB.",
+      verification_details:
+        "Við staðfestingu eru VSK-númerið þitt og fyrirtækjaupplýsingar sendar í upplýsingaskiptakerfi ESB um virðisaukaskatt (VIES).",
+      verify: "Staðfesta VSK-númer",
+      complete_details: "Sláðu inn skráð heiti fyrirtækisins og fullt heimilisfang reiknings til að staðfesta.",
+      verified: "VSK-númer og fyrirtækjaupplýsingar staðfest. Almennar skattareglur gilda um þessa pöntun.",
+      reverse_charge: "VSK staðfestur. Öfug skattskylda gildir um gjaldgengar vörur í þessari pöntun.",
+      invalid: "Ekki tókst að staðfesta VSK-númerið. Athugaðu númerið og landið. Almennar skattareglur gilda.",
+      unavailable: "Staðfesting VSK-númera er ekki tiltæk í augnablikinu. Almennar skattareglur gilda.",
+      identity_unconfirmed: "VIES gat ekki staðfest þessar fyrirtækjaupplýsingar. Athugaðu skráð heiti og heimilisfang. Almennar skattareglur gilda.",
+      not_eligible: "Þessi pöntun uppfyllir ekki skilyrði fyrir staðfestingu á VSK-númeri í ESB. Almennar skattareglur gilda.",
+      save_failed: "Ekki tókst að vista breytingar á reikningsupplýsingum.",
+      retry_save: "Reyna að vista aftur",
+    },
 
     no_billing_title: "Engin innheimta",
     no_billing_desc: "Skildu heimilisfang innheimtu eftir autt.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Klukkutími",
     count_input: "Telja",
+    edit_add_ons: "Breyta viðbótum",
 
     price_changed: "Verð hefur breyst. nýtt verð:",
     offer: "Fáðu {count}x vöru með {percent}% afslátt",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Velja afsláttarmiða",
     coupon_code: "Afsláttarkóði",
     add_coupon: "Bæta við afsláttarmiða",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Sækja ytri pöntun",
     address_included: "Deildu körfuhlutum + heimilisfangi",
     address_excluded: "Deildu aðeins körfuhlutum",
+    shared_cart_title: "Deilda karfan þín",
+    shared_cart_help: "Farðu yfir þessar vörur og bættu þeim í körfuna þína þegar þér hentar.",
+    shared_cart_quantity: "Magn: {count}",
+    shared_cart_action: "Bæta í mína körfu",
+    shared_cart_added: "Vörunum var bætt í körfuna þína",
+    shared_cart_add_failed: "Ekki tókst að bæta vörunum við. Reyndu aftur.",
+    shared_cart_unavailable: "Þessi körfutengill er ekki tiltækur. Biddu verslunina um að senda þér nýjan tengil.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Gulani m'sitolo",
+    buy_handoff: "Pitirizani ku sitolo kuti mumalize kugula kwanu.",
+    open_image: "Tsegulani chithunzi cha katundu",
+    select_media: "Sankhani media {number}",
+    previous_media: "Media yapitayi",
+    next_media: "Media yotsatira",
+    price_unavailable: "Mtengo sukupezeka",
+    price_unavailable_help: "Mtengo wa chosankhachi sukupezeka. Tsegulani sitolo kuti muwone mtengo wapano.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Osauka kwambiri", "Osauka", "Wamba", "Zabwino", "Zabwino kwambiri"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Kuchuluka kolipiritsidwa · {count} {unit}",
+    estimated_total: "Ndalama zonse zoyerekeza",
+    enter_area: "Lowetsani m'lifupi ndi m'litali",
+    enter_volume: "Lowetsani m'lifupi, m'litali ndi kutalika",
+    check_dimensions: "Onani miyeso yolembedwa",
+    minimum_size: "Chochepa cholipiritsa · {count} {unit}",
+    invalid_dimension: "Lowetsani {range} {unit}",
+    min_dimension: "Osachepera {min} {unit}",
+    max_dimension: "Osapitirira {max} {unit}",
+    size_unavailable: "Kukula kumeneku kukupitirira kuchuluka komwe kulipo. Onani miyeso.",
+    update_size: "Sinthani kukula mu ngolo",
     waiting_for_availability: "Kuyembekezera kupezeka",
     inform_me_when_available: "Mukuyembekezera izi?",
     pay_buy: "Lipirani & Gulani",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "Sikupezeka m’dera lino!",
     zip_pin_placeholder: "Sankhani khodi ya ZIP/PIN...",
+    sales_location: "Mukugula kuchokera kuti?",
+    sales_location_country: "Dziko",
+    sales_location_state: "Chigawo kapena dera",
+    sales_location_postal: "Positi kodi kapena ZIP",
+    sales_location_use: "Gwiritsani ntchito malo awa",
+    sales_location_saved: "Malo asankhidwa",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Masitolo Anga",
       go_to_admin: "Sinthani {shop_name}",
       exit_from: "Tulukani {shop_name}",
+      logout_failed: "Sitinathe kutuluka. Chonde yesaninso.",
       chips: "{chips} tchipisi",
     },
     login_to_shop: "Lowani ku sitolo",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Oda",
 
+    hero: {
+      placed: "Inaitanitsidwa {date}",
+      items: "Chinthu {count} | Zinthu {count}",
+      track: "Tsatirani phukusi",
+      cancel_countdown: "Nthawi yotsala oda iyi isanathetsedwe:",
+      pay: { title: "Malizitsani kulipira kwanu", lead: "Oda yanu yasungidwa. Lipirani tsopano ndipo tidzaitumiza kwa wogulitsa." },
+      review: { title: "Oda yalandiridwa", lead: "Wogulitsa akuwunika oda yanu ndipo aitsimikiza posachedwa." },
+      confirmed: { title: "Oda yatsimikizika", lead: "Wogulitsa watsimikiza oda yanu ndipo ayamba kuikonza." },
+      preparing: { title: "Oda yanu ikukonzedwa", lead: "Wogulitsa akukonzekera oda yanu." },
+      sent: { title: "Ili m'njira kubwera kwa inu", lead: "Oda yanu yatumizidwa. Itsatireni ndi zambiri zotsatirira zili pansipa." },
+      pickup: { title: "Yakonzeka kutengedwa", lead: "Oda yanu ikukuyembekezerani pa malo otengera." },
+      pickup_action: "Zambiri zotengera",
+      delivered: {
+        title: "Yafika",
+        lead: "Oda yanu yatha. Zikomo pogula.",
+        lead_dated: "Oda yanu inafika pa {date}.",
+        lead_return: "Zinthu zoyenerera zitha kubwezedwa mpaka {date}.",
+      },
+      cancelled: { title: "Oda yathetsedwa", lead: "Oda iyi inathetsedwa." },
+    },
+
+    credit_notes: {
+      title: "Zikalata zobweza ndalama",
+      invoice: "Invoyisi yoyambirira",
+      issued: "Inaperekedwa {date}",
+      full: "Kubweza ndalama zonse",
+      partial: "Kubweza gawo la ndalama",
+      preview: "Onani PDF",
+      preview_named: "Onani PDF ya chikalata chobweza ndalama {number}",
+      download: "Tsitsani PDF",
+      download_named: "Tsitsani PDF ya chikalata chobweza ndalama {number}",
+      unavailable: "Sitinathe kutsegula zikalata zobweza ndalama.",
+      denied: "Zikalata zobweza ndalama sizikupezeka ndi mwayi uwu wolowa mu oda.",
+      pdf_unavailable: "PDF iyi sinathe kutsegulidwa. Yesaninso.",
+      retry: "Yesaninso",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Malipiro",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Talandira malipiro anu, koma sanatsimikizidwebe.",
       settle_the_earlier_bill_first: "Lilipirani kaye bilu yakale!",
+      total: "Zonse",
+      invoice_pdf: "Tsitsani invoyisi (PDF)",
+      details: "Zambiri za malipiro",
+      subscribed: "Kulembetsa kukugwira ntchito",
+      unsubscribed: "Kulembetsa kwathetsedwa",
+      not_paid_yet: "Sizinalipidwebe",
+      by_subscription: "Kudzera mu kulembetsa",
+      portal: "Yang'anirani kulembetsa",
+      portal_note: "Mbiri ya malipiro, mapulani apano ndi njira zolipirira zosungidwa.",
+    },
+    billing: {
+      title: "Zambiri zolipirira",
+      tax_id: "Nambala ya msonkho",
+    },
+    chat: {
+      empty: "Muli ndi mafunso okhudza oda iyi? Tumizani uthenga kwa wogulitsa apa.",
+      placeholder: "Lembani uthenga kwa wogulitsa",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Momwe ntchito ikuyendera",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Zopempha zobweza",
+    },
+    files: {
+      scan_note: "Fufuzani mafayilo omwe mwatsitsa ndi antivayirasi yanu musanawatsegule.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Kuchotsa oda",
+      withdrawn: "Oda iyi yachotsedwa.",
+      until: "Mutha kuchotsa oda iyi mpaka {date}.",
+      expired: "Nthawi yochotsera oda iyi yatha.",
+      expired_on: "Nthawi yochotsera oda iyi inatha pa {date}.",
+      no_auto_refund:
+        "Kubweza ndalama zokha sikuthandizidwa pa njira yolipirira iyi. Chonde lumikizanani ndi wogulitsa.",
+      action: "Chotsani oda",
+      confirm_title: "Tsimikizirani kuchotsa oda",
+      confirm_message:
+        "Izi zipempha kuti ndalama zonse zolipidwa zibwezedwe zokha. Ngati oda sinatumizidwe, idzathetsedwa yokha.",
+      confirm_check:
+        "Ndikutsimikiza kuti ndikufuna kuchotsa oda iyi ndi kupempha kubwezeredwa ndalama zonse.",
+      confirm_action: "Tsimikizirani kuchotsa",
+      submitted: "Pempho lochotsa oda latumizidwa.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Tsimikizirani Chiphaso Chogulitsa",
       confirm_received_info:
         "Dinani batani lotsimikizira ngati mwalandira dongosolo. Ngati pakufunika, mudzatha kutumiza zotumizira ngati mutalandira chitsimikiziro.",
+      confirm_title: "Mwalandira oda yanu?",
+      confirm_pickup_title: "Mwatenga oda yanu?",
+      confirm_auto: "Apo ayi, imalizidwa yokha {when}.",
       Recipient: "Wolandira",
       bill: "Inivoyisi",
       name: "Dzina",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Nthawi yoperekera",
       tracking_code: "Kodi kutsatira",
       tracking_url: "Ulalo wotsatira",
+      copy: "Koperani",
+      copied: "Yakopedwa",
+      track_carrier: "Tsatirani pa webusayiti ya wonyamula katundu",
+      delivered_on: "Yafika {date}.",
+      picked_up_on: "Yatengedwa {date}.",
+      cancelled_before_ship:
+        "Oda iyi inathetsedwa isanatumizidwe. Palibe chomwe chidzaperekedwa.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Nkhani za kutumiza",
+        pickup_title: "Nkhani za kutenga",
+        carrier: "Yatumizidwa ndi",
+        service: "Ntchito yotumiza",
+        courier: "Mthenga wa sitolo",
+        store: "Kutumiza kwa sitolo",
+        call_courier: "Imbirani mthenga",
+        waiting: "Nkhani zotsatirira zidzaonekera apa oda ikatumizidwa.",
+        waiting_pickup:
+          "Mudzaona apa oda yanu ikakonzeka kutengedwa.",
+        placed: "Oda yaitanitsidwa",
+        scheduled: "Kutenga kwa wonyamula katundu kwakonzedwa",
+        sent_service: "Yaperekedwa kwa {carrier}",
+        sent_courier: "Yaperekedwa kwa mthenga",
+        sent_store: "Yatumizidwa ndi {seller}",
+        ready: "Yakonzeka kutengedwa",
+        ready_note: "Oda yanu ikukuyembekezerani pa malo otengera.",
+        transit: "Ili m'njira",
+        transit_service:
+          "{carrier} akunyamula phukusi lanu. Nkhani zatsopano za wonyamula katundu zidzaonekera apa.",
+        transit_courier: "{carrier} ali m'njira ndi oda yanu.",
+        transit_store:
+          "{seller} amatumiza oda iyi yekha. Njira iyi ilibe kutsatira kwa nthawi yomweyo.",
+        scan: "Nkhani ya wonyamula katundu",
+        cod_paid: "Malipiro alandiridwa pofika",
+        delivered: "Yafika",
+        delivered_note: "Yaperekedwa kwa wolandira",
+        picked_up: "Yatengedwa",
+        picked_up_note: "Yatengedwa pa malo otengera",
+        returned: "Yabwezedwa kwa wogulitsa",
+        returned_note: "Phukusi linabwezedwa ndipo silinafike kwa inu.",
+        canceled: "Kutumiza kwathetsedwa",
+        canceled_note: "Wogulitsa kapena wonyamula katundu wathetsa kutumiza uku.",
+        next_delivery: "Kutumiza",
+        next_pickup: "Kutenga",
+      },
 
       notifications: {
         confirm_delivery: "Kulamula kwanu kwatsimikizika.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Chitsimikizo cha chiyambi cha katundu",
       return: "Bwererani",
+      return_item: "Bwezani chinthu",
+      customized: "Chosinthidwa mwamakonda",
+      waiting_confirm: "Kuyembekezera wogulitsa kuti atsimikize chinthuchi",
+      returnable_until: "Chitha kubwezedwa mpaka {date}",
+      return_requested: "Kubweza kwapemphedwa",
+      view_request: "Onani pempho",
       table: {
         product: "Dzina lazogulitsa",
         count: "Werengani",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Chidule cha oda",
+    bill_unavailable: "Sitinathe kuwerengera ndalama zanu zonse.",
+    retry_bill: "Yesaninso",
     title: "Ngolo yogulira",
     total_price: "Kuchuluka kwake pamodzi",
     shipping: "Mtengo wotumizira",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Sankhani dera lanu lamisonkho",
     },
     same_billing_address: "Zolipiritsa ndizofanana ndi za Wolandira",
+    invoice_recipient: "Wolandira invoyisi",
     same_billing_address_desc:
       "Adilesi yolipirira ndiyofanana ndi adilesi yotumizira.",
     custom_billing_info: "Zambiri zolipirira",
     custom_billing_info_desc:
       "Mutha kuyika nambala yanu ya TAX ndikukhazikitsa adilesi ina yolipira.",
     basket_empty: "Basket alibe kanthu",
+    browse_products: "Pitirizani kugula",
     extra_shipping_count: "Mudzalandira {count} phukusi.",
     select_location_error:
       "Pezani malo olandirira katundu pamapu ndikudina chizindikiro chomwe chili pakati pa mapu kuti mudziwe adilesi yeniyeni ya wolandila.",
 
     billing_business_desc: "Ndi akaunti yabizinesi yokhala ndi nambala ya TAX.",
     billing_personal_desc: "Ndi akaunti yanu.",
+    business_vat: {
+      enter_details: "Lowetsani zambiri zolipirira",
+      street_address: "Adilesi ya msewu",
+      number_hint: "Kuti VAT ya EU itsimikizidwe, phatikizani chiyambi cha dziko.",
+      verification_details:
+        "Kutsimikizira kumatumiza nambala yanu ya VAT ndi zambiri za bizinesi yanu ku Njira Yogawana Zambiri za VAT ya EU (VIES).",
+      verify: "Tsimikizirani nambala ya VAT",
+      complete_details: "Lowetsani dzina lolembetsedwa la bizinesi yanu ndi adilesi yonse yolipirira kuti mutsimikizire.",
+      verified: "Nambala ya VAT ndi zambiri za bizinesi zatsimikizika. Malamulo a msonkho wamba akugwira ntchito pa oda iyi.",
+      reverse_charge: "VAT yatsimikizika. Msonkho wolipidwa ndi wogula (reverse charge) ukugwira ntchito pa zinthu zoyenerera mu oda iyi.",
+      invalid: "Nambala ya VAT sinatsimikizike. Onani nambala ndi dziko. Malamulo a msonkho wamba akugwira ntchito.",
+      unavailable: "Kutsimikizira VAT sikukupezeka pakadali pano. Malamulo a msonkho wamba akugwira ntchito.",
+      identity_unconfirmed: "VIES sinathe kutsimikizira zambiri za bizinesi izi. Onani dzina ndi adilesi yanu yolembetsedwa. Malamulo a msonkho wamba akugwira ntchito.",
+      not_eligible: "Oda iyi siyenerera kutsimikizira VAT ya EU. Malamulo a msonkho wamba akugwira ntchito.",
+      save_failed: "Zosintha zanu zolipirira sizinasungidwe.",
+      retry_save: "Yesaninso kusunga",
+    },
 
     no_billing_title: "Palibe malipiro",
     no_billing_desc: "Siyani adilesi yolipirira yopanda kanthu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Ola",
     count_input: "Werengani",
+    edit_add_ons: "Sinthani zowonjezera",
 
     price_changed: "Mtengo wasintha. mtengo watsopano:",
     offer: "Pezani {count}x katundu ndi {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Sankhani kuponi",
     coupon_code: "Kupon kodi",
     add_coupon: "Onjezani kuponi",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Pezani dongosolo lakunja",
     address_included: "Gawani zinthu za basket + Adilesi",
     address_excluded: "Gawani zinthu zamabasiketi okha",
+    shared_cart_title: "Ngolo yogawidwa kwa inu",
+    shared_cart_help: "Onani katundu uyu ndipo muwonjezere ku ngolo yanu mukakonzeka.",
+    shared_cart_quantity: "Kuchuluka: {count}",
+    shared_cart_action: "Onjezerani ku ngolo yanga",
+    shared_cart_added: "Zinthu zawonjezeredwa ku ngolo yanu",
+    shared_cart_add_failed: "Zinthu sizinathe kuwonjezeredwa. Chonde yesaninso.",
+    shared_cart_unavailable: "Ulalo wa ngolo uwu sukupezeka. Pemphani sitolo kuti ikutumizireni ulalo watsopano.",
   },
 
   /** {@see ProductVariantsView} **/

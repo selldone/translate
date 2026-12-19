@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Köp i butiken",
+    buy_handoff: "Fortsätt till butiken för att slutföra köpet.",
+    open_image: "Öppna produktbild",
+    select_media: "Välj media {number}",
+    previous_media: "Föregående media",
+    next_media: "Nästa media",
+    price_unavailable: "Pris ej tillgängligt",
+    price_unavailable_help: "Priset för det här valet är inte tillgängligt. Öppna butiken för att se aktuellt pris.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Väldigt fattig", "Fattig", "Vanligt", "Bra", "Utmärkt"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Debiterad mängd · {count} {unit}",
+    estimated_total: "Beräknad summa",
+    enter_area: "Ange bredd och längd",
+    enter_volume: "Ange bredd, längd och höjd",
+    check_dimensions: "Kontrollera de markerade måtten",
+    minimum_size: "Minsta debitering · {count} {unit}",
+    invalid_dimension: "Ange {range} {unit}",
+    min_dimension: "Minst {min} {unit}",
+    max_dimension: "Högst {max} {unit}",
+    size_unavailable: "Den här storleken ligger utanför tillgänglig mängd. Kontrollera måtten.",
+    update_size: "Uppdatera storlek i kundvagnen",
     waiting_for_availability: "Väntar på tillgänglighet",
     inform_me_when_available: "Väntar du på det här?",
     pay_buy: "Betala & Köp",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Postnummer/PIN",
     zip_pin_not_available_msg: "Ej tillgängligt på denna plats!",
     zip_pin_placeholder: "Välj postnummer...",
+    sales_location: "Var handlar du från?",
+    sales_location_country: "Land",
+    sales_location_state: "Delstat eller region",
+    sales_location_postal: "Postnummer",
+    sales_location_use: "Använd den här platsen",
+    sales_location_saved: "Plats vald",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mina butiker",
       go_to_admin: "Hantera {shop_name}",
       exit_from: "Logga ut {shop_name}",
+      logout_failed: "Det gick inte att logga ut. Försök igen.",
       chips: "{chips} marker",
     },
     login_to_shop: "Logga in i butiken",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Beställa",
 
+    hero: {
+      placed: "Beställd {date}",
+      items: "{count} artikel | {count} artiklar",
+      track: "Spåra paket",
+      cancel_countdown: "Tid kvar innan beställningen avbryts:",
+      pay: { title: "Slutför din betalning", lead: "Din beställning är sparad. Betala nu så skickar vi den till säljaren." },
+      review: { title: "Beställning mottagen", lead: "Säljaren granskar din beställning och bekräftar den inom kort." },
+      confirmed: { title: "Beställning bekräftad", lead: "Säljaren har bekräftat din beställning och börjar förbereda den." },
+      preparing: { title: "Din beställning förbereds", lead: "Säljaren gör i ordning din beställning." },
+      sent: { title: "På väg till dig", lead: "Din beställning har skickats. Följ den med spårningsuppgifterna nedan." },
+      pickup: { title: "Redo att hämtas", lead: "Din beställning väntar på dig på utlämningsstället." },
+      pickup_action: "Information om upphämtning",
+      delivered: {
+        title: "Levererad",
+        lead: "Din beställning är slutförd. Tack för ditt köp.",
+        lead_dated: "Din beställning levererades {date}.",
+        lead_return: "Returberättigade artiklar kan returneras till och med {date}.",
+      },
+      cancelled: { title: "Beställning avbruten", lead: "Den här beställningen har avbrutits." },
+    },
+
+    credit_notes: {
+      title: "Kreditnotor",
+      invoice: "Ursprunglig faktura",
+      issued: "Utfärdad {date}",
+      full: "Full återbetalning",
+      partial: "Delvis återbetalning",
+      preview: "Visa PDF",
+      preview_named: "Visa PDF för kreditnota {number}",
+      download: "Ladda ned PDF",
+      download_named: "Ladda ned PDF för kreditnota {number}",
+      unavailable: "Kreditnotorna kunde inte läsas in.",
+      denied: "Kreditnotor är inte tillgängliga med den här orderåtkomsten.",
+      pdf_unavailable: "Den här PDF-filen kunde inte öppnas. Försök igen.",
+      retry: "Försök igen",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Betalning",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Vi har tagit emot din betalning, men den har inte registrerats ännu.",
       settle_the_earlier_bill_first: "Avgör den tidigare räkningen först!",
+      total: "Totalt",
+      invoice_pdf: "Ladda ned faktura (PDF)",
+      details: "Betalningsuppgifter",
+      subscribed: "Prenumeration aktiv",
+      unsubscribed: "Prenumeration avslutad",
+      not_paid_yet: "Inte betald än",
+      by_subscription: "Via prenumeration",
+      portal: "Hantera prenumeration",
+      portal_note: "Betalningshistorik, aktuella planer och sparade betalningsmetoder.",
+    },
+    billing: {
+      title: "Faktureringsuppgifter",
+      tax_id: "Skattenummer",
+    },
+    chat: {
+      empty: "Frågor om den här beställningen? Skriv till säljaren här.",
+      placeholder: "Skriv ett meddelande till säljaren",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Tjänstens förlopp",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Returförfrågningar",
+    },
+    files: {
+      scan_note: "Skanna nedladdade filer med ditt antivirusprogram innan du öppnar dem.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Ångerrätt",
+      withdrawn: "Den här beställningen har ångrats.",
+      until: "Du kan ångra den här beställningen till och med {date}.",
+      expired: "Ångerfristen för den här beställningen har gått ut.",
+      expired_on: "Ångerfristen för den här beställningen gick ut {date}.",
+      no_auto_refund:
+        "Automatisk återbetalning stöds inte för den här betalningsmetoden. Kontakta säljaren.",
+      action: "Ångra beställning",
+      confirm_title: "Bekräfta att du ångrar beställningen",
+      confirm_message:
+        "Detta begär en fullständig automatisk återbetalning av det betalda beloppet. Om beställningen inte har skickats avbryts den automatiskt.",
+      confirm_check:
+        "Jag bekräftar att jag vill ångra den här beställningen och begära full återbetalning.",
+      confirm_action: "Bekräfta och ångra",
+      submitted: "Din begäran om att ångra beställningen har skickats.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Bekräfta produktkvitto",
       confirm_received_info:
         "Klicka på bekräftelseknappen om du tagit emot beställningen. Vid behov kommer du att kunna skicka in en remiss om du får bekräftelse.",
+      confirm_title: "Har du fått din beställning?",
+      confirm_pickup_title: "Har du hämtat din beställning?",
+      confirm_auto: "Annars slutförs den automatiskt {when}.",
       Recipient: "Mottagare",
       bill: "Faktura",
       name: "namn",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Leveranstid",
       tracking_code: "Spårningskod",
       tracking_url: "Spårningsurl",
+      copy: "Kopiera",
+      copied: "Kopierat",
+      track_carrier: "Spåra på transportörens webbplats",
+      delivered_on: "Levererad {date}.",
+      picked_up_on: "Hämtad {date}.",
+      cancelled_before_ship:
+        "Den här beställningen avbröts innan den skickades. Inget kommer att levereras.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Försändelseuppdateringar",
+        pickup_title: "Uppdateringar om upphämtning",
+        carrier: "Skickas med",
+        service: "Frakttjänst",
+        courier: "Butikens bud",
+        store: "Butiksleverans",
+        call_courier: "Ring budet",
+        waiting: "Spårningsuppdateringar visas här när beställningen har skickats.",
+        waiting_pickup:
+          "Här ser du när din beställning är redo att hämtas.",
+        placed: "Beställning lagd",
+        scheduled: "Upphämtning av transportör bokad",
+        sent_service: "Överlämnad till {carrier}",
+        sent_courier: "Överlämnad till budet",
+        sent_store: "Skickad av {seller}",
+        ready: "Redo att hämtas",
+        ready_note: "Din beställning väntar på dig på utlämningsstället.",
+        transit: "Under transport",
+        transit_service:
+          "{carrier} transporterar ditt paket. Nya skanningar från transportören visas här.",
+        transit_courier: "{carrier} är på väg med din beställning.",
+        transit_store:
+          "{seller} levererar den här beställningen själv. Den här metoden har ingen livespårning.",
+        scan: "Uppdatering från transportören",
+        cod_paid: "Betalning mottagen vid leverans",
+        delivered: "Levererad",
+        delivered_note: "Överlämnad till mottagaren",
+        picked_up: "Hämtad",
+        picked_up_note: "Hämtad på utlämningsstället",
+        returned: "Returnerad till säljaren",
+        returned_note: "Paketet skickades tillbaka och nådde inte fram till dig.",
+        canceled: "Försändelse avbruten",
+        canceled_note: "Säljaren eller transportören avbröt den här försändelsen.",
+        next_delivery: "Leverans",
+        next_pickup: "Upphämtning",
+      },
 
       notifications: {
         confirm_delivery: "Din beställning är bekräftad.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanti för varornas originalitet",
       return: "Lämna tillbaka",
+      return_item: "Returnera artikel",
+      customized: "Anpassad",
+      waiting_confirm: "Väntar på att säljaren bekräftar den här artikeln",
+      returnable_until: "Kan returneras till och med {date}",
+      return_requested: "Retur begärd",
+      view_request: "Visa begäran",
       table: {
         product: "produktnamn",
         count: "Räkna",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Ordersammanfattning",
+    bill_unavailable: "Vi kunde inte beräkna din totalsumma.",
+    retry_bill: "Försök igen",
     title: "Kundvagn",
     total_price: "Totala summan",
     shipping: "Fraktkostnad",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Välj din skatteregion",
     },
     same_billing_address: "Faktureringsinformation samma som mottagarens information",
+    invoice_recipient: "Fakturamottagare",
     same_billing_address_desc:
       "Faktureringsadressen är densamma som leveransadressen.",
     custom_billing_info: "Olika faktureringsuppgifter",
     custom_billing_info_desc:
       "Du kan ange ditt skattenummer och ange en annan adress för fakturering.",
     basket_empty: "Korgen är tom",
+    browse_products: "Fortsätt handla",
     extra_shipping_count: "Du kommer att få {count} paket.",
     select_location_error:
       "Hitta platsen för mottagandet av försändelsen på kartan och klicka på indikatorn i mitten av kartan för att fastställa mottagarens exakta adress.",
 
     billing_business_desc: "Det är ett företagskonto med ett skattenummer.",
     billing_personal_desc: "Det är ett personligt konto.",
+    business_vat: {
+      enter_details: "Ange faktureringsuppgifter",
+      street_address: "Gatuadress",
+      number_hint: "Ange landsprefixet för verifiering av EU-moms.",
+      verification_details:
+        "Vid verifieringen skickas ditt momsregistreringsnummer och dina företagsuppgifter till EU:s system för utbyte av momsinformation (VIES).",
+      verify: "Verifiera momsregistreringsnummer",
+      complete_details: "Ange ditt registrerade företagsnamn och din fullständiga faktureringsadress för att verifiera.",
+      verified: "Momsregistreringsnummer och företagsuppgifter har verifierats. Ordinarie skatteregler gäller för den här beställningen.",
+      reverse_charge: "Moms verifierad. Omvänd skattskyldighet gäller för berättigade artiklar i den här beställningen.",
+      invalid: "Momsregistreringsnumret kunde inte valideras. Kontrollera numret och landet. Ordinarie skatteregler gäller.",
+      unavailable: "Momsverifieringen är tillfälligt otillgänglig. Ordinarie skatteregler gäller.",
+      identity_unconfirmed: "VIES kunde inte bekräfta de här företagsuppgifterna. Kontrollera ditt registrerade namn och din adress. Ordinarie skatteregler gäller.",
+      not_eligible: "Den här beställningen kvalificerar inte för verifiering av EU-moms. Ordinarie skatteregler gäller.",
+      save_failed: "Dina faktureringsändringar kunde inte sparas.",
+      retry_save: "Försök spara igen",
+    },
 
     no_billing_title: "Ingen fakturering",
     no_billing_desc: "Lämna faktureringsadressen tom.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Timme",
     count_input: "Räkna",
+    edit_add_ons: "Redigera tillval",
 
     price_changed: "Priset har ändrats. nytt pris:",
     offer: "Få {count}x varor med {percent} % rabatt",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Välj kupong",
     coupon_code: "Kupongskod",
     add_coupon: "Lägg till kupong",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Hämta extern beställning",
     address_included: "Dela korgartiklar + Adress",
     address_excluded: "Dela endast korgartiklar",
+    shared_cart_title: "Din delade kundvagn",
+    shared_cart_help: "Gå igenom produkterna och lägg dem i din kundvagn när du är redo.",
+    shared_cart_quantity: "Antal: {count}",
+    shared_cart_action: "Lägg i min kundvagn",
+    shared_cart_added: "Artiklarna har lagts i din kundvagn",
+    shared_cart_add_failed: "Artiklarna kunde inte läggas till. Försök igen.",
+    shared_cart_unavailable: "Den här kundvagnslänken är inte tillgänglig. Be butiken att skicka en ny länk.",
   },
 
   /** {@see ProductVariantsView} **/

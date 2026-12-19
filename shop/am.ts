@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "በመደብሩ ይግዙ",
+    buy_handoff: "ግዢዎን ለማጠናቀቅ ወደ መደብሩ ይቀጥሉ።",
+    open_image: "የምርቱን ምስል ይክፈቱ",
+    select_media: "ሚዲያ {number} ይምረጡ",
+    previous_media: "ቀዳሚ ሚዲያ",
+    next_media: "ቀጣይ ሚዲያ",
+    price_unavailable: "ዋጋ አይገኝም",
+    price_unavailable_help: "የዚህ ምርጫ ዋጋ አይገኝም። የአሁኑን ዋጋ ለማየት መደብሩን ይክፈቱ።",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["በጣም ድሃ", "ድሆች", "መደበኛ", "ጥሩ", "በጣም ጥሩ"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "የሚከፈልበት መጠን · {count} {unit}",
+    estimated_total: "የተገመተ ጠቅላላ",
+    enter_area: "ስፋትና ርዝመት ያስገቡ",
+    enter_volume: "ስፋት፣ ርዝመትና ቁመት ያስገቡ",
+    check_dimensions: "ምልክት የተደረገባቸውን ልኬቶች ያረጋግጡ",
+    minimum_size: "ዝቅተኛ የክፍያ መጠን · {count} {unit}",
+    invalid_dimension: "{range} {unit} ያስገቡ",
+    min_dimension: "ቢያንስ {min} {unit}",
+    max_dimension: "ቢበዛ {max} {unit}",
+    size_unavailable: "ይህ መጠን ከሚገኘው ብዛት ውጭ ነው። ልኬቶቹን ያረጋግጡ።",
+    update_size: "በጋሪው ውስጥ መጠኑን ያዘምኑ",
     waiting_for_availability: "ተገኝነትን በመጠበቅ ላይ",
     inform_me_when_available: "ይህን በመጠበቅ ላይ?",
     pay_buy: "ይክፈሉ እና ይግዙ",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "የፖስታ / PIN ኮድ",
     zip_pin_not_available_msg: "በዚህ አካባቢ አይገኝም!",
     zip_pin_placeholder: "የፖስታ/PIN ኮድ ይምረጡ...",
+    sales_location: "ከየት ነው የሚገዙት?",
+    sales_location_country: "አገር",
+    sales_location_state: "ክልል ወይም ግዛት",
+    sales_location_postal: "የፖስታ ኮድ",
+    sales_location_use: "ይህን አካባቢ ይጠቀሙ",
+    sales_location_saved: "አካባቢ ተመርጧል",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "የእኔ መደብሮች",
       go_to_admin: "{shop_name}ን ያስተዳድሩ",
       exit_from: "ውጣ {shop_name}",
+      logout_failed: "መውጣት አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
       chips: "{chips} ቺፕስ",
     },
     login_to_shop: "ወደ ማከማቻ ይግቡ",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "ማዘዝ",
 
+    hero: {
+      placed: "የታዘዘበት ቀን፦ {date}",
+      items: "{count} ዕቃ | {count} ዕቃዎች",
+      track: "ጥቅሉን ይከታተሉ",
+      cancel_countdown: "ይህ ትዕዛዝ እስኪሰረዝ የቀረው ጊዜ፦",
+      pay: { title: "ክፍያዎን ያጠናቅቁ", lead: "ትዕዛዝዎ ተቀምጧል። አሁን ይክፈሉ፣ እኛም ወደ ሻጩ እንልከዋለን።" },
+      review: { title: "ትዕዛዙ ደርሷል", lead: "ሻጩ ትዕዛዝዎን እየገመገመ ነው፤ በቅርቡ ያረጋግጣል።" },
+      confirmed: { title: "ትዕዛዙ ተረጋግጧል", lead: "ሻጩ ትዕዛዝዎን አረጋግጧል፤ ማዘጋጀትም ይጀምራል።" },
+      preparing: { title: "ትዕዛዝዎ እየተዘጋጀ ነው", lead: "ሻጩ ትዕዛዝዎን እያዘጋጀ ነው።" },
+      sent: { title: "ወደ እርስዎ በመንገድ ላይ ነው", lead: "ትዕዛዝዎ ተልኳል። ከታች ባለው የመከታተያ መረጃ ይከታተሉት።" },
+      pickup: { title: "ለመውሰድ ዝግጁ ነው", lead: "ትዕዛዝዎ በመውሰጃ ቦታው እየጠበቀዎት ነው።" },
+      pickup_action: "የመውሰጃ ዝርዝሮች",
+      delivered: {
+        title: "ደርሷል",
+        lead: "ትዕዛዝዎ ተጠናቅቋል። ስለገዙ እናመሰግናለን።",
+        lead_dated: "ትዕዛዝዎ የደረሰበት ቀን፦ {date}።",
+        lead_return: "ብቁ የሆኑ ዕቃዎችን እስከ {date} ድረስ መመለስ ይችላሉ።",
+      },
+      cancelled: { title: "ትዕዛዙ ተሰርዟል", lead: "ይህ ትዕዛዝ ተሰርዟል።" },
+    },
+
+    credit_notes: {
+      title: "የተመላሽ ደረሰኞች",
+      invoice: "የመጀመሪያው ደረሰኝ",
+      issued: "የተሰጠበት ቀን፦ {date}",
+      full: "ሙሉ ተመላሽ ገንዘብ",
+      partial: "ከፊል ተመላሽ ገንዘብ",
+      preview: "PDF ይመልከቱ",
+      preview_named: "የተመላሽ ደረሰኝ {number} PDF ይመልከቱ",
+      download: "PDF ያውርዱ",
+      download_named: "የተመላሽ ደረሰኝ {number} PDF ያውርዱ",
+      unavailable: "የተመላሽ ደረሰኞችን መጫን አልተቻለም።",
+      denied: "በዚህ የትዕዛዝ መዳረሻ የተመላሽ ደረሰኞች አይገኙም።",
+      pdf_unavailable: "ይህን PDF መክፈት አልተቻለም። እንደገና ይሞክሩ።",
+      retry: "እንደገና ይሞክሩ",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ክፍያ",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "ክፍያዎን ተቀብለናል፣ ነገር ግን እስካሁን አልተያዘም።",
       settle_the_earlier_bill_first: "መጀመሪያ የቀድሞውን ሂሳብ ያስተካክሉ!",
+      total: "ጠቅላላ",
+      invoice_pdf: "ደረሰኝ ያውርዱ (PDF)",
+      details: "የክፍያ ዝርዝሮች",
+      subscribed: "የደንበኝነት ምዝገባ ንቁ ነው",
+      unsubscribed: "የደንበኝነት ምዝገባ ተሰርዟል",
+      not_paid_yet: "ገና አልተከፈለም",
+      by_subscription: "በደንበኝነት ምዝገባ",
+      portal: "የደንበኝነት ምዝገባን ያስተዳድሩ",
+      portal_note: "የክፍያ ታሪክ፣ የአሁን ዕቅዶች እና የተቀመጡ የክፍያ ዘዴዎች።",
+    },
+    billing: {
+      title: "የሂሳብ መጠየቂያ ዝርዝሮች",
+      tax_id: "የግብር ከፋይ መለያ ቁጥር",
+    },
+    chat: {
+      empty: "ስለዚህ ትዕዛዝ ጥያቄ አለዎት? እዚህ ለሻጩ መልዕክት ይላኩ።",
+      placeholder: "ለሻጩ መልዕክት ይጻፉ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "የአገልግሎት ሂደት",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "የመመለሻ ጥያቄዎች",
+    },
+    files: {
+      scan_note: "የወረዱ ፋይሎችን ከመክፈትዎ በፊት በጸረ-ቫይረስ ይፈትሹ።",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ትዕዛዝን መሻር",
+      withdrawn: "ይህ ትዕዛዝ ተሽሯል።",
+      until: "ይህን ትዕዛዝ እስከ {date} ድረስ መሻር ይችላሉ።",
+      expired: "የዚህ ትዕዛዝ የመሻሪያ ጊዜ አልፏል።",
+      expired_on: "የዚህ ትዕዛዝ የመሻሪያ ጊዜ {date} ላይ አብቅቷል።",
+      no_auto_refund:
+        "ለዚህ የክፍያ ዘዴ ራስ-ሰር ተመላሽ ገንዘብ አይደገፍም። እባክዎ ሻጩን ያነጋግሩ።",
+      action: "ትዕዛዙን ይሻሩ",
+      confirm_title: "የትዕዛዝ መሻርን ያረጋግጡ",
+      confirm_message:
+        "ይህ እርምጃ የተከፈለው ገንዘብ በሙሉ በራስ-ሰር እንዲመለስ ይጠይቃል። ትዕዛዙ ገና ካልተላከ በራስ-ሰር ይሰረዛል።",
+      confirm_check:
+        "ይህን ትዕዛዝ መሻርና ሙሉ ተመላሽ ገንዘብ መጠየቅ እንደምፈልግ አረጋግጣለሁ።",
+      confirm_action: "መሻሩን ያረጋግጡ",
+      submitted: "የትዕዛዝ መሻሪያ ጥያቄ ቀርቧል።",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "የምርት ደረሰኝ ያረጋግጡ",
       confirm_received_info:
         "ትዕዛዙን ከተቀበሉ የማረጋገጫ ቁልፍን ጠቅ ያድርጉ። ካስፈለገ ማረጋገጫ ካገኙ ሪፈራል ማስገባት ይችላሉ።",
+      confirm_title: "ትዕዛዝዎ ደረሰዎት?",
+      confirm_pickup_title: "ትዕዛዝዎን ወሰዱ?",
+      confirm_auto: "ካልሆነ {when} በራስ-ሰር ይጠናቀቃል።",
       Recipient: "ተቀባይ",
       bill: "ደረሰኝ",
       name: "ስም",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "የማስረከቢያ ቀን ገደብ",
       tracking_code: "የመከታተያ ኮድ",
       tracking_url: "የመከታተያ ዩአርኤል",
+      copy: "ቅዳ",
+      copied: "ተቀድቷል",
+      track_carrier: "በአጓጓዡ ድረ-ገጽ ይከታተሉ",
+      delivered_on: "የደረሰበት ቀን፦ {date}።",
+      picked_up_on: "የተወሰደበት ቀን፦ {date}።",
+      cancelled_before_ship:
+        "ይህ ትዕዛዝ ከመላኩ በፊት ተሰርዟል። ምንም አይደርስም።",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "የጭነት መረጃዎች",
+        pickup_title: "የመውሰጃ መረጃዎች",
+        carrier: "አጓጓዥ",
+        service: "የመላኪያ አገልግሎት",
+        courier: "የመደብሩ መልእክተኛ",
+        store: "የመደብሩ ማድረሻ",
+        call_courier: "ለመልእክተኛው ይደውሉ",
+        waiting: "ትዕዛዙ ከተላከ በኋላ የመከታተያ መረጃዎች እዚህ ይታያሉ።",
+        waiting_pickup:
+          "ትዕዛዝዎ ለመውሰድ ዝግጁ ሲሆን እዚህ ያያሉ።",
+        placed: "ትዕዛዝ ተሰጥቷል",
+        scheduled: "የአጓጓዥ መውሰጃ ቀጠሮ ተይዟል",
+        sent_service: "ለ{carrier} ተሰጥቷል",
+        sent_courier: "ለመልእክተኛው ተሰጥቷል",
+        sent_store: "በ{seller} ተልኳል",
+        ready: "ለመውሰድ ዝግጁ ነው",
+        ready_note: "ትዕዛዝዎ በመውሰጃ ቦታው እየጠበቀዎት ነው።",
+        transit: "በመንገድ ላይ",
+        transit_service:
+          "{carrier} ጥቅልዎን እያጓጓዘ ነው። አዳዲስ የአጓጓዥ ቅኝቶች እዚህ ይታያሉ።",
+        transit_courier: "{carrier} ትዕዛዝዎን ይዞ በመንገድ ላይ ነው።",
+        transit_store:
+          "{seller} ይህን ትዕዛዝ ራሱ ያደርሳል። ይህ ዘዴ የቀጥታ ክትትል የለውም።",
+        scan: "የአጓጓዥ መረጃ",
+        cod_paid: "ክፍያ በማድረስ ጊዜ ተሰብስቧል",
+        delivered: "ደርሷል",
+        delivered_note: "ለተቀባዩ ተሰጥቷል",
+        picked_up: "ተወስዷል",
+        picked_up_note: "ከመውሰጃ ቦታው ተወስዷል",
+        returned: "ወደ ሻጩ ተመልሷል",
+        returned_note: "ጥቅሉ ተመልሶ ተልኳል፤ ወደ እርስዎ አልደረሰም።",
+        canceled: "ጭነቱ ተሰርዟል",
+        canceled_note: "ሻጩ ወይም አጓጓዡ ይህን ጭነት ሰርዟል።",
+        next_delivery: "ማድረስ",
+        next_pickup: "መውሰድ",
+      },
 
       notifications: {
         confirm_delivery: "ትዕዛዝህ ተረጋግጧል።",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "የእቃዎቹ የመጀመሪያነት ዋስትና",
       return: "ተመለስ",
+      return_item: "ዕቃውን ይመልሱ",
+      customized: "በምርጫ የተዘጋጀ",
+      waiting_confirm: "ሻጩ ይህን ዕቃ እስኪያረጋግጥ በመጠባበቅ ላይ",
+      returnable_until: "እስከ {date} ድረስ መመለስ ይቻላል",
+      return_requested: "መመለስ ተጠይቋል",
+      view_request: "ጥያቄውን ይመልከቱ",
       table: {
         product: "የምርት ስም",
         count: "መቁጠር",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "የትዕዛዝ ማጠቃለያ",
+    bill_unavailable: "ጠቅላላ ሂሳብዎን ማስላት አልቻልንም።",
+    retry_bill: "እንደገና ይሞክሩ",
     title: "የግዢ ጋሪ",
     total_price: "አጠቃላይ ድምሩ",
     shipping: "የመላኪያ ወጪ",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "የግብር ክልልዎን ይምረጡ",
     },
     same_billing_address: "የሂሳብ አከፋፈል መረጃ ከተቀባዩ መረጃ ጋር ተመሳሳይ ነው።",
+    invoice_recipient: "የደረሰኝ ተቀባይ",
     same_billing_address_desc:
       "የክፍያ መጠየቂያ አድራሻ ከመላኪያ አድራሻ ጋር አንድ ነው።",
     custom_billing_info: "የተለያዩ የሂሳብ አከፋፈል መረጃ",
     custom_billing_info_desc:
       "የታክስ ቁጥርዎን ማስገባት እና ለክፍያ መጠየቂያ ሌላ አድራሻ ማዘጋጀት ይችላሉ።",
     basket_empty: "ቅርጫቱ ባዶ ነው።",
+    browse_products: "ግዢውን ይቀጥሉ",
     extra_shipping_count: "{count} ፓኬጆችን ይቀበላሉ።",
     select_location_error:
       "በካርታው ላይ የጭነት ደረሰኝ ቦታ ይፈልጉ እና በካርታው መሃል ላይ ያለውን አመላካች ጠቅ ያድርጉ የተቀባዩን ትክክለኛ አድራሻ ለመወሰን.",
 
     billing_business_desc: "የታክስ ቁጥር ያለው የንግድ መለያ ነው።",
     billing_personal_desc: "የግል መለያ ነው።",
+    business_vat: {
+      enter_details: "የሂሳብ መጠየቂያ ዝርዝሮችን ያስገቡ",
+      street_address: "የመንገድ አድራሻ",
+      number_hint: "ለአውሮፓ ህብረት ተ.እ.ታ ማረጋገጫ የአገር ቅድመ-ቅጥያውን ያካትቱ።",
+      verification_details:
+        "ማረጋገጥ የተ.እ.ታ ቁጥርዎንና የንግድ ዝርዝሮችዎን ወደ የአውሮፓ ህብረት የተ.እ.ታ መረጃ ልውውጥ ሥርዓት (VIES) ይልካል።",
+      verify: "የተ.እ.ታ ቁጥር ያረጋግጡ",
+      complete_details: "ለማረጋገጥ የተመዘገበ የንግድ ስምዎንና ሙሉ የሂሳብ መጠየቂያ አድራሻዎን ያስገቡ።",
+      verified: "የተ.እ.ታ ቁጥርና የንግድ ዝርዝሮች ተረጋግጠዋል። በዚህ ትዕዛዝ ላይ መደበኛ የግብር ደንቦች ተፈጻሚ ይሆናሉ።",
+      reverse_charge: "ተ.እ.ታ ተረጋግጧል። በዚህ ትዕዛዝ ውስጥ ባሉ ብቁ ዕቃዎች ላይ የተገላቢጦሽ የግብር አከፋፈል ተፈጻሚ ይሆናል።",
+      invalid: "የተ.እ.ታ ቁጥሩን ማረጋገጥ አልተቻለም። ቁጥሩንና አገሩን ያረጋግጡ። መደበኛ የግብር ደንቦች ተፈጻሚ ይሆናሉ።",
+      unavailable: "የተ.እ.ታ ማረጋገጫ ለጊዜው አይገኝም። መደበኛ የግብር ደንቦች ተፈጻሚ ይሆናሉ።",
+      identity_unconfirmed: "VIES እነዚህን የንግድ ዝርዝሮች ማረጋገጥ አልቻለም። የተመዘገበ ስምዎንና አድራሻዎን ያረጋግጡ። መደበኛ የግብር ደንቦች ተፈጻሚ ይሆናሉ።",
+      not_eligible: "ይህ ትዕዛዝ ለአውሮፓ ህብረት ተ.እ.ታ ማረጋገጫ ብቁ አይደለም። መደበኛ የግብር ደንቦች ተፈጻሚ ይሆናሉ።",
+      save_failed: "የሂሳብ መጠየቂያ ለውጦችዎ ሊቀመጡ አልቻሉም።",
+      retry_save: "እንደገና ያስቀምጡ",
+    },
 
     no_billing_title: "የሂሳብ አከፋፈል የለም።",
     no_billing_desc: "የክፍያ መጠየቂያ አድራሻን ባዶ ይተዉት።",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ሰአት",
     count_input: "መቁጠር",
+    edit_add_ons: "ተጨማሪዎችን ያርትዑ",
 
     price_changed: "ዋጋው ተለውጧል። አዲስ ዋጋ:",
     offer: "የ{count}x ንጥልን በ{percent}% ቅናሽ ያግኙ",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "ኩፖን ይምረጡ",
     coupon_code: "የኩፖን ኮድ",
     add_coupon: "ኩፖን አክል",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "ውጫዊ ትዕዛዝ ሰርስሮ ውሰድ",
     address_included: "የቅርጫት እቃዎችን + አድራሻ ያጋሩ",
     address_excluded: "የቅርጫት እቃዎችን ብቻ ያጋሩ",
+    shared_cart_title: "የተጋራልዎ ጋሪ",
+    shared_cart_help: "እነዚህን ምርቶች ይመልከቱ፤ ዝግጁ ሲሆኑ ወደ ጋሪዎ ያክሏቸው።",
+    shared_cart_quantity: "ብዛት፦ {count}",
+    shared_cart_action: "ወደ ጋሪዬ አክል",
+    shared_cart_added: "ዕቃዎቹ ወደ ጋሪዎ ታክለዋል",
+    shared_cart_add_failed: "ዕቃዎቹን ማከል አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
+    shared_cart_unavailable: "ይህ የጋሪ አገናኝ አይገኝም። መደብሩ አዲስ አገናኝ እንዲልክልዎ ይጠይቁ።",
   },
 
   /** {@see ProductVariantsView} **/

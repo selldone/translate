@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Do'kondan sotib olish",
+    buy_handoff: "Xaridni yakunlash uchun do'konga o'ting.",
+    open_image: "Mahsulot rasmini ochish",
+    select_media: "{number}-mediani tanlash",
+    previous_media: "Oldingi media",
+    next_media: "Keyingi media",
+    price_unavailable: "Narx mavjud emas",
+    price_unavailable_help: "Ushbu tanlov uchun narx mavjud emas. Joriy narxni bilish uchun do'konni oching.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Juda yomon", "Yomon", "O‘rtacha", "Yaxshi", "A’lo"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Hisoblanadigan miqdor · {count} {unit}",
+    estimated_total: "Taxminiy jami",
+    enter_area: "Eni va uzunligini kiriting",
+    enter_volume: "Eni, uzunligi va balandligini kiriting",
+    check_dimensions: "Belgilangan o'lchamlarni tekshiring",
+    minimum_size: "Eng kam hisoblanadigan miqdor · {count} {unit}",
+    invalid_dimension: "{range} {unit} kiriting",
+    min_dimension: "Kamida {min} {unit}",
+    max_dimension: "Ko'pi bilan {max} {unit}",
+    size_unavailable: "Bu o'lcham mavjud miqdordan tashqarida. O'lchamlarni tekshiring.",
+    update_size: "Savatdagi o'lchamni yangilash",
     waiting_for_availability: "Mavjudligi kutilmoqda",
     inform_me_when_available: "Buni kutyapsizmi?",
     pay_buy: "Toʻlash va sotib olish",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Pochta indeksi / PIN",
     zip_pin_not_available_msg: "Bu joyda mavjud emas!",
     zip_pin_placeholder: "Pochta indeksi/PIN kodini tanlang...",
+    sales_location: "Qayerdan xarid qilyapsiz?",
+    sales_location_country: "Mamlakat",
+    sales_location_state: "Viloyat yoki hudud",
+    sales_location_postal: "Pochta indeksi",
+    sales_location_use: "Shu joylashuvdan foydalanish",
+    sales_location_saved: "Joylashuv tanlandi",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mening do'konlarim",
       go_to_admin: "{shop_name} boshqaruvi",
       exit_from: "Hisobdan chiqish {shop_name}",
+      logout_failed: "Chiqib bo'lmadi. Qaytadan urinib ko'ring.",
       chips: "{chips} chip",
     },
     login_to_shop: "Do'konga kiring",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Buyurtma",
 
+    hero: {
+      placed: "Berilgan sana: {date}",
+      items: "{count} ta mahsulot | {count} ta mahsulot",
+      track: "Posilkani kuzatish",
+      cancel_countdown: "Bu buyurtma bekor qilinishiga qolgan vaqt:",
+      pay: { title: "To'lovni yakunlang", lead: "Buyurtmangiz saqlandi. Hozir to'lang, biz uni sotuvchiga yuboramiz." },
+      review: { title: "Buyurtma qabul qilindi", lead: "Sotuvchi buyurtmangizni ko'rib chiqmoqda va tez orada tasdiqlaydi." },
+      confirmed: { title: "Buyurtma tasdiqlandi", lead: "Sotuvchi buyurtmangizni tasdiqladi va uni tayyorlashni boshlaydi." },
+      preparing: { title: "Buyurtmangiz tayyorlanmoqda", lead: "Sotuvchi buyurtmangizni tayyorlamoqda." },
+      sent: { title: "Sizga yo'lda", lead: "Buyurtmangiz jo'natildi. Uni quyidagi kuzatuv ma'lumotlari orqali kuzatib boring." },
+      pickup: { title: "Olib ketishga tayyor", lead: "Buyurtmangiz topshirish punktida sizni kutmoqda." },
+      pickup_action: "Olib ketish tafsilotlari",
+      delivered: {
+        title: "Yetkazildi",
+        lead: "Buyurtmangiz yakunlandi. Xaridingiz uchun rahmat.",
+        lead_dated: "Buyurtmangiz {date} kuni yetkazildi.",
+        lead_return: "Mos mahsulotlarni qaytarishning oxirgi sanasi: {date}.",
+      },
+      cancelled: { title: "Buyurtma bekor qilindi", lead: "Bu buyurtma bekor qilindi." },
+    },
+
+    credit_notes: {
+      title: "Kredit-notalar",
+      invoice: "Asl hisob-faktura",
+      issued: "Berilgan sana: {date}",
+      full: "To'liq pul qaytarish",
+      partial: "Qisman pul qaytarish",
+      preview: "PDF ni ko'rish",
+      preview_named: "{number} kredit-notasining PDF faylini ko'rish",
+      download: "PDF ni yuklab olish",
+      download_named: "{number} kredit-notasining PDF faylini yuklab olish",
+      unavailable: "Kredit-notalarni yuklab bo'lmadi.",
+      denied: "Buyurtmaga bunday kirish huquqi bilan kredit-notalar mavjud emas.",
+      pdf_unavailable: "Bu PDF faylni ochib bo'lmadi. Qaytadan urinib ko'ring.",
+      retry: "Qayta urinish",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "To'lov",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "To‘lovingizni qabul qildik, ammo u hali yechib olinmagan.",
       settle_the_earlier_bill_first: "Avval oldingi hisobni to‘lang!",
+      total: "Jami",
+      invoice_pdf: "Hisob-fakturani yuklab olish (PDF)",
+      details: "To'lov tafsilotlari",
+      subscribed: "Obuna faol",
+      unsubscribed: "Obuna bekor qilindi",
+      not_paid_yet: "Hali to'lanmagan",
+      by_subscription: "Obuna orqali",
+      portal: "Obunani boshqarish",
+      portal_note: "To'lovlar tarixi, joriy tariflar va saqlangan to'lov usullari.",
+    },
+    billing: {
+      title: "Hisob-kitob ma'lumotlari",
+      tax_id: "Soliq raqami",
+    },
+    chat: {
+      empty: "Bu buyurtma bo'yicha savolingiz bormi? Sotuvchiga shu yerda yozing.",
+      placeholder: "Sotuvchiga xabar yozing",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Xizmat jarayoni",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Qaytarish so'rovlari",
+    },
+    files: {
+      scan_note: "Yuklab olingan fayllarni ochishdan oldin antivirus bilan tekshiring.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Buyurtmadan voz kechish",
+      withdrawn: "Bu buyurtmadan voz kechildi.",
+      until: "Bu buyurtmadan voz kechishning oxirgi sanasi: {date}.",
+      expired: "Bu buyurtmadan voz kechish muddati tugagan.",
+      expired_on: "Bu buyurtmadan voz kechish muddati {date} kuni tugagan.",
+      no_auto_refund:
+        "Bu to'lov usuli uchun pulni avtomatik qaytarish qo'llab-quvvatlanmaydi. Sotuvchiga murojaat qiling.",
+      action: "Buyurtmadan voz kechish",
+      confirm_title: "Buyurtmadan voz kechishni tasdiqlash",
+      confirm_message:
+        "Bu amal to'langan summani to'liq avtomatik qaytarishni so'raydi. Agar buyurtma hali jo'natilmagan bo'lsa, u avtomatik ravishda bekor qilinadi.",
+      confirm_check:
+        "Bu buyurtmadan voz kechib, pulni to'liq qaytarishni so'rashimni tasdiqlayman.",
+      confirm_action: "Voz kechishni tasdiqlash",
+      submitted: "Buyurtmadan voz kechish so'rovi yuborildi.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Mahsulotni qabul qilishni tasdiqlang",
       confirm_received_info:
         "Buyurtmani olgan bo'lsangiz, tasdiqlash tugmasini bosing. Agar kerak bo'lsa, tasdiqlashni olsangiz, siz tavsiyanoma yuborishingiz mumkin.",
+      confirm_title: "Buyurtmangizni oldingizmi?",
+      confirm_pickup_title: "Buyurtmangizni olib ketdingizmi?",
+      confirm_auto: "Aks holda u {when} avtomatik ravishda yakunlanadi.",
       Recipient: "Qabul qiluvchi",
       bill: "Hisob-faktura",
       name: "Ism",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Yetkazib berish vaqti",
       tracking_code: "Kuzatuv kodi",
       tracking_url: "Kuzatuv URL manzili",
+      copy: "Nusxa olish",
+      copied: "Nusxa olindi",
+      track_carrier: "Tashuvchi saytida kuzatish",
+      delivered_on: "Yetkazildi: {date}.",
+      picked_up_on: "Olib ketildi: {date}.",
+      cancelled_before_ship:
+        "Bu buyurtma jo'natilishidan oldin bekor qilindi. Hech narsa yetkazilmaydi.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Jo'natma holati",
+        pickup_title: "Olib ketish holati",
+        carrier: "Tashuvchi",
+        service: "Yetkazib berish xizmati",
+        courier: "Do'kon kuryeri",
+        store: "Do'konning o'z yetkazib berishi",
+        call_courier: "Kuryerga qo'ng'iroq qilish",
+        waiting: "Buyurtma jo'natilgach, kuzatuv ma'lumotlari shu yerda paydo bo'ladi.",
+        waiting_pickup:
+          "Buyurtmangiz olib ketishga tayyor bo'lganda, buni shu yerda ko'rasiz.",
+        placed: "Buyurtma berildi",
+        scheduled: "Tashuvchining olib ketishi rejalashtirildi",
+        sent_service: "{carrier} xizmatiga topshirildi",
+        sent_courier: "Kuryerga topshirildi",
+        sent_store: "Jo'natuvchi: {seller}",
+        ready: "Olib ketishga tayyor",
+        ready_note: "Buyurtmangiz topshirish punktida sizni kutmoqda.",
+        transit: "Yo'lda",
+        transit_service:
+          "{carrier} posilkangizni olib kelmoqda. Tashuvchining yangi belgilari shu yerda paydo bo'ladi.",
+        transit_courier: "{carrier} buyurtmangiz bilan yo'lda.",
+        transit_store:
+          "{seller} bu buyurtmani o'zi yetkazadi. Bu usulda jonli kuzatuv yo'q.",
+        scan: "Tashuvchi yangilanishi",
+        cod_paid: "To'lov yetkazib berishda olindi",
+        delivered: "Yetkazildi",
+        delivered_note: "Qabul qiluvchiga topshirildi",
+        picked_up: "Olib ketildi",
+        picked_up_note: "Topshirish punktidan olindi",
+        returned: "Sotuvchiga qaytarildi",
+        returned_note: "Posilka qaytarib yuborildi va sizga yetib bormadi.",
+        canceled: "Jo'natma bekor qilindi",
+        canceled_note: "Sotuvchi yoki tashuvchi bu jo'natmani bekor qildi.",
+        next_delivery: "Yetkazib berish",
+        next_pickup: "Olib ketish",
+      },
 
       notifications: {
         confirm_delivery: "Buyurtmangiz tasdiqlandi.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Tovarlarning originalligi kafolati",
       return: "Qaytish",
+      return_item: "Mahsulotni qaytarish",
+      customized: "Moslashtirilgan",
+      waiting_confirm: "Sotuvchi bu mahsulotni tasdiqlashi kutilmoqda",
+      returnable_until: "Qaytarishning oxirgi sanasi: {date}",
+      return_requested: "Qaytarish so'raldi",
+      view_request: "So'rovni ko'rish",
       table: {
         product: "Mahsulot nomi",
         count: "Hisoblash",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Buyurtma xulosasi",
+    bill_unavailable: "Jami summani hisoblab bo'lmadi.",
+    retry_bill: "Qayta urinish",
     title: "Xarid savati",
     total_price: "Umumiy hisob",
     shipping: "Yetkazib berish narxi",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Soliq hududingizni tanlang",
     },
     same_billing_address: "Toʻlov maʼlumotlari qabul qiluvchi maʼlumotlari bilan bir xil",
+    invoice_recipient: "Hisob-faktura oluvchi",
     same_billing_address_desc:
       "Hisob-kitob manzili etkazib berish manzili bilan bir xil.",
     custom_billing_info: "Turli xil hisob-kitob ma'lumotlari",
     custom_billing_info_desc:
       "Soliq raqamingizni kiritishingiz va hisob-kitob uchun boshqa manzilni belgilashingiz mumkin.",
     basket_empty: "Savat bo'sh",
+    browse_products: "Xaridni davom ettirish",
     extra_shipping_count: "Siz {count} ta paket olasiz.",
     select_location_error:
       "Xaritada jo'natishni qabul qilish joyini toping va qabul qiluvchining aniq manzilini aniqlash uchun xaritaning o'rtasida joylashgan ko'rsatkichni bosing.",
 
     billing_business_desc: "Bu soliq raqamiga ega biznes hisobi.",
     billing_personal_desc: "Bu shaxsiy hisob.",
+    business_vat: {
+      enter_details: "Hisob-kitob ma'lumotlarini kiriting",
+      street_address: "Ko'cha manzili",
+      number_hint: "YeI QQS tekshiruvi uchun mamlakat prefiksini qo'shing.",
+      verification_details:
+        "Tekshirishda QQS raqamingiz va kompaniya ma'lumotlari YeI QQS axborot almashinuv tizimiga (VIES) yuboriladi.",
+      verify: "QQS raqamini tekshirish",
+      complete_details: "Tekshirish uchun kompaniyaning ro'yxatdan o'tgan nomi va to'liq hisob-kitob manzilini kiriting.",
+      verified: "QQS raqami va kompaniya ma'lumotlari tasdiqlandi. Bu buyurtmaga standart soliq qoidalari qo'llanadi.",
+      reverse_charge: "QQS tasdiqlandi. Bu buyurtmadagi mos mahsulotlarga QQSni teskari hisoblash qo'llanadi.",
+      invalid: "QQS raqamini tasdiqlab bo'lmadi. Raqam va mamlakatni tekshiring. Standart soliq qoidalari qo'llanadi.",
+      unavailable: "QQS tekshiruvi vaqtincha mavjud emas. Standart soliq qoidalari qo'llanadi.",
+      identity_unconfirmed: "VIES bu kompaniya ma'lumotlarini tasdiqlay olmadi. Ro'yxatdan o'tgan nom va manzilni tekshiring. Standart soliq qoidalari qo'llanadi.",
+      not_eligible: "Bu buyurtma YeI QQS tekshiruviga mos kelmaydi. Standart soliq qoidalari qo'llanadi.",
+      save_failed: "Hisob-kitob ma'lumotlaridagi o'zgarishlarni saqlab bo'lmadi.",
+      retry_save: "Qayta saqlash",
+    },
 
     no_billing_title: "To‘lov yo‘q",
     no_billing_desc: "Hisob-kitob manzilini bo'sh qoldiring.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "dona",
     lead_unit: "Soat",
     count_input: "Hisoblash",
+    edit_add_ons: "Qo'shimchalarni tahrirlash",
 
     price_changed: "Narx o'zgardi. yangi narx:",
     offer: "{count}x mahsulotga {percent}% chegirma oling",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kuponni tanlash",
     coupon_code: "Kupon kodi",
     add_coupon: "Kupon qo'shing",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Tashqi buyurtmani oling",
     address_included: "Savatdagi narsalarni ulashish + Manzil",
     address_excluded: "Faqat savatdagi narsalarni baham ko'ring",
+    shared_cart_title: "Siz bilan ulashilgan savat",
+    shared_cart_help: "Bu mahsulotlarni ko'rib chiqing va tayyor bo'lganingizda savatingizga qo'shing.",
+    shared_cart_quantity: "Miqdori: {count}",
+    shared_cart_action: "Savatimga qo'shish",
+    shared_cart_added: "Mahsulotlar savatingizga qo'shildi",
+    shared_cart_add_failed: "Mahsulotlarni qo'shib bo'lmadi. Qaytadan urinib ko'ring.",
+    shared_cart_unavailable: "Bu savat havolasi mavjud emas. Do'kondan yangi havola yuborishini so'rang.",
   },
 
   /** {@see ProductVariantsView} **/

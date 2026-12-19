@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Kjøp i butikken",
+    buy_handoff: "Gå videre til butikken for å fullføre kjøpet.",
+    open_image: "Åpne produktbilde",
+    select_media: "Velg media {number}",
+    previous_media: "Forrige media",
+    next_media: "Neste media",
+    price_unavailable: "Pris ikke tilgjengelig",
+    price_unavailable_help: "Prisen for dette valget er ikke tilgjengelig. Åpne butikken for å se gjeldende pris.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Svært dårlig", "Dårlig", "Normal", "God", "Utmerket"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Fakturert mengde · {count} {unit}",
+    estimated_total: "Estimert totalbeløp",
+    enter_area: "Angi bredde og lengde",
+    enter_volume: "Angi bredde, lengde og høyde",
+    check_dimensions: "Kontroller de markerte målene",
+    minimum_size: "Minste fakturerte mengde · {count} {unit}",
+    invalid_dimension: "Angi {range} {unit}",
+    min_dimension: "Minst {min} {unit}",
+    max_dimension: "Høyst {max} {unit}",
+    size_unavailable: "Denne størrelsen er utenfor tilgjengelig mengde. Kontroller målene.",
+    update_size: "Oppdater størrelse i handlekurven",
     waiting_for_availability: "Venter på tilgjengelighet",
     inform_me_when_available: "Venter du på dette?",
     pay_buy: "Betal og kjøp",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Postnummer / PIN",
     zip_pin_not_available_msg: "Ikke tilgjengelig på dette stedet!",
     zip_pin_placeholder: "Velg postnummer/PIN-kode...",
+    sales_location: "Hvor handler du fra?",
+    sales_location_country: "Land",
+    sales_location_state: "Delstat eller region",
+    sales_location_postal: "Postnummer",
+    sales_location_use: "Bruk denne plasseringen",
+    sales_location_saved: "Plassering valgt",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mine butikker",
       go_to_admin: "Administrer {shop_name}",
       exit_from: "Logg ut {shop_name}",
+      logout_failed: "Kunne ikke logge ut. Prøv igjen.",
       chips: "{chips} Sjetonger",
     },
     login_to_shop: "Logg inn i butikken",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Rekkefølge",
 
+    hero: {
+      placed: "Bestilt {date}",
+      items: "{count} vare | {count} varer",
+      track: "Spor pakken",
+      cancel_countdown: "Tid igjen før bestillingen kanselleres:",
+      pay: { title: "Fullfør betalingen", lead: "Bestillingen din er lagret. Betal nå, så sender vi den til selgeren." },
+      review: { title: "Bestilling mottatt", lead: "Selgeren går gjennom bestillingen din og bekrefter den snart." },
+      confirmed: { title: "Bestilling bekreftet", lead: "Selgeren har bekreftet bestillingen din og begynner å klargjøre den." },
+      preparing: { title: "Bestillingen din klargjøres", lead: "Selgeren gjør bestillingen din klar." },
+      sent: { title: "På vei til deg", lead: "Bestillingen din er sendt. Følg den med sporingsinformasjonen nedenfor." },
+      pickup: { title: "Klar til henting", lead: "Bestillingen din venter på deg på hentestedet." },
+      pickup_action: "Henteinformasjon",
+      delivered: {
+        title: "Levert",
+        lead: "Bestillingen din er fullført. Takk for handelen.",
+        lead_dated: "Bestillingen din ble levert {date}.",
+        lead_return: "Returberettigede varer kan returneres til og med {date}.",
+      },
+      cancelled: { title: "Bestilling kansellert", lead: "Denne bestillingen ble kansellert." },
+    },
+
+    credit_notes: {
+      title: "Kreditnotaer",
+      invoice: "Opprinnelig faktura",
+      issued: "Utstedt {date}",
+      full: "Full refusjon",
+      partial: "Delvis refusjon",
+      preview: "Vis PDF",
+      preview_named: "Vis PDF for kreditnota {number}",
+      download: "Last ned PDF",
+      download_named: "Last ned PDF for kreditnota {number}",
+      unavailable: "Kreditnotaene kunne ikke lastes inn.",
+      denied: "Kreditnotaer er ikke tilgjengelige med denne ordretilgangen.",
+      pdf_unavailable: "Denne PDF-en kunne ikke åpnes. Prøv igjen.",
+      retry: "Prøv igjen",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "innbetaling",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Vi har mottatt betalingen din, men den er ikke trukket ennå.",
       settle_the_earlier_bill_first: "Gjør opp den tidligere regningen først!",
+      total: "Totalt",
+      invoice_pdf: "Last ned faktura (PDF)",
+      details: "Betalingsdetaljer",
+      subscribed: "Abonnement aktivt",
+      unsubscribed: "Abonnement avsluttet",
+      not_paid_yet: "Ikke betalt ennå",
+      by_subscription: "Via abonnement",
+      portal: "Administrer abonnement",
+      portal_note: "Betalingshistorikk, nåværende planer og lagrede betalingsmåter.",
+    },
+    billing: {
+      title: "Fakturaopplysninger",
+      tax_id: "Skatte-ID",
+    },
+    chat: {
+      empty: "Spørsmål om denne bestillingen? Send selgeren en melding her.",
+      placeholder: "Skriv en melding til selgeren",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Tjenestefremdrift",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Returforespørsler",
+    },
+    files: {
+      scan_note: "Skann nedlastede filer med antivirusprogrammet ditt før du åpner dem.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Angrerett",
+      withdrawn: "Denne bestillingen er angret.",
+      until: "Du kan angre denne bestillingen til og med {date}.",
+      expired: "Angrefristen for denne bestillingen har utløpt.",
+      expired_on: "Angrefristen for denne bestillingen utløp {date}.",
+      no_auto_refund:
+        "Automatisk refusjon støttes ikke for denne betalingsmåten. Kontakt selgeren.",
+      action: "Angre bestilling",
+      confirm_title: "Bekreft angring av bestillingen",
+      confirm_message:
+        "Dette ber om full automatisk refusjon av det betalte beløpet. Hvis bestillingen ikke er sendt, kanselleres den automatisk.",
+      confirm_check:
+        "Jeg bekrefter at jeg vil angre denne bestillingen og be om full refusjon.",
+      confirm_action: "Bekreft angring",
+      submitted: "Angringen av bestillingen er sendt inn.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Bekreft produktkvittering",
       confirm_received_info:
         "Klikk på bekreftelsesknappen hvis du mottok bestillingen. Ved behov vil du kunne sende inn en henvisning hvis du mottar bekreftelse.",
+      confirm_title: "Har du fått bestillingen?",
+      confirm_pickup_title: "Har du hentet bestillingen?",
+      confirm_auto: "Ellers fullføres den automatisk {when}.",
       Recipient: "Mottaker",
       bill: "Faktura",
       name: "Navn",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Leveringstid",
       tracking_code: "Sporingskode",
       tracking_url: "Sporingsurl",
+      copy: "Kopier",
+      copied: "Kopiert",
+      track_carrier: "Spor på transportørens nettsted",
+      delivered_on: "Levert {date}.",
+      picked_up_on: "Hentet {date}.",
+      cancelled_before_ship:
+        "Denne bestillingen ble kansellert før den ble sendt. Ingenting blir levert.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Forsendelsesoppdateringer",
+        pickup_title: "Henteoppdateringer",
+        carrier: "Sendt med",
+        service: "Frakttjeneste",
+        courier: "Butikkens bud",
+        store: "Levering fra butikken",
+        call_courier: "Ring budet",
+        waiting: "Sporingsoppdateringer vises her når bestillingen er sendt.",
+        waiting_pickup:
+          "Her ser du når bestillingen din er klar til henting.",
+        placed: "Bestilling lagt inn",
+        scheduled: "Henting av transportør planlagt",
+        sent_service: "Overlevert til {carrier}",
+        sent_courier: "Overlevert til budet",
+        sent_store: "Sendt av {seller}",
+        ready: "Klar til henting",
+        ready_note: "Bestillingen din venter på deg på hentestedet.",
+        transit: "Under transport",
+        transit_service:
+          "{carrier} frakter pakken din. Nye skanninger fra transportøren vises her.",
+        transit_courier: "{carrier} er på vei med bestillingen din.",
+        transit_store:
+          "{seller} leverer denne bestillingen selv. Denne metoden har ikke sanntidssporing.",
+        scan: "Oppdatering fra transportøren",
+        cod_paid: "Betaling mottatt ved levering",
+        delivered: "Levert",
+        delivered_note: "Overlevert til mottakeren",
+        picked_up: "Hentet",
+        picked_up_note: "Hentet på hentestedet",
+        returned: "Returnert til selgeren",
+        returned_note: "Pakken ble sendt tilbake og nådde ikke frem til deg.",
+        canceled: "Forsendelse kansellert",
+        canceled_note: "Selgeren eller transportøren kansellerte denne forsendelsen.",
+        next_delivery: "Levering",
+        next_pickup: "Henting",
+      },
 
       notifications: {
         confirm_delivery: "Bestillingen din er bekreftet.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanti for originalitet av varer",
       return: "Komme tilbake",
+      return_item: "Returner vare",
+      customized: "Tilpasset",
+      waiting_confirm: "Venter på at selgeren bekrefter denne varen",
+      returnable_until: "Kan returneres til og med {date}",
+      return_requested: "Retur forespurt",
+      view_request: "Vis forespørsel",
       table: {
         product: "Produktnavn",
         count: "Telle",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Ordresammendrag",
+    bill_unavailable: "Vi kunne ikke beregne totalbeløpet ditt.",
+    retry_bill: "Prøv igjen",
     title: "Handlevogn",
     total_price: "Totale mengden",
     shipping: "Frakt kostnad",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Velg din skatteregion",
     },
     same_billing_address: "Faktureringsinformasjon samme som mottakerinformasjon",
+    invoice_recipient: "Fakturamottaker",
     same_billing_address_desc:
       "Faktureringsadressen er den samme som leveringsadressen.",
     custom_billing_info: "Ulik faktureringsinformasjon",
     custom_billing_info_desc:
       "Du kan angi skattenummeret ditt og angi en annen adresse for fakturering.",
     basket_empty: "Kurven er tom",
+    browse_products: "Fortsett å handle",
     extra_shipping_count: "Du vil motta {count} pakker.",
     select_location_error:
       "Finn mottaksstedet for forsendelsen på kartet og klikk på indikatoren i midten av kartet for å finne den nøyaktige adressen til mottakeren.",
 
     billing_business_desc: "Det er en bedriftskonto med et skattenummer.",
     billing_personal_desc: "Det er en personlig konto.",
+    business_vat: {
+      enter_details: "Angi fakturaopplysninger",
+      street_address: "Gateadresse",
+      number_hint: "Ta med landsprefikset for EU-MVA-verifisering.",
+      verification_details:
+        "Ved verifisering sendes MVA-nummeret og bedriftsopplysningene dine til EUs system for utveksling av MVA-informasjon (VIES).",
+      verify: "Verifiser MVA-nummer",
+      complete_details: "Angi registrert firmanavn og fullstendig fakturaadresse for å verifisere.",
+      verified: "MVA-nummer og bedriftsopplysninger er verifisert. Vanlige avgiftsregler gjelder for denne bestillingen.",
+      reverse_charge: "MVA verifisert. Omvendt avgiftsplikt gjelder for kvalifiserte varer i denne bestillingen.",
+      invalid: "MVA-nummeret kunne ikke valideres. Kontroller nummeret og landet. Vanlige avgiftsregler gjelder.",
+      unavailable: "MVA-verifisering er midlertidig utilgjengelig. Vanlige avgiftsregler gjelder.",
+      identity_unconfirmed: "VIES kunne ikke bekrefte disse bedriftsopplysningene. Kontroller registrert navn og adresse. Vanlige avgiftsregler gjelder.",
+      not_eligible: "Denne bestillingen kvalifiserer ikke for EU-MVA-verifisering. Vanlige avgiftsregler gjelder.",
+      save_failed: "Endringene i fakturaopplysningene kunne ikke lagres.",
+      retry_save: "Prøv å lagre igjen",
+    },
 
     no_billing_title: "Ingen fakturering",
     no_billing_desc: "La faktureringsadressen stå tom.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Time",
     count_input: "Telle",
+    edit_add_ons: "Rediger tillegg",
 
     price_changed: "Prisen har endret seg. ny pris:",
     offer: "Få {count}x vare med {percent} % rabatt",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Velg kupong",
     coupon_code: "Kupongkode",
     add_coupon: "Legg til kupong",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Hent ekstern ordre",
     address_included: "Del handlekurv + adresse",
     address_excluded: "Del kun kurvvarer",
+    shared_cart_title: "Din delte handlekurv",
+    shared_cart_help: "Se gjennom disse produktene og legg dem i handlekurven når du er klar.",
+    shared_cart_quantity: "Antall: {count}",
+    shared_cart_action: "Legg i min handlekurv",
+    shared_cart_added: "Varene er lagt i handlekurven",
+    shared_cart_add_failed: "Varene kunne ikke legges til. Prøv igjen.",
+    shared_cart_unavailable: "Denne handlekurvlenken er ikke tilgjengelig. Be butikken sende deg en ny lenke.",
   },
 
   /** {@see ProductVariantsView} **/

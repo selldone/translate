@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Pirkti parduotuvėje",
+    buy_handoff: "Tęskite parduotuvėje, kad užbaigtumėte pirkimą.",
+    open_image: "Atidaryti prekės nuotrauką",
+    select_media: "Pasirinkti mediją {number}",
+    previous_media: "Ankstesnė medija",
+    next_media: "Kita medija",
+    price_unavailable: "Kaina nepasiekiama",
+    price_unavailable_help: "Šio pasirinkimo kaina nepasiekiama. Atidarykite parduotuvę ir patikrinkite dabartinę kainą.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Labai prastas", "Vargšas", "Normalus", "Gerai", "Puikiai"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Apmokestinamas kiekis · {count} {unit}",
+    estimated_total: "Numatoma bendra suma",
+    enter_area: "Įveskite plotį ir ilgį",
+    enter_volume: "Įveskite plotį, ilgį ir aukštį",
+    check_dimensions: "Patikrinkite pažymėtus matmenis",
+    minimum_size: "Minimalus apmokestinamas kiekis · {count} {unit}",
+    invalid_dimension: "Įveskite {range} {unit}",
+    min_dimension: "Ne mažiau kaip {min} {unit}",
+    max_dimension: "Ne daugiau kaip {max} {unit}",
+    size_unavailable: "Šis dydis nepatenka į galimo kiekio ribas. Patikrinkite matmenis.",
+    update_size: "Atnaujinti dydį krepšelyje",
     waiting_for_availability: "Laukiama laisvumo",
     inform_me_when_available: "Lauki šito?",
     pay_buy: "Mokėkite ir pirkite",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Pašto kodas / PIN",
     zip_pin_not_available_msg: "Šioje vietoje nepasiekiama!",
     zip_pin_placeholder: "Pasirinkite pašto/PIN kodą...",
+    sales_location: "Iš kur perkate?",
+    sales_location_country: "Šalis",
+    sales_location_state: "Apskritis arba regionas",
+    sales_location_postal: "Pašto kodas",
+    sales_location_use: "Naudoti šią vietą",
+    sales_location_saved: "Vieta pasirinkta",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mano parduotuvės",
       go_to_admin: "Tvarkyti {shop_name}",
       exit_from: "Atsijungti {shop_name}",
+      logout_failed: "Nepavyko atsijungti. Bandykite dar kartą.",
       chips: "{chips} Traškučiai",
     },
     login_to_shop: "Prisijunkite prie parduotuvės",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Įsakymas",
 
+    hero: {
+      placed: "Pateiktas {date}",
+      items: "{count} prekė | Prekių: {count}",
+      track: "Sekti siuntą",
+      cancel_countdown: "Liko laiko, kol šis užsakymas bus atšauktas:",
+      pay: { title: "Užbaikite mokėjimą", lead: "Jūsų užsakymas išsaugotas. Sumokėkite dabar ir mes jį perduosime pardavėjui." },
+      review: { title: "Užsakymas gautas", lead: "Pardavėjas peržiūri jūsų užsakymą ir netrukus jį patvirtins." },
+      confirmed: { title: "Užsakymas patvirtintas", lead: "Pardavėjas patvirtino jūsų užsakymą ir pradės jį ruošti." },
+      preparing: { title: "Jūsų užsakymas ruošiamas", lead: "Pardavėjas ruošia jūsų užsakymą." },
+      sent: { title: "Jau keliauja pas jus", lead: "Jūsų užsakymas išsiųstas. Sekite jį pagal toliau pateiktą sekimo informaciją." },
+      pickup: { title: "Paruoštas atsiimti", lead: "Jūsų užsakymas laukia atsiėmimo punkte." },
+      pickup_action: "Atsiėmimo informacija",
+      delivered: {
+        title: "Pristatytas",
+        lead: "Jūsų užsakymas įvykdytas. Dėkojame, kad pirkote.",
+        lead_dated: "Jūsų užsakymas pristatytas {date}.",
+        lead_return: "Tinkamas grąžinti prekes galima grąžinti iki {date}.",
+      },
+      cancelled: { title: "Užsakymas atšauktas", lead: "Šis užsakymas buvo atšauktas." },
+    },
+
+    credit_notes: {
+      title: "Kreditinės sąskaitos",
+      invoice: "Pradinė sąskaita faktūra",
+      issued: "Išrašyta {date}",
+      full: "Visiškas pinigų grąžinimas",
+      partial: "Dalinis pinigų grąžinimas",
+      preview: "Peržiūrėti PDF",
+      preview_named: "Peržiūrėti kreditinės sąskaitos {number} PDF",
+      download: "Atsisiųsti PDF",
+      download_named: "Atsisiųsti kreditinės sąskaitos {number} PDF",
+      unavailable: "Nepavyko įkelti kreditinių sąskaitų.",
+      denied: "Su šia užsakymo prieiga kreditinės sąskaitos nepasiekiamos.",
+      pdf_unavailable: "Nepavyko atidaryti šio PDF. Bandykite dar kartą.",
+      retry: "Bandyti dar kartą",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Mokėjimas",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Gavome jūsų mokėjimą, bet jis dar nebuvo galutinai nuskaitytas.",
       settle_the_earlier_bill_first: "Pirmiausia apmokėkite ankstesnę sąskaitą!",
+      total: "Iš viso",
+      invoice_pdf: "Atsisiųsti sąskaitą faktūrą (PDF)",
+      details: "Mokėjimo informacija",
+      subscribed: "Prenumerata aktyvi",
+      unsubscribed: "Prenumerata atšaukta",
+      not_paid_yet: "Dar neapmokėta",
+      by_subscription: "Pagal prenumeratą",
+      portal: "Tvarkyti prenumeratą",
+      portal_note: "Mokėjimų istorija, dabartiniai planai ir išsaugoti mokėjimo būdai.",
+    },
+    billing: {
+      title: "Atsiskaitymo duomenys",
+      tax_id: "Mokesčių mokėtojo kodas",
+    },
+    chat: {
+      empty: "Turite klausimų dėl šio užsakymo? Parašykite pardavėjui čia.",
+      placeholder: "Parašykite žinutę pardavėjui",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Paslaugos eiga",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Grąžinimo prašymai",
+    },
+    files: {
+      scan_note: "Prieš atidarydami atsisiųstus failus, patikrinkite juos antivirusine programa.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Užsakymo atsisakymas",
+      withdrawn: "Šio užsakymo atsisakyta.",
+      until: "Šio užsakymo galite atsisakyti iki {date}.",
+      expired: "Šio užsakymo atsisakymo laikotarpis baigėsi.",
+      expired_on: "Šio užsakymo atsisakymo laikotarpis baigėsi {date}.",
+      no_auto_refund:
+        "Šiam mokėjimo būdui automatinis pinigų grąžinimas nepalaikomas. Susisiekite su pardavėju.",
+      action: "Atsisakyti užsakymo",
+      confirm_title: "Patvirtinkite užsakymo atsisakymą",
+      confirm_message:
+        "Šiuo veiksmu prašoma automatiškai grąžinti visą sumokėtą sumą. Jei užsakymas dar neišsiųstas, jis bus atšauktas automatiškai.",
+      confirm_check:
+        "Patvirtinu, kad noriu atsisakyti šio užsakymo ir prašau grąžinti visą sumą.",
+      confirm_action: "Patvirtinti atsisakymą",
+      submitted: "Užsakymo atsisakymas pateiktas.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Patvirtinkite gaminio gavimą",
       confirm_received_info:
         "Spustelėkite patvirtinimo mygtuką, jei gavote užsakymą. Jei reikės, galėsite pateikti siuntimą, jei gausite patvirtinimą.",
+      confirm_title: "Gavote užsakymą?",
+      confirm_pickup_title: "Atsiėmėte užsakymą?",
+      confirm_auto: "Kitu atveju jis bus užbaigtas automatiškai {when}.",
       Recipient: "Gavėjas",
       bill: "Sąskaita faktūra",
       name: "vardas",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Pristatymo laikas",
       tracking_code: "Sekimo kodas",
       tracking_url: "Stebėjimo URL",
+      copy: "Kopijuoti",
+      copied: "Nukopijuota",
+      track_carrier: "Sekti vežėjo svetainėje",
+      delivered_on: "Pristatyta {date}.",
+      picked_up_on: "Atsiimta {date}.",
+      cancelled_before_ship:
+        "Šis užsakymas buvo atšauktas prieš išsiuntimą. Niekas nebus pristatyta.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Siuntos naujienos",
+        pickup_title: "Atsiėmimo naujienos",
+        carrier: "Vežėjas",
+        service: "Pristatymo paslauga",
+        courier: "Parduotuvės kurjeris",
+        store: "Parduotuvės pristatymas",
+        call_courier: "Skambinti kurjeriui",
+        waiting: "Sekimo naujienos atsiras čia, kai užsakymas bus išsiųstas.",
+        waiting_pickup:
+          "Čia matysite, kai jūsų užsakymas bus paruoštas atsiimti.",
+        placed: "Užsakymas pateiktas",
+        scheduled: "Suplanuotas vežėjo paėmimas",
+        sent_service: "Perduota vežėjui {carrier}",
+        sent_courier: "Perduota kurjeriui",
+        sent_store: "Išsiuntė {seller}",
+        ready: "Paruošta atsiimti",
+        ready_note: "Jūsų užsakymas laukia atsiėmimo punkte.",
+        transit: "Kelyje",
+        transit_service:
+          "{carrier} gabena jūsų siuntą. Nauji vežėjo nuskaitymai bus rodomi čia.",
+        transit_courier: "{carrier} jau veža jūsų užsakymą.",
+        transit_store:
+          "{seller} šį užsakymą pristato pats. Šiam būdui sekimas realiuoju laiku neteikiamas.",
+        scan: "Vežėjo atnaujinimas",
+        cod_paid: "Apmokėta pristatymo metu",
+        delivered: "Pristatyta",
+        delivered_note: "Įteikta gavėjui",
+        picked_up: "Atsiimta",
+        picked_up_note: "Atsiimta atsiėmimo punkte",
+        returned: "Grąžinta pardavėjui",
+        returned_note: "Siunta buvo grąžinta ir jūsų nepasiekė.",
+        canceled: "Siunta atšaukta",
+        canceled_note: "Pardavėjas arba vežėjas atšaukė šią siuntą.",
+        next_delivery: "Pristatymas",
+        next_pickup: "Atsiėmimas",
+      },
 
       notifications: {
         confirm_delivery: "Jūsų užsakymas patvirtintas.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Prekių originalumo garantija",
       return: "Grįžti",
+      return_item: "Grąžinti prekę",
+      customized: "Pritaikyta",
+      waiting_confirm: "Laukiama, kol pardavėjas patvirtins šią prekę",
+      returnable_until: "Galima grąžinti iki {date}",
+      return_requested: "Pateiktas grąžinimo prašymas",
+      view_request: "Peržiūrėti prašymą",
       table: {
         product: "produkto pavadinimas",
         count: "Suskaičiuoti",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Užsakymo suvestinė",
+    bill_unavailable: "Nepavyko apskaičiuoti bendros sumos.",
+    retry_bill: "Bandyti dar kartą",
     title: "Pirkinių krepšelis",
     total_price: "Visas kiekis",
     shipping: "Siuntimo kaina",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Pasirinkite savo mokesčių regioną",
     },
     same_billing_address: "Atsiskaitymo informacija tokia pati kaip ir Gavėjo informacija",
+    invoice_recipient: "Sąskaitos gavėjas",
     same_billing_address_desc:
       "Atsiskaitymo adresas yra toks pat kaip ir pristatymo adresas.",
     custom_billing_info: "Skirtinga atsiskaitymo informacija",
     custom_billing_info_desc:
       "Galite įvesti savo TAX numerį ir nustatyti kitą adresą atsiskaitymui.",
     basket_empty: "Krepšelis tuščias",
+    browse_products: "Tęsti apsipirkimą",
     extra_shipping_count: "Gausite {count} siuntinių.",
     select_location_error:
       "Žemėlapyje susiraskite siuntos gavimo vietą ir spustelėkite žemėlapio viduryje esantį indikatorių, kad nustatytumėte tikslų gavėjo adresą.",
 
     billing_business_desc: "Tai verslo sąskaita su TAX numeriu.",
     billing_personal_desc: "Tai asmeninė sąskaita.",
+    business_vat: {
+      enter_details: "Įveskite atsiskaitymo duomenis",
+      street_address: "Gatvė ir namo numeris",
+      number_hint: "ES PVM patikrinimui nurodykite šalies prefiksą.",
+      verification_details:
+        "Tikrinant jūsų PVM mokėtojo kodas ir įmonės duomenys siunčiami į ES PVM informacijos mainų sistemą (VIES).",
+      verify: "Patikrinti PVM mokėtojo kodą",
+      complete_details: "Norėdami patikrinti, įveskite registruotą įmonės pavadinimą ir visą atsiskaitymo adresą.",
+      verified: "PVM mokėtojo kodas ir įmonės duomenys patikrinti. Šiam užsakymui taikomos standartinės mokesčių taisyklės.",
+      reverse_charge: "PVM patikrintas. Tinkamoms šio užsakymo prekėms taikomas atvirkštinis apmokestinimas.",
+      invalid: "Nepavyko patvirtinti PVM mokėtojo kodo. Patikrinkite kodą ir šalį. Taikomos standartinės mokesčių taisyklės.",
+      unavailable: "PVM patikrinimas laikinai nepasiekiamas. Taikomos standartinės mokesčių taisyklės.",
+      identity_unconfirmed: "VIES nepavyko patvirtinti šių įmonės duomenų. Patikrinkite registruotą pavadinimą ir adresą. Taikomos standartinės mokesčių taisyklės.",
+      not_eligible: "Šiam užsakymui ES PVM patikrinimas netaikomas. Taikomos standartinės mokesčių taisyklės.",
+      save_failed: "Nepavyko išsaugoti atsiskaitymo duomenų pakeitimų.",
+      retry_save: "Bandyti išsaugoti dar kartą",
+    },
 
     no_billing_title: "Jokio atsiskaitymo",
     no_billing_desc: "Atsiskaitymo adresą palikite tuščią.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Valanda",
     count_input: "Suskaičiuoti",
+    edit_add_ons: "Redaguoti priedus",
 
     price_changed: "Kaina pasikeitė. nauja kaina:",
     offer: "Gaukite {count}x prekę su {percent}% nuolaida",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Pasirinkti kuponą",
     coupon_code: "Kupono kodas",
     add_coupon: "Pridėti kuponą",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Gauti išorinį užsakymą",
     address_included: "Dalytis krepšelio prekėmis + Adresas",
     address_excluded: "Dalinkitės tik krepšelio prekėmis",
+    shared_cart_title: "Su jumis pasidalytas krepšelis",
+    shared_cart_help: "Peržiūrėkite šias prekes ir, kai būsite pasiruošę, įdėkite jas į savo krepšelį.",
+    shared_cart_quantity: "Kiekis: {count}",
+    shared_cart_action: "Įdėti į mano krepšelį",
+    shared_cart_added: "Prekės įdėtos į jūsų krepšelį",
+    shared_cart_add_failed: "Nepavyko įdėti prekių. Bandykite dar kartą.",
+    shared_cart_unavailable: "Ši krepšelio nuoroda nepasiekiama. Paprašykite parduotuvės atsiųsti naują nuorodą.",
   },
 
   /** {@see ProductVariantsView} **/

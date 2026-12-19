@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Vidio ao amin'ny fivarotana",
+    buy_handoff: "Tohizo any amin'ny fivarotana mba hamitana ny fividiananao.",
+    open_image: "Sokafy ny sarin'ny vokatra",
+    select_media: "Fidio ny media {number}",
+    previous_media: "Media teo aloha",
+    next_media: "Media manaraka",
+    price_unavailable: "Tsy misy ny vidiny",
+    price_unavailable_help: "Tsy misy ny vidin'ity safidy ity. Sokafy ny fivarotana mba hijerena ny vidiny ankehitriny.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Tena mahantra", "MAHANTRA", "ara-dalàna", "Tsara", "tsara"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Habetsahana faktiorina · {count} {unit}",
+    estimated_total: "Fitambarany tombanana",
+    enter_area: "Ampidiro ny sakany sy ny halavany",
+    enter_volume: "Ampidiro ny sakany, ny halavany ary ny haavony",
+    check_dimensions: "Hamarino ireo refy voamarika",
+    minimum_size: "Kely indrindra faktiorina · {count} {unit}",
+    invalid_dimension: "Ampidiro {range} {unit}",
+    min_dimension: "Farafahakeliny {min} {unit}",
+    max_dimension: "Farafahabetsany {max} {unit}",
+    size_unavailable: "Mihoatra ny habetsahana misy ity habe ity. Hamarino ireo refy.",
+    update_size: "Havaozy ny habe ao amin'ny harona",
     waiting_for_availability: "Miandry ny fisiany",
     inform_me_when_available: "Miandry an'ity?",
     pay_buy: "Mandoa & Vidio",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kaody paositra / PIN",
     zip_pin_not_available_msg: "Tsy misy amin’ity toerana ity!",
     zip_pin_placeholder: "Safidio ny kaody paositra/PIN...",
+    sales_location: "Avy aiza ianao no mividy?",
+    sales_location_country: "Firenena",
+    sales_location_state: "Faritany na faritra",
+    sales_location_postal: "Kaody paositra na ZIP",
+    sales_location_use: "Ampiasao ity toerana ity",
+    sales_location_saved: "Voafidy ny toerana",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Ny fivarotako",
       go_to_admin: "Tantano {shop_name}",
       exit_from: "Hivoaka {shop_name}",
+      logout_failed: "Tsy afaka nivoaka. Andramo indray azafady.",
       chips: "{chips} jetona",
     },
     login_to_shop: "Midira ao amin’ny fivarotana",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "mba",
 
+    hero: {
+      placed: "Kaomandy natao {date}",
+      items: "{count} entana | {count} entana",
+      track: "Araho ny fonosana",
+      cancel_countdown: "Fotoana sisa alohan'ny hanafoanana ity kaomandy ity:",
+      pay: { title: "Vitao ny fandoavanao", lead: "Voatahiry ny kaomandinao. Mandoava izao dia halefanay any amin'ny mpivarotra izany." },
+      review: { title: "Voaray ny kaomandy", lead: "Mandinika ny kaomandinao ny mpivarotra ary hanamarina izany tsy ho ela." },
+      confirmed: { title: "Voamarina ny kaomandy", lead: "Nanamarina ny kaomandinao ny mpivarotra ary hanomboka hanomana izany." },
+      preparing: { title: "Eo am-panomanana ny kaomandinao", lead: "Manomana ny kaomandinao ny mpivarotra." },
+      sent: { title: "Eny an-dalana ho aminao", lead: "Efa nalefa ny kaomandinao. Araho amin'ireo antsipiriany fanarahana etsy ambany izany." },
+      pickup: { title: "Vonona halaina", lead: "Miandry anao eo amin'ny toerana fakana ny kaomandinao." },
+      pickup_action: "Antsipirian'ny fakana",
+      delivered: {
+        title: "Tonga",
+        lead: "Vita ny kaomandinao. Misaotra anao nividy.",
+        lead_dated: "Natolotra tamin'ny {date} ny kaomandinao.",
+        lead_return: "Azo averina hatramin'ny {date} ireo entana mahafeno fepetra.",
+      },
+      cancelled: { title: "Nofoanana ny kaomandy", lead: "Nofoanana ity kaomandy ity." },
+    },
+
+    credit_notes: {
+      title: "Faktiora fanonerana",
+      invoice: "Faktiora voalohany",
+      issued: "Navoaka {date}",
+      full: "Famerenana vola feno",
+      partial: "Famerenana vola ampahany",
+      preview: "Jereo ny PDF",
+      preview_named: "Jereo ny PDF an'ny faktiora fanonerana {number}",
+      download: "Alaivo ny PDF",
+      download_named: "Alaivo ny PDF an'ny faktiora fanonerana {number}",
+      unavailable: "Tsy azo nalaina ireo faktiora fanonerana.",
+      denied: "Tsy misy faktiora fanonerana amin'ity fidirana amin'ny kaomandy ity.",
+      pdf_unavailable: "Tsy nety nosokafana ity PDF ity. Andramo indray.",
+      retry: "Andramo indray",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "FANOMEZANA",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Efa noraisinay ny fandoavanao, saingy mbola tsy nalaina farany izany.",
       settle_the_earlier_bill_first: "Aloavy aloha ny faktiora teo aloha!",
+      total: "Fitambarany",
+      invoice_pdf: "Alaivo ny faktiora (PDF)",
+      details: "Antsipirian'ny fandoavana",
+      subscribed: "Mavitrika ny fisoratana anarana",
+      unsubscribed: "Nofoanana ny fisoratana anarana",
+      not_paid_yet: "Mbola tsy voaloa",
+      by_subscription: "Amin'ny alalan'ny fisoratana anarana",
+      portal: "Tantano ny fisoratana anarana",
+      portal_note: "Tantaran'ny faktiora, drafitra ankehitriny ary fomba fandoavana voatahiry.",
+    },
+    billing: {
+      title: "Antsipirian'ny faktiora",
+      tax_id: "Laharana hetra",
+    },
+    chat: {
+      empty: "Manontany momba ity kaomandy ity? Alefaso hafatra eto ny mpivarotra.",
+      placeholder: "Manorata hafatra ho an'ny mpivarotra",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Fandrosoan'ny serivisy",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Fangatahana famerenana",
+    },
+    files: {
+      scan_note: "Zahao amin'ny antivirus-nao ireo rakitra nalainao alohan'ny hanokafanao azy.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Fisintonana ny kaomandy",
+      withdrawn: "Nosintonina ity kaomandy ity.",
+      until: "Afaka misintona ity kaomandy ity ianao hatramin'ny {date}.",
+      expired: "Lany ny fe-potoana fisintonana ho an'ity kaomandy ity.",
+      expired_on: "Nifarana tamin'ny {date} ny fe-potoana fisintonana ho an'ity kaomandy ity.",
+      no_auto_refund:
+        "Tsy azo atao ny famerenana vola mandeha ho azy amin'ity fomba fandoavana ity. Mifandraisa amin'ny mpivarotra azafady.",
+      action: "Sintony ny kaomandy",
+      confirm_title: "Hamarino ny fisintonana ny kaomandy",
+      confirm_message:
+        "Mangataka famerenana mandeha ho azy ny vola naloa rehetra ity hetsika ity. Raha mbola tsy nalefa ny kaomandy dia hofoanana ho azy izany.",
+      confirm_check:
+        "Manamarina aho fa te hisintona ity kaomandy ity sy hangataka famerenana vola feno.",
+      confirm_action: "Hamarino ny fisintonana",
+      submitted: "Voaroso ny fisintonana ny kaomandy.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Hamarino ny fandraisana ny vokatra",
       confirm_received_info:
         "Tsindrio ny bokotra fanamafisana raha nahazo ny baiko ianao. Raha ilaina dia afaka mandefa referral ianao raha mahazo fanamafisana.",
+      confirm_title: "Voarainao ve ny kaomandinao?",
+      confirm_pickup_title: "Nalainao ve ny kaomandinao?",
+      confirm_auto: "Raha tsy izany dia ho vita ho azy izy {when}.",
       Recipient: "Mpandray",
       bill: "faktiora",
       name: "Anarana",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Ora nanomezana",
       tracking_code: "Kaody fanaraha-maso",
       tracking_url: "URL fanaraha-maso",
+      copy: "Adikao",
+      copied: "Voadika",
+      track_carrier: "Araho ao amin'ny tranonkalan'ny mpitatitra",
+      delivered_on: "Natolotra {date}.",
+      picked_up_on: "Nalaina {date}.",
+      cancelled_before_ship:
+        "Nofoanana talohan'ny nandefasana ity kaomandy ity. Tsy hisy na inona na inona hatolotra.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Vaovao momba ny fandefasana",
+        pickup_title: "Vaovao momba ny fakana",
+        carrier: "Nalefa tamin'ny",
+        service: "Serivisy fandefasana",
+        courier: "Mpitondra entan'ny fivarotana",
+        store: "Fanaterana ataon'ny fivarotana",
+        call_courier: "Antsoy ny mpitondra entana",
+        waiting: "Hiseho eto ny vaovao momba ny fanarahana rehefa nalefa ny kaomandy.",
+        waiting_pickup:
+          "Ho hitanao eto rehefa vonona halaina ny kaomandinao.",
+        placed: "Natao ny kaomandy",
+        scheduled: "Voalahatra ny fakana ataon'ny mpitatitra",
+        sent_service: "Natolotra tamin'ny {carrier}",
+        sent_courier: "Natolotra tamin'ny mpitondra entana",
+        sent_store: "Nalefa avy amin'ny {seller}",
+        ready: "Vonona halaina",
+        ready_note: "Miandry anao eo amin'ny toerana fakana ny kaomandinao.",
+        transit: "Eny an-dalana",
+        transit_service:
+          "Mitondra ny fonosanao ny {carrier}. Hiseho eto ny fanavaozana vaovao avy amin'ny mpitatitra.",
+        transit_courier: "Eny an-dalana miaraka amin'ny kaomandinao ny {carrier}.",
+        transit_store:
+          "Ny {seller} ihany no manatitra ity kaomandy ity. Tsy misy fanarahana mivantana ity fomba ity.",
+        scan: "Vaovao avy amin'ny mpitatitra",
+        cod_paid: "Voaloa tamin'ny fanaterana",
+        delivered: "Natolotra",
+        delivered_note: "Natolotra tamin'ny mpandray",
+        picked_up: "Nalaina",
+        picked_up_note: "Nalaina teo amin'ny toerana fakana",
+        returned: "Naverina tany amin'ny mpivarotra",
+        returned_note: "Naverina ny fonosana ary tsy tonga tany aminao.",
+        canceled: "Nofoanana ny fandefasana",
+        canceled_note: "Nofoanan'ny mpivarotra na ny mpitatitra ity fandefasana ity.",
+        next_delivery: "Fanaterana",
+        next_pickup: "Fakana",
+      },
 
       notifications: {
         confirm_delivery: "Voamarina ny kaomanao.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garantie ny originality ny entana",
       return: "Miverena",
+      return_item: "Avereno ny entana",
+      customized: "Namboarina manokana",
+      waiting_confirm: "Miandry ny fanamarinan'ny mpivarotra an'ity entana ity",
+      returnable_until: "Azo averina hatramin'ny {date}",
+      return_requested: "Nangatahina ny famerenana",
+      view_request: "Jereo ny fangatahana",
       table: {
         product: "Anaran'ny vokatra",
         count: "manisa",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Famintinana ny kaomandy",
+    bill_unavailable: "Tsy voakajinay ny fitambaranao.",
+    retry_bill: "Andramo indray",
     title: "Harona fiantsenana",
     total_price: "Fitambarany",
     shipping: "Vidin'ny fandefasana",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Fidio ny faritra hetrao",
     },
     same_billing_address: "Ny fampahalalana momba ny faktiora dia mitovy amin'ny fampahalalana momba ny mpandray",
+    invoice_recipient: "Mpandray ny faktiora",
     same_billing_address_desc:
       "Ny adiresy faktiora dia mitovy amin'ny adiresy fandefasana.",
     custom_billing_info: "Fampahafantarana faktiora samihafa",
     custom_billing_info_desc:
       "Azonao atao ny mampiditra ny laharan'ny TAX anao ary mametraka adiresy hafa ho an'ny faktiora.",
     basket_empty: "Foana ny harona",
+    browse_products: "Tohizo ny fiantsenana",
     extra_shipping_count: "Hahazo fonosana {count} ianao.",
     select_location_error:
       "Tadiavo ny toerana fandraisana ny entana eo amin'ny sarintany ary tsindrio eo amin'ny famantarana eo afovoan'ny sarintany mba hamaritana ny tena adiresin'ny mpandray.",
 
     billing_business_desc: "Kaonty fandraharahana misy laharan'ny TAX izany.",
     billing_personal_desc: "Kaonty manokana io.",
+    business_vat: {
+      enter_details: "Ampidiro ny antsipirian'ny faktiora",
+      street_address: "Adiresy amin'ny arabe",
+      number_hint: "Ho an'ny fanamarinana TVA UE, ampidiro ny tovona famantarana ny firenena.",
+      verification_details:
+        "Ny fanamarinana dia mandefa ny laharana TVA-nao sy ny antsipirian'ny orinasanao any amin'ny Rafitra Fifanakalozana Vaovao momba ny TVA an'ny UE (VIES).",
+      verify: "Hamarino ny laharana TVA",
+      complete_details: "Ampidiro ny anarana voasoratra an'ny orinasanao sy ny adiresy faktiora feno mba hanamarinana.",
+      verified: "Voamarina ny laharana TVA sy ny antsipirian'ny orinasa. Mihatra amin'ity kaomandy ity ny fitsipika hetra mahazatra.",
+      reverse_charge: "Voamarina ny TVA. Mihatra amin'ireo entana mahafeno fepetra ao amin'ity kaomandy ity ny fandoavana mivadika (autoliquidation).",
+      invalid: "Tsy voamarina ny laharana TVA. Hamarino ny laharana sy ny firenena. Mihatra ny fitsipika hetra mahazatra.",
+      unavailable: "Tsy azo atao vetivety ny fanamarinana TVA. Mihatra ny fitsipika hetra mahazatra.",
+      identity_unconfirmed: "Tsy nahamarina ireo antsipirian'ny orinasa ireo ny VIES. Hamarino ny anarana sy ny adiresy voasoratra. Mihatra ny fitsipika hetra mahazatra.",
+      not_eligible: "Tsy mahafeno fepetra hanaovana fanamarinana TVA UE ity kaomandy ity. Mihatra ny fitsipika hetra mahazatra.",
+      save_failed: "Tsy voatahiry ny fanovana nataonao tamin'ny faktiora.",
+      retry_save: "Andramo indray ny fitahirizana",
+    },
 
     no_billing_title: "Tsy misy faktiora",
     no_billing_desc: "Avelao ho foana ny adiresy faktiora.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Ora",
     count_input: "manisa",
+    edit_add_ons: "Ovay ny fanampiny",
 
     price_changed: "Niova ny vidiny. vidiny vaovao:",
     offer: "Mahazoa {count}x singa amin'ny {percent}% fihenam-bidy",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Fidio ny tapakila fihenam-bidy",
     coupon_code: "Kaody tapakila",
     add_coupon: "Ampio tapakila",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Alao ny baiko ivelany",
     address_included: "Mizara entana harona + Adiresy",
     address_excluded: "Zarao ihany ny entana harona",
+    shared_cart_title: "Harona nozaraina taminao",
+    shared_cart_help: "Jereo ireo vokatra ireo ary ampidiro ao amin'ny haronao rehefa vonona ianao.",
+    shared_cart_quantity: "Habetsahana: {count}",
+    shared_cart_action: "Ampidiro ao amin'ny haroko",
+    shared_cart_added: "Tafiditra ao amin'ny haronao ireo entana",
+    shared_cart_add_failed: "Tsy tafiditra ireo entana. Andramo indray azafady.",
+    shared_cart_unavailable: "Tsy misy intsony ity rohy harona ity. Angataho amin'ny fivarotana mba handefa rohy vaovao ho anao.",
   },
 
   /** {@see ProductVariantsView} **/

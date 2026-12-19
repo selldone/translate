@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "ซื้อที่ร้านค้า",
+    buy_handoff: "ไปที่ร้านค้าเพื่อดำเนินการสั่งซื้อให้เสร็จสิ้น",
+    open_image: "เปิดรูปภาพสินค้า",
+    select_media: "เลือกสื่อ {number}",
+    previous_media: "สื่อก่อนหน้า",
+    next_media: "สื่อถัดไป",
+    price_unavailable: "ไม่มีข้อมูลราคา",
+    price_unavailable_help: "ไม่มีข้อมูลราคาสำหรับตัวเลือกนี้ เปิดร้านค้าเพื่อตรวจสอบราคาปัจจุบัน",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["แย่มาก", "ยากจน", "ปกติ", "ดี", "ยอดเยี่ยม"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "ปริมาณที่เรียกเก็บ · {count} {unit}",
+    estimated_total: "ยอดรวมโดยประมาณ",
+    enter_area: "กรอกความกว้างและความยาว",
+    enter_volume: "กรอกความกว้าง ความยาว และความสูง",
+    check_dimensions: "ตรวจสอบขนาดที่ทำเครื่องหมายไว้",
+    minimum_size: "ปริมาณขั้นต่ำที่เรียกเก็บ · {count} {unit}",
+    invalid_dimension: "กรอก {range} {unit}",
+    min_dimension: "อย่างน้อย {min} {unit}",
+    max_dimension: "ไม่เกิน {max} {unit}",
+    size_unavailable: "ขนาดนี้เกินจำนวนที่มีให้ซื้อ โปรดตรวจสอบขนาดอีกครั้ง",
+    update_size: "อัปเดตขนาดในตะกร้า",
     waiting_for_availability: "รอคิวว่าง",
     inform_me_when_available: "รอสิ่งนี้?",
     pay_buy: "จ่ายและซื้อ",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "รหัส ZIP / PIN",
     zip_pin_not_available_msg: "ไม่พร้อมใช้งานในตำแหน่งนี้!",
     zip_pin_placeholder: "เลือกรหัส ZIP/PIN...",
+    sales_location: "คุณซื้อจากที่ไหน",
+    sales_location_country: "ประเทศ",
+    sales_location_state: "รัฐหรือภูมิภาค",
+    sales_location_postal: "รหัสไปรษณีย์",
+    sales_location_use: "ใช้ตำแหน่งนี้",
+    sales_location_saved: "เลือกตำแหน่งแล้ว",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "ร้านค้าของฉัน",
       go_to_admin: "จัดการ {shop_name}",
       exit_from: "ออกจากระบบ {shop_name}",
+      logout_failed: "ออกจากระบบไม่สำเร็จ โปรดลองอีกครั้ง",
       chips: "{chips} ชิป",
     },
     login_to_shop: "เข้าสู่ระบบร้านค้า",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "คำสั่ง",
 
+    hero: {
+      placed: "สั่งซื้อเมื่อ {date}",
+      items: "{count} รายการ | {count} รายการ",
+      track: "ติดตามพัสดุ",
+      cancel_countdown: "เวลาที่เหลือก่อนคำสั่งซื้อนี้จะถูกยกเลิก:",
+      pay: { title: "ชำระเงินให้เสร็จสิ้น", lead: "บันทึกคำสั่งซื้อของคุณแล้ว ชำระเงินตอนนี้แล้วเราจะส่งคำสั่งซื้อไปยังผู้ขาย" },
+      review: { title: "ได้รับคำสั่งซื้อแล้ว", lead: "ผู้ขายกำลังตรวจสอบคำสั่งซื้อของคุณและจะยืนยันในไม่ช้า" },
+      confirmed: { title: "ยืนยันคำสั่งซื้อแล้ว", lead: "ผู้ขายยืนยันคำสั่งซื้อของคุณแล้วและจะเริ่มเตรียมสินค้า" },
+      preparing: { title: "กำลังเตรียมคำสั่งซื้อของคุณ", lead: "ผู้ขายกำลังเตรียมคำสั่งซื้อของคุณให้พร้อม" },
+      sent: { title: "กำลังจัดส่งถึงคุณ", lead: "จัดส่งคำสั่งซื้อของคุณแล้ว ติดตามได้จากข้อมูลการติดตามด้านล่าง" },
+      pickup: { title: "พร้อมให้รับสินค้า", lead: "คำสั่งซื้อของคุณรออยู่ที่จุดรับสินค้า" },
+      pickup_action: "รายละเอียดการรับสินค้า",
+      delivered: {
+        title: "จัดส่งแล้ว",
+        lead: "คำสั่งซื้อของคุณเสร็จสมบูรณ์ ขอบคุณที่สั่งซื้อ",
+        lead_dated: "คำสั่งซื้อของคุณจัดส่งถึงเมื่อ {date}",
+        lead_return: "สินค้าที่เข้าเงื่อนไขสามารถคืนได้จนถึง {date}",
+      },
+      cancelled: { title: "ยกเลิกคำสั่งซื้อแล้ว", lead: "คำสั่งซื้อนี้ถูกยกเลิกแล้ว" },
+    },
+
+    credit_notes: {
+      title: "ใบลดหนี้",
+      invoice: "ใบแจ้งหนี้ฉบับเดิม",
+      issued: "ออกเมื่อ {date}",
+      full: "คืนเงินเต็มจำนวน",
+      partial: "คืนเงินบางส่วน",
+      preview: "ดู PDF",
+      preview_named: "ดู PDF ของใบลดหนี้ {number}",
+      download: "ดาวน์โหลด PDF",
+      download_named: "ดาวน์โหลด PDF ของใบลดหนี้ {number}",
+      unavailable: "ไม่สามารถโหลดใบลดหนี้ได้",
+      denied: "ไม่สามารถดูใบลดหนี้ด้วยสิทธิ์การเข้าถึงคำสั่งซื้อนี้",
+      pdf_unavailable: "ไม่สามารถเปิด PDF นี้ได้ โปรดลองอีกครั้ง",
+      retry: "ลองอีกครั้ง",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "การชำระเงิน",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "เราได้รับการชำระเงินของคุณแล้ว แต่ยังไม่ได้ตัดยอด",
       settle_the_earlier_bill_first: "ชำระบิลก่อนหน้านี้ก่อน!",
+      total: "ยอดรวม",
+      invoice_pdf: "ดาวน์โหลดใบแจ้งหนี้ (PDF)",
+      details: "รายละเอียดการชำระเงิน",
+      subscribed: "การสมัครสมาชิกใช้งานอยู่",
+      unsubscribed: "ยกเลิกการสมัครสมาชิกแล้ว",
+      not_paid_yet: "ยังไม่ได้ชำระเงิน",
+      by_subscription: "ชำระผ่านการสมัครสมาชิก",
+      portal: "จัดการการสมัครสมาชิก",
+      portal_note: "ประวัติการเรียกเก็บเงิน แพ็กเกจปัจจุบัน และวิธีการชำระเงินที่บันทึกไว้",
+    },
+    billing: {
+      title: "ข้อมูลการเรียกเก็บเงิน",
+      tax_id: "เลขประจำตัวผู้เสียภาษี",
+    },
+    chat: {
+      empty: "มีคำถามเกี่ยวกับคำสั่งซื้อนี้ใช่ไหม ส่งข้อความถึงผู้ขายได้ที่นี่",
+      placeholder: "เขียนข้อความถึงผู้ขาย",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "ความคืบหน้าของบริการ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "คำขอคืนสินค้า",
+    },
+    files: {
+      scan_note: "สแกนไฟล์ที่ดาวน์โหลดด้วยโปรแกรมป้องกันไวรัสก่อนเปิด",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "การถอนคำสั่งซื้อ",
+      withdrawn: "คำสั่งซื้อนี้ถูกถอนแล้ว",
+      until: "คุณสามารถถอนคำสั่งซื้อนี้ได้จนถึง {date}",
+      expired: "ระยะเวลาการถอนคำสั่งซื้อนี้หมดแล้ว",
+      expired_on: "ระยะเวลาการถอนคำสั่งซื้อนี้สิ้นสุดเมื่อ {date}",
+      no_auto_refund:
+        "วิธีการชำระเงินนี้ไม่รองรับการคืนเงินอัตโนมัติ โปรดติดต่อผู้ขาย",
+      action: "ถอนคำสั่งซื้อ",
+      confirm_title: "ยืนยันการถอนคำสั่งซื้อ",
+      confirm_message:
+        "การดำเนินการนี้จะขอคืนเงินอัตโนมัติเต็มจำนวนที่ชำระแล้ว หากยังไม่ได้จัดส่งคำสั่งซื้อ ระบบจะยกเลิกคำสั่งซื้อโดยอัตโนมัติ",
+      confirm_check:
+        "ฉันยืนยันว่าต้องการถอนคำสั่งซื้อนี้และขอคืนเงินเต็มจำนวน",
+      confirm_action: "ยืนยันการถอน",
+      submitted: "ส่งคำขอถอนคำสั่งซื้อแล้ว",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "ยืนยันการรับสินค้า",
       confirm_received_info:
         "คลิกปุ่มยืนยันหากคุณได้รับคำสั่งซื้อ หากจำเป็น คุณจะสามารถส่งผู้อ้างอิงได้หากคุณได้รับการยืนยัน",
+      confirm_title: "ได้รับคำสั่งซื้อแล้วหรือยัง",
+      confirm_pickup_title: "รับคำสั่งซื้อแล้วหรือยัง",
+      confirm_auto: "หากไม่ยืนยัน ระบบจะดำเนินการให้เสร็จสิ้นโดยอัตโนมัติ {when}",
       Recipient: "ผู้รับ",
       bill: "ใบแจ้งหนี้",
       name: "ชื่อ",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "เวลาจัดส่ง",
       tracking_code: "รหัสติดตาม",
       tracking_url: "ติดตาม URL",
+      copy: "คัดลอก",
+      copied: "คัดลอกแล้ว",
+      track_carrier: "ติดตามบนเว็บไซต์ผู้ให้บริการขนส่ง",
+      delivered_on: "จัดส่งแล้วเมื่อ {date}",
+      picked_up_on: "รับสินค้าแล้วเมื่อ {date}",
+      cancelled_before_ship:
+        "คำสั่งซื้อนี้ถูกยกเลิกก่อนจัดส่ง จะไม่มีการจัดส่งสินค้า",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "อัปเดตการจัดส่ง",
+        pickup_title: "อัปเดตการรับสินค้า",
+        carrier: "จัดส่งโดย",
+        service: "บริการจัดส่ง",
+        courier: "พนักงานส่งของของร้าน",
+        store: "ร้านค้าจัดส่งเอง",
+        call_courier: "โทรหาพนักงานส่งของ",
+        waiting: "ข้อมูลการติดตามจะแสดงที่นี่เมื่อจัดส่งคำสั่งซื้อแล้ว",
+        waiting_pickup:
+          "คุณจะเห็นที่นี่เมื่อคำสั่งซื้อพร้อมให้รับ",
+        placed: "สั่งซื้อแล้ว",
+        scheduled: "นัดผู้ให้บริการขนส่งเข้ารับพัสดุแล้ว",
+        sent_service: "ส่งมอบให้ {carrier} แล้ว",
+        sent_courier: "ส่งมอบให้พนักงานส่งของแล้ว",
+        sent_store: "จัดส่งโดย {seller}",
+        ready: "พร้อมให้รับสินค้า",
+        ready_note: "คำสั่งซื้อของคุณรออยู่ที่จุดรับสินค้า",
+        transit: "อยู่ระหว่างขนส่ง",
+        transit_service:
+          "{carrier} กำลังขนส่งพัสดุของคุณ ข้อมูลสแกนล่าสุดจากผู้ให้บริการขนส่งจะแสดงที่นี่",
+        transit_courier: "{carrier} กำลังเดินทางไปส่งคำสั่งซื้อของคุณ",
+        transit_store:
+          "{seller} จัดส่งคำสั่งซื้อนี้เอง วิธีนี้ไม่มีการติดตามแบบเรียลไทม์",
+        scan: "อัปเดตจากผู้ให้บริการขนส่ง",
+        cod_paid: "เก็บเงินปลายทางแล้ว",
+        delivered: "จัดส่งแล้ว",
+        delivered_note: "ส่งมอบให้ผู้รับแล้ว",
+        picked_up: "รับสินค้าแล้ว",
+        picked_up_note: "รับที่จุดรับสินค้าแล้ว",
+        returned: "ส่งคืนผู้ขายแล้ว",
+        returned_note: "พัสดุถูกส่งกลับและไม่ได้ถึงมือคุณ",
+        canceled: "ยกเลิกการจัดส่งแล้ว",
+        canceled_note: "ผู้ขายหรือผู้ให้บริการขนส่งยกเลิกการจัดส่งนี้",
+        next_delivery: "การจัดส่ง",
+        next_pickup: "การรับสินค้า",
+      },
 
       notifications: {
         confirm_delivery: "คำสั่งซื้อของคุณได้รับการยืนยันแล้ว",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "รับประกันความแท้ของสินค้า",
       return: "กลับ",
+      return_item: "คืนสินค้า",
+      customized: "ปรับแต่งแล้ว",
+      waiting_confirm: "รอผู้ขายยืนยันสินค้านี้",
+      returnable_until: "คืนได้จนถึง {date}",
+      return_requested: "ขอคืนสินค้าแล้ว",
+      view_request: "ดูคำขอ",
       table: {
         product: "ชื่อผลิตภัณฑ์",
         count: "นับ",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "สรุปคำสั่งซื้อ",
+    bill_unavailable: "ไม่สามารถคำนวณยอดรวมได้",
+    retry_bill: "ลองอีกครั้ง",
     title: "ตะกร้าสินค้า",
     total_price: "จำนวนเงินทั้งหมด",
     shipping: "ค่าใช้จ่ายในการจัดส่งสินค้า",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "เลือกเขตภาษีของคุณ",
     },
     same_billing_address: "ข้อมูลการเรียกเก็บเงินเหมือนกับข้อมูลผู้รับ",
+    invoice_recipient: "ผู้รับใบแจ้งหนี้",
     same_billing_address_desc:
       "ที่อยู่สำหรับการเรียกเก็บเงินจะเหมือนกับที่อยู่ในการจัดส่ง",
     custom_billing_info: "ข้อมูลการเรียกเก็บเงินที่แตกต่างกัน",
     custom_billing_info_desc:
       "คุณสามารถป้อนหมายเลขภาษีของคุณและตั้งค่าที่อยู่อื่นสำหรับการเรียกเก็บเงิน",
     basket_empty: "ตะกร้าว่างเปล่า",
+    browse_products: "เลือกซื้อสินค้าต่อ",
     extra_shipping_count: "คุณจะได้รับ {count} แพ็คเกจ",
     select_location_error:
       "ค้นหาสถานที่รับสินค้าบนแผนที่และคลิกที่ตัวบ่งชี้ที่อยู่ตรงกลางแผนที่เพื่อระบุที่อยู่ที่แน่นอนของผู้รับ",
 
     billing_business_desc: "เป็นบัญชีธุรกิจที่มีหมายเลขภาษี",
     billing_personal_desc: "มันเป็นบัญชีส่วนบุคคล",
+    business_vat: {
+      enter_details: "กรอกข้อมูลการเรียกเก็บเงิน",
+      street_address: "บ้านเลขที่ ถนน",
+      number_hint: "สำหรับการตรวจสอบภาษีมูลค่าเพิ่มของสหภาพยุโรป ให้ใส่รหัสประเทศนำหน้า",
+      verification_details:
+        "การตรวจสอบจะส่งเลขทะเบียนภาษีมูลค่าเพิ่มและข้อมูลธุรกิจของคุณไปยังระบบแลกเปลี่ยนข้อมูลภาษีมูลค่าเพิ่มของสหภาพยุโรป (VIES)",
+      verify: "ตรวจสอบเลขทะเบียนภาษีมูลค่าเพิ่ม",
+      complete_details: "กรอกชื่อธุรกิจที่จดทะเบียนและที่อยู่สำหรับเรียกเก็บเงินให้ครบถ้วนเพื่อตรวจสอบ",
+      verified: "ตรวจสอบเลขทะเบียนภาษีมูลค่าเพิ่มและข้อมูลธุรกิจแล้ว คำสั่งซื้อนี้ใช้กฎภาษีมาตรฐาน",
+      reverse_charge: "ตรวจสอบภาษีมูลค่าเพิ่มแล้ว สินค้าที่เข้าเงื่อนไขในคำสั่งซื้อนี้ใช้หลักการเรียกเก็บภาษีแบบย้อนกลับ (Reverse Charge)",
+      invalid: "ไม่สามารถตรวจสอบเลขทะเบียนภาษีมูลค่าเพิ่มได้ โปรดตรวจสอบหมายเลขและประเทศ ระบบจะใช้กฎภาษีมาตรฐาน",
+      unavailable: "การตรวจสอบภาษีมูลค่าเพิ่มไม่พร้อมใช้งานชั่วคราว ระบบจะใช้กฎภาษีมาตรฐาน",
+      identity_unconfirmed: "VIES ไม่สามารถยืนยันข้อมูลธุรกิจนี้ได้ โปรดตรวจสอบชื่อและที่อยู่ที่จดทะเบียนไว้ ระบบจะใช้กฎภาษีมาตรฐาน",
+      not_eligible: "คำสั่งซื้อนี้ไม่เข้าเงื่อนไขการตรวจสอบภาษีมูลค่าเพิ่มของสหภาพยุโรป ระบบจะใช้กฎภาษีมาตรฐาน",
+      save_failed: "ไม่สามารถบันทึกการเปลี่ยนแปลงข้อมูลการเรียกเก็บเงินได้",
+      retry_save: "ลองบันทึกอีกครั้ง",
+    },
 
     no_billing_title: "ไม่มีการเรียกเก็บเงิน",
     no_billing_desc: "เว้นที่อยู่สำหรับการเรียกเก็บเงินว่างไว้",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ชั่วโมง",
     count_input: "นับ",
+    edit_add_ons: "แก้ไขตัวเลือกเสริม",
 
     price_changed: "ราคามีการเปลี่ยนแปลง ราคาใหม่:",
     offer: "รับสินค้า {count}x พร้อมส่วนลด {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "เลือกคูปอง",
     coupon_code: "รหัสคูปอง",
     add_coupon: "เพิ่มคูปอง",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "เรียกคำสั่งภายนอก",
     address_included: "แบ่งปันรายการตะกร้า + ที่อยู่",
     address_excluded: "แชร์เฉพาะรายการตะกร้า",
+    shared_cart_title: "ตะกร้าที่แชร์กับคุณ",
+    shared_cart_help: "ตรวจดูสินค้าเหล่านี้และเพิ่มลงในตะกร้าเมื่อคุณพร้อม",
+    shared_cart_quantity: "จำนวน: {count}",
+    shared_cart_action: "เพิ่มลงในตะกร้าของฉัน",
+    shared_cart_added: "เพิ่มสินค้าลงในตะกร้าแล้ว",
+    shared_cart_add_failed: "ไม่สามารถเพิ่มสินค้าได้ โปรดลองอีกครั้ง",
+    shared_cart_unavailable: "ลิงก์ตะกร้านี้ใช้งานไม่ได้ โปรดขอให้ร้านค้าส่งลิงก์ใหม่ให้คุณ",
   },
 
   /** {@see ProductVariantsView} **/

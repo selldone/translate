@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Tenga muchitoro",
+    buy_handoff: "Enderera kuchitoro kuti upedze kutenga kwako.",
+    open_image: "Vhura mufananidzo wechigadzirwa",
+    select_media: "Sarudza midhiya {number}",
+    previous_media: "Midhiya yapfuura",
+    next_media: "Midhiya inotevera",
+    price_unavailable: "Mutengo hauwanikwe",
+    price_unavailable_help: "Mutengo wesarudzo iyi hauwanikwe. Vhura chitoro kuti uone mutengo wazvino.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Murombo zvikuru", "Murombo", "Zvakajairika", "Kugona", "Zvakanakisa"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Huwandu hunobhadharwa · {count} {unit}",
+    estimated_total: "Mari yese inofungidzirwa",
+    enter_area: "Isa hupamhi nehurefu",
+    enter_volume: "Isa hupamhi, hurefu nekukwirira",
+    check_dimensions: "Tarisa zviyero zvakamakwa",
+    minimum_size: "Shoma inobhadharwa · {count} {unit}",
+    invalid_dimension: "Isa {range} {unit}",
+    min_dimension: "Kanenge {min} {unit}",
+    max_dimension: "Zvisingapfuuri {max} {unit}",
+    size_unavailable: "Saizi iyi inopfuura huwandu huripo. Tarisa zviyero.",
+    update_size: "Gadzirisa saizi mungoro",
     waiting_for_availability: "Kumirira kuwanikwa",
     inform_me_when_available: "Kumirira izvi?",
     pay_buy: "Bhadhara & Tenga",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kodhi yeZIP / PIN",
     zip_pin_not_available_msg: "Hazviwanikwi munzvimbo ino!",
     zip_pin_placeholder: "Sarudza kodhi yeZIP/PIN...",
+    sales_location: "Uri kutenga uri kupi?",
+    sales_location_country: "Nyika",
+    sales_location_state: "Dunhu kana nharaunda",
+    sales_location_postal: "Kodhi yepositi kana ZIP",
+    sales_location_use: "Shandisa nzvimbo iyi",
+    sales_location_saved: "Nzvimbo yasarudzwa",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Zvitoro Zvangu",
       go_to_admin: "Tonga {shop_name}",
       exit_from: "Pinda kunze {shop_name}",
+      logout_failed: "Hatina kukwanisa kubuda. Ndapota edza zvakare.",
       chips: "{chips} Chipi",
     },
     login_to_shop: "Pinda muchitoro",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Odha",
 
+    hero: {
+      placed: "Yakaodhwa {date}",
+      items: "Chinhu {count} | Zvinhu {count}",
+      track: "Tevera pakeji",
+      cancel_countdown: "Nguva yasara odha iyi isati yadzimwa:",
+      pay: { title: "Pedza kubhadhara kwako", lead: "Odha yako yachengetwa. Bhadhara izvozvi tigoitumira kumutengesi." },
+      review: { title: "Odha yagamuchirwa", lead: "Mutengesi ari kuongorora odha yako uye achaisimbisa munguva pfupi." },
+      confirmed: { title: "Odha yasimbiswa", lead: "Mutengesi asimbisa odha yako uye achatanga kuigadzirira." },
+      preparing: { title: "Odha yako iri kugadzirirwa", lead: "Mutengesi ari kugadzirira odha yako." },
+      sent: { title: "Iri munzira kuuya kwauri", lead: "Odha yako yatumirwa. Itevere uchishandisa ruzivo rwekutevera ruri pazasi." },
+      pickup: { title: "Yagadzirira kutorwa", lead: "Odha yako iri kukumirira panzvimbo yekutora." },
+      pickup_action: "Ruzivo rwekutora",
+      delivered: {
+        title: "Yasvika",
+        lead: "Odha yako yapera. Tinokutenda nekutenga kwako.",
+        lead_dated: "Odha yako yakasvika musi wa {date}.",
+        lead_return: "Zvinhu zvinokodzera zvinogona kudzoserwa kusvika {date}.",
+      },
+      cancelled: { title: "Odha yadzimwa", lead: "Odha iyi yakadzimwa." },
+    },
+
+    credit_notes: {
+      title: "Magwaro ekudzorera mari",
+      invoice: "Invoyisi yekutanga",
+      issued: "Yakabudiswa {date}",
+      full: "Kudzorerwa mari yese",
+      partial: "Kudzorerwa chikamu chemari",
+      preview: "Ona PDF",
+      preview_named: "Ona PDF yegwaro rekudzorera mari {number}",
+      download: "Dhawunirodha PDF",
+      download_named: "Dhawunirodha PDF yegwaro rekudzorera mari {number}",
+      unavailable: "Magwaro ekudzorera mari haana kukwanisa kuvhurwa.",
+      denied: "Magwaro ekudzorera mari haawanikwe nemvumo iyi yekuona odha.",
+      pdf_unavailable: "PDF iyi haina kukwanisa kuvhurwa. Edza zvakare.",
+      retry: "Edza zvakare",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Kubhadhara",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Tagamuchira mubhadharo wako, asi hausati wasimbiswa.",
       settle_the_earlier_bill_first: "Tanga wabhadhara bhiri rapfuura!",
+      total: "Zvese",
+      invoice_pdf: "Dhawunirodha invoyisi (PDF)",
+      details: "Ruzivo rwekubhadhara",
+      subscribed: "Kunyoresa kuri kushanda",
+      unsubscribed: "Kunyoresa kwadzimwa",
+      not_paid_yet: "Hazvisati zvabhadharwa",
+      by_subscription: "Nekunyoresa",
+      portal: "Tarisira kunyoresa",
+      portal_note: "Nhoroondo yemabhiri, zvirongwa zvazvino nenzira dzekubhadhara dzakachengetwa.",
+    },
+    billing: {
+      title: "Ruzivo rwebhiri",
+      tax_id: "Nhamba yemutero",
+    },
+    chat: {
+      empty: "Une mibvunzo pamusoro peodha iyi? Tumira meseji kumutengesi pano.",
+      placeholder: "Nyora meseji kumutengesi",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Kufambira mberi kwebasa",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Zvikumbiro zvekudzorera",
+    },
+    files: {
+      scan_note: "Ongorora mafaira awadhawunirodha neantivirus yako usati wavhura.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Kubvisa odha",
+      withdrawn: "Odha iyi yabviswa.",
+      until: "Unogona kubvisa odha iyi kusvika {date}.",
+      expired: "Nguva yekubvisa odha iyi yapera.",
+      expired_on: "Nguva yekubvisa odha iyi yakapera musi wa {date}.",
+      no_auto_refund:
+        "Kudzorerwa mari otomatiki hakutsigirwe panzira iyi yekubhadhara. Ndapota taura nemutengesi.",
+      action: "Bvisa odha",
+      confirm_title: "Simbisa kubviswa kweodha",
+      confirm_message:
+        "Chiito ichi chinokumbira kudzorerwa otomatiki kwemari yese yakabhadharwa. Kana odha isati yatumirwa, ichadzimwa otomatiki.",
+      confirm_check:
+        "Ndinosimbisa kuti ndinoda kubvisa odha iyi uye kukumbira kudzorerwa mari yese.",
+      confirm_action: "Simbisa kubvisa",
+      submitted: "Chikumbiro chekubvisa odha chatumirwa.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Simbisa kugamuchirwa kwechigadzirwa",
       confirm_received_info:
         "Dzvanya bhatani rekusimbisa kana wagamuchira odha. Kana zvichidikanwa, iwe unozokwanisa kutumira kutumira kana iwe ukagamuchira simbiso.",
+      confirm_title: "Wagamuchira odha yako?",
+      confirm_pickup_title: "Watora odha yako?",
+      confirm_auto: "Zvikasadaro inopera yega {when}.",
       Recipient: "Mugamuchiri",
       bill: "Inivhoisi",
       name: "Zita",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Nguva yekutumirwa",
       tracking_code: "Kodhi yekutevera",
       tracking_url: "Kutsvaga URL",
+      copy: "Kopa",
+      copied: "Yakopwa",
+      track_carrier: "Tevera pawebhusaiti yemutakuri",
+      delivered_on: "Yasvika {date}.",
+      picked_up_on: "Yatorwa {date}.",
+      cancelled_before_ship:
+        "Odha iyi yakadzimwa isati yatumirwa. Hapana chichaunzwa.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Zvazvino pamusoro pekutumirwa",
+        pickup_title: "Zvazvino pamusoro pekutora",
+        carrier: "Mutakuri",
+        service: "Sevhisi yekutumira",
+        courier: "Mutumwa wechitoro",
+        store: "Kutumira kwechitoro",
+        call_courier: "Fonera mutumwa",
+        waiting: "Zvazvino zvekutevera zvichaonekwa pano odha painotumirwa.",
+        waiting_pickup:
+          "Uchaona pano kana odha yako yagadzirira kutorwa.",
+        placed: "Odha yaiswa",
+        scheduled: "Kutorwa nemutakuri kwarongwa",
+        sent_service: "Yakapihwa {carrier}",
+        sent_courier: "Yakapihwa mutumwa",
+        sent_store: "Yakatumirwa na {seller}",
+        ready: "Yagadzirira kutorwa",
+        ready_note: "Odha yako iri kukumirira panzvimbo yekutora.",
+        transit: "Iri munzira",
+        transit_service:
+          "{carrier} iri kutakura pakeji yako. Zvazvino zvitsva zvemutakuri zvichaonekwa pano.",
+        transit_courier: "{carrier} ari munzira neodha yako.",
+        transit_store:
+          "{seller} vanounza odha iyi pachavo. Nzira iyi haina kutevera kwepanguva iyoyo.",
+        scan: "Zvazvino zvemutakuri",
+        cod_paid: "Mari yatorwa pakusvitsa",
+        delivered: "Yasvika",
+        delivered_note: "Yapihwa mugamuchiri",
+        picked_up: "Yatorwa",
+        picked_up_note: "Yatorwa panzvimbo yekutora",
+        returned: "Yadzoserwa kumutengesi",
+        returned_note: "Pakeji yakadzoserwa uye haina kusvika kwauri.",
+        canceled: "Kutumira kwadzimwa",
+        canceled_note: "Mutengesi kana mutakuri vadzima kutumira uku.",
+        next_delivery: "Kusvitsa",
+        next_pickup: "Kutora",
+      },
 
       notifications: {
         confirm_delivery: "Odha yako yakasimbiswa.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Waranti yekuti zvinhu ndezvepakutanga",
       return: "Dzoka",
+      return_item: "Dzorera chinhu",
+      customized: "Chakagadziridzwa",
+      waiting_confirm: "Kumirira mutengesi kuti asimbise chinhu ichi",
+      returnable_until: "Chinogona kudzoserwa kusvika {date}",
+      return_requested: "Kudzorera kwakumbirwa",
+      view_request: "Ona chikumbiro",
       table: {
         product: "Zita rechigadzirwa",
         count: "Huwandu",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Pfupiso yeodha",
+    bill_unavailable: "Hatina kukwanisa kuverenga mari yako yese.",
+    retry_bill: "Edza zvakare",
     title: "Ngoro yekutengera",
     total_price: "Mari yese",
     shipping: "Mari yekutumidzira",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Sarudza nzvimbo yako yemutero",
     },
     same_billing_address: "Ruzivo rwekubhadharisa rwakafanana neruzivo rweMugamuchiri",
+    invoice_recipient: "Anogamuchira invoyisi",
     same_billing_address_desc:
       "Kero yekubhadhara yakafanana nekero yekutumira.",
     custom_billing_info: "Ruzivo rwekubhadharisa rwakasiyana",
     custom_billing_info_desc:
       "Unogona kuisa nhamba yako yemutero uye kuseta kero yakasiyana yekubhadharisa.",
     basket_empty: "Dengu harina chinhu",
+    browse_products: "Enderera mberi uchitenga",
     extra_shipping_count: "Iwe uchagashira {count} mapakeji.",
     select_location_error:
       "Tsvaga nzvimbo yekugamuchira yekutumira pamepu uye tinya pane chiratidzo chiri pakati pemepu kuti uone kero chaiyo yeanogamuchira.",
 
     billing_business_desc: "Iakaundi yebhizinesi ine nhamba yemutero.",
     billing_personal_desc: "Iakaundi yako pachako.",
+    business_vat: {
+      enter_details: "Isa ruzivo rwebhiri",
+      street_address: "Kero yemugwagwa",
+      number_hint: "Pakusimbiswa kweVAT yeEU, isa kodhi yenyika pamberi.",
+      verification_details:
+        "Kusimbisa kunotumira nhamba yako yeVAT neruzivo rwebhizinesi rwako kuSisitimu yeKuchinjana Ruzivo rweVAT yeEU (VIES).",
+      verify: "Simbisa nhamba yeVAT",
+      complete_details: "Isa zita rebhizinesi rako rakanyoreswa nekero yebhiri yakazara kuti usimbise.",
+      verified: "Nhamba yeVAT neruzivo rwebhizinesi zvasimbiswa. Mitemo yemutero yakajairika inoshanda paodha iyi.",
+      reverse_charge: "VAT yasimbiswa. Mutero unobhadharwa nemutengi (reverse charge) unoshanda pazvinhu zvinokodzera muodha iyi.",
+      invalid: "Nhamba yeVAT haina kukwanisa kusimbiswa. Tarisa nhamba nenyika. Mitemo yemutero yakajairika inoshanda.",
+      unavailable: "Kusimbiswa kweVAT hakuwanikwe parizvino. Mitemo yemutero yakajairika inoshanda.",
+      identity_unconfirmed: "VIES haina kukwanisa kusimbisa ruzivo rwebhizinesi urwu. Tarisa zita nekero yako zvakanyoreswa. Mitemo yemutero yakajairika inoshanda.",
+      not_eligible: "Odha iyi haikodzeri kusimbiswa kweVAT yeEU. Mitemo yemutero yakajairika inoshanda.",
+      save_failed: "Shanduko dzako dzebhiri hadzina kukwanisa kuchengetwa.",
+      retry_save: "Edza kuchengeta zvakare",
+    },
 
     no_billing_title: "Hapana kubhadhara",
     no_billing_desc: "Siya kero yekubhadhara isina chinhu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Awa",
     count_input: "Huwandu",
+    edit_add_ons: "Gadzirisa zvekuwedzera",
 
     price_changed: "Mutengo washanduka. mutengo mutsva:",
     offer: "Wana {count}x chinhu ne{percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Sarudza kuponi",
     coupon_code: "Kodhi yekuponi",
     add_coupon: "Wedzera kuponi",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Dzora kurongeka kwekunze",
     address_included: "Govera bhasiketi zvinhu + Kero",
     address_excluded: "Goverana chete zvinhu zvetswanda",
+    shared_cart_title: "Ngoro yawakagovererwa",
+    shared_cart_help: "Ongorora zvigadzirwa izvi uye uzviise mungoro yako kana wagadzirira.",
+    shared_cart_quantity: "Huwandu: {count}",
+    shared_cart_action: "Isa mungoro yangu",
+    shared_cart_added: "Zvinhu zvaiswa mungoro yako",
+    shared_cart_add_failed: "Zvinhu hazvina kukwanisa kuiswa. Ndapota edza zvakare.",
+    shared_cart_unavailable: "Chinongedzo chengoro iyi hachiwanikwe. Kumbira chitoro kuti chikutumire chinongedzo chitsva.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Thenga esitolo",
+    buy_handoff: "Qhubekela esitolo ukuze uqedele ukuthenga kwakho.",
+    open_image: "Vula isithombe somkhiqizo",
+    select_media: "Khetha imidiya {number}",
+    previous_media: "Imidiya edlule",
+    next_media: "Imidiya elandelayo",
+    price_unavailable: "Intengo ayitholakali",
+    price_unavailable_help: "Intengo yalokhu okukhethile ayitholakali. Vula isitolo ukuze ubheke intengo yamanje.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Kubi kakhulu", "Kubi", "Kujwayelekile", "Kuhle", "Kuhle kakhulu"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Inani elikhokhiswayo · {count} {unit}",
+    estimated_total: "Isamba esilinganisiwe",
+    enter_area: "Faka ububanzi nobude",
+    enter_volume: "Faka ububanzi, ubude nokuphakama",
+    check_dimensions: "Hlola izilinganiso ezimakiwe",
+    minimum_size: "Okuncane okukhokhiswayo · {count} {unit}",
+    invalid_dimension: "Faka {range} {unit}",
+    min_dimension: "Okungenani {min} {unit}",
+    max_dimension: "Hhayi ngaphezu kuka-{max} {unit}",
+    size_unavailable: "Lobu bukhulu bungaphandle kwenani elitholakalayo. Hlola izilinganiso.",
+    update_size: "Buyekeza ubukhulu enqoleni",
     waiting_for_availability: "Ilinde ukutholakala",
     inform_me_when_available: "Ulinde lokhu?",
     pay_buy: "Khokha & Thenga",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Ikhodi yeposi / PIN",
     zip_pin_not_available_msg: "Akutholakali kule ndawo!",
     zip_pin_placeholder: "Khetha ikhodi yeposi/PIN...",
+    sales_location: "Uthenga usuka kuphi?",
+    sales_location_country: "Izwe",
+    sales_location_state: "Isifundazwe noma isifunda",
+    sales_location_postal: "Ikhodi yeposi noma i-ZIP",
+    sales_location_use: "Sebenzisa le ndawo",
+    sales_location_saved: "Indawo ikhethiwe",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Izitolo Zami",
       go_to_admin: "Phatha i-{shop_name}",
       exit_from: "Phuma {shop_name}",
+      logout_failed: "Akukwazekanga ukuphuma. Sicela uzame futhi.",
       chips: "{chips} Ama-chips",
     },
     login_to_shop: "Ngena ngemvume Esitolo",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Oda",
 
+    hero: {
+      placed: "Lifakwe ngo-{date}",
+      items: "{count} into | {count} izinto",
+      track: "Landelela iphasela",
+      cancel_countdown: "Isikhathi esisele ngaphambi kokuthi leli oda likhanselwe:",
+      pay: { title: "Qedela inkokhelo yakho", lead: "I-oda lakho lilondoloziwe. Khokha manje bese silithumela kumthengisi." },
+      review: { title: "I-oda litholiwe", lead: "Umthengisi ubuyekeza i-oda lakho futhi uzoliqinisekisa maduze." },
+      confirmed: { title: "I-oda liqinisekisiwe", lead: "Umthengisi uliqinisekisile i-oda lakho futhi uzoqala ukulilungisa." },
+      preparing: { title: "I-oda lakho liyalungiswa", lead: "Umthengisi ulungisa i-oda lakho." },
+      sent: { title: "Lisendleleni eza kuwe", lead: "I-oda lakho selithunyelwe. Lilandelele ngemininingwane yokulandelela engezansi." },
+      pickup: { title: "Selilungele ukulandwa", lead: "I-oda lakho likulindile endaweni yokulanda." },
+      pickup_action: "Imininingwane yokulanda",
+      delivered: {
+        title: "Lilethiwe",
+        lead: "I-oda lakho liphothuliwe. Siyabonga ngokuthenga kwakho.",
+        lead_dated: "I-oda lakho lilethwe ngo-{date}.",
+        lead_return: "Izinto ezifanelekayo zingabuyiselwa kuze kube ngu-{date}.",
+      },
+      cancelled: { title: "I-oda likhanseliwe", lead: "Leli oda likhanseliwe." },
+    },
+
+    credit_notes: {
+      title: "Amanothi ekhredithi",
+      invoice: "I-invoyisi yokuqala",
+      issued: "Ikhishwe ngo-{date}",
+      full: "Imbuyiselo yemali ephelele",
+      partial: "Imbuyiselo yemali eyingxenye",
+      preview: "Buka i-PDF",
+      preview_named: "Buka i-PDF yenothi yekhredithi {number}",
+      download: "Landa i-PDF",
+      download_named: "Landa i-PDF yenothi yekhredithi {number}",
+      unavailable: "Amanothi ekhredithi akwazanga ukulayishwa.",
+      denied: "Amanothi ekhredithi awatholakali ngalokhu kufinyelela kwe-oda.",
+      pdf_unavailable: "Le PDF ayikwazanga ukuvulwa. Zama futhi.",
+      retry: "Zama futhi",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Inkokhelo",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Siyitholile inkokhelo yakho, kodwa ayikabanjwa okwamanje.",
       settle_the_earlier_bill_first: "Qala ukhokhe ibhili yangaphambilini!",
+      total: "Isamba",
+      invoice_pdf: "Landa i-invoyisi (PDF)",
+      details: "Imininingwane yenkokhelo",
+      subscribed: "Okubhaliselwe kuyasebenza",
+      unsubscribed: "Okubhaliselwe kukhanseliwe",
+      not_paid_yet: "Akukakhokhwa",
+      by_subscription: "Ngokubhalisa",
+      portal: "Phatha okubhaliselwe",
+      portal_note: "Umlando wezinkokhelo, izinhlelo zamanje, nezindlela zokukhokha ezilondoloziwe.",
+    },
+    billing: {
+      title: "Imininingwane yokukhokhisa",
+      tax_id: "Inombolo yentela",
+    },
+    chat: {
+      empty: "Unemibuzo ngaleli oda? Thumela umlayezo kumthengisi lapha.",
+      placeholder: "Bhalela umthengisi umlayezo",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Inqubekelaphambili yesevisi",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Izicelo zokubuyisela",
+    },
+    files: {
+      scan_note: "Skena amafayela alandiwe nge-antivirus yakho ngaphambi kokuwavula.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Ukuhoxiswa kwe-oda",
+      withdrawn: "Leli oda lihoxisiwe.",
+      until: "Ungalihoxisa leli oda kuze kube ngu-{date}.",
+      expired: "Isikhathi sokuhoxisa leli oda siphelile.",
+      expired_on: "Isikhathi sokuhoxisa leli oda siphele ngo-{date}.",
+      no_auto_refund:
+        "Imbuyiselo yemali ezenzakalelayo ayisekelwa yile ndlela yokukhokha. Sicela uxhumane nomthengisi.",
+      action: "Hoxisa i-oda",
+      confirm_title: "Qinisekisa ukuhoxiswa kwe-oda",
+      confirm_message:
+        "Lesi senzo sicela imbuyiselo ephelele ezenzakalelayo yemali ekhokhiwe. Uma i-oda lingakathunyelwa, lizokhanselwa ngokuzenzakalelayo.",
+      confirm_check:
+        "Ngiyaqinisekisa ukuthi ngifuna ukuhoxisa leli oda futhi ngicela imbuyiselo yemali ephelele.",
+      confirm_action: "Qinisekisa ukuhoxisa",
+      submitted: "Ukuhoxiswa kwe-oda kuthunyelwe.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Qinisekisa Isiliphu Somkhiqizo",
       confirm_received_info:
         "Chofoza inkinobho yokuqinisekisa uma uthole i-oda. Uma kudingeka, uzokwazi ukuhambisa isicelo uma uthola isiqinisekiso.",
+      confirm_title: "Ulitholile i-oda lakho?",
+      confirm_pickup_title: "Ulilandile i-oda lakho?",
+      confirm_auto: "Uma kungenjalo lizophothulwa ngokuzenzakalelayo {when}.",
       Recipient: "Umamukeli",
       bill: "I-invoyisi",
       name: "Igama",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Isikhathi sokuthumela",
       tracking_code: "Ikhodi yokulandelela",
       tracking_url: "URL yokulandelela",
+      copy: "Kopisha",
+      copied: "Kukopishiwe",
+      track_carrier: "Landelela kuwebhusayithi yenkampani yokuthutha",
+      delivered_on: "Lilethwe ngo-{date}.",
+      picked_up_on: "Lilandwe ngo-{date}.",
+      cancelled_before_ship:
+        "Leli oda likhanselwe ngaphambi kokuthunyelwa. Akukho okuzolethwa.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Izibuyekezo zokuthunyelwa",
+        pickup_title: "Izibuyekezo zokulanda",
+        carrier: "Inkampani yokuthutha",
+        service: "Isevisi yokuthumela",
+        courier: "Isithunywa sesitolo",
+        store: "Ukulethwa yisitolo",
+        call_courier: "Shayela isithunywa",
+        waiting: "Izibuyekezo zokulandelela zizovela lapha uma i-oda selithunyelwe.",
+        waiting_pickup:
+          "Uzobona lapha uma i-oda lakho selilungele ukulandwa.",
+        placed: "I-oda lifakiwe",
+        scheduled: "Ukulanda kwenkampani yokuthutha kuhleliwe",
+        sent_service: "Linikezwe ku-{carrier}",
+        sent_courier: "Linikezwe isithunywa",
+        sent_store: "Lithunyelwe ngu-{seller}",
+        ready: "Selilungele ukulandwa",
+        ready_note: "I-oda lakho likulindile endaweni yokulanda.",
+        transit: "Lisendleleni",
+        transit_service:
+          "Iphasela lakho liphethwe ngu-{carrier}. Izibuyekezo ezintsha zenkampani yokuthutha zizovela lapha.",
+        transit_courier: "U-{carrier} usendleleni ne-oda lakho.",
+        transit_store:
+          "Leli oda lilethwa ngu-{seller} uqobo. Le ndlela ayinakho ukulandelela okubukhoma.",
+        scan: "Isibuyekezo senkampani yokuthutha",
+        cod_paid: "Inkokhelo iqoqwe lapho kulethwa",
+        delivered: "Lilethiwe",
+        delivered_note: "Linikezwe umamukeli",
+        picked_up: "Lilandiwe",
+        picked_up_note: "Lilandwe endaweni yokulanda",
+        returned: "Libuyiselwe kumthengisi",
+        returned_note: "Iphasela labuyiselwa futhi alizange lifike kuwe.",
+        canceled: "Ukuthunyelwa kukhanseliwe",
+        canceled_note: "Lokhu kuthunyelwa kukhanselwe ngumthengisi noma yinkampani yokuthutha.",
+        next_delivery: "Ukulethwa",
+        next_pickup: "Ukulanda",
+      },
 
       notifications: {
         confirm_delivery: "I-oda lakho liqinisekisiwe.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Isiqinisekiso sokwangempela kwempahla",
       return: "Buyela",
+      return_item: "Buyisela into",
+      customized: "Kwenziwe ngokwezifiso",
+      waiting_confirm: "Kulindwe ukuthi umthengisi aqinisekise le nto",
+      returnable_until: "Ingabuyiselwa kuze kube ngu-{date}",
+      return_requested: "Ukubuyisela kuceliwe",
+      view_request: "Buka isicelo",
       table: {
         product: "Igama Lomkhiqizo",
         count: "Bala",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Isifinyezo se-oda",
+    bill_unavailable: "Asikwazanga ukubala isamba sakho.",
+    retry_bill: "Zama futhi",
     title: "Inqola yokuthenga",
     total_price: "Ingqikithi yemali",
     shipping: "Indleko yokuhambisa",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Khetha isifunda sakho sentela",
     },
     same_billing_address: "Ulwazi lokukhokha lufana nolwazi lomamukeli",
+    invoice_recipient: "Umamukeli we-invoyisi",
     same_billing_address_desc:
       "Ikheli lokukhokha liyafana nekheli lokuthumela.",
     custom_billing_info: "Ulwazi oluhlukile lokukhokha",
     custom_billing_info_desc:
       "Ungafaka inombolo yakho yentela bese usetha ikheli elihlukile lokukhokha.",
     basket_empty: "Ubhasikidi awunalutho",
+    browse_products: "Qhubeka uthenga",
     extra_shipping_count: "Uzothola amaphakheji angu-{count}.",
     select_location_error:
       "Thola indawo yokwamukela ukuthunyelwa kumephu bese uchofoza inkomba phakathi nemephu ukuze unqume ikheli eliqondile lomamukeli.",
 
     billing_business_desc: "I-akhawunti yebhizinisi enenombolo yentela.",
     billing_personal_desc: "I-akhawunti yomuntu siqu.",
+    business_vat: {
+      enter_details: "Faka imininingwane yokukhokhisa",
+      street_address: "Ikheli lomgwaqo",
+      number_hint: "Ukuze kuqinisekiswe i-VAT ye-EU, faka isiqalo sezwe.",
+      verification_details:
+        "Ukuqinisekisa kuthumela inombolo yakho ye-VAT nemininingwane yebhizinisi ohlelweni lwe-EU lokwabelana ngolwazi lwe-VAT (VIES).",
+      verify: "Qinisekisa inombolo ye-VAT",
+      complete_details: "Faka igama lebhizinisi elibhalisiwe nekheli eliphelele lokukhokhisa ukuze uqinisekise.",
+      verified: "Inombolo ye-VAT nemininingwane yebhizinisi kuqinisekisiwe. Imithetho evamile yentela iyasebenza kuleli oda.",
+      reverse_charge: "I-VAT iqinisekisiwe. Ukukhokhiswa okuphendukezelwe (reverse charge) kusebenza ezintweni ezifanelekayo kuleli oda.",
+      invalid: "Inombolo ye-VAT ayikwazanga ukuqinisekiswa. Hlola inombolo nezwe. Imithetho evamile yentela iyasebenza.",
+      unavailable: "Ukuqinisekiswa kwe-VAT akutholakali okwesikhashana. Imithetho evamile yentela iyasebenza.",
+      identity_unconfirmed: "I-VIES ayikwazanga ukuqinisekisa le mininingwane yebhizinisi. Hlola igama nekheli lakho elibhalisiwe. Imithetho evamile yentela iyasebenza.",
+      not_eligible: "Leli oda alifaneleki ukuqinisekiswa kwe-VAT ye-EU. Imithetho evamile yentela iyasebenza.",
+      save_failed: "Izinguquko zakho zokukhokhisa azikwazanga ukulondolozwa.",
+      retry_save: "Zama ukulondoloza futhi",
+    },
 
     no_billing_title: "Akukho nkokhelo",
     no_billing_desc: "Shiya ikheli lokukhokha lingenalutho.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "into",
     lead_unit: "Ihora",
     count_input: "Bala",
+    edit_add_ons: "Hlela okwengeziwe",
 
     price_changed: "Intengo isishintshile. intengo entsha:",
     offer: "Thola isaphulelo esingu-{count}x ngo-{percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Khetha ikhuphoni",
     coupon_code: "Ikhodi yekhuphoni",
     add_coupon: "Engeza isigqebhezana",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Buyisa i-oda langaphandle",
     address_included: "Yabelana ngezinto zikabhasikidi + Ikheli",
     address_excluded: "Yabelana ngezinto zikabhasikidi kuphela",
+    shared_cart_title: "Inqola eyabelwe wena",
+    shared_cart_help: "Buyekeza le mikhiqizo bese uyengeza enqoleni yakho uma usulungile.",
+    shared_cart_quantity: "Inani: {count}",
+    shared_cart_action: "Engeza enqoleni yami",
+    shared_cart_added: "Izinto zengeziwe enqoleni yakho",
+    shared_cart_add_failed: "Izinto azikwazanga ukwengezwa. Sicela uzame futhi.",
+    shared_cart_unavailable: "Lesi sixhumanisi senqola asitholakali. Cela isitolo sikuthumelele isixhumanisi esisha.",
   },
 
   /** {@see ProductVariantsView} **/

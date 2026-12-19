@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "په پلورنځي کې یې واخلئ",
+    buy_handoff: "د خپل پېرود بشپړولو لپاره پلورنځي ته لاړ شئ.",
+    open_image: "د محصول انځور پرانیزئ",
+    select_media: "رسنۍ {number} وټاکئ",
+    previous_media: "مخکینۍ رسنۍ",
+    next_media: "بله رسنۍ",
+    price_unavailable: "بیه شتون نه لري",
+    price_unavailable_help: "د دې انتخاب بیه شتون نه لري. د اوسنۍ بیې د لیدو لپاره پلورنځی پرانیزئ.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["ډیر غریب", "غریب", "نورمال", "ښه", "ډیر ښه"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "محاسبه شوې اندازه · {count} {unit}",
+    estimated_total: "اټکلي ټولټال",
+    enter_area: "سور او اوږدوالی ولیکئ",
+    enter_volume: "سور، اوږدوالی او لوړوالی ولیکئ",
+    check_dimensions: "نښه شوي ابعاد وګورئ",
+    minimum_size: "د محاسبې لږترلږه · {count} {unit}",
+    invalid_dimension: "{range} {unit} ولیکئ",
+    min_dimension: "لږترلږه {min} {unit}",
+    max_dimension: "تر ډېره {max} {unit}",
+    size_unavailable: "دا اندازه له شته مقدار څخه بهر ده. ابعاد وګورئ.",
+    update_size: "په کارټ کې اندازه تازه کړئ",
     waiting_for_availability: "د شتون په تمه",
     inform_me_when_available: "د دې لپاره انتظار؟",
     pay_buy: "تادیه او پیرود",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "په دې ځای کې شتون نه لري!",
     zip_pin_placeholder: "د ZIP/PIN کوډ وټاکئ...",
+    sales_location: "له کوم ځای څخه پېرود کوئ؟",
+    sales_location_country: "هېواد",
+    sales_location_state: "ایالت یا سیمه",
+    sales_location_postal: "زیپ یا پوستي کوډ",
+    sales_location_use: "دا ځای وکاروئ",
+    sales_location_saved: "ځای وټاکل شو",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "زما پلورنځي",
       go_to_admin: "د {shop_name} اداره کول",
       exit_from: "لاګ آوټ {shop_name}",
+      logout_failed: "وتل ونه شول. مهرباني وکړئ بیا هڅه وکړئ.",
       chips: "{chips} چپس",
     },
     login_to_shop: "پلورنځي ته ننوتل",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "امر",
 
+    hero: {
+      placed: "په {date} ثبت شو",
+      items: "{count} توکی | {count} توکي",
+      track: "کڅوړه تعقیب کړئ",
+      cancel_countdown: "د دې امر تر لغوه کېدو پاتې وخت:",
+      pay: { title: "خپله تادیه بشپړه کړئ", lead: "ستاسو امر خوندي شو. اوس تادیه وکړئ او موږ به یې پلورونکي ته ولېږو." },
+      review: { title: "امر ترلاسه شو", lead: "پلورونکی ستاسو امر کتل کوي او ډېر ژر به یې تایید کړي." },
+      confirmed: { title: "امر تایید شو", lead: "پلورونکي ستاسو امر تایید کړ او چمتو کول به یې پیل کړي." },
+      preparing: { title: "ستاسو امر چمتو کېږي", lead: "پلورونکی ستاسو امر چمتو کوي." },
+      sent: { title: "تاسو ته په لاره کې دی", lead: "ستاسو امر ولېږل شو. لاندې د تعقیب جزئیاتو له لارې یې تعقیب کړئ." },
+      pickup: { title: "د اخیستو لپاره چمتو", lead: "ستاسو امر د اخیستو په ځای کې ستاسو په تمه دی." },
+      pickup_action: "د اخیستو جزئیات",
+      delivered: {
+        title: "وسپارل شو",
+        lead: "ستاسو امر بشپړ شو. د پېرود مننه.",
+        lead_dated: "ستاسو امر په {date} وسپارل شو.",
+        lead_return: "وړ توکي تر {date} پورې بېرته ورکول کېدای شي.",
+      },
+      cancelled: { title: "امر لغوه شو", lead: "دا امر لغوه شو." },
+    },
+
+    credit_notes: {
+      title: "کریډیټ یادښتونه",
+      invoice: "اصلي بل",
+      issued: "په {date} صادر شو",
+      full: "د پیسو بشپړ ستنول",
+      partial: "د پیسو جزوي ستنول",
+      preview: "PDF وګورئ",
+      preview_named: "د کریډیټ یادښت {number} PDF وګورئ",
+      download: "PDF ښکته کړئ",
+      download_named: "د کریډیټ یادښت {number} PDF ښکته کړئ",
+      unavailable: "کریډیټ یادښتونه بار نه شول.",
+      denied: "د امر په دې لاسرسي سره کریډیټ یادښتونه شتون نه لري.",
+      pdf_unavailable: "دا PDF پرانیستل نه شو. بیا هڅه وکړئ.",
+      retry: "بیا هڅه وکړئ",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "تادیه",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "موږ ستاسو تادیه ترلاسه کړې، خو لا نهايي شوې نه ده.",
       settle_the_earlier_bill_first: "لومړی پخوانی بل تصفیه کړئ!",
+      total: "ټولټال",
+      invoice_pdf: "بل ښکته کړئ (PDF)",
+      details: "د تادیې جزئیات",
+      subscribed: "ګډون فعال دی",
+      unsubscribed: "ګډون لغوه شو",
+      not_paid_yet: "لا تادیه شوی نه دی",
+      by_subscription: "د ګډون له لارې",
+      portal: "ګډون اداره کړئ",
+      portal_note: "د بلونو تاریخچه، اوسني پلانونه او خوندي شوې د تادیې طریقې.",
+    },
+    billing: {
+      title: "د بل جزئیات",
+      tax_id: "د مالیې پېژند شمېره",
+    },
+    chat: {
+      empty: "د دې امر په اړه پوښتنې لرئ؟ دلته پلورونکي ته پیغام ولېږئ.",
+      placeholder: "پلورونکي ته پیغام ولیکئ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "د خدمت پرمختګ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "د راستنولو غوښتنې",
+    },
+    files: {
+      scan_note: "ښکته شوې فایلونه د پرانیستلو مخکې په خپل انټي ویروس سکین کړئ.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "له امر څخه انصراف",
+      withdrawn: "له دې امر څخه انصراف شوی دی.",
+      until: "تاسو تر {date} پورې له دې امر څخه انصراف کولی شئ.",
+      expired: "د دې امر د انصراف موده پای ته رسېدلې ده.",
+      expired_on: "د دې امر د انصراف موده په {date} پای ته ورسېده.",
+      no_auto_refund:
+        "د دې تادیې طریقې لپاره د پیسو اتوماتیک ستنول نه ملاتړ کېږي. مهرباني وکړئ له پلورونکي سره اړیکه ونیسئ.",
+      action: "له امر انصراف وکړئ",
+      confirm_title: "له امر څخه د انصراف تایید",
+      confirm_message:
+        "دا کړنه د ورکړل شوې پیسو د بشپړ او اتوماتیک ستنولو غوښتنه کوي. که امر لا نه وي لېږل شوی، په اتوماتیک ډول به لغوه شي.",
+      confirm_check:
+        "زه تاییدوم چې غواړم له دې امر څخه انصراف وکړم او د پیسو د بشپړ ستنولو غوښتنه وکړم.",
+      confirm_action: "انصراف تایید کړئ",
+      submitted: "له امر څخه د انصراف غوښتنه وسپارل شوه.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "د محصول رسید تایید کړئ",
       confirm_received_info:
         "د تایید تڼۍ کلیک وکړئ که تاسو امر ترلاسه کړ. که اړتیا وي، تاسو به د دې وړتیا ولرئ چې یو راجع کړئ که تاسو تایید ترلاسه کړئ.",
+      confirm_title: "خپل امر مو ترلاسه کړ؟",
+      confirm_pickup_title: "خپل امر مو واخیست؟",
+      confirm_auto: "که نه، په اتوماتیک ډول به {when} بشپړ شي.",
       Recipient: "ترلاسه کوونکی",
       bill: "رسید",
       name: "نوم",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "د لېږدون وخت",
       tracking_code: "د تعقیب کوډ",
       tracking_url: "د URL تعقیب کول",
+      copy: "کاپي کړئ",
+      copied: "کاپي شو",
+      track_carrier: "د لېږد شرکت په سایټ کې تعقیب کړئ",
+      delivered_on: "په {date} وسپارل شو.",
+      picked_up_on: "په {date} واخیستل شو.",
+      cancelled_before_ship:
+        "دا امر د لېږلو مخکې لغوه شو. هېڅ شی به ونه سپارل شي.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "د لېږد تازه معلومات",
+        pickup_title: "د اخیستو تازه معلومات",
+        carrier: "د لېږد شرکت",
+        service: "د لېږد خدمت",
+        courier: "د پلورنځي پیک",
+        store: "د پلورنځي لخوا سپارنه",
+        call_courier: "پیک ته زنګ ووهئ",
+        waiting: "کله چې امر ولېږل شي، د تعقیب تازه معلومات به دلته ښکاره شي.",
+        waiting_pickup:
+          "کله چې مو امر د اخیستو لپاره چمتو شي، دلته به یې وګورئ.",
+        placed: "امر ثبت شو",
+        scheduled: "د لېږد شرکت لخوا د اخیستو وخت وټاکل شو",
+        sent_service: "{carrier} ته وسپارل شو",
+        sent_courier: "پیک ته وسپارل شو",
+        sent_store: "د {seller} لخوا ولېږل شو",
+        ready: "د اخیستو لپاره چمتو",
+        ready_note: "ستاسو امر د اخیستو په ځای کې ستاسو په تمه دی.",
+        transit: "په لاره کې",
+        transit_service:
+          "{carrier} ستاسو کڅوړه وړي. د لېږد شرکت نوي سکینونه به دلته ښکاره شي.",
+        transit_courier: "{carrier} ستاسو د امر سره په لاره کې دی.",
+        transit_store:
+          "{seller} دا امر پخپله سپاري. دا طریقه ژوندی تعقیب نه لري.",
+        scan: "د لېږد شرکت تازه معلومات",
+        cod_paid: "تادیه د سپارلو پر مهال ترلاسه شوه",
+        delivered: "وسپارل شو",
+        delivered_note: "ترلاسه کوونکي ته وسپارل شو",
+        picked_up: "واخیستل شو",
+        picked_up_note: "د اخیستو له ځای څخه واخیستل شو",
+        returned: "پلورونکي ته بېرته ولېږل شو",
+        returned_note: "کڅوړه بېرته ولېږل شوه او تاسو ته ونه رسېده.",
+        canceled: "لېږد لغوه شو",
+        canceled_note: "پلورونکي یا د لېږد شرکت دا لېږد لغوه کړ.",
+        next_delivery: "سپارنه",
+        next_pickup: "اخیستل",
+      },
 
       notifications: {
         confirm_delivery: "ستاسو امر تایید شوی.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "د توکو اصليت تضمین",
       return: "بیرته راګرځي",
+      return_item: "توکی بېرته ورکړئ",
+      customized: "ځانګړی شوی",
+      waiting_confirm: "د دې توکي د تایید لپاره د پلورونکي په تمه",
+      returnable_until: "تر {date} پورې د راستنولو وړ",
+      return_requested: "د راستنولو غوښتنه شوې",
+      view_request: "غوښتنه وګورئ",
       table: {
         product: "د محصول نوم",
         count: "شمېرل",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "د امر لنډیز",
+    bill_unavailable: "موږ ستاسو ټولټال محاسبه نه کړای شو.",
+    retry_bill: "بیا هڅه وکړئ",
     title: "د سودا لاس ګاډی",
     total_price: "جمله پیسی",
     shipping: "د لېږد کرایه",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "د خپل مالیې سیمه وټاکئ",
     },
     same_billing_address: "د بلینګ معلومات د ترلاسه کونکي معلوماتو په څیر",
+    invoice_recipient: "د بل ترلاسه کوونکی",
     same_billing_address_desc:
       "د بل کولو پته د بار وړلو پته سره ورته ده.",
     custom_billing_info: "د بیل کولو مختلف معلومات",
     custom_billing_info_desc:
       "تاسو کولی شئ خپل د مالیې شمیره دننه کړئ او د بل کولو لپاره مختلف پته وټاکئ.",
     basket_empty: "کڅوړه خالي ده",
+    browse_products: "پېرود ته دوام ورکړئ",
     extra_shipping_count: "تاسو به {count} کڅوړې ترلاسه کړئ.",
     select_location_error:
       "په نقشه کې د بار وړلو د رسیدلو ځای ومومئ او د نقشې په مینځ کې په شاخص باندې کلیک وکړئ ترڅو د ترلاسه کونکي دقیق پته معلومه کړئ.",
 
     billing_business_desc: "دا د مالیاتي شمېرې لرونکی سوداګریز حساب دی.",
     billing_personal_desc: "دا یو شخصي حساب دی.",
+    business_vat: {
+      enter_details: "د بل جزئیات ولیکئ",
+      street_address: "د کوڅې پته",
+      number_hint: "د اروپايي اتحادیې د VAT تایید لپاره، د هېواد مختاړی ورسره شامل کړئ.",
+      verification_details:
+        "تایید ستاسو د VAT شمېره او سوداګریز جزئیات د اروپايي اتحادیې د VAT معلوماتو د تبادلې سیسټم (VIES) ته لېږي.",
+      verify: "د VAT شمېره تایید کړئ",
+      complete_details: "د تایید لپاره د خپلې سوداګرۍ ثبت شوی نوم او د بل بشپړه پته ولیکئ.",
+      verified: "د VAT شمېره او سوداګریز جزئیات تایید شول. په دې امر معیاري مالیاتي قواعد پلي کېږي.",
+      reverse_charge: "VAT تایید شو. د دې امر په وړ توکو معکوس چارج پلي کېږي.",
+      invalid: "د VAT شمېره تایید نه شوه. شمېره او هېواد وګورئ. معیاري مالیاتي قواعد پلي کېږي.",
+      unavailable: "د VAT تایید په لنډمهاله توګه شتون نه لري. معیاري مالیاتي قواعد پلي کېږي.",
+      identity_unconfirmed: "VIES دا سوداګریز جزئیات تایید نه کړل. خپل ثبت شوی نوم او پته وګورئ. معیاري مالیاتي قواعد پلي کېږي.",
+      not_eligible: "دا امر د اروپايي اتحادیې د VAT تایید وړ نه دی. معیاري مالیاتي قواعد پلي کېږي.",
+      save_failed: "ستاسو د بل بدلونونه خوندي نه شول.",
+      retry_save: "بیا خوندي کړئ",
+    },
 
     no_billing_title: "هیڅ بلینګ نشته",
     no_billing_desc: "د بل کولو پته خالي پریږدئ.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ساعت",
     count_input: "شمېرل",
+    edit_add_ons: "اضافي انتخابونه سم کړئ",
 
     price_changed: "قیمت بدل شوی دی. نوی قیمت:",
     offer: "{count}x توکي د {percent}% تخفیف ترلاسه کړئ",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "کوپن وټاکئ",
     coupon_code: "د کوپن کوډ",
     add_coupon: "کوپن اضافه کړئ",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "بهرنۍ امر ترلاسه کړئ",
     address_included: "د ټوکر توکي شریک کړئ + پته",
     address_excluded: "یوازې د ټوکر توکي شریک کړئ",
+    shared_cart_title: "ستاسو شریک شوی کارټ",
+    shared_cart_help: "دا محصولات وګورئ او کله چې چمتو یاست خپل کارټ ته یې اضافه کړئ.",
+    shared_cart_quantity: "مقدار: {count}",
+    shared_cart_action: "زما کارټ ته یې اضافه کړئ",
+    shared_cart_added: "توکي ستاسو کارټ ته اضافه شول",
+    shared_cart_add_failed: "توکي اضافه نه شول. مهرباني وکړئ بیا هڅه وکړئ.",
+    shared_cart_unavailable: "د دې کارټ لینک شتون نه لري. له پلورنځي وغواړئ چې تاسو ته نوی لینک ولېږي.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Купи у продавници",
+    buy_handoff: "Наставите у продавницу да бисте завршили куповину.",
+    open_image: "Отвори слику производа",
+    select_media: "Изабери медиј {number}",
+    previous_media: "Претходни медиј",
+    next_media: "Следећи медиј",
+    price_unavailable: "Цена није доступна",
+    price_unavailable_help: "Цена за овај избор није доступна. Отворите продавницу да проверите тренутну цену.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Веома лоше", "Јадно", "Нормално", "Добро", "Одлично"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Обрачунска количина · {count} {unit}",
+    estimated_total: "Процењени укупан износ",
+    enter_area: "Унесите ширину и дужину",
+    enter_volume: "Унесите ширину, дужину и висину",
+    check_dimensions: "Проверите означене димензије",
+    minimum_size: "Минимална обрачунска количина · {count} {unit}",
+    invalid_dimension: "Унесите {range} {unit}",
+    min_dimension: "Најмање {min} {unit}",
+    max_dimension: "Највише {max} {unit}",
+    size_unavailable: "Ова величина је ван доступне количине. Проверите димензије.",
+    update_size: "Ажурирај величину у корпи",
     waiting_for_availability: "Чека се доступност",
     inform_me_when_available: "Чекате ово?",
     pay_buy: "Плати и купи",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN код",
     zip_pin_not_available_msg: "Није доступно на овој локацији!",
     zip_pin_placeholder: "Изаберите ZIP/PIN код...",
+    sales_location: "Одакле купујете?",
+    sales_location_country: "Држава",
+    sales_location_state: "Покрајина или регион",
+    sales_location_postal: "Поштански број",
+    sales_location_use: "Користи ову локацију",
+    sales_location_saved: "Локација изабрана",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Моје продавнице",
       go_to_admin: "Управљајте {shop_name}",
       exit_from: "Одјава {shop_name}",
+      logout_failed: "Одјава није успела. Покушајте поново.",
       chips: "{chips} Чипс",
     },
     login_to_shop: "Пријавите се у продавницу",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ред",
 
+    hero: {
+      placed: "Наручено {date}",
+      items: "{count} артикал | Артикли: {count}",
+      track: "Прати пакет",
+      cancel_countdown: "Преостало време до отказивања ове поруџбине:",
+      pay: { title: "Завршите плаћање", lead: "Ваша поруџбина је сачувана. Платите сада и проследићемо је продавцу." },
+      review: { title: "Поруџбина примљена", lead: "Продавац прегледа вашу поруџбину и ускоро ће је потврдити." },
+      confirmed: { title: "Поруџбина потврђена", lead: "Продавац је потврдио вашу поруџбину и почеће да је припрема." },
+      preparing: { title: "Ваша поруџбина се припрема", lead: "Продавац припрема вашу поруџбину." },
+      sent: { title: "На путу до вас", lead: "Ваша поруџбина је послата. Пратите је помоћу података за праћење испод." },
+      pickup: { title: "Спремно за преузимање", lead: "Ваша поруџбина вас чека на месту преузимања." },
+      pickup_action: "Детаљи преузимања",
+      delivered: {
+        title: "Испоручено",
+        lead: "Ваша поруџбина је завршена. Хвала на куповини.",
+        lead_dated: "Ваша поруџбина је испоручена {date}.",
+        lead_return: "Артикле који се могу вратити можете вратити до {date}.",
+      },
+      cancelled: { title: "Поруџбина отказана", lead: "Ова поруџбина је отказана." },
+    },
+
+    credit_notes: {
+      title: "Књижна одобрења",
+      invoice: "Оригинални рачун",
+      issued: "Издато {date}",
+      full: "Потпуни повраћај новца",
+      partial: "Делимични повраћај новца",
+      preview: "Погледај PDF",
+      preview_named: "Погледај PDF књижног одобрења {number}",
+      download: "Преузми PDF",
+      download_named: "Преузми PDF књижног одобрења {number}",
+      unavailable: "Књижна одобрења није могуће учитати.",
+      denied: "Књижна одобрења нису доступна уз овај приступ поруџбини.",
+      pdf_unavailable: "Овај PDF није могуће отворити. Покушајте поново.",
+      retry: "Покушај поново",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Плаћање",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Примили смо вашу уплату, али још није наплаћена.",
       settle_the_earlier_bill_first: "Прво измирите претходни рачун!",
+      total: "Укупно",
+      invoice_pdf: "Преузми рачун (PDF)",
+      details: "Детаљи плаћања",
+      subscribed: "Претплата активна",
+      unsubscribed: "Претплата отказана",
+      not_paid_yet: "Још није плаћено",
+      by_subscription: "Путем претплате",
+      portal: "Управљај претплатом",
+      portal_note: "Историја наплате, тренутни пакети и сачувани начини плаћања.",
+    },
+    billing: {
+      title: "Подаци за рачун",
+      tax_id: "ПИБ",
+    },
+    chat: {
+      empty: "Имате питања о овој поруџбини? Пошаљите поруку продавцу овде.",
+      placeholder: "Напишите поруку продавцу",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Напредак услуге",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Захтеви за повраћај",
+    },
+    files: {
+      scan_note: "Пре отварања скенирајте преузете датотеке антивирусним програмом.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Одустанак од поруџбине",
+      withdrawn: "Одустали сте од ове поруџбине.",
+      until: "Од ове поруџбине можете одустати до {date}.",
+      expired: "Рок за одустанак од ове поруџбине је истекао.",
+      expired_on: "Рок за одустанак од ове поруџбине истекао је {date}.",
+      no_auto_refund:
+        "Аутоматски повраћај новца није подржан за овај начин плаћања. Обратите се продавцу.",
+      action: "Одустани од поруџбине",
+      confirm_title: "Потврдите одустанак од поруџбине",
+      confirm_message:
+        "Овом радњом тражите потпуни аутоматски повраћај плаћеног износа. Ако поруџбина још није послата, биће аутоматски отказана.",
+      confirm_check:
+        "Потврђујем да желим да одустанем од ове поруџбине и затражим потпуни повраћај новца.",
+      confirm_action: "Потврди одустанак",
+      submitted: "Одустанак од поруџбине је послат.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Потврдите пријем производа",
       confirm_received_info:
         "Кликните на дугме за потврду ако сте примили поруџбину. Ако је потребно, моћи ћете да пошаљете упутницу ако добијете потврду.",
+      confirm_title: "Да ли сте примили поруџбину?",
+      confirm_pickup_title: "Да ли сте преузели поруџбину?",
+      confirm_auto: "У супротном ће се аутоматски завршити {when}.",
       Recipient: "Прималац",
       bill: "Фактура",
       name: "Име",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Време испоруке",
       tracking_code: "Код за праћење",
       tracking_url: "УРЛ за праћење",
+      copy: "Копирај",
+      copied: "Копирано",
+      track_carrier: "Прати на сајту превозника",
+      delivered_on: "Испоручено {date}.",
+      picked_up_on: "Преузето {date}.",
+      cancelled_before_ship:
+        "Ова поруџбина је отказана пре слања. Ништа неће бити испоручено.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Статус пошиљке",
+        pickup_title: "Статус преузимања",
+        carrier: "Послато путем",
+        service: "Курирска служба",
+        courier: "Курир продавнице",
+        store: "Достава продавнице",
+        call_courier: "Позови курира",
+        waiting: "Подаци о праћењу појавиће се овде када поруџбина буде послата.",
+        waiting_pickup:
+          "Овде ћете видети када ваша поруџбина буде спремна за преузимање.",
+        placed: "Поруџбина креирана",
+        scheduled: "Заказано преузимање пошиљке од превозника",
+        sent_service: "Предато превознику {carrier}",
+        sent_courier: "Предато куриру",
+        sent_store: "Послала продавница {seller}",
+        ready: "Спремно за преузимање",
+        ready_note: "Ваша поруџбина вас чека на месту преузимања.",
+        transit: "У транспорту",
+        transit_service:
+          "{carrier} превози ваш пакет. Нова скенирања превозника појавиће се овде.",
+        transit_courier: "{carrier} је на путу са вашом поруџбином.",
+        transit_store:
+          "{seller} ову поруџбину доставља самостално. Овај начин нема праћење уживо.",
+        scan: "Ажурирање превозника",
+        cod_paid: "Наплаћено при испоруци",
+        delivered: "Испоручено",
+        delivered_note: "Предато примаоцу",
+        picked_up: "Преузето",
+        picked_up_note: "Преузето на месту преузимања",
+        returned: "Враћено продавцу",
+        returned_note: "Пакет је враћен и није стигао до вас.",
+        canceled: "Пошиљка отказана",
+        canceled_note: "Продавац или превозник је отказао ову пошиљку.",
+        next_delivery: "Испорука",
+        next_pickup: "Преузимање",
+      },
 
       notifications: {
         confirm_delivery: "Ваша поруџбина је потврђена.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Гаранција оригиналности робе",
       return: "Повратак",
+      return_item: "Врати артикал",
+      customized: "Прилагођено",
+      waiting_confirm: "Чека се да продавац потврди овај артикал",
+      returnable_until: "Повраћај могућ до {date}",
+      return_requested: "Затражен повраћај",
+      view_request: "Погледај захтев",
       table: {
         product: "Назив производа",
         count: "Цоунт",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Преглед поруџбине",
+    bill_unavailable: "Нисмо могли да израчунамо укупан износ.",
+    retry_bill: "Покушај поново",
     title: "Колица за куповину",
     total_price: "Укупан износ",
     shipping: "Трошак отпремања",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Изаберите свој порески регион",
     },
     same_billing_address: "Подаци за обрачун су исти као и подаци о примаоцу",
+    invoice_recipient: "Прималац рачуна",
     same_billing_address_desc:
       "Адреса за обрачун је иста као и адреса за испоруку.",
     custom_billing_info: "Различите информације о обрачуну",
     custom_billing_info_desc:
       "Можете унети свој ПОРЕСКИ број и поставити другу адресу за наплату.",
     basket_empty: "Корпа је празна",
+    browse_products: "Настави куповину",
     extra_shipping_count: "Добићете {count} пакета.",
     select_location_error:
       "Пронађите место пријема пошиљке на мапи и кликните на индикатор у средини карте да бисте утврдили тачну адресу примаоца.",
 
     billing_business_desc: "То је пословни рачун са ПОРЕСКИМ бројем.",
     billing_personal_desc: "То је лични рачун.",
+    business_vat: {
+      enter_details: "Унесите податке за рачун",
+      street_address: "Улица и број",
+      number_hint: "За проверу ПДВ броја у ЕУ наведите префикс државе.",
+      verification_details:
+        "Провером се ваш ПДВ број и подаци о фирми шаљу у систем размене информација о ПДВ-у у ЕУ (VIES).",
+      verify: "Провери ПДВ број",
+      complete_details: "За проверу унесите регистровани назив фирме и потпуну адресу за рачун.",
+      verified: "ПДВ број и подаци о фирми су проверени. На ову поруџбину примењују се стандардна пореска правила.",
+      reverse_charge: "ПДВ број је проверен. На одговарајуће артикле у овој поруџбини примењује се обрнуто обрачунавање ПДВ-а.",
+      invalid: "ПДВ број није могуће потврдити. Проверите број и државу. Примењују се стандардна пореска правила.",
+      unavailable: "Провера ПДВ броја тренутно није доступна. Примењују се стандардна пореска правила.",
+      identity_unconfirmed: "Систем VIES није могао да потврди ове податке о фирми. Проверите регистровани назив и адресу. Примењују се стандардна пореска правила.",
+      not_eligible: "Ова поруџбина не испуњава услове за проверу ПДВ броја у ЕУ. Примењују се стандардна пореска правила.",
+      save_failed: "Измене података за рачун није могуће сачувати.",
+      retry_save: "Поново покушај чување",
+    },
 
     no_billing_title: "Нема наплате",
     no_billing_desc: "Оставите адресу за обрачун празну.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "Икс",
     lead_unit: "Сат",
     count_input: "Цоунт",
+    edit_add_ons: "Уреди додатке",
 
     price_changed: "Цена се променила. Нова ЦЕНА:",
     offer: "Добијте {count}к артикл за {percent}% попуста",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Изабери купон",
     coupon_code: "Код купона",
     add_coupon: "Додај купон",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Преузми спољни налог",
     address_included: "Делите ставке из корпе + Адреса",
     address_excluded: "Делите само ставке из корпе",
+    shared_cart_title: "Ваша подељена корпа",
+    shared_cart_help: "Прегледајте ове производе и додајте их у своју корпу када будете спремни.",
+    shared_cart_quantity: "Количина: {count}",
+    shared_cart_action: "Додај у моју корпу",
+    shared_cart_added: "Артикли су додати у вашу корпу",
+    shared_cart_add_failed: "Артикле није било могуће додати. Покушајте поново.",
+    shared_cart_unavailable: "Овај линк до корпе није доступан. Затражите од продавнице нови линк.",
   },
 
   /** {@see ProductVariantsView} **/

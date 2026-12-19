@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Compra a la botiga",
+    buy_handoff: "Continua a la botiga per completar la compra.",
+    open_image: "Obre la imatge del producte",
+    select_media: "Selecciona l'element multimèdia {number}",
+    previous_media: "Element multimèdia anterior",
+    next_media: "Element multimèdia següent",
+    price_unavailable: "Preu no disponible",
+    price_unavailable_help: "El preu d'aquesta selecció no està disponible. Obre la botiga per consultar el preu actual.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Molt pobre", "Pobre", "Normal", "Bé", "Excel · lent"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Quantitat facturada · {count} {unit}",
+    estimated_total: "Total estimat",
+    enter_area: "Introdueix l'amplada i la llargada",
+    enter_volume: "Introdueix l'amplada, la llargada i l'alçada",
+    check_dimensions: "Revisa les mides marcades",
+    minimum_size: "Mínim facturable · {count} {unit}",
+    invalid_dimension: "Introdueix {range} {unit}",
+    min_dimension: "Com a mínim {min} {unit}",
+    max_dimension: "Com a màxim {max} {unit}",
+    size_unavailable: "Aquesta mida queda fora de la quantitat disponible. Revisa les mides.",
+    update_size: "Actualitza la mida a la cistella",
     waiting_for_availability: "Esperant disponibilitat",
     inform_me_when_available: "Esperant això?",
     pay_buy: "Paga i compra",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Codi postal / PIN",
     zip_pin_not_available_msg: "No disponible en aquesta ubicació!",
     zip_pin_placeholder: "Selecciona el codi postal/PIN...",
+    sales_location: "Des d'on compres?",
+    sales_location_country: "País",
+    sales_location_state: "Estat o regió",
+    sales_location_postal: "Codi postal",
+    sales_location_use: "Utilitza aquesta ubicació",
+    sales_location_saved: "Ubicació seleccionada",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Les meves botigues",
       go_to_admin: "Gestiona {shop_name}",
       exit_from: "Tanca la sessió de {shop_name}",
+      logout_failed: "No s'ha pogut tancar la sessió. Torna-ho a provar.",
       chips: "{chips} Xips",
     },
     login_to_shop: "Inicieu sessió a la botiga",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Ordre",
 
+    hero: {
+      placed: "Feta el {date}",
+      items: "{count} article | {count} articles",
+      track: "Segueix el paquet",
+      cancel_countdown: "Temps restant abans que es cancel·li aquesta comanda:",
+      pay: { title: "Completa el pagament", lead: "La teva comanda s'ha desat. Paga ara i l'enviarem al venedor." },
+      review: { title: "Comanda rebuda", lead: "El venedor està revisant la teva comanda i la confirmarà aviat." },
+      confirmed: { title: "Comanda confirmada", lead: "El venedor ha confirmat la teva comanda i començarà a preparar-la." },
+      preparing: { title: "S'està preparant la teva comanda", lead: "El venedor està preparant la teva comanda." },
+      sent: { title: "De camí cap a tu", lead: "La teva comanda s'ha enviat. Segueix-la amb les dades de seguiment de sota." },
+      pickup: { title: "A punt per recollir", lead: "La teva comanda t'espera al punt de recollida." },
+      pickup_action: "Detalls de la recollida",
+      delivered: {
+        title: "Lliurada",
+        lead: "La teva comanda s'ha completat. Gràcies per la compra.",
+        lead_dated: "La teva comanda es va lliurar el {date}.",
+        lead_return: "Pots retornar els articles aptes fins al {date}.",
+      },
+      cancelled: { title: "Comanda cancel·lada", lead: "Aquesta comanda s'ha cancel·lat." },
+    },
+
+    credit_notes: {
+      title: "Factures rectificatives",
+      invoice: "Factura original",
+      issued: "Emesa el {date}",
+      full: "Reemborsament total",
+      partial: "Reemborsament parcial",
+      preview: "Mostra el PDF",
+      preview_named: "Mostra el PDF de la factura rectificativa {number}",
+      download: "Baixa el PDF",
+      download_named: "Baixa el PDF de la factura rectificativa {number}",
+      unavailable: "No s'han pogut carregar les factures rectificatives.",
+      denied: "Les factures rectificatives no estan disponibles amb aquest accés a la comanda.",
+      pdf_unavailable: "No s'ha pogut obrir aquest PDF. Torna-ho a provar.",
+      retry: "Torna-ho a provar",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Pagament",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Hem rebut el teu pagament, però encara no s’ha capturat.",
       settle_the_earlier_bill_first: "Liquida primer la factura anterior!",
+      total: "Total",
+      invoice_pdf: "Baixa la factura (PDF)",
+      details: "Detalls del pagament",
+      subscribed: "Subscripció activa",
+      unsubscribed: "Subscripció cancel·lada",
+      not_paid_yet: "Encara no s'ha pagat",
+      by_subscription: "Per subscripció",
+      portal: "Gestiona la subscripció",
+      portal_note: "Historial de facturació, plans actuals i mètodes de pagament desats.",
+    },
+    billing: {
+      title: "Dades de facturació",
+      tax_id: "NIF",
+    },
+    chat: {
+      empty: "Tens preguntes sobre aquesta comanda? Escriu al venedor aquí.",
+      placeholder: "Escriu un missatge al venedor",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Progrés del servei",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Sol·licituds de devolució",
+    },
+    files: {
+      scan_note: "Analitza els fitxers baixats amb l'antivirus abans d'obrir-los.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Desistiment de la comanda",
+      withdrawn: "S'ha desistit d'aquesta comanda.",
+      until: "Pots desistir d'aquesta comanda fins al {date}.",
+      expired: "El termini de desistiment d'aquesta comanda ha vençut.",
+      expired_on: "El termini de desistiment d'aquesta comanda va acabar el {date}.",
+      no_auto_refund:
+        "Aquest mètode de pagament no admet el reemborsament automàtic. Contacta amb el venedor.",
+      action: "Desisteix de la comanda",
+      confirm_title: "Confirma el desistiment de la comanda",
+      confirm_message:
+        "Aquesta acció sol·licita el reemborsament automàtic complet de l'import pagat. Si la comanda encara no s'ha enviat, es cancel·larà automàticament.",
+      confirm_check:
+        "Confirmo que vull desistir d'aquesta comanda i sol·licitar el reemborsament complet.",
+      confirm_action: "Confirma el desistiment",
+      submitted: "S'ha enviat el desistiment de la comanda.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Confirmeu la recepció del producte",
       confirm_received_info:
         "Feu clic al botó de confirmació si heu rebut la comanda. Si és necessari, podreu enviar una referència si rebeu una confirmació.",
+      confirm_title: "Has rebut la comanda?",
+      confirm_pickup_title: "Has recollit la comanda?",
+      confirm_auto: "Si no, es completarà automàticament {when}.",
       Recipient: "Destinatari",
       bill: "Factura",
       name: "Nom",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Hora d'entrega",
       tracking_code: "Codi de seguiment",
       tracking_url: "URL de seguiment",
+      copy: "Copia",
+      copied: "Copiat",
+      track_carrier: "Segueix-lo al web del transportista",
+      delivered_on: "Lliurada el {date}.",
+      picked_up_on: "Recollida el {date}.",
+      cancelled_before_ship:
+        "Aquesta comanda es va cancel·lar abans de l'enviament. No es lliurarà res.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Novetats de l'enviament",
+        pickup_title: "Novetats de la recollida",
+        carrier: "Enviat amb",
+        service: "Servei d'enviament",
+        courier: "Missatger de la botiga",
+        store: "Lliurament de la botiga",
+        call_courier: "Truca al missatger",
+        waiting: "Les novetats de seguiment apareixeran aquí quan s'enviï la comanda.",
+        waiting_pickup:
+          "Aquí veuràs quan la comanda estigui a punt per recollir.",
+        placed: "Comanda feta",
+        scheduled: "Recollida del transportista programada",
+        sent_service: "Lliurat a {carrier}",
+        sent_courier: "Lliurat al missatger",
+        sent_store: "Enviat per {seller}",
+        ready: "A punt per recollir",
+        ready_note: "La teva comanda t'espera al punt de recollida.",
+        transit: "En trànsit",
+        transit_service:
+          "{carrier} transporta el teu paquet. Els nous escanejos del transportista apareixeran aquí.",
+        transit_courier: "{carrier} és de camí amb la teva comanda.",
+        transit_store:
+          "{seller} lliura aquesta comanda directament. Aquest mètode no té seguiment en temps real.",
+        scan: "Novetat del transportista",
+        cod_paid: "Pagament cobrat al lliurament",
+        delivered: "Lliurat",
+        delivered_note: "Lliurat al destinatari",
+        picked_up: "Recollit",
+        picked_up_note: "Recollit al punt de recollida",
+        returned: "Retornat al venedor",
+        returned_note: "El paquet es va retornar i no t'ha arribat.",
+        canceled: "Enviament cancel·lat",
+        canceled_note: "El venedor o el transportista han cancel·lat aquest enviament.",
+        next_delivery: "Lliurament",
+        next_pickup: "Recollida",
+      },
 
       notifications: {
         confirm_delivery: "La teva comanda està confirmada.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garantia d'originalitat de la mercaderia",
       return: "Tornar",
+      return_item: "Retorna l'article",
+      customized: "Personalitzat",
+      waiting_confirm: "Esperant que el venedor confirmi aquest article",
+      returnable_until: "Es pot retornar fins al {date}",
+      return_requested: "Devolució sol·licitada",
+      view_request: "Mostra la sol·licitud",
       table: {
         product: "nom del producte",
         count: "Compte",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Resum de la comanda",
+    bill_unavailable: "No hem pogut calcular el total.",
+    retry_bill: "Torna-ho a provar",
     title: "Carret de compra",
     total_price: "Suma total",
     shipping: "Despeses d'enviament",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Seleccioneu la vostra regió fiscal",
     },
     same_billing_address: "La informació de facturació és la mateixa que la del destinatari",
+    invoice_recipient: "Destinatari de la factura",
     same_billing_address_desc:
       "L'adreça de facturació és la mateixa que l'adreça d'enviament.",
     custom_billing_info: "Informació de facturació diferent",
     custom_billing_info_desc:
       "Podeu introduir el vostre número fiscal i establir una adreça diferent per a la facturació.",
     basket_empty: "La cistella està buida",
+    browse_products: "Continua comprant",
     extra_shipping_count: "Rebràs {count} paquets.",
     select_location_error:
       "Cerqueu el lloc de recepció de l'enviament al mapa i feu clic a l'indicador que hi ha al mig del mapa per determinar l'adreça exacta del destinatari.",
 
     billing_business_desc: "És un compte d'empresa amb un número fiscal.",
     billing_personal_desc: "És un compte personal.",
+    business_vat: {
+      enter_details: "Introdueix les dades de facturació",
+      street_address: "Adreça",
+      number_hint: "Per a la verificació de l'IVA de la UE, inclou el prefix del país.",
+      verification_details:
+        "En verificar-lo, s'envien el teu número d'IVA i les dades de l'empresa al sistema d'intercanvi d'informació sobre l'IVA de la UE (VIES).",
+      verify: "Verifica el número d'IVA",
+      complete_details: "Introdueix el nom registrat de l'empresa i l'adreça de facturació completa per verificar-lo.",
+      verified: "Número d'IVA i dades de l'empresa verificats. S'apliquen les normes fiscals habituals a aquesta comanda.",
+      reverse_charge: "IVA verificat. S'aplica la inversió del subjecte passiu als articles aptes d'aquesta comanda.",
+      invalid: "No s'ha pogut validar el número d'IVA. Revisa el número i el país. S'apliquen les normes fiscals habituals.",
+      unavailable: "La verificació de l'IVA no està disponible temporalment. S'apliquen les normes fiscals habituals.",
+      identity_unconfirmed: "VIES no ha pogut confirmar aquestes dades de l'empresa. Revisa el nom i l'adreça registrats. S'apliquen les normes fiscals habituals.",
+      not_eligible: "Aquesta comanda no és apta per a la verificació de l'IVA de la UE. S'apliquen les normes fiscals habituals.",
+      save_failed: "No s'han pogut desar els canvis de facturació.",
+      retry_save: "Torna a desar",
+    },
 
     no_billing_title: "Sense facturació",
     no_billing_desc: "Deixa l'adreça de facturació buida.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Hores",
     count_input: "Compte",
+    edit_add_ons: "Edita els complements",
 
     price_changed: "El preu ha canviat. nou preu:",
     offer: "Aconsegueix {count}x articles amb un {percent}% de descompte",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Tria un cupó",
     coupon_code: "Codi de cupó",
     add_coupon: "Afegeix el cupó",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Recuperar l'ordre extern",
     address_included: "Comparteix articles de cistella + Adreça",
     address_excluded: "Comparteix només articles de la cistella",
+    shared_cart_title: "La teva cistella compartida",
+    shared_cart_help: "Revisa aquests productes i afegeix-los a la teva cistella quan vulguis.",
+    shared_cart_quantity: "Quantitat: {count}",
+    shared_cart_action: "Afegeix a la meva cistella",
+    shared_cart_added: "Articles afegits a la cistella",
+    shared_cart_add_failed: "No s'han pogut afegir els articles. Torna-ho a provar.",
+    shared_cart_unavailable: "Aquest enllaç de cistella no està disponible. Demana a la botiga que t'enviï un enllaç nou.",
   },
 
   /** {@see ProductVariantsView} **/

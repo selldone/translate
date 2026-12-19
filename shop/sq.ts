@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Bli në dyqan",
+    buy_handoff: "Vazhdoni te dyqani për të përfunduar blerjen.",
+    open_image: "Hap imazhin e produktit",
+    select_media: "Zgjidh median {number}",
+    previous_media: "Media e mëparshme",
+    next_media: "Media tjetër",
+    price_unavailable: "Çmimi nuk është i disponueshëm",
+    price_unavailable_help: "Çmimi për këtë zgjedhje nuk është i disponueshëm. Hapni dyqanin për të parë çmimin aktual.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Shumë të varfër", "I varfër", "Normale", "Mirë", "I shkëlqyer"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Sasia e faturuar · {count} {unit}",
+    estimated_total: "Totali i vlerësuar",
+    enter_area: "Vendosni gjerësinë dhe gjatësinë",
+    enter_volume: "Vendosni gjerësinë, gjatësinë dhe lartësinë",
+    check_dimensions: "Kontrolloni përmasat e shënuara",
+    minimum_size: "Minimumi i faturimit · {count} {unit}",
+    invalid_dimension: "Vendosni {range} {unit}",
+    min_dimension: "Të paktën {min} {unit}",
+    max_dimension: "Më së shumti {max} {unit}",
+    size_unavailable: "Kjo masë është jashtë sasisë së disponueshme. Kontrolloni përmasat.",
+    update_size: "Përditëso masën në shportë",
     waiting_for_availability: "Në pritje të disponueshmërisë",
     inform_me_when_available: "Duke pritur për këtë?",
     pay_buy: "Paguaj & Bli",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kodi ZIP / PIN",
     zip_pin_not_available_msg: "Nuk është i disponueshëm në këtë vendndodhje!",
     zip_pin_placeholder: "Zgjidh kodin ZIP/PIN...",
+    sales_location: "Nga po blini?",
+    sales_location_country: "Vendi",
+    sales_location_state: "Shteti ose rajoni",
+    sales_location_postal: "Kodi postar",
+    sales_location_use: "Përdor këtë vendndodhje",
+    sales_location_saved: "Vendndodhja u zgjodh",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Dyqanet e Mia",
       go_to_admin: "Menaxho {shop_name}",
       exit_from: "Dil nga {shop_name}",
+      logout_failed: "Dalja nuk u krye. Provoni përsëri.",
       chips: "{chips} Patate të skuqura",
     },
     login_to_shop: "Hyr në dyqan",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Rendit",
 
+    hero: {
+      placed: "Porositur më {date}",
+      items: "{count} artikull | {count} artikuj",
+      track: "Ndiq paketën",
+      cancel_countdown: "Koha e mbetur para se kjo porosi të anulohet:",
+      pay: { title: "Përfundoni pagesën", lead: "Porosia juaj u ruajt. Paguani tani dhe ne do t’ia dërgojmë shitësit." },
+      review: { title: "Porosia u mor", lead: "Shitësi po e shqyrton porosinë tuaj dhe do ta konfirmojë së shpejti." },
+      confirmed: { title: "Porosia u konfirmua", lead: "Shitësi e konfirmoi porosinë tuaj dhe do të fillojë ta përgatisë." },
+      preparing: { title: "Porosia juaj po përgatitet", lead: "Shitësi po e përgatit porosinë tuaj." },
+      sent: { title: "Në rrugë drejt jush", lead: "Porosia juaj u dërgua. Ndiqeni me të dhënat e gjurmimit më poshtë." },
+      pickup: { title: "Gati për t’u marrë", lead: "Porosia juaj ju pret në pikën e marrjes." },
+      pickup_action: "Detajet e marrjes",
+      delivered: {
+        title: "U dorëzua",
+        lead: "Porosia juaj përfundoi. Faleminderit për blerjen.",
+        lead_dated: "Porosia juaj u dorëzua më {date}.",
+        lead_return: "Artikujt e përshtatshëm mund të kthehen deri më {date}.",
+      },
+      cancelled: { title: "Porosia u anulua", lead: "Kjo porosi u anulua." },
+    },
+
+    credit_notes: {
+      title: "Notat e kreditit",
+      invoice: "Fatura origjinale",
+      issued: "Lëshuar më {date}",
+      full: "Rimbursim i plotë",
+      partial: "Rimbursim i pjesshëm",
+      preview: "Shiko PDF-në",
+      preview_named: "Shiko PDF-në e notës së kreditit {number}",
+      download: "Shkarko PDF-në",
+      download_named: "Shkarko PDF-në e notës së kreditit {number}",
+      unavailable: "Notat e kreditit nuk u ngarkuan.",
+      denied: "Notat e kreditit nuk janë të disponueshme me këtë qasje në porosi.",
+      pdf_unavailable: "Ky PDF nuk u hap. Provoni përsëri.",
+      retry: "Riprovo",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Pagesa",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "E kemi marrë pagesën tuaj, por ajo ende nuk është kapur.",
       settle_the_earlier_bill_first: "Shlyeni fillimisht faturën e mëparshme!",
+      total: "Totali",
+      invoice_pdf: "Shkarko faturën (PDF)",
+      details: "Detajet e pagesës",
+      subscribed: "Abonimi aktiv",
+      unsubscribed: "Abonimi u anulua",
+      not_paid_yet: "Ende i papaguar",
+      by_subscription: "Me abonim",
+      portal: "Menaxho abonimin",
+      portal_note: "Historiku i faturimit, planet aktuale dhe mënyrat e ruajtura të pagesës.",
+    },
+    billing: {
+      title: "Të dhënat e faturimit",
+      tax_id: "Numri tatimor",
+    },
+    chat: {
+      empty: "Keni pyetje për këtë porosi? Shkruajini shitësit këtu.",
+      placeholder: "Shkruani një mesazh për shitësin",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ecuria e shërbimit",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Kërkesat për kthim",
+    },
+    files: {
+      scan_note: "Skanoni skedarët e shkarkuar me antivirus para se t’i hapni.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Tërheqja nga porosia",
+      withdrawn: "Jeni tërhequr nga kjo porosi.",
+      until: "Mund të tërhiqeni nga kjo porosi deri më {date}.",
+      expired: "Afati i tërheqjes për këtë porosi ka skaduar.",
+      expired_on: "Afati i tërheqjes për këtë porosi përfundoi më {date}.",
+      no_auto_refund:
+        "Rimbursimi automatik nuk mbështetet për këtë mënyrë pagese. Ju lutemi kontaktoni shitësin.",
+      action: "Tërhiqu nga porosia",
+      confirm_title: "Konfirmoni tërheqjen nga porosia",
+      confirm_message:
+        "Ky veprim kërkon rimbursim të plotë automatik të shumës së paguar. Nëse porosia nuk është dërguar, ajo do të anulohet automatikisht.",
+      confirm_check:
+        "Konfirmoj se dua të tërhiqem nga kjo porosi dhe kërkoj rimbursim të plotë.",
+      confirm_action: "Konfirmo tërheqjen",
+      submitted: "Kërkesa për tërheqje nga porosia u dërgua.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Konfirmo marrjen e produktit",
       confirm_received_info:
         "Klikoni butonin e konfirmimit nëse keni marrë porosinë. Nëse është e nevojshme, do të jeni në gjendje të paraqisni një referim nëse merrni konfirmim.",
+      confirm_title: "E morët porosinë?",
+      confirm_pickup_title: "E morët porosinë në pikën e marrjes?",
+      confirm_auto: "Përndryshe, ajo përfundon automatikisht {when}.",
       Recipient: "Marrësi",
       bill: "Fatura",
       name: "Emri",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Koha e dërgimit",
       tracking_code: "Kodi i ndjekjes",
       tracking_url: "Ndjekja e URL-së",
+      copy: "Kopjo",
+      copied: "U kopjua",
+      track_carrier: "Ndiqe në faqen e transportuesit",
+      delivered_on: "U dorëzua më {date}.",
+      picked_up_on: "U mor më {date}.",
+      cancelled_before_ship:
+        "Kjo porosi u anulua para se të dërgohej. Asgjë nuk do të dorëzohet.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Përditësimet e dërgesës",
+        pickup_title: "Përditësimet e marrjes",
+        carrier: "Dërguar me",
+        service: "Shërbimi i transportit",
+        courier: "Korrieri i dyqanit",
+        store: "Dorëzim nga dyqani",
+        call_courier: "Telefono korrierin",
+        waiting: "Përditësimet e gjurmimit shfaqen këtu sapo porosia të dërgohet.",
+        waiting_pickup:
+          "Këtu do të shihni kur porosia juaj të jetë gati për t’u marrë.",
+        placed: "Porosia u bë",
+        scheduled: "Marrja nga transportuesi u planifikua",
+        sent_service: "Iu dorëzua {carrier}",
+        sent_courier: "Iu dorëzua korrierit",
+        sent_store: "Dërguar nga {seller}",
+        ready: "Gati për t’u marrë",
+        ready_note: "Porosia juaj ju pret në pikën e marrjes.",
+        transit: "Në tranzit",
+        transit_service:
+          "{carrier} po e transporton paketën tuaj. Skanimet e reja të transportuesit shfaqen këtu.",
+        transit_courier: "{carrier} është në rrugë me porosinë tuaj.",
+        transit_store:
+          "{seller} e dorëzon vetë këtë porosi. Kjo metodë nuk ka gjurmim në kohë reale.",
+        scan: "Përditësim nga transportuesi",
+        cod_paid: "Pagesa u arkëtua në dorëzim",
+        delivered: "U dorëzua",
+        delivered_note: "Iu dorëzua marrësit",
+        picked_up: "U mor",
+        picked_up_note: "U mor në pikën e marrjes",
+        returned: "U kthye te shitësi",
+        returned_note: "Paketa u kthye mbrapsht dhe nuk arriti te ju.",
+        canceled: "Dërgesa u anulua",
+        canceled_note: "Shitësi ose transportuesi e anuloi këtë dërgesë.",
+        next_delivery: "Dorëzimi",
+        next_pickup: "Marrja",
+      },
 
       notifications: {
         confirm_delivery: "Porosia juaj është konfirmuar.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garancia e origjinalitetit të mallrave",
       return: "Kthimi",
+      return_item: "Kthe artikullin",
+      customized: "I personalizuar",
+      waiting_confirm: "Në pritje të konfirmimit të shitësit për këtë artikull",
+      returnable_until: "Mund të kthehet deri më {date}",
+      return_requested: "Kthimi u kërkua",
+      view_request: "Shiko kërkesën",
       table: {
         product: "Emri i produktit",
         count: "Numëroni",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Përmbledhja e porosisë",
+    bill_unavailable: "Nuk mundëm ta llogaritnim totalin tuaj.",
+    retry_bill: "Provo përsëri",
     title: "Karroca e blerjeve",
     total_price: "Shuma totale",
     shipping: "Kostoja e transportit",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Zgjidhni rajonin tuaj tatimor",
     },
     same_billing_address: "Informacioni i faturimit është i njëjtë me informacionin e marrësit",
+    invoice_recipient: "Marrësi i faturës",
     same_billing_address_desc:
       "Adresa e faturimit është e njëjtë me adresën e transportit.",
     custom_billing_info: "Informacione të ndryshme faturimi",
     custom_billing_info_desc:
       "Mund të vendosni numrin tuaj tatimor dhe të caktoni një adresë tjetër për faturim.",
     basket_empty: "Shporta është bosh",
+    browse_products: "Vazhdo blerjet",
     extra_shipping_count: "Do të merrni {count} paketa.",
     select_location_error:
       "Gjeni vendin e marrjes së dërgesës në hartë dhe klikoni në treguesin në mes të hartës për të përcaktuar adresën e saktë të marrësit.",
 
     billing_business_desc: "Është një llogari biznesi me numër tatimor.",
     billing_personal_desc: "Është një llogari personale.",
+    business_vat: {
+      enter_details: "Vendosni të dhënat e faturimit",
+      street_address: "Adresa e rrugës",
+      number_hint: "Për verifikimin e numrit të TVSH-së në BE, përfshini prefiksin e vendit.",
+      verification_details:
+        "Verifikimi dërgon numrin tuaj të TVSH-së dhe të dhënat e biznesit në Sistemin e Shkëmbimit të Informacionit për TVSH-në (VIES) të BE-së.",
+      verify: "Verifiko numrin e TVSH-së",
+      complete_details: "Për verifikim, vendosni emrin e regjistruar të biznesit dhe adresën e plotë të faturimit.",
+      verified: "Numri i TVSH-së dhe të dhënat e biznesit u verifikuan. Për këtë porosi zbatohen rregullat standarde tatimore.",
+      reverse_charge: "TVSH-ja u verifikua. Për artikujt e përshtatshëm në këtë porosi zbatohet autongarkesa e TVSH-së.",
+      invalid: "Numri i TVSH-së nuk u vërtetua. Kontrolloni numrin dhe vendin. Zbatohen rregullat standarde tatimore.",
+      unavailable: "Verifikimi i TVSH-së është përkohësisht i padisponueshëm. Zbatohen rregullat standarde tatimore.",
+      identity_unconfirmed: "VIES nuk mundi t’i konfirmonte këto të dhëna biznesi. Kontrolloni emrin dhe adresën e regjistruar. Zbatohen rregullat standarde tatimore.",
+      not_eligible: "Kjo porosi nuk kualifikohet për verifikimin e TVSH-së në BE. Zbatohen rregullat standarde tatimore.",
+      save_failed: "Ndryshimet e faturimit nuk u ruajtën.",
+      retry_save: "Riprovo ruajtjen",
+    },
 
     no_billing_title: "Nuk ka faturim",
     no_billing_desc: "Lëreni adresën e faturimit bosh.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Ora",
     count_input: "Numëroni",
+    edit_add_ons: "Ndrysho shtesat",
 
     price_changed: "Çmimi ka ndryshuar. çmim i ri:",
     offer: "Merr {count}x artikull me {percent}% ulje",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Zgjidh kuponin",
     coupon_code: "Kodi kupon",
     add_coupon: "Shto kupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Merr porosinë e jashtme",
     address_included: "Ndani artikujt e shportës + Adresën",
     address_excluded: "Ndani vetëm artikujt e shportës",
+    shared_cart_title: "Shporta juaj e ndarë",
+    shared_cart_help: "Shqyrtoni këto produkte dhe shtojini në shportën tuaj kur të jeni gati.",
+    shared_cart_quantity: "Sasia: {count}",
+    shared_cart_action: "Shto në shportën time",
+    shared_cart_added: "Artikujt u shtuan në shportën tuaj",
+    shared_cart_add_failed: "Artikujt nuk u shtuan. Provoni përsëri.",
+    shared_cart_unavailable: "Kjo lidhje shporte nuk është e disponueshme. Kërkojini dyqanit t’ju dërgojë një lidhje të re.",
   },
 
   /** {@see ProductVariantsView} **/

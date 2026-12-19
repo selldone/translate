@@ -176,6 +176,7 @@ return_in_days: "Droit de retour de {days} jours",
 - If a key exists in English but is missing in your language, add it in the same place and translate the value.
 - Do not delete extra keys; mention them in your pull request instead.
 - Write natural, concise UI text for a commerce dashboard and storefront. Avoid literal word-by-word translation.
+- Storefront text (`shop` and the storefront sections of `global`) must exist in every language. Run `npm test` before opening a pull request; it lists any key a language file is missing.
 
 ## Supported languages
 

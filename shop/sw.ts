@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Nunua dukani",
+    buy_handoff: "Endelea dukani ili kukamilisha ununuzi wako.",
+    open_image: "Fungua picha ya bidhaa",
+    select_media: "Chagua midia {number}",
+    previous_media: "Midia iliyotangulia",
+    next_media: "Midia inayofuata",
+    price_unavailable: "Bei haipatikani",
+    price_unavailable_help: "Bei ya chaguo hili haipatikani. Fungua duka ili kuangalia bei ya sasa.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Maskini sana", "Maskini", "Kawaida", "Nzuri", "Bora kabisa"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Kiasi kinachotozwa · {count} {unit}",
+    estimated_total: "Jumla inayokadiriwa",
+    enter_area: "Weka upana na urefu",
+    enter_volume: "Weka upana, urefu na kimo",
+    check_dimensions: "Angalia vipimo vilivyowekwa alama",
+    minimum_size: "Kiwango cha chini cha kutozwa · {count} {unit}",
+    invalid_dimension: "Weka {range} {unit}",
+    min_dimension: "Angalau {min} {unit}",
+    max_dimension: "Isizidi {max} {unit}",
+    size_unavailable: "Ukubwa huu uko nje ya kiasi kinachopatikana. Angalia vipimo.",
+    update_size: "Sasisha ukubwa kwenye kikapu",
     waiting_for_availability: "Inasubiri upatikanaji",
     inform_me_when_available: "Unasubiri hili?",
     pay_buy: "Lipa na Ununue",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Msimbo wa ZIP / PIN",
     zip_pin_not_available_msg: "Haipatikani katika eneo hili!",
     zip_pin_placeholder: "Chagua msimbo wa ZIP/PIN...",
+    sales_location: "Unanunua ukiwa wapi?",
+    sales_location_country: "Nchi",
+    sales_location_state: "Jimbo au mkoa",
+    sales_location_postal: "Msimbo wa posta au ZIP",
+    sales_location_use: "Tumia eneo hili",
+    sales_location_saved: "Eneo limechaguliwa",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Maduka Yangu",
       go_to_admin: "Dhibiti {shop_name}",
       exit_from: "Ondoka kwa {shop_name}",
+      logout_failed: "Imeshindikana kutoka. Tafadhali jaribu tena.",
       chips: "{chips} sarafu",
     },
     login_to_shop: "Ingia kwenye Hifadhi",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Agizo",
 
+    hero: {
+      placed: "Liliwekwa {date}",
+      items: "Bidhaa {count} | Bidhaa {count}",
+      track: "Fuatilia kifurushi",
+      cancel_countdown: "Muda uliobaki kabla agizo hili halijaghairiwa:",
+      pay: { title: "Kamilisha malipo yako", lead: "Agizo lako limehifadhiwa. Lipa sasa nasi tutalituma kwa muuzaji." },
+      review: { title: "Agizo limepokelewa", lead: "Muuzaji anakagua agizo lako na atalithibitisha hivi karibuni." },
+      confirmed: { title: "Agizo limethibitishwa", lead: "Muuzaji amethibitisha agizo lako na ataanza kuliandaa." },
+      preparing: { title: "Agizo lako linaandaliwa", lead: "Muuzaji anaandaa agizo lako." },
+      sent: { title: "Liko njiani kuja kwako", lead: "Agizo lako limesafirishwa. Lifuatilie kwa maelezo ya ufuatiliaji yaliyo hapa chini." },
+      pickup: { title: "Tayari kuchukuliwa", lead: "Agizo lako linakusubiri kwenye kituo cha kuchukulia." },
+      pickup_action: "Maelezo ya kuchukua",
+      delivered: {
+        title: "Limewasilishwa",
+        lead: "Agizo lako limekamilika. Asante kwa ununuzi wako.",
+        lead_dated: "Agizo lako liliwasilishwa {date}.",
+        lead_return: "Bidhaa zinazostahiki zinaweza kurejeshwa hadi {date}.",
+      },
+      cancelled: { title: "Agizo limeghairiwa", lead: "Agizo hili lilighairiwa." },
+    },
+
+    credit_notes: {
+      title: "Hati za mkopo",
+      invoice: "Ankara ya awali",
+      issued: "Ilitolewa {date}",
+      full: "Marejesho kamili ya pesa",
+      partial: "Marejesho ya sehemu ya pesa",
+      preview: "Tazama PDF",
+      preview_named: "Tazama PDF ya hati ya mkopo {number}",
+      download: "Pakua PDF",
+      download_named: "Pakua PDF ya hati ya mkopo {number}",
+      unavailable: "Hati za mkopo hazikuweza kupakiwa.",
+      denied: "Hati za mkopo hazipatikani kwa ufikiaji huu wa agizo.",
+      pdf_unavailable: "PDF hii haikuweza kufunguliwa. Jaribu tena.",
+      retry: "Jaribu tena",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Malipo",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Tumepokea malipo yako, lakini bado hayajathibitishwa.",
       settle_the_earlier_bill_first: "Lipa bili ya awali kwanza!",
+      total: "Jumla",
+      invoice_pdf: "Pakua ankara (PDF)",
+      details: "Maelezo ya malipo",
+      subscribed: "Usajili unatumika",
+      unsubscribed: "Usajili umeghairiwa",
+      not_paid_yet: "Bado haijalipwa",
+      by_subscription: "Kwa usajili",
+      portal: "Dhibiti usajili",
+      portal_note: "Historia ya malipo, mipango ya sasa na njia za malipo zilizohifadhiwa.",
+    },
+    billing: {
+      title: "Maelezo ya bili",
+      tax_id: "Nambari ya kodi",
+    },
+    chat: {
+      empty: "Una maswali kuhusu agizo hili? Mtumie muuzaji ujumbe hapa.",
+      placeholder: "Andika ujumbe kwa muuzaji",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Maendeleo ya huduma",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Maombi ya kurejesha",
+    },
+    files: {
+      scan_note: "Changanua faili zilizopakuliwa kwa kingavirusi chako kabla ya kuzifungua.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Kujitoa kwenye agizo",
+      withdrawn: "Umejitoa kwenye agizo hili.",
+      until: "Unaweza kujitoa kwenye agizo hili hadi {date}.",
+      expired: "Muda wa kujitoa kwenye agizo hili umekwisha.",
+      expired_on: "Muda wa kujitoa kwenye agizo hili ulikwisha {date}.",
+      no_auto_refund:
+        "Urejeshaji wa pesa kiotomatiki hautumiki kwa njia hii ya malipo. Tafadhali wasiliana na muuzaji.",
+      action: "Jitoe kwenye agizo",
+      confirm_title: "Thibitisha kujitoa kwenye agizo",
+      confirm_message:
+        "Hatua hii inaomba urejeshaji kamili wa pesa kiotomatiki kwa kiasi kilicholipwa. Ikiwa agizo bado halijatumwa, litaghairiwa kiotomatiki.",
+      confirm_check:
+        "Ninathibitisha kuwa nataka kujitoa kwenye agizo hili na kuomba kurejeshewa pesa zote.",
+      confirm_action: "Thibitisha kujitoa",
+      submitted: "Ombi la kujitoa kwenye agizo limewasilishwa.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Thibitisha Risiti ya Bidhaa",
       confirm_received_info:
         "Bonyeza kitufe cha uthibitisho ikiwa umepokea agizo. Ikihitajika, utaweza kuwasilisha rufaa ukipokea uthibitisho.",
+      confirm_title: "Umepokea agizo lako?",
+      confirm_pickup_title: "Umechukua agizo lako?",
+      confirm_auto: "La sivyo, litakamilika kiotomatiki {when}.",
       Recipient: "Mpokeaji",
       bill: "ankara",
       name: "Jina",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Wakati wa utoaji",
       tracking_code: "Msimbo wa ufuatiliaji",
       tracking_url: "URL ya Kufuatilia",
+      copy: "Nakili",
+      copied: "Imenakiliwa",
+      track_carrier: "Fuatilia kwenye tovuti ya msafirishaji",
+      delivered_on: "Liliwasilishwa {date}.",
+      picked_up_on: "Lilichukuliwa {date}.",
+      cancelled_before_ship:
+        "Agizo hili lilighairiwa kabla ya kusafirishwa. Hakuna kitakachowasilishwa.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Taarifa za usafirishaji",
+        pickup_title: "Taarifa za kuchukua",
+        carrier: "Limesafirishwa na",
+        service: "Huduma ya usafirishaji",
+        courier: "Msafirishaji wa duka",
+        store: "Uwasilishaji wa duka",
+        call_courier: "Mpigie msafirishaji",
+        waiting: "Taarifa za ufuatiliaji zitaonekana hapa agizo likishasafirishwa.",
+        waiting_pickup:
+          "Utaona hapa agizo lako likiwa tayari kuchukuliwa.",
+        placed: "Agizo limewekwa",
+        scheduled: "Uchukuaji wa msafirishaji umepangwa",
+        sent_service: "Limekabidhiwa kwa {carrier}",
+        sent_courier: "Limekabidhiwa kwa msafirishaji",
+        sent_store: "Limesafirishwa na {seller}",
+        ready: "Tayari kuchukuliwa",
+        ready_note: "Agizo lako linakusubiri kwenye kituo cha kuchukulia.",
+        transit: "Liko safarini",
+        transit_service:
+          "{carrier} inasafirisha kifurushi chako. Taarifa mpya za msafirishaji zitaonekana hapa.",
+        transit_courier: "{carrier} yuko njiani na agizo lako.",
+        transit_store:
+          "{seller} huwasilisha agizo hili mwenyewe. Njia hii haina ufuatiliaji wa moja kwa moja.",
+        scan: "Taarifa ya msafirishaji",
+        cod_paid: "Malipo yamepokelewa wakati wa uwasilishaji",
+        delivered: "Limewasilishwa",
+        delivered_note: "Limekabidhiwa kwa mpokeaji",
+        picked_up: "Limechukuliwa",
+        picked_up_note: "Limechukuliwa kwenye kituo cha kuchukulia",
+        returned: "Limerejeshwa kwa muuzaji",
+        returned_note: "Kifurushi kilirudishwa na hakikukufikia.",
+        canceled: "Usafirishaji umeghairiwa",
+        canceled_note: "Muuzaji au msafirishaji ameghairi usafirishaji huu.",
+        next_delivery: "Uwasilishaji",
+        next_pickup: "Kuchukua",
+      },
 
       notifications: {
         confirm_delivery: "Agizo lako limethibitishwa.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Dhamana ya uhalisi wa bidhaa",
       return: "Rudi",
+      return_item: "Rejesha bidhaa",
+      customized: "Imebinafsishwa",
+      waiting_confirm: "Inasubiri muuzaji athibitishe bidhaa hii",
+      returnable_until: "Inaweza kurejeshwa hadi {date}",
+      return_requested: "Urejeshaji umeombwa",
+      view_request: "Tazama ombi",
       table: {
         product: "Jina la bidhaa",
         count: "Hesabu",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Muhtasari wa agizo",
+    bill_unavailable: "Hatukuweza kukokotoa jumla yako.",
+    retry_bill: "Jaribu tena",
     title: "Kikapu cha ununuzi",
     total_price: "Jumla",
     shipping: "Gharama ya usafirishaji",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Chagua eneo lako la ushuru",
     },
     same_billing_address: "Maelezo ya bili sawa na maelezo ya Mpokeaji",
+    invoice_recipient: "Mpokeaji wa ankara",
     same_billing_address_desc:
       "Anwani ya kutuma bili ni sawa na anwani ya usafirishaji.",
     custom_billing_info: "Maelezo tofauti ya malipo",
     custom_billing_info_desc:
       "Unaweza kuingiza nambari yako ya kodi na kuweka anwani tofauti ya malipo.",
     basket_empty: "Kikapu ni tupu",
+    browse_products: "Endelea kununua",
     extra_shipping_count: "Utapokea vifurushi {count}.",
     select_location_error:
       "Tafuta mahali pa kupokea usafirishaji kwenye ramani na ubofye kiashiria kilicho katikati ya ramani ili kuamua anwani halisi ya mpokeaji.",
 
     billing_business_desc: "Ni akaunti ya biashara yenye nambari ya kodi.",
     billing_personal_desc: "Ni akaunti ya kibinafsi.",
+    business_vat: {
+      enter_details: "Weka maelezo ya bili",
+      street_address: "Anwani ya mtaa",
+      number_hint: "Kwa uthibitishaji wa VAT ya EU, jumuisha kiambishi cha nchi.",
+      verification_details:
+        "Kuthibitisha hutuma nambari yako ya VAT na maelezo ya biashara kwa Mfumo wa EU wa Kubadilishana Taarifa za VAT (VIES).",
+      verify: "Thibitisha nambari ya VAT",
+      complete_details: "Weka jina la biashara lililosajiliwa na anwani kamili ya bili ili kuthibitisha.",
+      verified: "Nambari ya VAT na maelezo ya biashara yamethibitishwa. Kanuni za kawaida za kodi zinatumika kwa agizo hili.",
+      reverse_charge: "VAT imethibitishwa. Utozaji wa kinyume (reverse charge) unatumika kwa bidhaa zinazostahiki katika agizo hili.",
+      invalid: "Nambari ya VAT haikuweza kuthibitishwa. Angalia nambari na nchi. Kanuni za kawaida za kodi zinatumika.",
+      unavailable: "Uthibitishaji wa VAT haupatikani kwa muda. Kanuni za kawaida za kodi zinatumika.",
+      identity_unconfirmed: "VIES haikuweza kuthibitisha maelezo haya ya biashara. Angalia jina na anwani yako iliyosajiliwa. Kanuni za kawaida za kodi zinatumika.",
+      not_eligible: "Agizo hili halistahiki uthibitishaji wa VAT ya EU. Kanuni za kawaida za kodi zinatumika.",
+      save_failed: "Mabadiliko ya bili yako hayakuweza kuhifadhiwa.",
+      retry_save: "Jaribu kuhifadhi tena",
+    },
 
     no_billing_title: "Hakuna malipo",
     no_billing_desc: "Acha anwani ya bili tupu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Saa",
     count_input: "Hesabu",
+    edit_add_ons: "Hariri nyongeza",
 
     price_changed: "Bei imebadilika. bei mpya:",
     offer: "Pata punguzo la {count}x kwa {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Chagua kuponi",
     coupon_code: "Msimbo wa kuponi",
     add_coupon: "Ongeza kuponi",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Rejesha agizo la nje",
     address_included: "Shiriki vitu vya kikapu + Anwani",
     address_excluded: "Shiriki vitu vya kikapu pekee",
+    shared_cart_title: "Kikapu ulichoshirikiwa",
+    shared_cart_help: "Kagua bidhaa hizi na uziongeze kwenye kikapu chako ukiwa tayari.",
+    shared_cart_quantity: "Kiasi: {count}",
+    shared_cart_action: "Ongeza kwenye kikapu changu",
+    shared_cart_added: "Bidhaa zimeongezwa kwenye kikapu chako",
+    shared_cart_add_failed: "Bidhaa hazikuweza kuongezwa. Tafadhali jaribu tena.",
+    shared_cart_unavailable: "Kiungo hiki cha kikapu hakipatikani. Liombe duka likutumie kiungo kipya.",
   },
 
   /** {@see ProductVariantsView} **/

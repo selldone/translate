@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "ଷ୍ଟୋରରେ କିଣନ୍ତୁ",
+    buy_handoff: "ଆପଣଙ୍କ କିଣାକିଣି ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ ଷ୍ଟୋରକୁ ଯାଆନ୍ତୁ।",
+    open_image: "ଉତ୍ପାଦ ଛବି ଖୋଲନ୍ତୁ",
+    select_media: "ମିଡିଆ {number} ବାଛନ୍ତୁ",
+    previous_media: "ପୂର୍ବ ମିଡିଆ",
+    next_media: "ପରବର୍ତ୍ତୀ ମିଡିଆ",
+    price_unavailable: "ମୂଲ୍ୟ ଉପଲବ୍ଧ ନାହିଁ",
+    price_unavailable_help: "ଏହି ଚୟନ ପାଇଁ ମୂଲ୍ୟ ଉପଲବ୍ଧ ନାହିଁ। ବର୍ତ୍ତମାନର ମୂଲ୍ୟ ଦେଖିବାକୁ ଷ୍ଟୋର ଖୋଲନ୍ତୁ।",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["ବହୁତ ଗରିବ", "ଗରିବ", "ସାଧାରଣ", "ଭଲ", "ଉତ୍କୃଷ୍ଟ {'|'}"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "ବିଲ୍ ହେଉଥିବା ପରିମାଣ · {count} {unit}",
+    estimated_total: "ଆନୁମାନିକ ମୋଟ",
+    enter_area: "ଓସାର ଏବଂ ଲମ୍ବ ଦିଅନ୍ତୁ",
+    enter_volume: "ଓସାର, ଲମ୍ବ ଏବଂ ଉଚ୍ଚତା ଦିଅନ୍ତୁ",
+    check_dimensions: "ଚିହ୍ନିତ ମାପଗୁଡ଼ିକ ଯାଞ୍ଚ କରନ୍ତୁ",
+    minimum_size: "ସର୍ବନିମ୍ନ ବିଲିଂ · {count} {unit}",
+    invalid_dimension: "{range} {unit} ଦିଅନ୍ତୁ",
+    min_dimension: "ଅତିକମରେ {min} {unit}",
+    max_dimension: "ସର୍ବାଧିକ {max} {unit}",
+    size_unavailable: "ଏହି ଆକାର ଉପଲବ୍ଧ ପରିମାଣ ବାହାରେ ଅଛି। ମାପଗୁଡ଼ିକ ଯାଞ୍ଚ କରନ୍ତୁ।",
+    update_size: "କାର୍ଟରେ ଆକାର ଅପଡେଟ୍ କରନ୍ତୁ",
     waiting_for_availability: "ଉପଲବ୍ଧତା ପାଇଁ ଅପେକ୍ଷା {'|'}",
     inform_me_when_available: "ଏହା ପାଇଁ ଅପେକ୍ଷା କରୁଛନ୍ତି କି?",
     pay_buy: "ଦେୟ ଏବଂ କିଣ {'|'}",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "ଏହି ସ୍ଥାନରେ ଉପଲବ୍ଧ ନୁହେଁ!",
     zip_pin_placeholder: "ZIP/PIN କୋଡ୍ ବାଛନ୍ତୁ...",
+    sales_location: "ଆପଣ କେଉଁଠାରୁ କିଣୁଛନ୍ତି?",
+    sales_location_country: "ଦେଶ",
+    sales_location_state: "ରାଜ୍ୟ ବା ଅଞ୍ଚଳ",
+    sales_location_postal: "ZIP ବା ପୋଷ୍ଟାଲ କୋଡ୍",
+    sales_location_use: "ଏହି ସ୍ଥାନ ବ୍ୟବହାର କରନ୍ତୁ",
+    sales_location_saved: "ସ୍ଥାନ ଚୟନ ହୋଇଛି",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "ମୋର ଷ୍ଟୋରସମୂହ",
       go_to_admin: "{shop_name} ପରିଚାଳନା କରନ୍ତୁ {'|'}",
       exit_from: "ଲଗଆଉଟ୍ {shop_name}",
+      logout_failed: "ଲଗ୍ ଆଉଟ୍ ହୋଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
       chips: "{chips} ଚିପ୍ସ {'|'}",
     },
     login_to_shop: "ଷ୍ଟୋର୍‌କୁ ଲଗ୍ ଇନ୍ କରନ୍ତୁ {'|'}",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "ଅର୍ଡର {'|'}",
 
+    hero: {
+      placed: "{date}ରେ ଅର୍ଡର କରାଯାଇଛି",
+      items: "{count}ଟି ଆଇଟମ୍ | {count}ଟି ଆଇଟମ୍",
+      track: "ପ୍ୟାକେଜ୍ ଟ୍ରାକ୍ କରନ୍ତୁ",
+      cancel_countdown: "ଏହି ଅର୍ଡର ବାତିଲ ହେବା ପୂର୍ବରୁ ବାକି ସମୟ:",
+      pay: { title: "ଆପଣଙ୍କ ଦେୟ ସମ୍ପୂର୍ଣ୍ଣ କରନ୍ତୁ", lead: "ଆପଣଙ୍କ ଅର୍ଡର ସେଭ୍ ହୋଇଛି। ବର୍ତ୍ତମାନ ଦେୟ ଦିଅନ୍ତୁ, ଆମେ ଏହାକୁ ବିକ୍ରେତାଙ୍କ ପାଖକୁ ପଠାଇବୁ।" },
+      review: { title: "ଅର୍ଡର ମିଳିଛି", lead: "ବିକ୍ରେତା ଆପଣଙ୍କ ଅର୍ଡର ସମୀକ୍ଷା କରୁଛନ୍ତି ଏବଂ ଶୀଘ୍ର ନିଶ୍ଚିତ କରିବେ।" },
+      confirmed: { title: "ଅର୍ଡର ନିଶ୍ଚିତ ହୋଇଛି", lead: "ବିକ୍ରେତା ଆପଣଙ୍କ ଅର୍ଡର ନିଶ୍ଚିତ କରିଛନ୍ତି ଏବଂ ଏହାକୁ ପ୍ରସ୍ତୁତ କରିବା ଆରମ୍ଭ କରିବେ।" },
+      preparing: { title: "ଆପଣଙ୍କ ଅର୍ଡର ପ୍ରସ୍ତୁତ ହେଉଛି", lead: "ବିକ୍ରେତା ଆପଣଙ୍କ ଅର୍ଡର ପ୍ରସ୍ତୁତ କରୁଛନ୍ତି।" },
+      sent: { title: "ଆପଣଙ୍କ ପାଖକୁ ଆସୁଛି", lead: "ଆପଣଙ୍କ ଅର୍ଡର ପଠାଯାଇଛି। ତଳେ ଥିବା ଟ୍ରାକିଂ ବିବରଣୀ ସହିତ ଏହାକୁ ଅନୁସରଣ କରନ୍ତୁ।" },
+      pickup: { title: "ପିକଅପ୍ ପାଇଁ ପ୍ରସ୍ତୁତ", lead: "ଆପଣଙ୍କ ଅର୍ଡର ପିକଅପ୍ ପଏଣ୍ଟରେ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରୁଛି।" },
+      pickup_action: "ପିକଅପ୍ ବିବରଣୀ",
+      delivered: {
+        title: "ବିତରଣ ହୋଇଛି",
+        lead: "ଆପଣଙ୍କ ଅର୍ଡର ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି। ଆପଣଙ୍କ କିଣାକିଣି ପାଇଁ ଧନ୍ୟବାଦ।",
+        lead_dated: "ଆପଣଙ୍କ ଅର୍ଡର {date}ରେ ବିତରଣ ହୋଇଥିଲା।",
+        lead_return: "ଯୋଗ୍ୟ ଆଇଟମଗୁଡ଼ିକ {date} ପର୍ଯ୍ୟନ୍ତ ଫେରସ୍ତ କରାଯାଇପାରିବ।",
+      },
+      cancelled: { title: "ଅର୍ଡର ବାତିଲ ହୋଇଛି", lead: "ଏହି ଅର୍ଡର ବାତିଲ କରାଯାଇଥିଲା।" },
+    },
+
+    credit_notes: {
+      title: "କ୍ରେଡିଟ୍ ନୋଟ୍",
+      invoice: "ମୂଳ ଇନଭଏସ୍",
+      issued: "{date}ରେ ଜାରି ହୋଇଛି",
+      full: "ସମ୍ପୂର୍ଣ୍ଣ ରିଫଣ୍ଡ",
+      partial: "ଆଂଶିକ ରିଫଣ୍ଡ",
+      preview: "PDF ଦେଖନ୍ତୁ",
+      preview_named: "କ୍ରେଡିଟ୍ ନୋଟ୍ {number}ର PDF ଦେଖନ୍ତୁ",
+      download: "PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      download_named: "କ୍ରେଡିଟ୍ ନୋଟ୍ {number}ର PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ",
+      unavailable: "କ୍ରେଡିଟ୍ ନୋଟ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ।",
+      denied: "ଏହି ଅର୍ଡର ଆକ୍ସେସ୍ ସହିତ କ୍ରେଡିଟ୍ ନୋଟ୍ ଉପଲବ୍ଧ ନାହିଁ।",
+      pdf_unavailable: "ଏହି PDF ଖୋଲିହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+      retry: "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ଦେୟ",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "ଆମେ ଆପଣଙ୍କ ଭୁଗତାନ ପାଇଛୁ, କିନ୍ତୁ ଏହା ଏପର୍ଯ୍ୟନ୍ତ କ୍ୟାପ୍ଚର୍ ହୋଇନାହିଁ।",
       settle_the_earlier_bill_first: "ପ୍ରଥମେ ପୂର୍ବ ବିଲ୍ ସମାଧାନ କରନ୍ତୁ!",
+      total: "ମୋଟ",
+      invoice_pdf: "ଇନଭଏସ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ (PDF)",
+      details: "ଦେୟ ବିବରଣୀ",
+      subscribed: "ସବସ୍କ୍ରିପସନ୍ ସକ୍ରିୟ",
+      unsubscribed: "ସବସ୍କ୍ରିପସନ୍ ବାତିଲ ହୋଇଛି",
+      not_paid_yet: "ଏପର୍ଯ୍ୟନ୍ତ ଦେୟ ଦିଆଯାଇନାହିଁ",
+      by_subscription: "ସବସ୍କ୍ରିପସନ୍ ମାଧ୍ୟମରେ",
+      portal: "ସବସ୍କ୍ରିପସନ୍ ପରିଚାଳନା କରନ୍ତୁ",
+      portal_note: "ବିଲିଂ ଇତିହାସ, ବର୍ତ୍ତମାନର ପ୍ଲାନ୍ ଏବଂ ସେଭ୍ ହୋଇଥିବା ଦେୟ ପଦ୍ଧତି।",
+    },
+    billing: {
+      title: "ବିଲିଂ ବିବରଣୀ",
+      tax_id: "ଟିକସ ID",
+    },
+    chat: {
+      empty: "ଏହି ଅର୍ଡର ବିଷୟରେ ପ୍ରଶ୍ନ ଅଛି କି? ଏଠାରେ ବିକ୍ରେତାଙ୍କୁ ମେସେଜ୍ ପଠାନ୍ତୁ।",
+      placeholder: "ବିକ୍ରେତାଙ୍କୁ ଏକ ମେସେଜ୍ ଲେଖନ୍ତୁ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "ସେବା ପ୍ରଗତି",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "ଫେରସ୍ତ ଅନୁରୋଧ",
+    },
+    files: {
+      scan_note: "ଡାଉନଲୋଡ୍ ହୋଇଥିବା ଫାଇଲଗୁଡ଼ିକ ଖୋଲିବା ପୂର୍ବରୁ ଆପଣଙ୍କ ଆଣ୍ଟିଭାଇରସ୍ ଦ୍ୱାରା ସ୍କାନ୍ କରନ୍ତୁ।",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ଅର୍ଡର ପ୍ରତ୍ୟାହାର",
+      withdrawn: "ଏହି ଅର୍ଡର ପ୍ରତ୍ୟାହାର କରାଯାଇଛି।",
+      until: "ଆପଣ {date} ପର୍ଯ୍ୟନ୍ତ ଏହି ଅର୍ଡର ପ୍ରତ୍ୟାହାର କରିପାରିବେ।",
+      expired: "ଏହି ଅର୍ଡରର ପ୍ରତ୍ୟାହାର ଅବଧି ସମାପ୍ତ ହୋଇଛି।",
+      expired_on: "ଏହି ଅର୍ଡରର ପ୍ରତ୍ୟାହାର ଅବଧି {date}ରେ ସମାପ୍ତ ହୋଇଥିଲା।",
+      no_auto_refund:
+        "ଏହି ଦେୟ ପଦ୍ଧତି ପାଇଁ ସ୍ୱୟଂଚାଳିତ ରିଫଣ୍ଡ ସମର୍ଥିତ ନୁହେଁ। ଦୟାକରି ବିକ୍ରେତାଙ୍କ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।",
+      action: "ଅର୍ଡର ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
+      confirm_title: "ଅର୍ଡର ପ୍ରତ୍ୟାହାର ନିଶ୍ଚିତ କରନ୍ତୁ",
+      confirm_message:
+        "ଏହି କାର୍ଯ୍ୟ ଦେୟ ରାଶି ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ସ୍ୱୟଂଚାଳିତ ରିଫଣ୍ଡ ଅନୁରୋଧ କରେ। ଯଦି ଅର୍ଡର ପଠାଯାଇନାହିଁ, ଏହା ସ୍ୱୟଂଚାଳିତ ଭାବେ ବାତିଲ ହେବ।",
+      confirm_check:
+        "ମୁଁ ନିଶ୍ଚିତ କରୁଛି ଯେ ମୁଁ ଏହି ଅର୍ଡର ପ୍ରତ୍ୟାହାର କରି ସମ୍ପୂର୍ଣ୍ଣ ରିଫଣ୍ଡ ଅନୁରୋଧ କରିବାକୁ ଚାହୁଁଛି।",
+      confirm_action: "ପ୍ରତ୍ୟାହାର ନିଶ୍ଚିତ କରନ୍ତୁ",
+      submitted: "ଅର୍ଡର ପ୍ରତ୍ୟାହାର ଦାଖଲ ହୋଇଛି।",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "ଉତ୍ପାଦ ରସିଦ ନିଶ୍ଚିତ କରନ୍ତୁ {'|'}",
       confirm_received_info:
         "ଯଦି ଆପଣ ଅର୍ଡର ଗ୍ରହଣ କରନ୍ତି ତେବେ ନିଶ୍ଚିତକରଣ ବଟନ୍ କ୍ଲିକ୍ କରନ୍ତୁ ╏ ଯଦି ଆବଶ୍ୟକ ହୁଏ, ଯଦି ଆପଣ ନିଶ୍ଚିତକରଣ ଗ୍ରହଣ କରନ୍ତି ତେବେ ଆପଣ ଏକ ରେଫରାଲ୍ ଦାଖଲ କରିବାକୁ ସମର୍ଥ ହେବେ {'|'}",
+      confirm_title: "ଆପଣଙ୍କ ଅର୍ଡର ମିଳିଲା କି?",
+      confirm_pickup_title: "ଆପଣଙ୍କ ଅର୍ଡର ପିକଅପ୍ କଲେ କି?",
+      confirm_auto: "ନଚେତ୍ ଏହା {when} ସ୍ୱୟଂଚାଳିତ ଭାବେ ସମ୍ପୂର୍ଣ୍ଣ ହେବ।",
       Recipient: "ପ୍ରାପ୍ତକର୍ତ୍ତା",
       bill: "ଇନଭଏସ୍ {'|'}",
       name: "ନାମ",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "ପ୍ରଶବ ସମୟ",
       tracking_code: "ଟ୍ରାକିଂ କୋଡ୍",
       tracking_url: "ଟ୍ରାକିଂ URL",
+      copy: "କପି କରନ୍ତୁ",
+      copied: "କପି ହୋଇଛି",
+      track_carrier: "କ୍ୟାରିଅର୍ ସାଇଟରେ ଟ୍ରାକ୍ କରନ୍ତୁ",
+      delivered_on: "{date}ରେ ବିତରଣ ହୋଇଛି।",
+      picked_up_on: "{date}ରେ ପିକଅପ୍ ହୋଇଛି।",
+      cancelled_before_ship:
+        "ଏହି ଅର୍ଡର ପଠାଯିବା ପୂର୍ବରୁ ବାତିଲ ହୋଇଥିଲା। କିଛି ବିତରଣ ହେବ ନାହିଁ।",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "ସିପମେଣ୍ଟ ଅପଡେଟ୍",
+        pickup_title: "ପିକଅପ୍ ଅପଡେଟ୍",
+        carrier: "ପଠାଇଥିବା ସଂସ୍ଥା",
+        service: "ସିପିଂ ସେବା",
+        courier: "ଷ୍ଟୋର କୁରିଅର୍",
+        store: "ଷ୍ଟୋର ବିତରଣ",
+        call_courier: "କୁରିଅର୍‌ଙ୍କୁ କଲ୍ କରନ୍ତୁ",
+        waiting: "ଅର୍ଡର ପଠାଯିବା ପରେ ଟ୍ରାକିଂ ଅପଡେଟ୍ ଏଠାରେ ଦେଖାଯିବ।",
+        waiting_pickup:
+          "ଆପଣଙ୍କ ଅର୍ଡର ପିକଅପ୍ ପାଇଁ ପ୍ରସ୍ତୁତ ହେଲେ ଆପଣ ଏଠାରେ ଦେଖିବେ।",
+        placed: "ଅର୍ଡର କରାଯାଇଛି",
+        scheduled: "କ୍ୟାରିଅର୍ ପିକଅପ୍ ନିର୍ଦ୍ଧାରିତ ହୋଇଛି",
+        sent_service: "{carrier}ଙ୍କୁ ହସ୍ତାନ୍ତର କରାଯାଇଛି",
+        sent_courier: "କୁରିଅର୍‌ଙ୍କୁ ହସ୍ତାନ୍ତର କରାଯାଇଛି",
+        sent_store: "{seller} ଦ୍ୱାରା ପଠାଯାଇଛି",
+        ready: "ପିକଅପ୍ ପାଇଁ ପ୍ରସ୍ତୁତ",
+        ready_note: "ଆପଣଙ୍କ ଅର୍ଡର ପିକଅପ୍ ପଏଣ୍ଟରେ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରୁଛି।",
+        transit: "ପରିବହନରେ ଅଛି",
+        transit_service:
+          "{carrier} ଆପଣଙ୍କ ପ୍ୟାକେଜ୍ ଆଣୁଛି। ନୂଆ କ୍ୟାରିଅର୍ ସ୍କାନ୍ ଏଠାରେ ଦେଖାଯିବ।",
+        transit_courier: "{carrier} ଆପଣଙ୍କ ଅର୍ଡର ନେଇ ଆସୁଛନ୍ତି।",
+        transit_store:
+          "{seller} ଏହି ଅର୍ଡର ନିଜେ ବିତରଣ କରନ୍ତି। ଏହି ପଦ୍ଧତିରେ ଲାଇଭ୍ ଟ୍ରାକିଂ ନାହିଁ।",
+        scan: "କ୍ୟାରିଅର୍ ଅପଡେଟ୍",
+        cod_paid: "ବିତରଣ ସମୟରେ ଦେୟ ସଂଗ୍ରହ ହୋଇଛି",
+        delivered: "ବିତରଣ ହୋଇଛି",
+        delivered_note: "ପ୍ରାପ୍ତକର୍ତ୍ତାଙ୍କୁ ହସ୍ତାନ୍ତର କରାଯାଇଛି",
+        picked_up: "ପିକଅପ୍ ହୋଇଛି",
+        picked_up_note: "ପିକଅପ୍ ପଏଣ୍ଟରୁ ସଂଗ୍ରହ କରାଯାଇଛି",
+        returned: "ବିକ୍ରେତାଙ୍କ ପାଖକୁ ଫେରସ୍ତ ହୋଇଛି",
+        returned_note: "ପ୍ୟାକେଜ୍ ଫେରସ୍ତ ପଠାଯାଇଥିଲା ଏବଂ ଆପଣଙ୍କ ପାଖରେ ପହଞ୍ଚିନଥିଲା।",
+        canceled: "ସିପମେଣ୍ଟ ବାତିଲ ହୋଇଛି",
+        canceled_note: "ବିକ୍ରେତା ବା କ୍ୟାରିଅର୍ ଏହି ସିପମେଣ୍ଟ ବାତିଲ କରିଛନ୍ତି।",
+        next_delivery: "ବିତରଣ",
+        next_pickup: "ପିକଅପ୍",
+      },
 
       notifications: {
         confirm_delivery: "ତୁମର ଅର୍ଡର ନିଶ୍ଚିତ ହୋଇଛି {'|'}",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "ପଦାର୍ଥର ମୂଳତ୍ୱର ଗାରାଣ୍ଟି",
       return: "ଫେରନ୍ତୁ",
+      return_item: "ଆଇଟମ୍ ଫେରସ୍ତ କରନ୍ତୁ",
+      customized: "କଷ୍ଟମାଇଜ୍ କରାଯାଇଛି",
+      waiting_confirm: "ବିକ୍ରେତା ଏହି ଆଇଟମ୍ ନିଶ୍ଚିତ କରିବାକୁ ଅପେକ୍ଷା",
+      returnable_until: "{date} ପର୍ଯ୍ୟନ୍ତ ଫେରସ୍ତଯୋଗ୍ୟ",
+      return_requested: "ଫେରସ୍ତ ଅନୁରୋଧ କରାଯାଇଛି",
+      view_request: "ଅନୁରୋଧ ଦେଖନ୍ତୁ",
       table: {
         product: "ଉତ୍ପାଦର ନାମ",
         count: "ଗଣନା କର {'|'}",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "ଅର୍ଡର ସାରାଂଶ",
+    bill_unavailable: "ଆମେ ଆପଣଙ୍କ ମୋଟ ହିସାବ କରିପାରିଲୁ ନାହିଁ।",
+    retry_bill: "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
     title: "ସପିଂଗ କାର୍ଟ୍",
     total_price: "ମୋଟ ରାଶି",
     shipping: "ପଠାଇବା ଖର୍ଚ",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "ଆପଣଙ୍କର ଟିକସ ଅଞ୍ଚଳ ଚୟନ କରନ୍ତୁ {'|'}",
     },
     same_billing_address: "ଗ୍ରହୀତା ସୂଚନା ସହିତ ବିଲିଂ ସୂଚନା ସମାନ {'|'}",
+    invoice_recipient: "ଇନଭଏସ୍ ପ୍ରାପ୍ତକର୍ତ୍ତା",
     same_billing_address_desc:
       "ସିଲିଂ ଠିକଣା ସହିତ ବିଲିଂ ଠିକଣା ସମାନ {'|'}",
     custom_billing_info: "ବିଭିନ୍ନ ବିଲିଂ ସୂଚନା {'|'}",
     custom_billing_info_desc:
       "ଆପଣ ଆପଣଙ୍କର କର ନମ୍ବର ଦେଇ ବିଲିଂ ପାଇଁ ଭିନ୍ନ ଠିକଣା ସେଟ୍ କରିପାରିବେ।",
     basket_empty: "ଟୋକେଇ ଖାଲି ଅଛି {'|'}",
+    browse_products: "କିଣାକିଣି ଜାରି ରଖନ୍ତୁ",
     extra_shipping_count: "ଆପଣ {count} ପ୍ୟାକେଜ୍ ଗ୍ରହଣ କରିବେ {'|'}",
     select_location_error:
       "ମାନଚିତ୍ରରେ ପଠାଣ ଗ୍ରହଣ ସ୍ଥାନ ଖୋଜନ୍ତୁ ଏବଂ ଗ୍ରାହକଙ୍କ ସଠିକ ଠିକଣା ନିର୍ଦ୍ଧାରଣ କରିବାକୁ ମାନଚିତ୍ରର ମଧ୍ୟଭାଗର ସୂଚକରେ କ୍ଲିକ୍ କରନ୍ତୁ।",
 
     billing_business_desc: "ଏହା କର ନମ୍ବର ସହିତ ଏକ ବ୍ୟବସାୟିକ ଖାତା।",
     billing_personal_desc: "ଏହା ଏକ ବ୍ୟକ୍ତିଗତ ଖାତା {'|'}",
+    business_vat: {
+      enter_details: "ବିଲିଂ ବିବରଣୀ ଦିଅନ୍ତୁ",
+      street_address: "ରାସ୍ତା ଠିକଣା",
+      number_hint: "ୟୁରୋପୀୟ ସଂଘ VAT ଯାଞ୍ଚ ପାଇଁ, ଦେଶ ପ୍ରିଫିକ୍ସ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ।",
+      verification_details:
+        "ଯାଞ୍ଚ କଲେ ଆପଣଙ୍କ VAT ନମ୍ବର ଏବଂ ବ୍ୟବସାୟ ବିବରଣୀ ୟୁରୋପୀୟ ସଂଘ VAT ସୂଚନା ବିନିମୟ ବ୍ୟବସ୍ଥା (VIES)କୁ ପଠାଯାଏ।",
+      verify: "VAT ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ",
+      complete_details: "ଯାଞ୍ଚ ପାଇଁ ଆପଣଙ୍କ ପଞ୍ଜୀକୃତ ବ୍ୟବସାୟ ନାମ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ ବିଲିଂ ଠିକଣା ଦିଅନ୍ତୁ।",
+      verified: "VAT ନମ୍ବର ଏବଂ ବ୍ୟବସାୟ ବିବରଣୀ ଯାଞ୍ଚ ହୋଇଛି। ଏହି ଅର୍ଡରରେ ମାନକ ଟିକସ ନିୟମ ଲାଗୁ ହେବ।",
+      reverse_charge: "VAT ଯାଞ୍ଚ ହୋଇଛି। ଏହି ଅର୍ଡରର ଯୋଗ୍ୟ ଆଇଟମଗୁଡ଼ିକରେ ରିଭର୍ସ ଚାର୍ଜ ଲାଗୁ ହେବ।",
+      invalid: "VAT ନମ୍ବର ବୈଧ କରାଯାଇପାରିଲା ନାହିଁ। ନମ୍ବର ଏବଂ ଦେଶ ଯାଞ୍ଚ କରନ୍ତୁ। ମାନକ ଟିକସ ନିୟମ ଲାଗୁ ହେବ।",
+      unavailable: "VAT ଯାଞ୍ଚ ଅସ୍ଥାୟୀ ଭାବେ ଉପଲବ୍ଧ ନାହିଁ। ମାନକ ଟିକସ ନିୟମ ଲାଗୁ ହେବ।",
+      identity_unconfirmed: "VIES ଏହି ବ୍ୟବସାୟ ବିବରଣୀ ନିଶ୍ଚିତ କରିପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ପଞ୍ଜୀକୃତ ନାମ ଏବଂ ଠିକଣା ଯାଞ୍ଚ କରନ୍ତୁ। ମାନକ ଟିକସ ନିୟମ ଲାଗୁ ହେବ।",
+      not_eligible: "ଏହି ଅର୍ଡର ୟୁରୋପୀୟ ସଂଘ VAT ଯାଞ୍ଚ ପାଇଁ ଯୋଗ୍ୟ ନୁହେଁ। ମାନକ ଟିକସ ନିୟମ ଲାଗୁ ହେବ।",
+      save_failed: "ଆପଣଙ୍କ ବିଲିଂ ପରିବର୍ତ୍ତନ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ।",
+      retry_save: "ପୁଣି ସେଭ୍ କରନ୍ତୁ",
+    },
 
     no_billing_title: "ବିଲିଂ ନାହିଁ",
     no_billing_desc: "ବିଲିଂ ଠିକଣା ଖାଲି ରଖନ୍ତୁ {'|'}",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ଘଣ୍ଟା {'|'}",
     count_input: "ଗଣନା କର {'|'}",
+    edit_add_ons: "ଆଡ୍-ଅନ୍ ସମ୍ପାଦନ କରନ୍ତୁ",
 
     price_changed: "ମୂଲ୍ୟ ବଦଳିଛି ╏ ନୂତନ ମୂଲ୍ୟ:",
     offer: "{count}x ପଦାର୍ଥରେ {percent}% ଛାଡ଼ ପାଆନ୍ତୁ",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "କୁପନ୍ ବାଛନ୍ତୁ",
     coupon_code: "କୁପନ୍ କୋଡ୍ {'|'}",
     add_coupon: "କୁପନ୍ ଯୋଡନ୍ତୁ {'|'}",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "ବାହ୍ୟ କ୍ରମ ପୁନରୁଦ୍ଧାର କରନ୍ତୁ {'|'}",
     address_included: "ଟୋକେଇ ଆଇଟମ୍ + ଠିକଣା ଅଂଶୀଦାର କରନ୍ତୁ {'|'}",
     address_excluded: "କେବଳ ଟୋକେଇ ଆଇଟମ୍ ଅଂଶୀଦାର କରନ୍ତୁ {'|'}",
+    shared_cart_title: "ଆପଣଙ୍କ ସହ ସେୟାର୍ ହୋଇଥିବା କାର୍ଟ",
+    shared_cart_help: "ଏହି ଉତ୍ପାଦଗୁଡ଼ିକ ସମୀକ୍ଷା କରନ୍ତୁ ଏବଂ ପ୍ରସ୍ତୁତ ହେଲେ ସେଗୁଡ଼ିକୁ ଆପଣଙ୍କ କାର୍ଟରେ ଯୋଗ କରନ୍ତୁ।",
+    shared_cart_quantity: "ପରିମାଣ: {count}",
+    shared_cart_action: "ମୋ କାର୍ଟରେ ଯୋଗ କରନ୍ତୁ",
+    shared_cart_added: "ଆଇଟମଗୁଡ଼ିକ ଆପଣଙ୍କ କାର୍ଟରେ ଯୋଗ ହୋଇଛି",
+    shared_cart_add_failed: "ଆଇଟମଗୁଡ଼ିକ ଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+    shared_cart_unavailable: "ଏହି କାର୍ଟ ଲିଙ୍କ ଉପଲବ୍ଧ ନାହିଁ। ଏକ ନୂଆ ଲିଙ୍କ ପଠାଇବାକୁ ଷ୍ଟୋରକୁ କୁହନ୍ତୁ।",
   },
 
   /** {@see ProductVariantsView} **/

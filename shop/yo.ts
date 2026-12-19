@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Ra ni ile itaja",
+    buy_handoff: "Tẹsiwaju si ile itaja lati pari rira rẹ.",
+    open_image: "Ṣii aworan ọja",
+    select_media: "Yan aworan/fidio {number}",
+    previous_media: "Aworan/fidio ti tẹlẹ",
+    next_media: "Aworan/fidio to kan",
+    price_unavailable: "Ko si idiyele",
+    price_unavailable_help: "Idiyele fun aṣayan yii ko si. Ṣii ile itaja lati wo idiyele lọwọlọwọ.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Kò dára rárá", "Kò dára", "Déédé", "Dára", "Dára púpọ̀"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Iye ti a o gba owo fun · {count} {unit}",
+    estimated_total: "Apapọ ti a ṣero",
+    enter_area: "Tẹ ibu ati gigun sii",
+    enter_volume: "Tẹ ibu, gigun ati giga sii",
+    check_dimensions: "Ṣayẹwo awọn iwọn ti a samisi",
+    minimum_size: "Iye to kere julọ fun owo · {count} {unit}",
+    invalid_dimension: "Tẹ {range} {unit} sii",
+    min_dimension: "O kere ju {min} {unit}",
+    max_dimension: "Ko ju {max} {unit} lọ",
+    size_unavailable: "Iwọn yii kọja iye to wa. Ṣayẹwo awọn iwọn.",
+    update_size: "Ṣe imudojuiwọn iwọn ninu agbọn",
     waiting_for_availability: "Nduro fun wiwa",
     inform_me_when_available: "Nduro fun eyi?",
     pay_buy: "Sanwo & Ra",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kóòdù ìfìwéránṣẹ́ / PIN",
     zip_pin_not_available_msg: "Ko sí ní agbègbè yìí!",
     zip_pin_placeholder: "Yan kóòdù ìfìwéránṣẹ́/PIN...",
+    sales_location: "Nibo ni o ti n ra?",
+    sales_location_country: "Orilẹ-ede",
+    sales_location_state: "Ipinlẹ tabi agbegbe",
+    sales_location_postal: "Koodu ZIP tabi koodu ifiweranṣẹ",
+    sales_location_use: "Lo ipo yii",
+    sales_location_saved: "A ti yan ipo",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Awọn ile itaja Mi",
       go_to_admin: "Ṣakoso {shop_name}",
       exit_from: "Jade {shop_name}",
+      logout_failed: "Ko ṣee ṣe lati jade. Jọwọ gbiyanju lẹẹkansi.",
       chips: "{chips} àmi",
     },
     login_to_shop: "Buwolu wọle lati Itaja",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Bere fun",
 
+    hero: {
+      placed: "A gbe aṣẹ {date}",
+      items: "nkan {count} | nkan {count}",
+      track: "Tọpinpin ẹru",
+      cancel_countdown: "Akoko to ku ki a to fagile aṣẹ yii:",
+      pay: { title: "Pari isanwo rẹ", lead: "A ti fi aṣẹ rẹ pamọ. Sanwo bayi, a o si fi ranṣẹ si olutaja." },
+      review: { title: "A ti gba aṣẹ", lead: "Olutaja n ṣayẹwo aṣẹ rẹ, yoo si jẹrisi rẹ laipẹ." },
+      confirmed: { title: "A ti jẹrisi aṣẹ", lead: "Olutaja ti jẹrisi aṣẹ rẹ, yoo si bẹrẹ si pese rẹ." },
+      preparing: { title: "A n pese aṣẹ rẹ", lead: "Olutaja n pese aṣẹ rẹ silẹ." },
+      sent: { title: "O wa ni ọna si ọdọ rẹ", lead: "A ti fi aṣẹ rẹ ranṣẹ. Tọpinpin rẹ pẹlu alaye itọpinpin ni isalẹ." },
+      pickup: { title: "O ti ṣetan fun gbigba", lead: "Aṣẹ rẹ n duro de ọ ni ibi gbigba." },
+      pickup_action: "Alaye gbigba",
+      delivered: {
+        title: "A ti fi jiṣẹ",
+        lead: "Aṣẹ rẹ ti pari. O ṣeun fun rira rẹ.",
+        lead_dated: "A fi aṣẹ rẹ jiṣẹ ni {date}.",
+        lead_return: "O le da awọn nkan to yẹ pada titi di {date}.",
+      },
+      cancelled: { title: "A ti fagile aṣẹ", lead: "A ti fagile aṣẹ yii." },
+    },
+
+    credit_notes: {
+      title: "Awọn iwe agbapada",
+      invoice: "Risiti atilẹba",
+      issued: "A gbe jade {date}",
+      full: "Agbapada kikun",
+      partial: "Agbapada apakan",
+      preview: "Wo PDF",
+      preview_named: "Wo PDF iwe agbapada {number}",
+      download: "Ṣe igbasilẹ PDF",
+      download_named: "Ṣe igbasilẹ PDF iwe agbapada {number}",
+      unavailable: "A ko le ṣe ikojọpọ awọn iwe agbapada.",
+      denied: "Awọn iwe agbapada ko si pẹlu iwọle aṣẹ yii.",
+      pdf_unavailable: "A ko le ṣii PDF yii. Gbiyanju lẹẹkansi.",
+      retry: "Gbiyanju lẹẹkansi",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Isanwo",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "A ti gba isanwo rẹ, ṣugbọn a ko tii mu u ṣiṣẹ.",
       settle_the_earlier_bill_first: "San owo ìwé gbèsè iṣaaju naa kọ́kọ́!",
+      total: "Apapọ",
+      invoice_pdf: "Ṣe igbasilẹ risiti (PDF)",
+      details: "Alaye isanwo",
+      subscribed: "Alabapin n ṣiṣẹ",
+      unsubscribed: "A ti fagile alabapin",
+      not_paid_yet: "A ko tii sanwo",
+      by_subscription: "Nipasẹ alabapin",
+      portal: "Ṣakoso alabapin",
+      portal_note: "Itan isanwo, awọn eto lọwọlọwọ ati awọn ọna isanwo ti a fi pamọ.",
+    },
+    billing: {
+      title: "Alaye ìdíyelé",
+      tax_id: "Nọmba owo-ori",
+    },
+    chat: {
+      empty: "Ṣe o ni ibeere nipa aṣẹ yii? Fi ifiranṣẹ ranṣẹ si olutaja nibi.",
+      placeholder: "Kọ ifiranṣẹ si olutaja",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ilọsiwaju iṣẹ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Awọn ibeere idapada",
+    },
+    files: {
+      scan_note: "Fi antivirus rẹ ṣayẹwo awọn faili ti o ṣe igbasilẹ ki o to ṣii wọn.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Yiyọ aṣẹ kuro",
+      withdrawn: "A ti yọ aṣẹ yii kuro.",
+      until: "O le yọ aṣẹ yii kuro titi di {date}.",
+      expired: "Akoko yiyọ aṣẹ yii kuro ti pari.",
+      expired_on: "Akoko yiyọ aṣẹ yii kuro pari ni {date}.",
+      no_auto_refund:
+        "Agbapada laifọwọyi ko ṣiṣẹ fun ọna isanwo yii. Jọwọ kan si olutaja.",
+      action: "Yọ aṣẹ kuro",
+      confirm_title: "Jẹrisi yiyọ aṣẹ kuro",
+      confirm_message:
+        "Igbesẹ yii n beere agbapada kikun laifọwọyi fun iye ti o san. Ti a ko ba tii fi aṣẹ naa ranṣẹ, a o fagile rẹ laifọwọyi.",
+      confirm_check:
+        "Mo jẹrisi pe mo fẹ yọ aṣẹ yii kuro ati beere agbapada kikun.",
+      confirm_action: "Jẹrisi yiyọ kuro",
+      submitted: "A ti fi ibeere yiyọ aṣẹ kuro silẹ.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Jẹrisi gbigba ọja",
       confirm_received_info:
         "Tẹ bọtini idaniloju ti o ba gba aṣẹ naa. Ti o ba nilo, iwọ yoo ni anfani lati fi ifọrọranṣẹ silẹ ti o ba gba ijẹrisi.",
+      confirm_title: "Ṣe o ti gba aṣẹ rẹ?",
+      confirm_pickup_title: "Ṣe o ti lọ gba aṣẹ rẹ?",
+      confirm_auto: "Bi bẹẹkọ, yoo pari funrararẹ {when}.",
       Recipient: "olugba",
       bill: "risiti",
       name: "Oruko",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Akoko Ifijiṣẹ",
       tracking_code: "Koodu ipasẹ",
       tracking_url: "URL ìtọpinpin",
+      copy: "Daakọ",
+      copied: "A ti daakọ",
+      track_carrier: "Tọpinpin lori aaye ile-iṣẹ gbigbe",
+      delivered_on: "A fi jiṣẹ {date}.",
+      picked_up_on: "A gba a {date}.",
+      cancelled_before_ship:
+        "A fagile aṣẹ yii ki a to fi ranṣẹ. Ko si ohun ti a o fi jiṣẹ.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Awọn imudojuiwọn ẹru",
+        pickup_title: "Awọn imudojuiwọn gbigba",
+        carrier: "A fi ranṣẹ pẹlu",
+        service: "Iṣẹ gbigbe",
+        courier: "Oluranṣẹ ile itaja",
+        store: "Ifijiṣẹ ile itaja",
+        call_courier: "Pe oluranṣẹ",
+        waiting: "Awọn imudojuiwọn itọpinpin yoo han nibi ni kete ti a ba fi aṣẹ naa ranṣẹ.",
+        waiting_pickup:
+          "Iwọ yoo rii nibi nigbati aṣẹ rẹ ba ṣetan fun gbigba.",
+        placed: "A gbe aṣẹ",
+        scheduled: "Ile-iṣẹ gbigbe ti ṣeto akoko lati wa gba ẹru",
+        sent_service: "A fi le {carrier} lọwọ",
+        sent_courier: "A fi le oluranṣẹ lọwọ",
+        sent_store: "{seller} ti fi ranṣẹ",
+        ready: "O ti ṣetan fun gbigba",
+        ready_note: "Aṣẹ rẹ n duro de ọ ni ibi gbigba.",
+        transit: "O wa ni ọna",
+        transit_service:
+          "{carrier} n gbe ẹru rẹ. Awọn imudojuiwọn tuntun lati ile-iṣẹ gbigbe yoo han nibi.",
+        transit_courier: "{carrier} wa ni ọna pẹlu aṣẹ rẹ.",
+        transit_store:
+          "{seller} n fi aṣẹ yii jiṣẹ funrararẹ. Ọna yii ko ni itọpinpin laaye.",
+        scan: "Imudojuiwọn ile-iṣẹ gbigbe",
+        cod_paid: "A gba owo nigba ifijiṣẹ",
+        delivered: "A ti fi jiṣẹ",
+        delivered_note: "A fi le olugba lọwọ",
+        picked_up: "A ti gba a",
+        picked_up_note: "A gba a ni ibi gbigba",
+        returned: "A da pada si olutaja",
+        returned_note: "A da ẹru naa pada, ko si de ọdọ rẹ.",
+        canceled: "A fagile gbigbe ẹru",
+        canceled_note: "Olutaja tabi ile-iṣẹ gbigbe ti fagile gbigbe ẹru yii.",
+        next_delivery: "Ifijiṣẹ",
+        next_pickup: "Gbigba",
+      },
 
       notifications: {
         confirm_delivery: "Ibere re ti wa ni timo.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Ẹri atilẹba ti awọn ọja",
       return: "Pada",
+      return_item: "Da nkan pada",
+      customized: "A ṣe adani rẹ",
+      waiting_confirm: "N duro de olutaja lati jẹrisi nkan yii",
+      returnable_until: "O le da pada titi di {date}",
+      return_requested: "A ti beere idapada",
+      view_request: "Wo ibeere",
       table: {
         product: "Orukọ ọja",
         count: "Ka",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Akopọ aṣẹ",
+    bill_unavailable: "A ko le ṣe iṣiro apapọ rẹ.",
+    retry_bill: "Gbiyanju lẹẹkansi",
     title: "Ohun tio wa fun rira",
     total_price: "Oye gbo e",
     shipping: "Iye owo gbigbe",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Yan agbegbe owo-ori rẹ",
     },
     same_billing_address: "Alaye idiyele kanna gẹgẹbi alaye olugba",
+    invoice_recipient: "Olugba risiti",
     same_billing_address_desc:
       "Adirẹsi ìdíyelé jẹ kanna bi adirẹsi sowo.",
     custom_billing_info: "Awọn alaye ìdíyelé oriṣiriṣi",
     custom_billing_info_desc:
       "O le tẹ nọmba owo-ori rẹ sii ki o ṣeto adirẹsi ìdíyelé mìíràn.",
     basket_empty: "Agbọn ti ṣofo",
+    browse_products: "Tẹsiwaju rira",
     extra_shipping_count: "Iwọ yoo gba awọn akojọpọ {count}.",
     select_location_error:
       "Wa ibi ti o ti gba gbigbe lori maapu naa ki o tẹ atọka ni aarin maapu lati pinnu adirẹsi gangan ti olugba naa.",
 
     billing_business_desc: "Ó jẹ́ àkáwọ́n iṣowo pẹlu nọmba owo-ori.",
     billing_personal_desc: "O jẹ akọọlẹ ti ara ẹni.",
+    business_vat: {
+      enter_details: "Tẹ alaye ìdíyelé sii",
+      street_address: "Adirẹsi opopona",
+      number_hint: "Fun ijẹrisi VAT ti EU, bẹrẹ nọmba naa pẹlu koodu orilẹ-ede.",
+      verification_details:
+        "Ijẹrisi yoo fi nọmba VAT rẹ ati alaye iṣowo rẹ ranṣẹ si Eto Paṣipaarọ Alaye VAT ti EU (VIES).",
+      verify: "Jẹrisi nọmba VAT",
+      complete_details: "Tẹ orukọ iṣowo rẹ ti a forukọsilẹ ati adirẹsi ìdíyelé kikun lati jẹrisi.",
+      verified: "A ti jẹrisi nọmba VAT ati alaye iṣowo. Awọn ofin owo-ori deede kan aṣẹ yii.",
+      reverse_charge: "A ti jẹrisi VAT. Fun awọn nkan to yẹ ninu aṣẹ yii, olura ni yoo san VAT funrararẹ (reverse charge).",
+      invalid: "A ko le fọwọsi nọmba VAT naa. Ṣayẹwo nọmba ati orilẹ-ede. Awọn ofin owo-ori deede yoo lo.",
+      unavailable: "Ijẹrisi VAT ko si fun igba diẹ. Awọn ofin owo-ori deede yoo lo.",
+      identity_unconfirmed: "VIES ko le jẹrisi alaye iṣowo wọnyi. Ṣayẹwo orukọ ati adirẹsi ti o forukọsilẹ. Awọn ofin owo-ori deede yoo lo.",
+      not_eligible: "Aṣẹ yii ko yẹ fun ijẹrisi VAT ti EU. Awọn ofin owo-ori deede yoo lo.",
+      save_failed: "A ko le fi awọn ayipada ìdíyelé rẹ pamọ.",
+      retry_save: "Gbiyanju fifipamọ lẹẹkansi",
+    },
 
     no_billing_title: "Ko si ìdíyelé",
     no_billing_desc: "Fi adirẹsi ìdíyelé silẹ ofo.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "nkan",
     lead_unit: "Wakati",
     count_input: "Ka",
+    edit_add_ons: "Ṣatunkọ awọn afikun",
 
     price_changed: "Iye owo ti yipada. titun owo:",
     offer: "Gba {count}x ohun kan nipasẹ {percent}% pipa",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Yan kupọọnu",
     coupon_code: "koodu kupọọnu",
     add_coupon: "Fi kupọọnu kun",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Gba aṣẹ ita pada",
     address_included: "Pin awọn ohun agbọn + Adirẹsi",
     address_excluded: "Pin awọn nkan agbọn nikan",
+    shared_cart_title: "Agbọn ti a pin pẹlu rẹ",
+    shared_cart_help: "Ṣayẹwo awọn ọja wọnyi ki o fi wọn kun agbọn rẹ nigbati o ba ṣetan.",
+    shared_cart_quantity: "Iye: {count}",
+    shared_cart_action: "Fi kun agbọn mi",
+    shared_cart_added: "A ti fi awọn nkan kun agbọn rẹ",
+    shared_cart_add_failed: "A ko le fi awọn nkan naa kun. Jọwọ gbiyanju lẹẹkansi.",
+    shared_cart_unavailable: "Ọna asopọ agbọn yii ko si. Beere lọwọ ile itaja lati fi ọna asopọ tuntun ranṣẹ si ọ.",
   },
 
   /** {@see ProductVariantsView} **/

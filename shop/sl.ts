@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Kupi v trgovini",
+    buy_handoff: "Nadaljujte v trgovino in dokončajte nakup.",
+    open_image: "Odpri sliko izdelka",
+    select_media: "Izberi medij {number}",
+    previous_media: "Prejšnji medij",
+    next_media: "Naslednji medij",
+    price_unavailable: "Cena ni na voljo",
+    price_unavailable_help: "Cena za ta izbor ni na voljo. Trenutno ceno preverite v trgovini.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Zelo reven", "Ubogi", "Normalno", "dobro", "Odlično"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Obračunana količina · {count} {unit}",
+    estimated_total: "Ocenjeni skupni znesek",
+    enter_area: "Vnesite širino in dolžino",
+    enter_volume: "Vnesite širino, dolžino in višino",
+    check_dimensions: "Preverite označene mere",
+    minimum_size: "Najmanjša obračunska količina · {count} {unit}",
+    invalid_dimension: "Vnesite {range} {unit}",
+    min_dimension: "Najmanj {min} {unit}",
+    max_dimension: "Največ {max} {unit}",
+    size_unavailable: "Ta velikost je zunaj razpoložljive količine. Preverite mere.",
+    update_size: "Posodobi velikost v košarici",
     waiting_for_availability: "Čakanje na razpoložljivost",
     inform_me_when_available: "Čakam na to?",
     pay_buy: "Plačaj & Kupi",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Poštna številka / PIN",
     zip_pin_not_available_msg: "Ni na voljo na tej lokaciji!",
     zip_pin_placeholder: "Izberite kodo poštne številke/PIN...",
+    sales_location: "Od kod kupujete?",
+    sales_location_country: "Država",
+    sales_location_state: "Pokrajina ali regija",
+    sales_location_postal: "Poštna številka",
+    sales_location_use: "Uporabi to lokacijo",
+    sales_location_saved: "Lokacija izbrana",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Moje trgovine",
       go_to_admin: "Upravljaj {shop_name}",
       exit_from: "Odjava {shop_name}",
+      logout_failed: "Odjava ni uspela. Poskusite znova.",
       chips: "{chips} čips",
     },
     login_to_shop: "Prijavite se v trgovino",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Naročite",
 
+    hero: {
+      placed: "Oddano {date}",
+      items: "{count} izdelek | Izdelki: {count}",
+      track: "Sledi paketu",
+      cancel_countdown: "Preostali čas do preklica tega naročila:",
+      pay: { title: "Dokončajte plačilo", lead: "Vaše naročilo je shranjeno. Plačajte zdaj in poslali ga bomo prodajalcu." },
+      review: { title: "Naročilo prejeto", lead: "Prodajalec pregleduje vaše naročilo in ga bo kmalu potrdil." },
+      confirmed: { title: "Naročilo potrjeno", lead: "Prodajalec je potrdil vaše naročilo in ga bo začel pripravljati." },
+      preparing: { title: "Vaše naročilo je v pripravi", lead: "Prodajalec pripravlja vaše naročilo." },
+      sent: { title: "Na poti k vam", lead: "Vaše naročilo je bilo odposlano. Spremljajte ga s podatki za sledenje spodaj." },
+      pickup: { title: "Pripravljeno za prevzem", lead: "Vaše naročilo vas čaka na prevzemnem mestu." },
+      pickup_action: "Podrobnosti prevzema",
+      delivered: {
+        title: "Dostavljeno",
+        lead: "Vaše naročilo je zaključeno. Hvala za nakup.",
+        lead_dated: "Vaše naročilo je bilo dostavljeno {date}.",
+        lead_return: "Izdelke, ki jih je mogoče vrniti, lahko vrnete do {date}.",
+      },
+      cancelled: { title: "Naročilo preklicano", lead: "To naročilo je bilo preklicano." },
+    },
+
+    credit_notes: {
+      title: "Dobropisi",
+      invoice: "Izvirni račun",
+      issued: "Izdano {date}",
+      full: "Celotno vračilo",
+      partial: "Delno vračilo",
+      preview: "Ogled PDF",
+      preview_named: "Ogled PDF dobropisa {number}",
+      download: "Prenesi PDF",
+      download_named: "Prenesi PDF dobropisa {number}",
+      unavailable: "Dobropisov ni bilo mogoče naložiti.",
+      denied: "Dobropisi pri tem dostopu do naročila niso na voljo.",
+      pdf_unavailable: "Tega PDF-ja ni bilo mogoče odpreti. Poskusite znova.",
+      retry: "Poskusi znova",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Plačilo",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Vaše plačilo smo prejeli, vendar še ni bilo knjiženo.",
       settle_the_earlier_bill_first: "Najprej poravnajte prejšnji račun!",
+      total: "Skupaj",
+      invoice_pdf: "Prenesi račun (PDF)",
+      details: "Podrobnosti plačila",
+      subscribed: "Naročnina je aktivna",
+      unsubscribed: "Naročnina preklicana",
+      not_paid_yet: "Še ni plačano",
+      by_subscription: "Z naročnino",
+      portal: "Upravljaj naročnino",
+      portal_note: "Zgodovina obračunov, trenutni paketi in shranjeni načini plačila.",
+    },
+    billing: {
+      title: "Podatki za račun",
+      tax_id: "Davčna številka",
+    },
+    chat: {
+      empty: "Imate vprašanja o tem naročilu? Pišite prodajalcu tukaj.",
+      placeholder: "Napišite sporočilo prodajalcu",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Potek storitve",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Zahtevki za vračilo",
+    },
+    files: {
+      scan_note: "Prenesene datoteke pred odpiranjem preglejte s protivirusnim programom.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Odstop od naročila",
+      withdrawn: "Od tega naročila ste odstopili.",
+      until: "Od tega naročila lahko odstopite do {date}.",
+      expired: "Rok za odstop od tega naročila je potekel.",
+      expired_on: "Rok za odstop od tega naročila je potekel {date}.",
+      no_auto_refund:
+        "Samodejno vračilo za ta način plačila ni podprto. Obrnite se na prodajalca.",
+      action: "Odstopi od naročila",
+      confirm_title: "Potrdite odstop od naročila",
+      confirm_message:
+        "S tem dejanjem zahtevate celotno samodejno vračilo plačanega zneska. Če naročilo še ni bilo odposlano, bo samodejno preklicano.",
+      confirm_check:
+        "Potrjujem, da želim odstopiti od tega naročila in zahtevati celotno vračilo.",
+      confirm_action: "Potrdi odstop",
+      submitted: "Odstop od naročila je bil oddan.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Potrdite prejem izdelka",
       confirm_received_info:
         "Kliknite gumb za potrditev, če ste naročilo prejeli. Po potrebi boste lahko oddali napotnico, če boste prejeli potrditev.",
+      confirm_title: "Ste prejeli naročilo?",
+      confirm_pickup_title: "Ste prevzeli naročilo?",
+      confirm_auto: "Sicer se samodejno zaključi {when}.",
       Recipient: "Prejemnik",
       bill: "Račun",
       name: "ime",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Čas dostave",
       tracking_code: "Koda za sledenje",
       tracking_url: "URL za sledenje",
+      copy: "Kopiraj",
+      copied: "Kopirano",
+      track_carrier: "Sledi na spletnem mestu prevoznika",
+      delivered_on: "Dostavljeno {date}.",
+      picked_up_on: "Prevzeto {date}.",
+      cancelled_before_ship:
+        "To naročilo je bilo preklicano pred odpošiljanjem. Nič ne bo dostavljeno.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Stanje pošiljke",
+        pickup_title: "Stanje prevzema",
+        carrier: "Prevoznik",
+        service: "Dostavna služba",
+        courier: "Kurir trgovine",
+        store: "Dostava trgovine",
+        call_courier: "Pokliči kurirja",
+        waiting: "Podatki o sledenju bodo prikazani tukaj, ko bo naročilo odposlano.",
+        waiting_pickup:
+          "Tukaj boste videli, ko bo vaše naročilo pripravljeno za prevzem.",
+        placed: "Naročilo oddano",
+        scheduled: "Prevzem s strani prevoznika je načrtovan",
+        sent_service: "Predano prevozniku {carrier}",
+        sent_courier: "Predano kurirju",
+        sent_store: "Odposlala trgovina {seller}",
+        ready: "Pripravljeno za prevzem",
+        ready_note: "Vaše naročilo vas čaka na prevzemnem mestu.",
+        transit: "Na poti",
+        transit_service:
+          "{carrier} prevaža vaš paket. Nove posodobitve prevoznika bodo prikazane tukaj.",
+        transit_courier: "{carrier} je na poti z vašim naročilom.",
+        transit_store:
+          "{seller} to naročilo dostavlja v lastni režiji. Ta način nima sledenja v živo.",
+        scan: "Posodobitev prevoznika",
+        cod_paid: "Plačilo prejeto ob dostavi",
+        delivered: "Dostavljeno",
+        delivered_note: "Predano prejemniku",
+        picked_up: "Prevzeto",
+        picked_up_note: "Prevzeto na prevzemnem mestu",
+        returned: "Vrnjeno prodajalcu",
+        returned_note: "Paket je bil poslan nazaj in vas ni dosegel.",
+        canceled: "Pošiljka preklicana",
+        canceled_note: "Prodajalec ali prevoznik je preklical to pošiljko.",
+        next_delivery: "Dostava",
+        next_pickup: "Prevzem",
+      },
 
       notifications: {
         confirm_delivery: "Vaše naročilo je potrjeno.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garancija originalnosti blaga",
       return: "Vrnitev",
+      return_item: "Vrni izdelek",
+      customized: "Prilagojeno",
+      waiting_confirm: "Čaka na potrditev izdelka s strani prodajalca",
+      returnable_until: "Vračilo mogoče do {date}",
+      return_requested: "Vračilo zahtevano",
+      view_request: "Ogled zahtevka",
       table: {
         product: "ime izdelka",
         count: "štetje",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Povzetek naročila",
+    bill_unavailable: "Skupnega zneska ni bilo mogoče izračunati.",
+    retry_bill: "Poskusi znova",
     title: "Nakupovalni voziček",
     total_price: "Skupni znesek",
     shipping: "Stroški pošiljanja",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Izberite svojo davčno regijo",
     },
     same_billing_address: "Podatki za obračun so enaki kot podatki o prejemniku",
+    invoice_recipient: "Prejemnik računa",
     same_billing_address_desc:
       "Naslov za izstavitev računa je enak naslovu za dostavo.",
     custom_billing_info: "Različne informacije za obračun",
     custom_billing_info_desc:
       "Vnesete lahko svojo DAVČNO številko in nastavite drug naslov za izstavitev računa.",
     basket_empty: "Košarica je prazna",
+    browse_products: "Nadaljuj z nakupovanjem",
     extra_shipping_count: "Prejeli boste {count} paketov.",
     select_location_error:
       "Na zemljevidu poiščite kraj prevzema pošiljke in kliknite na indikator na sredini zemljevida, da ugotovite točen naslov prejemnika.",
 
     billing_business_desc: "Je poslovni račun z DAVČNO številko.",
     billing_personal_desc: "To je osebni račun.",
+    business_vat: {
+      enter_details: "Vnesite podatke za račun",
+      street_address: "Ulica in hišna številka",
+      number_hint: "Za preverjanje ID za DDV v EU vključite predpono države.",
+      verification_details:
+        "Pri preverjanju se vaša identifikacijska številka za DDV in podatki o podjetju pošljejo v sistem za izmenjavo informacij o DDV v EU (VIES).",
+      verify: "Preveri ID za DDV",
+      complete_details: "Za preverjanje vnesite registrirano ime podjetja in celoten naslov za račun.",
+      verified: "ID za DDV in podatki o podjetju so preverjeni. Za to naročilo veljajo običajna davčna pravila.",
+      reverse_charge: "ID za DDV je preverjen. Za ustrezne izdelke v tem naročilu velja obrnjena davčna obveznost.",
+      invalid: "ID za DDV ni bilo mogoče preveriti. Preverite številko in državo. Veljajo običajna davčna pravila.",
+      unavailable: "Preverjanje ID za DDV začasno ni na voljo. Veljajo običajna davčna pravila.",
+      identity_unconfirmed: "Sistem VIES ni mogel potrditi teh podatkov o podjetju. Preverite registrirano ime in naslov. Veljajo običajna davčna pravila.",
+      not_eligible: "To naročilo ne izpolnjuje pogojev za preverjanje ID za DDV v EU. Veljajo običajna davčna pravila.",
+      save_failed: "Sprememb podatkov za račun ni bilo mogoče shraniti.",
+      retry_save: "Poskusi znova shraniti",
+    },
 
     no_billing_title: "Brez zaračunavanja",
     no_billing_desc: "Naslov za izstavitev računa pustite prazen.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ura",
     count_input: "štetje",
+    edit_add_ons: "Uredi dodatke",
 
     price_changed: "Cena se je spremenila. nova cena:",
     offer: "Pridobite {count}x izdelek za {percent} % popusta",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Izberi kupon",
     coupon_code: "Koda kupona",
     add_coupon: "Dodaj kupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Pridobite zunanje naročilo",
     address_included: "Delite elemente košarice + naslov",
     address_excluded: "Delite samo izdelke košarice",
+    shared_cart_title: "Vaša deljena košarica",
+    shared_cart_help: "Preglejte te izdelke in jih dodajte v svojo košarico, ko boste pripravljeni.",
+    shared_cart_quantity: "Količina: {count}",
+    shared_cart_action: "Dodaj v mojo košarico",
+    shared_cart_added: "Izdelki so dodani v vašo košarico",
+    shared_cart_add_failed: "Izdelkov ni bilo mogoče dodati. Poskusite znova.",
+    shared_cart_unavailable: "Ta povezava do košarice ni na voljo. Prosite trgovino, naj vam pošlje novo povezavo.",
   },
 
   /** {@see ProductVariantsView} **/

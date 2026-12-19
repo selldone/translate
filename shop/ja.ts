@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "ストアで購入",
+    buy_handoff: "ストアに移動して購入を完了してください。",
+    open_image: "商品画像を開く",
+    select_media: "メディア {number} を選択",
+    previous_media: "前のメディア",
+    next_media: "次のメディア",
+    price_unavailable: "価格を表示できません",
+    price_unavailable_help: "この選択肢の価格は表示できません。ストアを開いて最新の価格をご確認ください。",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["非常に貧しい", "貧しい", "普通", "良い", "素晴らしい"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "請求数量 · {count} {unit}",
+    estimated_total: "合計（概算）",
+    enter_area: "幅と長さを入力してください",
+    enter_volume: "幅・長さ・高さを入力してください",
+    check_dimensions: "マークされた寸法を確認してください",
+    minimum_size: "最低請求数量 · {count} {unit}",
+    invalid_dimension: "{range} {unit}の範囲で入力してください",
+    min_dimension: "{min} {unit}以上",
+    max_dimension: "{max} {unit}以下",
+    size_unavailable: "このサイズは購入可能な数量の範囲外です。寸法を確認してください。",
+    update_size: "カートのサイズを更新",
     waiting_for_availability: "空き状況を待っています",
     inform_me_when_available: "これを待っていますか？",
     pay_buy: "支払いと購入",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "郵便番号 / PIN",
     zip_pin_not_available_msg: "この地域では利用できません！",
     zip_pin_placeholder: "郵便番号/PINコードを選択...",
+    sales_location: "どちらからご購入ですか？",
+    sales_location_country: "国",
+    sales_location_state: "都道府県・州",
+    sales_location_postal: "郵便番号",
+    sales_location_use: "この地域を使用",
+    sales_location_saved: "地域を選択しました",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "マイストア",
       go_to_admin: "{shop_name}を管理する",
       exit_from: "ログアウト{shop_name}",
+      logout_failed: "ログアウトできませんでした。もう一度お試しください。",
       chips: "{chips} チップ",
     },
     login_to_shop: "ストアにログイン",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "注文",
 
+    hero: {
+      placed: "{date}に注文",
+      items: "{count}点 | {count}点",
+      track: "荷物を追跡",
+      cancel_countdown: "この注文がキャンセルされるまでの残り時間：",
+      pay: { title: "お支払いを完了してください", lead: "ご注文は保存されています。今すぐお支払いいただくと、販売者に送信されます。" },
+      review: { title: "ご注文を受け付けました", lead: "販売者がご注文を確認中です。まもなく確定されます。" },
+      confirmed: { title: "注文確定", lead: "販売者がご注文を確定しました。まもなく準備を開始します。" },
+      preparing: { title: "ご注文を準備中です", lead: "販売者がご注文の商品を準備しています。" },
+      sent: { title: "お届けに向かっています", lead: "ご注文の商品を発送しました。下記の追跡情報で配送状況をご確認ください。" },
+      pickup: { title: "受け取り準備完了", lead: "ご注文の商品は受け取り場所でお待ちしています。" },
+      pickup_action: "受け取りの詳細",
+      delivered: {
+        title: "配達完了",
+        lead: "ご注文が完了しました。お買い上げありがとうございました。",
+        lead_dated: "ご注文の商品は{date}に配達されました。",
+        lead_return: "対象商品は{date}まで返品できます。",
+      },
+      cancelled: { title: "注文キャンセル済み", lead: "この注文はキャンセルされました。" },
+    },
+
+    credit_notes: {
+      title: "返金明細書",
+      invoice: "元の請求書",
+      issued: "発行日：{date}",
+      full: "全額返金",
+      partial: "一部返金",
+      preview: "PDFを表示",
+      preview_named: "返金明細書 {number} のPDFを表示",
+      download: "PDFをダウンロード",
+      download_named: "返金明細書 {number} のPDFをダウンロード",
+      unavailable: "返金明細書を読み込めませんでした。",
+      denied: "この注文へのアクセス方法では返金明細書を表示できません。",
+      pdf_unavailable: "このPDFを開けませんでした。もう一度お試しください。",
+      retry: "再試行",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "支払い",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "お支払いは受領しましたが、まだ売上確定されていません。",
       settle_the_earlier_bill_first: "先に以前の請求を精算してください！",
+      total: "合計",
+      invoice_pdf: "請求書をダウンロード（PDF）",
+      details: "支払いの詳細",
+      subscribed: "サブスクリプション有効",
+      unsubscribed: "サブスクリプション解約済み",
+      not_paid_yet: "未払い",
+      by_subscription: "サブスクリプションで支払い",
+      portal: "サブスクリプションを管理",
+      portal_note: "請求履歴、現在のプラン、保存済みの支払い方法。",
+    },
+    billing: {
+      title: "請求先情報",
+      tax_id: "納税者番号",
+    },
+    chat: {
+      empty: "この注文についてご質問がありますか？こちらから販売者にメッセージを送れます。",
+      placeholder: "販売者へのメッセージを入力",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "サービスの進捗",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "返品リクエスト",
+    },
+    files: {
+      scan_note: "ダウンロードしたファイルは、開く前にウイルス対策ソフトでスキャンしてください。",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "注文の撤回",
+      withdrawn: "この注文は撤回されました。",
+      until: "{date}までこの注文を撤回できます。",
+      expired: "この注文の撤回期間は終了しました。",
+      expired_on: "この注文の撤回期間は{date}に終了しました。",
+      no_auto_refund:
+        "この支払い方法は自動返金に対応していません。販売者にお問い合わせください。",
+      action: "注文を撤回",
+      confirm_title: "注文の撤回を確認",
+      confirm_message:
+        "この操作により、支払い済み金額の全額自動返金がリクエストされます。注文が未発送の場合は、自動的にキャンセルされます。",
+      confirm_check:
+        "この注文を撤回し、全額返金をリクエストすることを確認します。",
+      confirm_action: "撤回を確定",
+      submitted: "注文の撤回を送信しました。",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "製品の領収書を確認する",
       confirm_received_info:
         "注文を受け取ったら、確認ボタンをクリックします。必要に応じて、確認を受け取った場合に紹介を送信できます。",
+      confirm_title: "ご注文の商品は届きましたか？",
+      confirm_pickup_title: "ご注文の商品を受け取りましたか？",
+      confirm_auto: "確認がない場合は、{when}に自動で完了します。",
       Recipient: "受信者",
       bill: "請求書",
       name: "名前",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "納期",
       tracking_code: "トラッキングコード",
       tracking_url: "URLの追跡",
+      copy: "コピー",
+      copied: "コピーしました",
+      track_carrier: "配送業者のサイトで追跡",
+      delivered_on: "{date}に配達済み。",
+      picked_up_on: "{date}に受け取り済み。",
+      cancelled_before_ship:
+        "この注文は発送前にキャンセルされました。商品は配送されません。",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "配送状況",
+        pickup_title: "受け取り状況",
+        carrier: "配送業者",
+        service: "配送サービス",
+        courier: "ストアの配達員",
+        store: "ストアによる配送",
+        call_courier: "配達員に電話",
+        waiting: "注文が発送されると、ここに追跡情報が表示されます。",
+        waiting_pickup:
+          "ご注文の受け取り準備ができると、ここに表示されます。",
+        placed: "注文済み",
+        scheduled: "集荷予定",
+        sent_service: "{carrier}に引き渡し済み",
+        sent_courier: "配達員に引き渡し済み",
+        sent_store: "{seller}が発送",
+        ready: "受け取り準備完了",
+        ready_note: "ご注文の商品は受け取り場所でお待ちしています。",
+        transit: "輸送中",
+        transit_service:
+          "{carrier}がお荷物を輸送中です。配送業者の最新のスキャン情報がここに表示されます。",
+        transit_courier: "{carrier}がご注文の商品をお届けに向かっています。",
+        transit_store:
+          "この注文は{seller}が直接配送します。この配送方法ではリアルタイム追跡はできません。",
+        scan: "配送業者の更新情報",
+        cod_paid: "配達時に代金を受領",
+        delivered: "配達完了",
+        delivered_note: "受取人に引き渡し済み",
+        picked_up: "受け取り済み",
+        picked_up_note: "受け取り場所で受け取り済み",
+        returned: "販売者に返送済み",
+        returned_note: "荷物は返送され、お届けできませんでした。",
+        canceled: "配送キャンセル",
+        canceled_note: "販売者または配送業者がこの配送をキャンセルしました。",
+        next_delivery: "配送",
+        next_pickup: "受け取り",
+      },
 
       notifications: {
         confirm_delivery: "ご注文が確定しました。",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "商品の独創性の保証",
       return: "戻る",
+      return_item: "商品を返品",
+      customized: "カスタマイズ済み",
+      waiting_confirm: "販売者によるこの商品の確認待ち",
+      returnable_until: "{date}まで返品可能",
+      return_requested: "返品リクエスト済み",
+      view_request: "リクエストを表示",
       table: {
         product: "商品名",
         count: "カウント",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "注文内容",
+    bill_unavailable: "合計金額を計算できませんでした。",
+    retry_bill: "もう一度試す",
     title: "ショッピングカート",
     total_price: "合計金額",
     shipping: "輸送費",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "課税地域を選択してください",
     },
     same_billing_address: "受取人情報と同じ請求情報",
+    invoice_recipient: "請求書の宛先",
     same_billing_address_desc:
       "請求先住所は配送先住所と同じです。",
     custom_billing_info: "別の請求情報",
     custom_billing_info_desc:
       "TAX 番号を入力し、請求先として別の住所を設定できます。",
     basket_empty: "バスケットが空です",
+    browse_products: "買い物を続ける",
     extra_shipping_count: "{count}個の荷物をお届けします。",
     select_location_error:
       "地図上で貨物の受け取り場所を見つけ、地図の中央にあるインジケーターをクリックして、受取人の正確な住所を確認します。",
 
     billing_business_desc: "納税番号のあるビジネスアカウントです。",
     billing_personal_desc: "個人アカウントです。",
+    business_vat: {
+      enter_details: "請求先情報を入力",
+      street_address: "住所（番地）",
+      number_hint: "EU VAT（付加価値税）の確認には、国コードの接頭辞を含めてください。",
+      verification_details:
+        "確認を行うと、VAT番号と事業者情報がEUのVAT情報交換システム（VIES）に送信されます。",
+      verify: "VAT番号を確認",
+      complete_details: "確認するには、登録済みの事業者名と請求先の住所をすべて入力してください。",
+      verified: "VAT番号と事業者情報が確認されました。この注文には通常の税規則が適用されます。",
+      reverse_charge: "VAT番号が確認されました。この注文の対象商品にはリバースチャージ方式が適用されます。",
+      invalid: "VAT番号を検証できませんでした。番号と国を確認してください。通常の税規則が適用されます。",
+      unavailable: "VAT番号の確認は一時的にご利用いただけません。通常の税規則が適用されます。",
+      identity_unconfirmed: "VIESでこの事業者情報を確認できませんでした。登録名と住所を確認してください。通常の税規則が適用されます。",
+      not_eligible: "この注文はEU VATの確認対象外です。通常の税規則が適用されます。",
+      save_failed: "請求先情報の変更を保存できませんでした。",
+      retry_save: "もう一度保存",
+    },
 
     no_billing_title: "課金なし",
     no_billing_desc: "請求先住所は空のままにしておきます。",
@@ -451,6 +638,7 @@ export default {
     items_unit: "バツ",
     lead_unit: "時間",
     count_input: "カウント",
+    edit_add_ons: "オプションを編集",
 
     price_changed: "価格が変更されました。新しい価格：",
     offer: "{count} xアイテムを{percent}％オフで入手",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "クーポンを選択",
     coupon_code: "クーポンコード",
     add_coupon: "クーポンを追加",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "外部注文を取得する",
     address_included: "かごのアイテムを共有 + アドレス",
     address_excluded: "かごのアイテムのみを共有する",
+    shared_cart_title: "共有されたカート",
+    shared_cart_help: "商品を確認し、準備ができたらカートに追加してください。",
+    shared_cart_quantity: "数量：{count}",
+    shared_cart_action: "カートに追加",
+    shared_cart_added: "商品をカートに追加しました",
+    shared_cart_add_failed: "商品を追加できませんでした。もう一度お試しください。",
+    shared_cart_unavailable: "このカートのリンクは利用できません。ストアに新しいリンクを依頼してください。",
   },
 
   /** {@see ProductVariantsView} **/

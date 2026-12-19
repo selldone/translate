@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Saya a shago",
+    buy_handoff: "Ci gaba zuwa shagon don kammala sayayyarku.",
+    open_image: "Buɗe hoton kaya",
+    select_media: "Zaɓi hoto/bidiyo {number}",
+    previous_media: "Hoto/bidiyo na baya",
+    next_media: "Hoto/bidiyo na gaba",
+    price_unavailable: "Babu farashi",
+    price_unavailable_help: "Babu farashin wannan zaɓin. Buɗe shagon don ganin farashin yanzu.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Talakawa", "Talakawa", "Na al'ada", "Yayi kyau", "Madalla"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Adadin da za a caja · {count} {unit}",
+    estimated_total: "Jimillar ƙiyasi",
+    enter_area: "Shigar da faɗi da tsawo",
+    enter_volume: "Shigar da faɗi, tsawo da tsayi",
+    check_dimensions: "Duba ma'aunan da aka yi wa alama",
+    minimum_size: "Mafi ƙarancin caji · {count} {unit}",
+    invalid_dimension: "Shigar da {range} {unit}",
+    min_dimension: "Aƙalla {min} {unit}",
+    max_dimension: "Har zuwa {max} {unit}",
+    size_unavailable: "Wannan girman ya wuce adadin da ake da shi. Duba ma'aunan.",
+    update_size: "Sabunta girma a keken siyayya",
     waiting_for_availability: "Jiran samuwa",
     inform_me_when_available: "Ana jiran wannan?",
     pay_buy: "Biya & Siya",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Lambar ZIP / PIN",
     zip_pin_not_available_msg: "Ba a samu a wannan wurin ba!",
     zip_pin_placeholder: "Zaɓi lambar ZIP/PIN...",
+    sales_location: "Daga ina kuke saye?",
+    sales_location_country: "Ƙasa",
+    sales_location_state: "Jiha ko yanki",
+    sales_location_postal: "Lambar ZIP ko ta gidan waya",
+    sales_location_use: "Yi amfani da wannan wurin",
+    sales_location_saved: "An zaɓi wuri",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Katunana",
       go_to_admin: "Sarrafa {shop_name}",
       exit_from: "Fita {shop_name}",
+      logout_failed: "Ba a iya fita ba. Da fatan za a sake gwadawa.",
       chips: "{chips} alamomi",
     },
     login_to_shop: "Shiga shago",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Oda",
 
+    hero: {
+      placed: "An yi oda {date}",
+      items: "abu {count} | abubuwa {count}",
+      track: "Bi diddigin fakiti",
+      cancel_countdown: "Lokacin da ya rage kafin a soke wannan odar:",
+      pay: { title: "Kammala biyan kuɗinku", lead: "An adana odarku. Ku biya yanzu mu tura ta ga mai sayarwa." },
+      review: { title: "An karɓi oda", lead: "Mai sayarwa yana duba odarku kuma zai tabbatar da ita nan ba da jimawa ba." },
+      confirmed: { title: "An tabbatar da oda", lead: "Mai sayarwa ya tabbatar da odarku kuma zai fara shirya ta." },
+      preparing: { title: "Ana shirya odarku", lead: "Mai sayarwa yana shirya muku odarku." },
+      sent: { title: "Tana kan hanyar zuwa gare ku", lead: "An tura odarku. Ku bi ta da bayanan bin diddigi da ke ƙasa." },
+      pickup: { title: "A shirye take don ɗauka", lead: "Odarku tana jiran ku a wurin ɗauka." },
+      pickup_action: "Bayanan ɗauka",
+      delivered: {
+        title: "An isar",
+        lead: "Odarku ta kammala. Mun gode da sayayyarku.",
+        lead_dated: "An isar da odarku a ranar {date}.",
+        lead_return: "Za a iya mayar da abubuwan da suka cancanta har zuwa {date}.",
+      },
+      cancelled: { title: "An soke oda", lead: "An soke wannan odar." },
+    },
+
+    credit_notes: {
+      title: "Takardun maido kuɗi",
+      invoice: "Daftari na asali",
+      issued: "An bayar {date}",
+      full: "Cikakken maido kuɗi",
+      partial: "Maido kuɗi na wani ɓangare",
+      preview: "Duba PDF",
+      preview_named: "Duba PDF na takardar maido kuɗi {number}",
+      download: "Sauke PDF",
+      download_named: "Sauke PDF na takardar maido kuɗi {number}",
+      unavailable: "Ba a iya loda takardun maido kuɗi ba.",
+      denied: "Ba a samun takardun maido kuɗi da wannan damar shiga odar.",
+      pdf_unavailable: "Ba a iya buɗe wannan PDF ba. Sake gwadawa.",
+      retry: "Sake gwadawa",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Biya",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Mun karɓi biyan kuɗinku, amma ba a tabbatar da karɓarsa gaba ɗaya ba tukuna.",
       settle_the_earlier_bill_first: "Da farko ku daidaita lissafin da ya gabata!",
+      total: "Jimilla",
+      invoice_pdf: "Sauke daftari (PDF)",
+      details: "Bayanan biya",
+      subscribed: "Rajista tana aiki",
+      unsubscribed: "An soke rajista",
+      not_paid_yet: "Ba a biya ba tukuna",
+      by_subscription: "Ta hanyar rajista",
+      portal: "Sarrafa rajista",
+      portal_note: "Tarihin biya, tsare-tsaren yanzu, da hanyoyin biya da aka adana.",
+    },
+    billing: {
+      title: "Bayanan lissafin kuɗi",
+      tax_id: "Lambar haraji",
+    },
+    chat: {
+      empty: "Kuna da tambaya game da wannan odar? Aika saƙo ga mai sayarwa a nan.",
+      placeholder: "Rubuta saƙo ga mai sayarwa",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Ci gaban sabis",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Buƙatun mayarwa",
+    },
+    files: {
+      scan_note: "Ku duba fayilolin da kuka sauke da manhajar riga-kafi kafin ku buɗe su.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Janye oda",
+      withdrawn: "An janye wannan odar.",
+      until: "Kuna iya janye wannan odar har zuwa {date}.",
+      expired: "Lokacin janye wannan odar ya ƙare.",
+      expired_on: "Lokacin janye wannan odar ya ƙare a ranar {date}.",
+      no_auto_refund:
+        "Wannan hanyar biya ba ta goyon bayan maido kuɗi ta atomatik. Da fatan za a tuntuɓi mai sayarwa.",
+      action: "Janye oda",
+      confirm_title: "Tabbatar da janye oda",
+      confirm_message:
+        "Wannan matakin yana neman a maido muku duk kuɗin da kuka biya ta atomatik. Idan ba a tura odar ba tukuna, za a soke ta ta atomatik.",
+      confirm_check:
+        "Na tabbatar cewa ina son janye wannan odar kuma in nemi cikakken maido kuɗi.",
+      confirm_action: "Tabbatar da janyewa",
+      submitted: "An aika da buƙatar janye oda.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Tabbatar da Samfurin Samfur",
       confirm_received_info:
         "Danna maɓallin tabbatarwa idan kun karɓi odar. Idan an buƙata, za ku iya ƙaddamar da batun idan kun sami tabbaci.",
+      confirm_title: "Kun karɓi odarku?",
+      confirm_pickup_title: "Kun ɗauki odarku?",
+      confirm_auto: "In ba haka ba, za ta kammala da kanta {when}.",
       Recipient: "Mai karɓa",
       bill: "Daftari",
       name: "Suna",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Lokacin bayarwa",
       tracking_code: "Lambar bin diddigi",
       tracking_url: "Bibiya URL",
+      copy: "Kwafa",
+      copied: "An kwafa",
+      track_carrier: "Bi diddigi a shafin kamfanin jigilar kaya",
+      delivered_on: "An isar {date}.",
+      picked_up_on: "An ɗauka {date}.",
+      cancelled_before_ship:
+        "An soke wannan odar kafin a tura ta. Ba za a isar da komai ba.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Sabbin bayanan jigilar kaya",
+        pickup_title: "Sabbin bayanan ɗauka",
+        carrier: "An tura ta hanyar",
+        service: "Sabis na jigilar kaya",
+        courier: "Mai kawo kaya na shago",
+        store: "Isarwa daga shago",
+        call_courier: "Kira mai kawo kaya",
+        waiting: "Bayanan bin diddigi za su bayyana a nan da zarar an tura odar.",
+        waiting_pickup:
+          "Za ku ga a nan lokacin da odarku ta shirya don ɗauka.",
+        placed: "An yi oda",
+        scheduled: "An tsara lokacin da kamfanin jigilar kaya zai zo ɗauka",
+        sent_service: "An miƙa ga {carrier}",
+        sent_courier: "An miƙa ga mai kawo kaya",
+        sent_store: "{seller} ya tura",
+        ready: "A shirye don ɗauka",
+        ready_note: "Odarku tana jiran ku a wurin ɗauka.",
+        transit: "Tana kan hanya",
+        transit_service:
+          "{carrier} yana ɗauke da fakitinku. Sabbin bayanai daga kamfanin jigilar kaya za su bayyana a nan.",
+        transit_courier: "{carrier} yana kan hanya da odarku.",
+        transit_store:
+          "{seller} yana isar da wannan odar da kansa. Wannan hanyar ba ta da bin diddigi kai tsaye.",
+        scan: "Sabon bayani daga kamfanin jigilar kaya",
+        cod_paid: "An karɓi kuɗi lokacin isarwa",
+        delivered: "An isar",
+        delivered_note: "An miƙa ga mai karɓa",
+        picked_up: "An ɗauka",
+        picked_up_note: "An karɓa a wurin ɗauka",
+        returned: "An mayar wa mai sayarwa",
+        returned_note: "An mayar da fakitin kuma bai iso gare ku ba.",
+        canceled: "An soke jigilar kaya",
+        canceled_note: "Mai sayarwa ko kamfanin jigilar kaya ya soke wannan jigilar.",
+        next_delivery: "Isarwa",
+        next_pickup: "Ɗauka",
+      },
 
       notifications: {
         confirm_delivery: "An tabbatar da odar ku.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garanti na asali na kaya",
       return: "Komawa",
+      return_item: "Mayar da kaya",
+      customized: "An keɓance",
+      waiting_confirm: "Ana jiran mai sayarwa ya tabbatar da wannan kaya",
+      returnable_until: "Ana iya mayarwa har zuwa {date}",
+      return_requested: "An nemi mayarwa",
+      view_request: "Duba buƙata",
       table: {
         product: "Sunan samfur",
         count: "Ƙidaya",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Taƙaitaccen oda",
+    bill_unavailable: "Ba mu iya lissafa jimillarku ba.",
+    retry_bill: "Sake gwadawa",
     title: "Katin Siyayya",
     total_price: "Jimla",
     shipping: "Kudin jigilar kaya",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Zaɓi yankin harajin ku",
     },
     same_billing_address: "Bayanin lissafin kuɗi daidai da bayanin mai karɓa",
+    invoice_recipient: "Mai karɓar daftari",
     same_billing_address_desc:
       "Adireshin lissafin daidai yake da adireshin jigilar kaya.",
     custom_billing_info: "Bayanin lissafin kuɗi daban-daban",
     custom_billing_info_desc:
       "Kuna iya shigar da lambar TAX ɗin ku kuma saita wani adireshin daban don yin lissafin kuɗi.",
     basket_empty: "Kwando babu kowa",
+    browse_products: "Ci gaba da siyayya",
     extra_shipping_count: "Za ku karɓi fakitin {count}.",
     select_location_error:
       "Nemo wurin karɓar jigilar kaya akan taswira kuma danna kan mai nuna alama a tsakiyar taswirar don tantance ainihin adireshin mai karɓa.",
 
     billing_business_desc: "Asusun kasuwanci ne mai lambar TAX.",
     billing_personal_desc: "Asusun sirri ne.",
+    business_vat: {
+      enter_details: "Shigar da bayanan lissafin kuɗi",
+      street_address: "Adireshin titi",
+      number_hint: "Don tantance VAT na Tarayyar Turai, fara lambar da haruffan ƙasar.",
+      verification_details:
+        "Tantancewa tana aika lambar VAT da bayanan kasuwancinku zuwa Tsarin Musayar Bayanan VAT na Tarayyar Turai (VIES).",
+      verify: "Tantance lambar VAT",
+      complete_details: "Shigar da sunan kasuwancinku da aka yi wa rajista da cikakken adireshin lissafin kuɗi don tantancewa.",
+      verified: "An tantance lambar VAT da bayanan kasuwanci. Ƙa'idojin haraji na yau da kullum suna aiki a wannan odar.",
+      reverse_charge: "An tantance VAT. Ga abubuwan da suka cancanta a wannan odar, mai saye ne zai biya VAT da kansa (reverse charge).",
+      invalid: "Ba a iya tabbatar da lambar VAT ba. Duba lambar da ƙasar. Ƙa'idojin haraji na yau da kullum za su yi aiki.",
+      unavailable: "Ba a iya tantance VAT a yanzu. Ƙa'idojin haraji na yau da kullum za su yi aiki.",
+      identity_unconfirmed: "VIES ba ta iya tabbatar da waɗannan bayanan kasuwanci ba. Duba sunan da adireshin da kuka yi wa rajista. Ƙa'idojin haraji na yau da kullum za su yi aiki.",
+      not_eligible: "Wannan odar ba ta cancanci tantance VAT na Tarayyar Turai ba. Ƙa'idojin haraji na yau da kullum za su yi aiki.",
+      save_failed: "Ba a iya adana canje-canjen lissafin kuɗinku ba.",
+      retry_save: "Sake gwada adanawa",
+    },
 
     no_billing_title: "Babu lissafin kuɗi",
     no_billing_desc: "Bar adireshin lissafin fanko.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Sa'a",
     count_input: "Ƙidaya",
+    edit_add_ons: "Gyara ƙarin zaɓuɓɓuka",
 
     price_changed: "Farashin ya canza. sabon farashi:",
     offer: "Samu {count}x abu da kashi {percent}% a kashe",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Zaɓi takardar rangwame",
     coupon_code: "Lambar kuɗi",
     add_coupon: "Ƙara takardar kuɗi",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Maido oda na waje",
     address_included: "Raba abubuwan kwando + Adireshi",
     address_excluded: "Raba kayan kwando kawai",
+    shared_cart_title: "Keken siyayyar da aka raba muku",
+    shared_cart_help: "Duba waɗannan kayayyakin ku ƙara su a keken siyayyarku idan kun shirya.",
+    shared_cart_quantity: "Adadi: {count}",
+    shared_cart_action: "Ƙara a keken siyayyata",
+    shared_cart_added: "An ƙara kayayyakin a keken siyayyarku",
+    shared_cart_add_failed: "Ba a iya ƙara kayayyakin ba. Da fatan za a sake gwadawa.",
+    shared_cart_unavailable: "Wannan hanyar haɗin keken siyayya ba ta samuwa. Ku nemi shagon ya aiko muku da sabuwar hanyar haɗi.",
   },
 
   /** {@see ProductVariantsView} **/

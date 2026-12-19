@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Mua tại cửa hàng",
+    buy_handoff: "Tiếp tục đến cửa hàng để hoàn tất mua hàng.",
+    open_image: "Mở hình ảnh sản phẩm",
+    select_media: "Chọn ảnh/video {number}",
+    previous_media: "Ảnh/video trước",
+    next_media: "Ảnh/video tiếp theo",
+    price_unavailable: "Chưa có giá",
+    price_unavailable_help: "Hiện chưa có giá cho lựa chọn này. Hãy mở cửa hàng để xem giá hiện tại.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Rất tệ", "Tệ", "Bình thường", "Tốt", "Xuất sắc"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Số lượng tính phí · {count} {unit}",
+    estimated_total: "Tổng tạm tính",
+    enter_area: "Nhập chiều rộng và chiều dài",
+    enter_volume: "Nhập chiều rộng, chiều dài và chiều cao",
+    check_dimensions: "Kiểm tra các kích thước được đánh dấu",
+    minimum_size: "Mức tính phí tối thiểu · {count} {unit}",
+    invalid_dimension: "Nhập {range} {unit}",
+    min_dimension: "Tối thiểu {min} {unit}",
+    max_dimension: "Tối đa {max} {unit}",
+    size_unavailable: "Kích thước này vượt quá số lượng hiện có. Hãy kiểm tra lại kích thước.",
+    update_size: "Cập nhật kích thước trong giỏ hàng",
     waiting_for_availability: "Đang chờ sẵn sàng",
     inform_me_when_available: "Chờ đợi điều này?",
     pay_buy: "Thanh toán & Mua hàng",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Mã bưu chính / PIN",
     zip_pin_not_available_msg: "Không khả dụng tại khu vực này!",
     zip_pin_placeholder: "Chọn mã bưu chính/PIN...",
+    sales_location: "Bạn mua hàng từ đâu?",
+    sales_location_country: "Quốc gia",
+    sales_location_state: "Tỉnh/bang hoặc khu vực",
+    sales_location_postal: "Mã bưu chính",
+    sales_location_use: "Dùng vị trí này",
+    sales_location_saved: "Đã chọn vị trí",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Cửa hàng của tôi",
       go_to_admin: "Quản lý {shop_name}",
       exit_from: "Đăng xuất {shop_name}",
+      logout_failed: "Không thể đăng xuất. Vui lòng thử lại.",
       chips: "{chips} Chip",
     },
     login_to_shop: "Đăng nhập vào cửa hàng",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Gọi món",
 
+    hero: {
+      placed: "Đặt ngày {date}",
+      items: "{count} sản phẩm | {count} sản phẩm",
+      track: "Theo dõi kiện hàng",
+      cancel_countdown: "Thời gian còn lại trước khi đơn hàng bị hủy:",
+      pay: { title: "Hoàn tất thanh toán", lead: "Đơn hàng của bạn đã được lưu. Hãy thanh toán ngay để chúng tôi gửi đơn đến người bán." },
+      review: { title: "Đã nhận đơn hàng", lead: "Người bán đang xem xét đơn hàng và sẽ sớm xác nhận." },
+      confirmed: { title: "Đơn hàng đã được xác nhận", lead: "Người bán đã xác nhận đơn hàng và sẽ bắt đầu chuẩn bị." },
+      preparing: { title: "Đơn hàng đang được chuẩn bị", lead: "Người bán đang chuẩn bị đơn hàng của bạn." },
+      sent: { title: "Đang trên đường giao đến bạn", lead: "Đơn hàng đã được gửi đi. Theo dõi bằng thông tin vận chuyển bên dưới." },
+      pickup: { title: "Sẵn sàng để nhận", lead: "Đơn hàng đang chờ bạn tại điểm nhận hàng." },
+      pickup_action: "Chi tiết nhận hàng",
+      delivered: {
+        title: "Đã giao hàng",
+        lead: "Đơn hàng đã hoàn tất. Cảm ơn bạn đã mua hàng.",
+        lead_dated: "Đơn hàng đã được giao vào {date}.",
+        lead_return: "Các sản phẩm đủ điều kiện có thể được trả lại đến {date}.",
+      },
+      cancelled: { title: "Đơn hàng đã bị hủy", lead: "Đơn hàng này đã bị hủy." },
+    },
+
+    credit_notes: {
+      title: "Phiếu hoàn tiền",
+      invoice: "Hóa đơn gốc",
+      issued: "Ngày phát hành: {date}",
+      full: "Hoàn tiền toàn bộ",
+      partial: "Hoàn tiền một phần",
+      preview: "Xem PDF",
+      preview_named: "Xem PDF của phiếu hoàn tiền {number}",
+      download: "Tải PDF",
+      download_named: "Tải PDF của phiếu hoàn tiền {number}",
+      unavailable: "Không thể tải phiếu hoàn tiền.",
+      denied: "Không thể xem phiếu hoàn tiền với quyền truy cập đơn hàng này.",
+      pdf_unavailable: "Không thể mở tệp PDF này. Hãy thử lại.",
+      retry: "Thử lại",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Sự chi trả",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Chúng tôi đã nhận khoản thanh toán của bạn nhưng khoản đó chưa được ghi nhận.",
       settle_the_earlier_bill_first: "Vui lòng thanh toán hóa đơn trước đó trước!",
+      total: "Tổng cộng",
+      invoice_pdf: "Tải hóa đơn (PDF)",
+      details: "Chi tiết thanh toán",
+      subscribed: "Gói đăng ký đang hoạt động",
+      unsubscribed: "Đã hủy gói đăng ký",
+      not_paid_yet: "Chưa thanh toán",
+      by_subscription: "Thanh toán theo gói đăng ký",
+      portal: "Quản lý gói đăng ký",
+      portal_note: "Lịch sử thanh toán, gói hiện tại và phương thức thanh toán đã lưu.",
+    },
+    billing: {
+      title: "Thông tin xuất hóa đơn",
+      tax_id: "Mã số thuế",
+    },
+    chat: {
+      empty: "Có câu hỏi về đơn hàng này? Hãy nhắn cho người bán tại đây.",
+      placeholder: "Viết tin nhắn cho người bán",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Tiến độ dịch vụ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Yêu cầu trả hàng",
+    },
+    files: {
+      scan_note: "Hãy quét các tệp đã tải xuống bằng phần mềm diệt virus trước khi mở.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Rút lại đơn hàng",
+      withdrawn: "Đơn hàng này đã được rút lại.",
+      until: "Bạn có thể rút lại đơn hàng này đến {date}.",
+      expired: "Thời hạn rút lại đơn hàng này đã hết.",
+      expired_on: "Thời hạn rút lại đơn hàng này đã kết thúc vào {date}.",
+      no_auto_refund:
+        "Phương thức thanh toán này không hỗ trợ hoàn tiền tự động. Vui lòng liên hệ người bán.",
+      action: "Rút lại đơn hàng",
+      confirm_title: "Xác nhận rút lại đơn hàng",
+      confirm_message:
+        "Thao tác này sẽ yêu cầu hoàn tiền tự động toàn bộ số tiền đã thanh toán. Nếu đơn hàng chưa được gửi đi, đơn sẽ tự động bị hủy.",
+      confirm_check:
+        "Tôi xác nhận muốn rút lại đơn hàng này và yêu cầu hoàn tiền toàn bộ.",
+      confirm_action: "Xác nhận rút lại",
+      submitted: "Đã gửi yêu cầu rút lại đơn hàng.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Xác nhận biên nhận sản phẩm",
       confirm_received_info:
         "Nhấp vào nút xác nhận nếu bạn nhận được đơn đặt hàng. Nếu cần, bạn sẽ có thể gửi thư giới thiệu nếu bạn nhận được xác nhận.",
+      confirm_title: "Bạn đã nhận được hàng chưa?",
+      confirm_pickup_title: "Bạn đã nhận hàng tại điểm nhận chưa?",
+      confirm_auto: "Nếu không, đơn hàng sẽ tự động hoàn tất {when}.",
       Recipient: "Người nhận",
       bill: "Hóa đơn",
       name: "Tên",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Thời gian giao hàng",
       tracking_code: "Mã theo dõi",
       tracking_url: "URL theo dõi",
+      copy: "Sao chép",
+      copied: "Đã sao chép",
+      track_carrier: "Theo dõi trên trang của hãng vận chuyển",
+      delivered_on: "Đã giao vào {date}.",
+      picked_up_on: "Đã nhận hàng vào {date}.",
+      cancelled_before_ship:
+        "Đơn hàng này đã bị hủy trước khi gửi đi. Sẽ không có hàng nào được giao.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Cập nhật vận chuyển",
+        pickup_title: "Cập nhật nhận hàng",
+        carrier: "Vận chuyển bởi",
+        service: "Dịch vụ vận chuyển",
+        courier: "Nhân viên giao hàng của cửa hàng",
+        store: "Cửa hàng tự giao",
+        call_courier: "Gọi nhân viên giao hàng",
+        waiting: "Thông tin theo dõi sẽ hiển thị tại đây khi đơn hàng được gửi đi.",
+        waiting_pickup:
+          "Bạn sẽ thấy thông báo tại đây khi đơn hàng sẵn sàng để nhận.",
+        placed: "Đã đặt hàng",
+        scheduled: "Đã hẹn hãng vận chuyển đến lấy hàng",
+        sent_service: "Đã bàn giao cho {carrier}",
+        sent_courier: "Đã bàn giao cho nhân viên giao hàng",
+        sent_store: "Đã được {seller} gửi đi",
+        ready: "Sẵn sàng để nhận",
+        ready_note: "Đơn hàng đang chờ bạn tại điểm nhận hàng.",
+        transit: "Đang vận chuyển",
+        transit_service:
+          "{carrier} đang vận chuyển kiện hàng của bạn. Các lần quét mới của hãng sẽ hiển thị tại đây.",
+        transit_courier: "{carrier} đang trên đường giao đơn hàng cho bạn.",
+        transit_store:
+          "{seller} tự giao đơn hàng này. Phương thức này không có theo dõi trực tiếp.",
+        scan: "Cập nhật từ hãng vận chuyển",
+        cod_paid: "Đã thu tiền khi giao hàng",
+        delivered: "Đã giao hàng",
+        delivered_note: "Đã giao cho người nhận",
+        picked_up: "Đã nhận hàng",
+        picked_up_note: "Đã nhận tại điểm nhận hàng",
+        returned: "Đã hoàn về người bán",
+        returned_note: "Kiện hàng đã bị gửi trả lại và không đến tay bạn.",
+        canceled: "Đã hủy vận chuyển",
+        canceled_note: "Người bán hoặc hãng vận chuyển đã hủy lô hàng này.",
+        next_delivery: "Giao hàng",
+        next_pickup: "Nhận hàng",
+      },
 
       notifications: {
         confirm_delivery: "Đơn đặt hàng của bạn đã được xác nhận.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Đảm bảo tính nguyên bản của hàng hóa",
       return: "Trở về",
+      return_item: "Trả hàng",
+      customized: "Đã tùy chỉnh",
+      waiting_confirm: "Đang chờ người bán xác nhận sản phẩm này",
+      returnable_until: "Có thể trả hàng đến {date}",
+      return_requested: "Đã yêu cầu trả hàng",
+      view_request: "Xem yêu cầu",
       table: {
         product: "tên sản phẩm",
         count: "Đếm",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Tóm tắt đơn hàng",
+    bill_unavailable: "Không thể tính tổng tiền của bạn.",
+    retry_bill: "Thử lại",
     title: "Giỏ hàng",
     total_price: "Tổng cộng",
     shipping: "Giá vận chuyển",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Chọn khu vực thuế của bạn",
     },
     same_billing_address: "Thông tin thanh toán giống như thông tin người nhận",
+    invoice_recipient: "Người nhận hóa đơn",
     same_billing_address_desc:
       "Địa chỉ thanh toán giống như địa chỉ giao hàng.",
     custom_billing_info: "Thông tin thanh toán khác nhau",
     custom_billing_info_desc:
       "Bạn có thể nhập mã số THUẾ của mình và đặt một địa chỉ khác để thanh toán.",
     basket_empty: "Giỏ trống",
+    browse_products: "Tiếp tục mua sắm",
     extra_shipping_count: "Bạn sẽ nhận được {count} gói.",
     select_location_error:
       "Tìm nơi nhận lô hàng trên bản đồ và bấm vào chỉ số ở giữa bản đồ để xác định chính xác địa chỉ người nhận.",
 
     billing_business_desc: "Đó là tài khoản doanh nghiệp có mã số thuế.",
     billing_personal_desc: "Đó là một tài khoản cá nhân.",
+    business_vat: {
+      enter_details: "Nhập thông tin xuất hóa đơn",
+      street_address: "Số nhà, tên đường",
+      number_hint: "Để xác minh thuế GTGT EU, hãy nhập kèm tiền tố quốc gia.",
+      verification_details:
+        "Khi xác minh, mã số thuế GTGT và thông tin doanh nghiệp của bạn sẽ được gửi đến Hệ thống trao đổi thông tin thuế GTGT của EU (VIES).",
+      verify: "Xác minh mã số thuế GTGT",
+      complete_details: "Nhập tên doanh nghiệp đã đăng ký và địa chỉ xuất hóa đơn đầy đủ để xác minh.",
+      verified: "Đã xác minh mã số thuế GTGT và thông tin doanh nghiệp. Đơn hàng này áp dụng quy định thuế tiêu chuẩn.",
+      reverse_charge: "Đã xác minh mã số thuế GTGT. Cơ chế thuế đảo ngược (reverse charge) áp dụng cho các sản phẩm đủ điều kiện trong đơn hàng này.",
+      invalid: "Không thể xác thực mã số thuế GTGT. Hãy kiểm tra lại mã số và quốc gia. Áp dụng quy định thuế tiêu chuẩn.",
+      unavailable: "Tính năng xác minh thuế GTGT tạm thời không khả dụng. Áp dụng quy định thuế tiêu chuẩn.",
+      identity_unconfirmed: "VIES không thể xác nhận thông tin doanh nghiệp này. Hãy kiểm tra tên và địa chỉ đã đăng ký. Áp dụng quy định thuế tiêu chuẩn.",
+      not_eligible: "Đơn hàng này không đủ điều kiện xác minh thuế GTGT EU. Áp dụng quy định thuế tiêu chuẩn.",
+      save_failed: "Không thể lưu các thay đổi thông tin xuất hóa đơn.",
+      retry_save: "Thử lưu lại",
+    },
 
     no_billing_title: "không thanh toán",
     no_billing_desc: "Để trống địa chỉ thanh toán.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "cái",
     lead_unit: "Giờ",
     count_input: "Đếm",
+    edit_add_ons: "Chỉnh sửa tùy chọn thêm",
 
     price_changed: "Giá đã thay đổi. giá mới:",
     offer: "Được giảm {count} x mặt hàng xuống {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Chọn phiếu giảm giá",
     coupon_code: "Mã giảm giá",
     add_coupon: "Thêm phiếu giảm giá",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Lấy đơn đặt hàng bên ngoài",
     address_included: "Chia sẻ các mặt hàng trong giỏ + Địa chỉ",
     address_excluded: "Chỉ chia sẻ các mặt hàng trong giỏ",
+    shared_cart_title: "Giỏ hàng được chia sẻ với bạn",
+    shared_cart_help: "Xem các sản phẩm này và thêm vào giỏ hàng khi bạn sẵn sàng.",
+    shared_cart_quantity: "Số lượng: {count}",
+    shared_cart_action: "Thêm vào giỏ hàng của tôi",
+    shared_cart_added: "Đã thêm sản phẩm vào giỏ hàng",
+    shared_cart_add_failed: "Không thể thêm sản phẩm. Vui lòng thử lại.",
+    shared_cart_unavailable: "Liên kết giỏ hàng này không khả dụng. Hãy yêu cầu cửa hàng gửi cho bạn liên kết mới.",
   },
 
   /** {@see ProductVariantsView} **/

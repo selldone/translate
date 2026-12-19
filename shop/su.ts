@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Mésér di toko",
+    buy_handoff: "Teraskeun ka toko pikeun ngaréngsékeun pameseran anjeun.",
+    open_image: "Buka gambar produk",
+    select_media: "Pilih média {number}",
+    previous_media: "Média saméméhna",
+    next_media: "Média salajengna",
+    price_unavailable: "Harga teu sayogi",
+    price_unavailable_help: "Harga pikeun pilihan ieu teu sayogi. Buka toko pikeun mariksa harga ayeuna.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Kacida goréngna", "Malarat", "Biasa", "Alus", "alus teuing"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Jumlah anu ditagih · {count} {unit}",
+    estimated_total: "Perkiraan jumlah",
+    enter_area: "Asupkeun rubak jeung panjang",
+    enter_volume: "Asupkeun rubak, panjang jeung jangkung",
+    check_dimensions: "Pariksa ukuran anu ditandaan",
+    minimum_size: "Minimum tagihan · {count} {unit}",
+    invalid_dimension: "Asupkeun {range} {unit}",
+    min_dimension: "Sahenteuna {min} {unit}",
+    max_dimension: "Paling loba {max} {unit}",
+    size_unavailable: "Ukuran ieu di luar jumlah anu sayogi. Pariksa ukuranana.",
+    update_size: "Robih ukuran dina karanjang",
     waiting_for_availability: "Ngadagoan kasadiaan",
     inform_me_when_available: "Nungguan ieu?",
     pay_buy: "Mayar & Mésér",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Kode ZIP / PIN",
     zip_pin_not_available_msg: "Teu sayogi di lokasi ieu!",
     zip_pin_placeholder: "Pilih kode ZIP/PIN...",
+    sales_location: "Anjeun mésér ti mana?",
+    sales_location_country: "Nagara",
+    sales_location_state: "Propinsi atanapi wilayah",
+    sales_location_postal: "Kode pos",
+    sales_location_use: "Anggo lokasi ieu",
+    sales_location_saved: "Lokasi dipilih",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Toko abdi",
       go_to_admin: "Atur {shop_name}",
       exit_from: "Kaluar ti {shop_name}",
+      logout_failed: "Teu tiasa kaluar. Mangga cobian deui.",
       chips: "{chips} Chip",
     },
     login_to_shop: "Asup ka Toko",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "pesenan",
 
+    hero: {
+      placed: "Dipesen {date}",
+      items: "{count} barang | {count} barang",
+      track: "Lacak pakét",
+      cancel_countdown: "Sésa waktos saméméh pesenan ieu dibatalkeun:",
+      pay: { title: "Réngsékeun pamayaran anjeun", lead: "Pesenan anjeun parantos disimpen. Bayar ayeuna sarta kami bakal neraskeunana ka penjual." },
+      review: { title: "Pesenan katampi", lead: "Penjual nuju mariksa pesenan anjeun sarta baris enggal ngonfirmasina." },
+      confirmed: { title: "Pesenan dikonfirmasi", lead: "Penjual parantos ngonfirmasi pesenan anjeun sarta baris ngamimitian nyiapkeunana." },
+      preparing: { title: "Pesenan anjeun nuju disiapkeun", lead: "Penjual nuju nyiapkeun pesenan anjeun." },
+      sent: { title: "Nuju di jalan ka anjeun", lead: "Pesenan anjeun parantos dikirimkeun. Pantau ku rincian lacak di handap." },
+      pickup: { title: "Siap dicandak", lead: "Pesenan anjeun nuju ngantosan di tempat nyandak." },
+      pickup_action: "Rincian nyandak",
+      delivered: {
+        title: "Parantos dugi",
+        lead: "Pesenan anjeun parantos réngsé. Hatur nuhun parantos mésér.",
+        lead_dated: "Pesenan anjeun parantos dugi dina {date}.",
+        lead_return: "Barang anu nyumponan sarat tiasa dipulangkeun dugi ka {date}.",
+      },
+      cancelled: { title: "Pesenan dibatalkeun", lead: "Pesenan ieu parantos dibatalkeun." },
+    },
+
+    credit_notes: {
+      title: "Nota kredit",
+      invoice: "Faktur asli",
+      issued: "Dikaluarkeun {date}",
+      full: "Pangbalikan dana pinuh",
+      partial: "Pangbalikan dana sabagian",
+      preview: "Tingali PDF",
+      preview_named: "Tingali PDF nota kredit {number}",
+      download: "Unduh PDF",
+      download_named: "Unduh PDF nota kredit {number}",
+      unavailable: "Nota kredit teu tiasa dimuat.",
+      denied: "Nota kredit teu sayogi kalayan aksés pesenan ieu.",
+      pdf_unavailable: "PDF ieu teu tiasa dibuka. Cobian deui.",
+      retry: "Cobian deui",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "pangmayaran",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Kami parantos nampi pamayaran anjeun, tapi tacan dikonfirmasi.",
       settle_the_earlier_bill_first: "Bayar heula tagihan saméméhna!",
+      total: "Jumlah",
+      invoice_pdf: "Unduh faktur (PDF)",
+      details: "Rincian pamayaran",
+      subscribed: "Langganan aktip",
+      unsubscribed: "Langganan dibatalkeun",
+      not_paid_yet: "Teu acan dibayar",
+      by_subscription: "Ngaliwatan langganan",
+      portal: "Atur langganan",
+      portal_note: "Riwayat tagihan, paket ayeuna, sareng metode pamayaran anu disimpen.",
+    },
+    billing: {
+      title: "Rincian tagihan",
+      tax_id: "Nomer pajeg",
+    },
+    chat: {
+      empty: "Aya patarosan ngeunaan pesenan ieu? Kirim pesen ka penjual di dieu.",
+      placeholder: "Tulis pesen ka penjual",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Kamajuan layanan",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Pamundut mulangkeun",
+    },
+    files: {
+      scan_note: "Pindai file anu diunduh ku antivirus anjeun saméméh dibuka.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Penarikan pesenan",
+      withdrawn: "Pesenan ieu parantos ditarik.",
+      until: "Anjeun tiasa narik pesenan ieu dugi ka {date}.",
+      expired: "Waktos penarikan pikeun pesenan ieu parantos béak.",
+      expired_on: "Waktos penarikan pikeun pesenan ieu parantos béak dina {date}.",
+      no_auto_refund:
+        "Pangbalikan dana otomatis teu dirojong pikeun metode pamayaran ieu. Mangga hubungi penjual.",
+      action: "Tarik pesenan",
+      confirm_title: "Konfirmasi penarikan pesenan",
+      confirm_message:
+        "Tindakan ieu ménta pangbalikan dana pinuh sacara otomatis pikeun jumlah anu parantos dibayar. Upami pesenan teu acan dikirimkeun, pesenan bakal dibatalkeun sacara otomatis.",
+      confirm_check:
+        "Abdi mastikeun yén abdi hoyong narik pesenan ieu sarta ménta pangbalikan dana pinuh.",
+      confirm_action: "Konfirmasi penarikan",
+      submitted: "Penarikan pesenan parantos dikintunkeun.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Konfirmasi resi Produk",
       confirm_received_info:
         "Pencét tombol konfirmasi upami anjeun nampi pesenan. Upami diperyogikeun, anjeun tiasa ngalebetkeun rujukan upami anjeun nampi konfirmasi.",
+      confirm_title: "Pesenan anjeun parantos katampi?",
+      confirm_pickup_title: "Pesenan anjeun parantos dicandak?",
+      confirm_auto: "Upami henteu, pesenan bakal réngsé otomatis {when}.",
       Recipient: "Panarima",
       bill: "Faktur",
       name: "Ngaran",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Waktos pangiriman",
       tracking_code: "Kodeu nyukcruk",
       tracking_url: "URL nyukcruk",
+      copy: "Salin",
+      copied: "Disalin",
+      track_carrier: "Lacak di situs kurir",
+      delivered_on: "Dugi {date}.",
+      picked_up_on: "Dicandak {date}.",
+      cancelled_before_ship:
+        "Pesenan ieu dibatalkeun saméméh dikirimkeun. Moal aya anu dikirimkeun.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Apdet pangiriman",
+        pickup_title: "Apdet nyandak",
+        carrier: "Dikirimkeun ku",
+        service: "Layanan pangiriman",
+        courier: "Kurir toko",
+        store: "Pangiriman ku toko",
+        call_courier: "Telepon kurir",
+        waiting: "Apdet lacak bakal muncul di dieu saatos pesenan dikirimkeun.",
+        waiting_pickup:
+          "Anjeun bakal ningali di dieu nalika pesenan anjeun siap dicandak.",
+        placed: "Pesenan dijieun",
+        scheduled: "Pangjemputan ku kurir dijadwalkeun",
+        sent_service: "Dipasrahkeun ka {carrier}",
+        sent_courier: "Dipasrahkeun ka kurir",
+        sent_store: "Dikirimkeun ku {seller}",
+        ready: "Siap dicandak",
+        ready_note: "Pesenan anjeun nuju ngantosan di tempat nyandak.",
+        transit: "Nuju di jalan",
+        transit_service:
+          "{carrier} nuju mawa pakét anjeun. Pindaian anyar ti kurir bakal muncul di dieu.",
+        transit_courier: "{carrier} nuju di jalan mawa pesenan anjeun.",
+        transit_store:
+          "{seller} ngirimkeun pesenan ieu nyalira. Métode ieu teu gaduh lacak langsung.",
+        scan: "Apdet kurir",
+        cod_paid: "Pamayaran ditampi nalika barang dugi",
+        delivered: "Parantos dugi",
+        delivered_note: "Dipasrahkeun ka panarima",
+        picked_up: "Parantos dicandak",
+        picked_up_note: "Dicandak di tempat nyandak",
+        returned: "Dipulangkeun ka penjual",
+        returned_note: "Pakét dikirim deui sarta teu dugi ka anjeun.",
+        canceled: "Pangiriman dibatalkeun",
+        canceled_note: "Penjual atanapi kurir ngabatalkeun pangiriman ieu.",
+        next_delivery: "Pangiriman",
+        next_pickup: "Nyandak",
+      },
 
       notifications: {
         confirm_delivery: "pesenan anjeun dikonfirmasi.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Jaminan orisinalitas barang",
       return: "Balik deui",
+      return_item: "Pulangkeun barang",
+      customized: "Disaluyukeun",
+      waiting_confirm: "Ngantosan penjual ngonfirmasi barang ieu",
+      returnable_until: "Tiasa dipulangkeun dugi ka {date}",
+      return_requested: "Pamulangan dipénta",
+      view_request: "Tingali pamundut",
       table: {
         product: "Ngaran Produk",
         count: "Ngitung",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Ringkesan pesenan",
+    bill_unavailable: "Kami teu tiasa ngitung jumlah anjeun.",
+    retry_bill: "Cobian deui",
     title: "Karanjang balanja",
     total_price: "Jumlah harga",
     shipping: "Biaya pengiriman barang",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Pilih daérah pajeg anjeun",
     },
     same_billing_address: "Inpormasi tagihan sami sareng inpormasi Panarima",
+    invoice_recipient: "Panarima faktur",
     same_billing_address_desc:
       "Alamat tagihanana sami sareng alamat pengiriman barang.",
     custom_billing_info: "Inpo tagihan béda",
     custom_billing_info_desc:
       "Anjeun tiasa ngalebetkeun nomer PAJAK anjeun sareng nyetél alamat anu béda pikeun tagihan.",
     basket_empty: "Karanjang kosong",
+    browse_products: "Teraskeun balanja",
     extra_shipping_count: "Anjeun bakal nampi {count} bungkusan.",
     select_location_error:
       "Panggihan tempat resi kiriman dina peta teras klik dina indikator di tengah peta pikeun nangtukeun alamat pasti tina panarima.",
 
     billing_business_desc: "Ieu akun bisnis sareng nomer PAJAK.",
     billing_personal_desc: "Ieu akun pribadi.",
+    business_vat: {
+      enter_details: "Asupkeun rincian tagihan",
+      street_address: "Alamat jalan",
+      number_hint: "Pikeun vérifikasi PPN EU, lebetkeun awalan kode nagara.",
+      verification_details:
+        "Vérifikasi bakal ngirim nomer PPN sareng rincian usaha anjeun ka Sistem Pertukaran Informasi PPN EU (VIES).",
+      verify: "Vérifikasi nomer PPN",
+      complete_details: "Asupkeun nami usaha anu kadaptar sareng alamat tagihan lengkep pikeun vérifikasi.",
+      verified: "Nomer PPN sareng rincian usaha parantos diverifikasi. Aturan pajeg standar lumaku pikeun pesenan ieu.",
+      reverse_charge: "PPN parantos diverifikasi. Mékanisme reverse charge lumaku pikeun barang anu nyumponan sarat dina pesenan ieu.",
+      invalid: "Nomer PPN teu tiasa divalidasi. Pariksa nomer sareng nagarana. Aturan pajeg standar lumaku.",
+      unavailable: "Vérifikasi PPN samentawis teu sayogi. Aturan pajeg standar lumaku.",
+      identity_unconfirmed: "VIES teu tiasa ngonfirmasi rincian usaha ieu. Pariksa nami sareng alamat anu kadaptar. Aturan pajeg standar lumaku.",
+      not_eligible: "Pesenan ieu teu nyumponan sarat pikeun vérifikasi PPN EU. Aturan pajeg standar lumaku.",
+      save_failed: "Parobahan tagihan anjeun teu tiasa disimpen.",
+      retry_save: "Cobian nyimpen deui",
+    },
 
     no_billing_title: "Taya tagihan",
     no_billing_desc: "Ninggalkeun alamat tagihan kosong.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Jam",
     count_input: "Ngitung",
+    edit_add_ons: "Robih tambahan",
 
     price_changed: "harga geus robah. harga anyar:",
     offer: "Kéngingkeun {count}x barang kalayan diskon {percent}%",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Pilih kupon",
     coupon_code: "Kode Kupon",
     add_coupon: "Tambahkeun kupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Meunangkeun urutan éksternal",
     address_included: "Bagikeun barang karanjang + Alamat",
     address_excluded: "Bagikeun ukur barang karanjang",
+    shared_cart_title: "Karanjang anu dibagikeun ka anjeun",
+    shared_cart_help: "Pariksa produk-produk ieu sarta tambihkeun kana karanjang anjeun upami parantos siap.",
+    shared_cart_quantity: "Jumlah: {count}",
+    shared_cart_action: "Tambihkeun kana karanjang abdi",
+    shared_cart_added: "Barang parantos ditambihkeun kana karanjang anjeun",
+    shared_cart_add_failed: "Barang teu tiasa ditambihkeun. Mangga cobian deui.",
+    shared_cart_unavailable: "Tautan karanjang ieu teu sayogi. Pénta toko ngirimkeun tautan anyar.",
   },
 
   /** {@see ProductVariantsView} **/

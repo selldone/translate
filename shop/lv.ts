@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Pirkt veikalā",
+    buy_handoff: "Turpiniet veikalā, lai pabeigtu pirkumu.",
+    open_image: "Atvērt preces attēlu",
+    select_media: "Izvēlēties multividi {number}",
+    previous_media: "Iepriekšējā multivide",
+    next_media: "Nākamā multivide",
+    price_unavailable: "Cena nav pieejama",
+    price_unavailable_help: "Šīs izvēles cena nav pieejama. Atveriet veikalu, lai pārbaudītu aktuālo cenu.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Ļoti slikta", "Nabadzīgs", "Normāls", "Labi", "Lieliski"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Apmaksājamais daudzums · {count} {unit}",
+    estimated_total: "Aptuvenā kopsumma",
+    enter_area: "Ievadiet platumu un garumu",
+    enter_volume: "Ievadiet platumu, garumu un augstumu",
+    check_dimensions: "Pārbaudiet atzīmētos izmērus",
+    minimum_size: "Minimālais apmaksājamais daudzums · {count} {unit}",
+    invalid_dimension: "Ievadiet {range} {unit}",
+    min_dimension: "Vismaz {min} {unit}",
+    max_dimension: "Ne vairāk kā {max} {unit}",
+    size_unavailable: "Šis izmērs ir ārpus pieejamā daudzuma robežām. Pārbaudiet izmērus.",
+    update_size: "Atjaunināt izmēru grozā",
     waiting_for_availability: "Gaida pieejamību",
     inform_me_when_available: "Vai gaidāt šo?",
     pay_buy: "Maksājiet un iegādājieties",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Pasta indekss / PIN",
     zip_pin_not_available_msg: "Šajā atrašanās vietā nav pieejams!",
     zip_pin_placeholder: "Izvēlieties pasta indeksu/PIN kodu...",
+    sales_location: "No kurienes jūs pērkat?",
+    sales_location_country: "Valsts",
+    sales_location_state: "Novads vai reģions",
+    sales_location_postal: "Pasta indekss",
+    sales_location_use: "Izmantot šo atrašanās vietu",
+    sales_location_saved: "Atrašanās vieta izvēlēta",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Mani veikali",
       go_to_admin: "Pārvaldīt {shop_name}",
       exit_from: "Atteikties no {shop_name}",
+      logout_failed: "Neizdevās izrakstīties. Lūdzu, mēģiniet vēlreiz.",
       chips: "{chips} Čipsi",
     },
     login_to_shop: "Piesakieties veikalā",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Pasūtiet",
 
+    hero: {
+      placed: "Noformēts {date}",
+      items: "{count} prece | Preces: {count}",
+      track: "Izsekot sūtījumu",
+      cancel_countdown: "Atlikušais laiks līdz šī pasūtījuma atcelšanai:",
+      pay: { title: "Pabeidziet maksājumu", lead: "Jūsu pasūtījums ir saglabāts. Samaksājiet tagad, un mēs to nosūtīsim pārdevējam." },
+      review: { title: "Pasūtījums saņemts", lead: "Pārdevējs pārskata jūsu pasūtījumu un drīzumā to apstiprinās." },
+      confirmed: { title: "Pasūtījums apstiprināts", lead: "Pārdevējs apstiprināja jūsu pasūtījumu un sāks to sagatavot." },
+      preparing: { title: "Jūsu pasūtījums tiek sagatavots", lead: "Pārdevējs gatavo jūsu pasūtījumu." },
+      sent: { title: "Ceļā pie jums", lead: "Jūsu pasūtījums ir nosūtīts. Sekojiet tam, izmantojot tālāk norādīto izsekošanas informāciju." },
+      pickup: { title: "Gatavs saņemšanai", lead: "Jūsu pasūtījums jūs gaida izsniegšanas punktā." },
+      pickup_action: "Saņemšanas informācija",
+      delivered: {
+        title: "Piegādāts",
+        lead: "Jūsu pasūtījums ir izpildīts. Paldies par pirkumu.",
+        lead_dated: "Jūsu pasūtījums tika piegādāts {date}.",
+        lead_return: "Atgriešanai piemērotās preces var atgriezt līdz {date}.",
+      },
+      cancelled: { title: "Pasūtījums atcelts", lead: "Šis pasūtījums tika atcelts." },
+    },
+
+    credit_notes: {
+      title: "Kredītrēķini",
+      invoice: "Sākotnējais rēķins",
+      issued: "Izrakstīts {date}",
+      full: "Pilna atmaksa",
+      partial: "Daļēja atmaksa",
+      preview: "Skatīt PDF",
+      preview_named: "Skatīt kredītrēķina {number} PDF",
+      download: "Lejupielādēt PDF",
+      download_named: "Lejupielādēt kredītrēķina {number} PDF",
+      unavailable: "Neizdevās ielādēt kredītrēķinus.",
+      denied: "Ar šo pasūtījuma piekļuvi kredītrēķini nav pieejami.",
+      pdf_unavailable: "Šo PDF neizdevās atvērt. Mēģiniet vēlreiz.",
+      retry: "Mēģināt vēlreiz",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Maksājums",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Esam saņēmuši jūsu maksājumu, taču tas vēl nav iekasēts.",
       settle_the_earlier_bill_first: "Vispirms apmaksājiet iepriekšējo rēķinu!",
+      total: "Kopā",
+      invoice_pdf: "Lejupielādēt rēķinu (PDF)",
+      details: "Maksājuma informācija",
+      subscribed: "Abonements aktīvs",
+      unsubscribed: "Abonements atcelts",
+      not_paid_yet: "Vēl nav apmaksāts",
+      by_subscription: "Ar abonementu",
+      portal: "Pārvaldīt abonementu",
+      portal_note: "Norēķinu vēsture, pašreizējie plāni un saglabātās maksājumu metodes.",
+    },
+    billing: {
+      title: "Norēķinu informācija",
+      tax_id: "Nodokļu maksātāja numurs",
+    },
+    chat: {
+      empty: "Vai jums ir jautājumi par šo pasūtījumu? Rakstiet pārdevējam šeit.",
+      placeholder: "Uzrakstiet ziņu pārdevējam",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Pakalpojuma gaita",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Atgriešanas pieprasījumi",
+    },
+    files: {
+      scan_note: "Pirms lejupielādēto failu atvēršanas pārbaudiet tos ar pretvīrusu programmu.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Atteikšanās no pasūtījuma",
+      withdrawn: "Šis pasūtījums ir atsaukts.",
+      until: "No šī pasūtījuma varat atteikties līdz {date}.",
+      expired: "Atteikuma termiņš šim pasūtījumam ir beidzies.",
+      expired_on: "Atteikuma termiņš šim pasūtījumam beidzās {date}.",
+      no_auto_refund:
+        "Šai maksājuma metodei automātiska atmaksa netiek atbalstīta. Lūdzu, sazinieties ar pārdevēju.",
+      action: "Atteikties no pasūtījuma",
+      confirm_title: "Apstipriniet atteikšanos no pasūtījuma",
+      confirm_message:
+        "Ar šo darbību tiek pieprasīta pilna samaksātās summas automātiska atmaksa. Ja pasūtījums vēl nav nosūtīts, tas tiks atcelts automātiski.",
+      confirm_check:
+        "Apstiprinu, ka vēlos atteikties no šī pasūtījuma un pieprasīt pilnu atmaksu.",
+      confirm_action: "Apstiprināt atteikšanos",
+      submitted: "Atteikums no pasūtījuma ir iesniegts.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Apstipriniet produkta saņemšanu",
       confirm_received_info:
         "Noklikšķiniet uz apstiprinājuma pogas, ja esat saņēmis pasūtījumu. Ja nepieciešams, varēsiet iesniegt nosūtījumu, saņemot apstiprinājumu.",
+      confirm_title: "Saņēmāt pasūtījumu?",
+      confirm_pickup_title: "Izņēmāt pasūtījumu?",
+      confirm_auto: "Pretējā gadījumā tas tiks pabeigts automātiski {when}.",
       Recipient: "Saņēmējs",
       bill: "Rēķins",
       name: "Vārds",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Piegādes laiks",
       tracking_code: "Izsekošanas kods",
       tracking_url: "Izsekošanas URL",
+      copy: "Kopēt",
+      copied: "Nokopēts",
+      track_carrier: "Izsekot pārvadātāja vietnē",
+      delivered_on: "Piegādāts {date}.",
+      picked_up_on: "Izņemts {date}.",
+      cancelled_before_ship:
+        "Šis pasūtījums tika atcelts pirms nosūtīšanas. Nekas netiks piegādāts.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Sūtījuma atjauninājumi",
+        pickup_title: "Saņemšanas atjauninājumi",
+        carrier: "Pārvadātājs",
+        service: "Piegādes pakalpojums",
+        courier: "Veikala kurjers",
+        store: "Veikala piegāde",
+        call_courier: "Zvanīt kurjeram",
+        waiting: "Izsekošanas atjauninājumi parādīsies šeit, kad pasūtījums būs nosūtīts.",
+        waiting_pickup:
+          "Šeit redzēsiet, kad jūsu pasūtījums būs gatavs saņemšanai.",
+        placed: "Pasūtījums noformēts",
+        scheduled: "Ieplānota pārvadātāja paņemšana",
+        sent_service: "Nodots pārvadātājam {carrier}",
+        sent_courier: "Nodots kurjeram",
+        sent_store: "Nosūtīja {seller}",
+        ready: "Gatavs saņemšanai",
+        ready_note: "Jūsu pasūtījums jūs gaida izsniegšanas punktā.",
+        transit: "Ceļā",
+        transit_service:
+          "{carrier} pārvadā jūsu sūtījumu. Jauni pārvadātāja skenējumi parādīsies šeit.",
+        transit_courier: "{carrier} jau ved jūsu pasūtījumu.",
+        transit_store:
+          "{seller} piegādā šo pasūtījumu pats. Šai metodei nav reāllaika izsekošanas.",
+        scan: "Pārvadātāja atjauninājums",
+        cod_paid: "Samaksa saņemta piegādes brīdī",
+        delivered: "Piegādāts",
+        delivered_note: "Nodots saņēmējam",
+        picked_up: "Izņemts",
+        picked_up_note: "Izņemts izsniegšanas punktā",
+        returned: "Atgriezts pārdevējam",
+        returned_note: "Sūtījums tika nosūtīts atpakaļ un nesasniedza jūs.",
+        canceled: "Sūtījums atcelts",
+        canceled_note: "Pārdevējs vai pārvadātājs atcēla šo sūtījumu.",
+        next_delivery: "Piegāde",
+        next_pickup: "Saņemšana",
+      },
 
       notifications: {
         confirm_delivery: "Jūsu pasūtījums ir apstiprināts.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Preču oriģinalitātes garantija",
       return: "Atgriezties",
+      return_item: "Atgriezt preci",
+      customized: "Pielāgots",
+      waiting_confirm: "Gaida, kad pārdevējs apstiprinās šo preci",
+      returnable_until: "Var atgriezt līdz {date}",
+      return_requested: "Pieprasīta atgriešana",
+      view_request: "Skatīt pieprasījumu",
       table: {
         product: "produkta nosaukums",
         count: "Skaitīt",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Pasūtījuma kopsavilkums",
+    bill_unavailable: "Neizdevās aprēķināt kopsummu.",
+    retry_bill: "Mēģināt vēlreiz",
     title: "Iepirkšanās ratiņi",
     total_price: "Kopējā summa",
     shipping: "Pārvadājuma maksa",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Izvēlieties savu nodokļu reģionu",
     },
     same_billing_address: "Norēķinu informācija ir tāda pati kā informācija par saņēmēju",
+    invoice_recipient: "Rēķina saņēmējs",
     same_billing_address_desc:
       "Norēķinu adrese ir tāda pati kā piegādes adrese.",
     custom_billing_info: "Dažāda norēķinu informācija",
     custom_billing_info_desc:
       "Varat ievadīt savu nodokļu numuru un iestatīt citu norēķinu adresi.",
     basket_empty: "Grozs ir tukšs",
+    browse_products: "Turpināt iepirkties",
     extra_shipping_count: "Jūs saņemsiet {count} pakas.",
     select_location_error:
       "Atrodiet kartē sūtījuma saņemšanas vietu un noklikšķiniet uz indikatora kartes vidū, lai noteiktu precīzu saņēmēja adresi.",
 
     billing_business_desc: "Tas ir uzņēmuma konts ar nodokļu numuru.",
     billing_personal_desc: "Tas ir personīgais konts.",
+    business_vat: {
+      enter_details: "Ievadiet norēķinu informāciju",
+      street_address: "Iela un mājas numurs",
+      number_hint: "ES PVN pārbaudei norādiet valsts prefiksu.",
+      verification_details:
+        "Pārbaudes laikā jūsu PVN reģistrācijas numurs un uzņēmuma dati tiek nosūtīti ES PVN informācijas apmaiņas sistēmai (VIES).",
+      verify: "Pārbaudīt PVN numuru",
+      complete_details: "Lai veiktu pārbaudi, ievadiet uzņēmuma reģistrēto nosaukumu un pilnu norēķinu adresi.",
+      verified: "PVN numurs un uzņēmuma dati ir pārbaudīti. Šim pasūtījumam piemēro standarta nodokļu noteikumus.",
+      reverse_charge: "PVN numurs ir pārbaudīts. Piemērotajām precēm šajā pasūtījumā piemēro PVN apgriezto maksāšanu.",
+      invalid: "PVN numuru neizdevās apstiprināt. Pārbaudiet numuru un valsti. Piemēro standarta nodokļu noteikumus.",
+      unavailable: "PVN pārbaude īslaicīgi nav pieejama. Piemēro standarta nodokļu noteikumus.",
+      identity_unconfirmed: "VIES nevarēja apstiprināt šos uzņēmuma datus. Pārbaudiet reģistrēto nosaukumu un adresi. Piemēro standarta nodokļu noteikumus.",
+      not_eligible: "Šim pasūtījumam ES PVN pārbaude nav piemērojama. Piemēro standarta nodokļu noteikumus.",
+      save_failed: "Neizdevās saglabāt norēķinu informācijas izmaiņas.",
+      retry_save: "Mēģināt saglabāt vēlreiz",
+    },
 
     no_billing_title: "Nav norēķinu",
     no_billing_desc: "Atstājiet norēķinu adresi tukšu.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Stunda",
     count_input: "Skaitīt",
+    edit_add_ons: "Rediģēt papildinājumus",
 
     price_changed: "Cena ir mainījusies. jauna cena:",
     offer: "Saņemiet {count}x preces ar {percent}% atlaidi",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Izvēlēties kuponu",
     coupon_code: "Kupona Kods",
     add_coupon: "Pievienojiet kuponu",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Izgūt ārējo pasūtījumu",
     address_included: "Kopīgojiet groza preces + Adrese",
     address_excluded: "Kopīgojiet tikai groza preces",
+    shared_cart_title: "Ar jums kopīgotais grozs",
+    shared_cart_help: "Pārskatiet šīs preces un pievienojiet tās savam grozam, kad vēlaties.",
+    shared_cart_quantity: "Daudzums: {count}",
+    shared_cart_action: "Pievienot manam grozam",
+    shared_cart_added: "Preces pievienotas jūsu grozam",
+    shared_cart_add_failed: "Preces neizdevās pievienot. Lūdzu, mēģiniet vēlreiz.",
+    shared_cart_unavailable: "Šī groza saite nav pieejama. Palūdziet veikalam nosūtīt jaunu saiti.",
   },
 
   /** {@see ProductVariantsView} **/

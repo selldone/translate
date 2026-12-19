@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "ຊື້ໃນຮ້ານ",
+    buy_handoff: "ໄປທີ່ຮ້ານເພື່ອສຳເລັດການຊື້ຂອງທ່ານ.",
+    open_image: "ເປີດຮູບສິນຄ້າ",
+    select_media: "ເລືອກສື່ {number}",
+    previous_media: "ສື່ກ່ອນໜ້າ",
+    next_media: "ສື່ຖັດໄປ",
+    price_unavailable: "ບໍ່ມີລາຄາ",
+    price_unavailable_help: "ບໍ່ມີລາຄາສຳລັບການເລືອກນີ້. ເປີດຮ້ານເພື່ອກວດເບິ່ງລາຄາປັດຈຸບັນ.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["ທຸກ​ຍາກ​ຫຼາຍ", "ທຸກຍາກ", "ປົກກະຕິ", "ດີ", "ທີ່ດີເລີດ"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "ປະລິມານທີ່ຄິດເງິນ · {count} {unit}",
+    estimated_total: "ຍອດລວມໂດຍປະມານ",
+    enter_area: "ໃສ່ຄວາມກວ້າງ ແລະ ຄວາມຍາວ",
+    enter_volume: "ໃສ່ຄວາມກວ້າງ, ຄວາມຍາວ ແລະ ຄວາມສູງ",
+    check_dimensions: "ກວດສອບຂະໜາດທີ່ໝາຍໄວ້",
+    minimum_size: "ຄິດເງິນຂັ້ນຕ່ຳ · {count} {unit}",
+    invalid_dimension: "ໃສ່ {range} {unit}",
+    min_dimension: "ຢ່າງໜ້ອຍ {min} {unit}",
+    max_dimension: "ບໍ່ເກີນ {max} {unit}",
+    size_unavailable: "ຂະໜາດນີ້ເກີນປະລິມານທີ່ມີ. ກະລຸນາກວດສອບຂະໜາດ.",
+    update_size: "ອັບເດດຂະໜາດໃນກະຕ່າ",
     waiting_for_availability: "ກຳລັງລໍຖ້າການມີຢູ່",
     inform_me_when_available: "ລໍຖ້ານີ້ບໍ?",
     pay_buy: "ຈ່າຍ & ຊື້",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ລະຫັດໄປສະນີ / PIN",
     zip_pin_not_available_msg: "ບໍ່ມີໃນຕຳແໜ່ງນີ້!",
     zip_pin_placeholder: "ເລືອກລະຫັດໄປສະນີ/PIN...",
+    sales_location: "ທ່ານຊື້ຈາກບ່ອນໃດ?",
+    sales_location_country: "ປະເທດ",
+    sales_location_state: "ແຂວງ ຫຼື ເຂດ",
+    sales_location_postal: "ລະຫັດໄປສະນີ",
+    sales_location_use: "ໃຊ້ສະຖານທີ່ນີ້",
+    sales_location_saved: "ເລືອກສະຖານທີ່ແລ້ວ",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "ຮ້ານຄ້າຂອງຂ້ອຍ",
       go_to_admin: "ຈັດການ {shop_name}",
       exit_from: "ອອກຈາກລະບົບ {shop_name}",
+      logout_failed: "ບໍ່ສາມາດອອກຈາກລະບົບໄດ້. ກະລຸນາລອງໃໝ່.",
       chips: "{chips} ຊິບ",
     },
     login_to_shop: "ເຂົ້າສູ່ຮ້ານ",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "ສັ່ງ",
 
+    hero: {
+      placed: "ສັ່ງຊື້ເມື່ອ {date}",
+      items: "{count} ລາຍການ | {count} ລາຍການ",
+      track: "ຕິດຕາມພັດສະດຸ",
+      cancel_countdown: "ເວລາທີ່ເຫຼືອກ່ອນຄຳສັ່ງຊື້ນີ້ຈະຖືກຍົກເລີກ:",
+      pay: { title: "ສຳເລັດການຈ່າຍເງິນຂອງທ່ານ", lead: "ຄຳສັ່ງຊື້ຂອງທ່ານຖືກບັນທຶກແລ້ວ. ຈ່າຍເງິນດຽວນີ້ ແລ້ວພວກເຮົາຈະສົ່ງມັນໄປໃຫ້ຜູ້ຂາຍ." },
+      review: { title: "ໄດ້ຮັບຄຳສັ່ງຊື້ແລ້ວ", lead: "ຜູ້ຂາຍກຳລັງກວດສອບຄຳສັ່ງຊື້ຂອງທ່ານ ແລະ ຈະຢືນຢັນໃນໄວໆນີ້." },
+      confirmed: { title: "ຢືນຢັນຄຳສັ່ງຊື້ແລ້ວ", lead: "ຜູ້ຂາຍໄດ້ຢືນຢັນຄຳສັ່ງຊື້ຂອງທ່ານແລ້ວ ແລະ ຈະເລີ່ມກະກຽມ." },
+      preparing: { title: "ກຳລັງກະກຽມຄຳສັ່ງຊື້ຂອງທ່ານ", lead: "ຜູ້ຂາຍກຳລັງກະກຽມຄຳສັ່ງຊື້ຂອງທ່ານ." },
+      sent: { title: "ກຳລັງເດີນທາງໄປຫາທ່ານ", lead: "ຄຳສັ່ງຊື້ຂອງທ່ານຖືກຈັດສົ່ງແລ້ວ. ຕິດຕາມໄດ້ດ້ວຍຂໍ້ມູນການຕິດຕາມຂ້າງລຸ່ມນີ້." },
+      pickup: { title: "ພ້ອມໃຫ້ມາຮັບ", lead: "ຄຳສັ່ງຊື້ຂອງທ່ານກຳລັງລໍຖ້າທ່ານຢູ່ຈຸດຮັບເຄື່ອງ." },
+      pickup_action: "ລາຍລະອຽດການຮັບເຄື່ອງ",
+      delivered: {
+        title: "ຈັດສົ່ງເຖິງແລ້ວ",
+        lead: "ຄຳສັ່ງຊື້ຂອງທ່ານສຳເລັດແລ້ວ. ຂອບໃຈສຳລັບການຊື້ຂອງທ່ານ.",
+        lead_dated: "ຄຳສັ່ງຊື້ຂອງທ່ານຖືກຈັດສົ່ງເຖິງເມື່ອ {date}.",
+        lead_return: "ສິນຄ້າທີ່ມີສິດສາມາດສົ່ງຄືນໄດ້ຈົນຮອດ {date}.",
+      },
+      cancelled: { title: "ຍົກເລີກຄຳສັ່ງຊື້ແລ້ວ", lead: "ຄຳສັ່ງຊື້ນີ້ຖືກຍົກເລີກແລ້ວ." },
+    },
+
+    credit_notes: {
+      title: "ໃບລົດໜີ້",
+      invoice: "ໃບແຈ້ງໜີ້ຕົ້ນສະບັບ",
+      issued: "ອອກເມື່ອ {date}",
+      full: "ຄືນເງິນເຕັມຈຳນວນ",
+      partial: "ຄືນເງິນບາງສ່ວນ",
+      preview: "ເບິ່ງ PDF",
+      preview_named: "ເບິ່ງ PDF ຂອງໃບລົດໜີ້ {number}",
+      download: "ດາວໂຫຼດ PDF",
+      download_named: "ດາວໂຫຼດ PDF ຂອງໃບລົດໜີ້ {number}",
+      unavailable: "ບໍ່ສາມາດໂຫຼດໃບລົດໜີ້ໄດ້.",
+      denied: "ບໍ່ມີໃບລົດໜີ້ສຳລັບສິດເຂົ້າເຖິງຄຳສັ່ງຊື້ນີ້.",
+      pdf_unavailable: "ບໍ່ສາມາດເປີດ PDF ນີ້ໄດ້. ລອງໃໝ່.",
+      retry: "ລອງໃໝ່",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ການຈ່າຍເງິນ",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "ພວກເຮົາໄດ້ຮັບການຊຳລະເງິນຂອງເຈົ້າແລ້ວ, ແຕ່ຍັງບໍ່ໄດ້ຕັດເງິນຂັ້ນສຸດທ້າຍ.",
       settle_the_earlier_bill_first: "ກະລຸນາຊຳລະໃບບິນກ່ອນໜ້າກ່ອນ!",
+      total: "ຍອດລວມ",
+      invoice_pdf: "ດາວໂຫຼດໃບແຈ້ງໜີ້ (PDF)",
+      details: "ລາຍລະອຽດການຈ່າຍເງິນ",
+      subscribed: "ການສະໝັກໃຊ້ເປີດຢູ່",
+      unsubscribed: "ຍົກເລີກການສະໝັກໃຊ້ແລ້ວ",
+      not_paid_yet: "ຍັງບໍ່ໄດ້ຈ່າຍ",
+      by_subscription: "ຜ່ານການສະໝັກໃຊ້",
+      portal: "ຈັດການການສະໝັກໃຊ້",
+      portal_note: "ປະຫວັດການເກັບເງິນ, ແຜນປັດຈຸບັນ ແລະ ວິທີຈ່າຍເງິນທີ່ບັນທຶກໄວ້.",
+    },
+    billing: {
+      title: "ລາຍລະອຽດການເກັບເງິນ",
+      tax_id: "ເລກປະຈຳຕົວຜູ້ເສຍອາກອນ",
+    },
+    chat: {
+      empty: "ມີຄຳຖາມກ່ຽວກັບຄຳສັ່ງຊື້ນີ້ບໍ? ສົ່ງຂໍ້ຄວາມຫາຜູ້ຂາຍໄດ້ທີ່ນີ້.",
+      placeholder: "ຂຽນຂໍ້ຄວາມຫາຜູ້ຂາຍ",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "ຄວາມຄືບໜ້າຂອງບໍລິການ",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "ຄຳຮ້ອງຂໍສົ່ງຄືນ",
+    },
+    files: {
+      scan_note: "ສະແກນໄຟລ໌ທີ່ດາວໂຫຼດດ້ວຍໂປຣແກຣມປ້ອງກັນໄວຣັສກ່ອນເປີດ.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "ການຖອນຄຳສັ່ງຊື້",
+      withdrawn: "ຄຳສັ່ງຊື້ນີ້ຖືກຖອນແລ້ວ.",
+      until: "ທ່ານສາມາດຖອນຄຳສັ່ງຊື້ນີ້ໄດ້ຈົນຮອດ {date}.",
+      expired: "ໄລຍະເວລາຖອນຄຳສັ່ງຊື້ນີ້ໝົດແລ້ວ.",
+      expired_on: "ໄລຍະເວລາຖອນຄຳສັ່ງຊື້ນີ້ໝົດເມື່ອ {date}.",
+      no_auto_refund:
+        "ວິທີຈ່າຍເງິນນີ້ບໍ່ຮອງຮັບການຄືນເງິນອັດຕະໂນມັດ. ກະລຸນາຕິດຕໍ່ຜູ້ຂາຍ.",
+      action: "ຖອນຄຳສັ່ງຊື້",
+      confirm_title: "ຢືນຢັນການຖອນຄຳສັ່ງຊື້",
+      confirm_message:
+        "ການດຳເນີນການນີ້ຈະຮ້ອງຂໍການຄືນເງິນອັດຕະໂນມັດເຕັມຈຳນວນທີ່ໄດ້ຈ່າຍ. ຖ້າຄຳສັ່ງຊື້ຍັງບໍ່ໄດ້ຖືກຈັດສົ່ງ, ມັນຈະຖືກຍົກເລີກອັດຕະໂນມັດ.",
+      confirm_check:
+        "ຂ້ອຍຢືນຢັນວ່າຂ້ອຍຕ້ອງການຖອນຄຳສັ່ງຊື້ນີ້ ແລະ ຮ້ອງຂໍການຄືນເງິນເຕັມຈຳນວນ.",
+      confirm_action: "ຢືນຢັນການຖອນ",
+      submitted: "ສົ່ງຄຳຮ້ອງຖອນຄຳສັ່ງຊື້ແລ້ວ.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "ຢືນຢັນການຮັບສິນຄ້າ",
       confirm_received_info:
         "ກົດປຸ່ມຢືນຢັນຖ້າທ່ານໄດ້ຮັບຄໍາສັ່ງ. ຖ້າຈໍາເປັນ, ທ່ານຈະສາມາດສົ່ງການສົ່ງຕໍ່ຖ້າທ່ານໄດ້ຮັບການຢືນຢັນ.",
+      confirm_title: "ໄດ້ຮັບຄຳສັ່ງຊື້ແລ້ວບໍ?",
+      confirm_pickup_title: "ຮັບຄຳສັ່ງຊື້ແລ້ວບໍ?",
+      confirm_auto: "ຖ້າບໍ່ດັ່ງນັ້ນ, ມັນຈະສຳເລັດອັດຕະໂນມັດ {when}.",
       Recipient: "ຜູ້ຮັບ",
       bill: "ໃບເກັບເງິນ",
       name: "ຊື່",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "ເວລາຈັດສົ່ງ",
       tracking_code: "ລະຫັດຕິດຕາມ",
       tracking_url: "ຕິດຕາມ URL",
+      copy: "ສຳເນົາ",
+      copied: "ສຳເນົາແລ້ວ",
+      track_carrier: "ຕິດຕາມໃນເວັບໄຊບໍລິສັດຂົນສົ່ງ",
+      delivered_on: "ຈັດສົ່ງເຖິງເມື່ອ {date}.",
+      picked_up_on: "ຮັບເຄື່ອງແລ້ວເມື່ອ {date}.",
+      cancelled_before_ship:
+        "ຄຳສັ່ງຊື້ນີ້ຖືກຍົກເລີກກ່ອນການຈັດສົ່ງ. ຈະບໍ່ມີການຈັດສົ່ງໃດໆ.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "ອັບເດດການຈັດສົ່ງ",
+        pickup_title: "ອັບເດດການຮັບເຄື່ອງ",
+        carrier: "ຈັດສົ່ງໂດຍ",
+        service: "ບໍລິການຈັດສົ່ງ",
+        courier: "ພະນັກງານສົ່ງຂອງຮ້ານ",
+        store: "ຮ້ານຈັດສົ່ງເອງ",
+        call_courier: "ໂທຫາພະນັກງານສົ່ງ",
+        waiting: "ອັບເດດການຕິດຕາມຈະສະແດງຢູ່ນີ້ເມື່ອຄຳສັ່ງຊື້ຖືກຈັດສົ່ງ.",
+        waiting_pickup:
+          "ທ່ານຈະເຫັນຢູ່ນີ້ເມື່ອຄຳສັ່ງຊື້ຂອງທ່ານພ້ອມໃຫ້ມາຮັບ.",
+        placed: "ສັ່ງຊື້ແລ້ວ",
+        scheduled: "ນັດໝາຍບໍລິສັດຂົນສົ່ງມາຮັບແລ້ວ",
+        sent_service: "ມອບໃຫ້ {carrier} ແລ້ວ",
+        sent_courier: "ມອບໃຫ້ພະນັກງານສົ່ງແລ້ວ",
+        sent_store: "ຈັດສົ່ງໂດຍ {seller}",
+        ready: "ພ້ອມໃຫ້ມາຮັບ",
+        ready_note: "ຄຳສັ່ງຊື້ຂອງທ່ານກຳລັງລໍຖ້າທ່ານຢູ່ຈຸດຮັບເຄື່ອງ.",
+        transit: "ກຳລັງຂົນສົ່ງ",
+        transit_service:
+          "{carrier} ກຳລັງຂົນສົ່ງພັດສະດຸຂອງທ່ານ. ການສະແກນໃໝ່ຈາກບໍລິສັດຂົນສົ່ງຈະສະແດງຢູ່ນີ້.",
+        transit_courier: "{carrier} ກຳລັງເດີນທາງພ້ອມຄຳສັ່ງຊື້ຂອງທ່ານ.",
+        transit_store:
+          "{seller} ຈັດສົ່ງຄຳສັ່ງຊື້ນີ້ເອງ. ວິທີນີ້ບໍ່ມີການຕິດຕາມແບບສົດ.",
+        scan: "ອັບເດດຈາກບໍລິສັດຂົນສົ່ງ",
+        cod_paid: "ເກັບເງິນເມື່ອຈັດສົ່ງແລ້ວ",
+        delivered: "ຈັດສົ່ງເຖິງແລ້ວ",
+        delivered_note: "ມອບໃຫ້ຜູ້ຮັບແລ້ວ",
+        picked_up: "ຮັບເຄື່ອງແລ້ວ",
+        picked_up_note: "ຮັບທີ່ຈຸດຮັບເຄື່ອງ",
+        returned: "ສົ່ງຄືນໃຫ້ຜູ້ຂາຍແລ້ວ",
+        returned_note: "ພັດສະດຸຖືກສົ່ງກັບຄືນ ແລະ ບໍ່ໄດ້ເຖິງມືທ່ານ.",
+        canceled: "ຍົກເລີກການຈັດສົ່ງແລ້ວ",
+        canceled_note: "ຜູ້ຂາຍ ຫຼື ບໍລິສັດຂົນສົ່ງໄດ້ຍົກເລີກການຈັດສົ່ງນີ້.",
+        next_delivery: "ການຈັດສົ່ງ",
+        next_pickup: "ການຮັບເຄື່ອງ",
+      },
 
       notifications: {
         confirm_delivery: "ຄໍາ​ສັ່ງ​ຂອງ​ທ່ານ​ໄດ້​ຮັບ​ການ​ຢືນ​ຢັນ​.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "ຮັບປະກັນຕົ້ນສະບັບຂອງສິນຄ້າ",
       return: "ກັບຄືນ",
+      return_item: "ສົ່ງສິນຄ້າຄືນ",
+      customized: "ປັບແຕ່ງແລ້ວ",
+      waiting_confirm: "ກຳລັງລໍຖ້າຜູ້ຂາຍຢືນຢັນສິນຄ້ານີ້",
+      returnable_until: "ສົ່ງຄືນໄດ້ຈົນຮອດ {date}",
+      return_requested: "ຮ້ອງຂໍສົ່ງຄືນແລ້ວ",
+      view_request: "ເບິ່ງຄຳຮ້ອງຂໍ",
       table: {
         product: "ຊື່​ຜະ​ລິດ​ຕະ​ພັນ",
         count: "ນັບ",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "ສະຫຼຸບຄຳສັ່ງຊື້",
+    bill_unavailable: "ພວກເຮົາບໍ່ສາມາດຄຳນວນຍອດລວມຂອງທ່ານໄດ້.",
+    retry_bill: "ລອງໃໝ່",
     title: "ກະຕ່າຊື້ເຄື່ອງ",
     total_price: "ຈໍາ​ນວນ​ທັງ​ຫມົດ",
     shipping: "ຄ່າ​ຂົນ​ສົ່ງ",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "ເລືອກເຂດພາສີຂອງທ່ານ",
     },
     same_billing_address: "ຂໍ້ມູນການຮຽກເກັບເງິນຄືກັນກັບຂໍ້ມູນຜູ້ຮັບ",
+    invoice_recipient: "ຜູ້ຮັບໃບແຈ້ງໜີ້",
     same_billing_address_desc:
       "ທີ່ຢູ່ໃບບິນແມ່ນຄືກັນກັບທີ່ຢູ່ຈັດສົ່ງ.",
     custom_billing_info: "ຂໍ້ມູນໃບບິນທີ່ແຕກຕ່າງກັນ",
     custom_billing_info_desc:
       "ທ່ານສາມາດໃສ່ຕົວເລກພາສີຂອງທ່ານແລະກໍານົດທີ່ຢູ່ທີ່ແຕກຕ່າງກັນສໍາລັບການເອີ້ນເກັບເງິນ.",
     basket_empty: "ກະຕ່າຫວ່າງເປົ່າ",
+    browse_products: "ຊື້ເຄື່ອງຕໍ່",
     extra_shipping_count: "ທ່ານຈະໄດ້ຮັບແພັກເກດ {count}.",
     select_location_error:
       "ຊອກຫາສະຖານທີ່ຮັບການຂົນສົ່ງໃນແຜນທີ່ ແລະຄລິກໃສ່ຕົວຊີ້ບອກທີ່ຢູ່ເຄິ່ງກາງຂອງແຜນທີ່ເພື່ອກໍານົດທີ່ຢູ່ທີ່ແນ່ນອນຂອງຜູ້ຮັບ.",
 
     billing_business_desc: "ມັນເປັນບັນຊີທຸລະກິດທີ່ມີຕົວເລກພາສີ.",
     billing_personal_desc: "ມັນເປັນບັນຊີສ່ວນຕົວ.",
+    business_vat: {
+      enter_details: "ໃສ່ລາຍລະອຽດການເກັບເງິນ",
+      street_address: "ທີ່ຢູ່ຖະໜົນ",
+      number_hint: "ສຳລັບການກວດສອບອາກອນມູນຄ່າເພີ່ມຂອງ EU, ໃຫ້ໃສ່ຄຳນຳໜ້າປະເທດ.",
+      verification_details:
+        "ການກວດສອບຈະສົ່ງເລກອາກອນມູນຄ່າເພີ່ມ ແລະ ລາຍລະອຽດທຸລະກິດຂອງທ່ານໄປຫາລະບົບແລກປ່ຽນຂໍ້ມູນອາກອນມູນຄ່າເພີ່ມຂອງ EU (VIES).",
+      verify: "ກວດສອບເລກອາກອນມູນຄ່າເພີ່ມ",
+      complete_details: "ໃສ່ຊື່ທຸລະກິດທີ່ຈົດທະບຽນ ແລະ ທີ່ຢູ່ເກັບເງິນເຕັມເພື່ອກວດສອບ.",
+      verified: "ກວດສອບເລກອາກອນມູນຄ່າເພີ່ມ ແລະ ລາຍລະອຽດທຸລະກິດແລ້ວ. ກົດລະບຽບອາກອນມາດຕະຖານນຳໃຊ້ກັບຄຳສັ່ງຊື້ນີ້.",
+      reverse_charge: "ກວດສອບອາກອນມູນຄ່າເພີ່ມແລ້ວ. ກົນໄກການເກັບອາກອນແບບປີ້ນກັບ (reverse charge) ນຳໃຊ້ກັບສິນຄ້າທີ່ມີສິດໃນຄຳສັ່ງຊື້ນີ້.",
+      invalid: "ບໍ່ສາມາດຢັ້ງຢືນເລກອາກອນມູນຄ່າເພີ່ມໄດ້. ກວດສອບເລກ ແລະ ປະເທດ. ກົດລະບຽບອາກອນມາດຕະຖານຈະຖືກນຳໃຊ້.",
+      unavailable: "ການກວດສອບອາກອນມູນຄ່າເພີ່ມບໍ່ສາມາດໃຊ້ໄດ້ຊົ່ວຄາວ. ກົດລະບຽບອາກອນມາດຕະຖານຈະຖືກນຳໃຊ້.",
+      identity_unconfirmed: "VIES ບໍ່ສາມາດຢືນຢັນລາຍລະອຽດທຸລະກິດເຫຼົ່ານີ້ໄດ້. ກວດສອບຊື່ ແລະ ທີ່ຢູ່ທີ່ຈົດທະບຽນ. ກົດລະບຽບອາກອນມາດຕະຖານຈະຖືກນຳໃຊ້.",
+      not_eligible: "ຄຳສັ່ງຊື້ນີ້ບໍ່ມີສິດໄດ້ຮັບການກວດສອບອາກອນມູນຄ່າເພີ່ມຂອງ EU. ກົດລະບຽບອາກອນມາດຕະຖານຈະຖືກນຳໃຊ້.",
+      save_failed: "ບໍ່ສາມາດບັນທຶກການປ່ຽນແປງການເກັບເງິນຂອງທ່ານໄດ້.",
+      retry_save: "ລອງບັນທຶກໃໝ່",
+    },
 
     no_billing_title: "ບໍ່ມີໃບບິນ",
     no_billing_desc: "ປ່ອຍໃຫ້ທີ່ຢູ່ໃບບິນຫວ່າງເປົ່າ.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "ຊົ່ວໂມງ",
     count_input: "ນັບ",
+    edit_add_ons: "ແກ້ໄຂຕົວເລືອກເພີ່ມເຕີມ",
 
     price_changed: "ລາຄາມີການປ່ຽນແປງ. ລາຄາໃໝ່:",
     offer: "ຮັບ {count}x ລາຍການໂດຍສ່ວນຫຼຸດ {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "ເລືອກຄູປອງ",
     coupon_code: "ລະຫັດຄູປ໋ອງ",
     add_coupon: "ເພີ່ມຄູປ໋ອງ",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "ດຶງເອົາຄໍາສັ່ງພາຍນອກ",
     address_included: "ແບ່ງປັນລາຍການກະຕ່າ + ທີ່ຢູ່",
     address_excluded: "ແບ່ງປັນພຽງແຕ່ລາຍການກະຕ່າ",
+    shared_cart_title: "ກະຕ່າທີ່ແບ່ງປັນໃຫ້ທ່ານ",
+    shared_cart_help: "ກວດເບິ່ງສິນຄ້າເຫຼົ່ານີ້ ແລະ ເພີ່ມໃສ່ກະຕ່າຂອງທ່ານເມື່ອທ່ານພ້ອມ.",
+    shared_cart_quantity: "ຈຳນວນ: {count}",
+    shared_cart_action: "ເພີ່ມໃສ່ກະຕ່າຂອງຂ້ອຍ",
+    shared_cart_added: "ເພີ່ມສິນຄ້າໃສ່ກະຕ່າຂອງທ່ານແລ້ວ",
+    shared_cart_add_failed: "ບໍ່ສາມາດເພີ່ມສິນຄ້າໄດ້. ກະລຸນາລອງໃໝ່.",
+    shared_cart_unavailable: "ລິ້ງກະຕ່ານີ້ບໍ່ສາມາດໃຊ້ໄດ້. ຂໍໃຫ້ຮ້ານສົ່ງລິ້ງໃໝ່ໃຫ້ທ່ານ.",
   },
 
   /** {@see ProductVariantsView} **/

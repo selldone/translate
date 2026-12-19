@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Prynu yn y siop",
+    buy_handoff: "Ewch ymlaen i'r siop i gwblhau eich pryniant.",
+    open_image: "Agor delwedd y cynnyrch",
+    select_media: "Dewis cyfrwng {number}",
+    previous_media: "Cyfrwng blaenorol",
+    next_media: "Cyfrwng nesaf",
+    price_unavailable: "Pris ddim ar gael",
+    price_unavailable_help: "Nid yw'r pris ar gyfer y dewis hwn ar gael. Agorwch y siop i weld y pris cyfredol.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Gwael iawn", "Gwael", "Arferol", "Da", "Ardderchog"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Swm a godir · {count} {unit}",
+    estimated_total: "Cyfanswm amcangyfrifedig",
+    enter_area: "Rhowch y lled a'r hyd",
+    enter_volume: "Rhowch y lled, yr hyd a'r uchder",
+    check_dimensions: "Gwiriwch y mesuriadau a farciwyd",
+    minimum_size: "Isafswm bilio · {count} {unit}",
+    invalid_dimension: "Rhowch {range} {unit}",
+    min_dimension: "O leiaf {min} {unit}",
+    max_dimension: "Dim mwy na {max} {unit}",
+    size_unavailable: "Mae'r maint hwn y tu hwnt i'r swm sydd ar gael. Gwiriwch y mesuriadau.",
+    update_size: "Diweddaru'r maint yn y fasged",
     waiting_for_availability: "Aros am argaeledd",
     inform_me_when_available: "Aros am hyn?",
     pay_buy: "Talu a Phrynu",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Cod post / PIN",
     zip_pin_not_available_msg: "Ddim ar gael yn y lleoliad hwn!",
     zip_pin_placeholder: "Dewiswch god post/PIN...",
+    sales_location: "O ble rydych chi'n prynu?",
+    sales_location_country: "Gwlad",
+    sales_location_state: "Talaith neu ranbarth",
+    sales_location_postal: "Cod post neu god ZIP",
+    sales_location_use: "Defnyddio'r lleoliad hwn",
+    sales_location_saved: "Lleoliad wedi'i ddewis",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Fy Storfeydd",
       go_to_admin: "Rheoli {shop_name}",
       exit_from: "Allgofnodi {shop_name}",
+      logout_failed: "Methu allgofnodi. Rhowch gynnig arall arni.",
       chips: "{chips} Sglodion",
     },
     login_to_shop: "Mewngofnodi i'r Storfa",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Gorchymyn",
 
+    hero: {
+      placed: "Archebwyd {date}",
+      items: "{count} eitem | {count} eitem",
+      track: "Olrhain y pecyn",
+      cancel_countdown: "Amser sy'n weddill cyn i'r archeb hon gael ei chanslo:",
+      pay: { title: "Cwblhewch eich taliad", lead: "Mae eich archeb wedi'i chadw. Talwch nawr a byddwn yn ei hanfon at y gwerthwr." },
+      review: { title: "Archeb wedi'i derbyn", lead: "Mae'r gwerthwr yn adolygu eich archeb a bydd yn ei chadarnhau cyn bo hir." },
+      confirmed: { title: "Archeb wedi'i chadarnhau", lead: "Mae'r gwerthwr wedi cadarnhau eich archeb a bydd yn dechrau ei pharatoi." },
+      preparing: { title: "Mae eich archeb yn cael ei pharatoi", lead: "Mae'r gwerthwr yn paratoi eich archeb." },
+      sent: { title: "Ar ei ffordd atoch chi", lead: "Mae eich archeb wedi'i hanfon. Dilynwch hi gyda'r manylion olrhain isod." },
+      pickup: { title: "Yn barod i'w chasglu", lead: "Mae eich archeb yn aros amdanoch yn y man casglu." },
+      pickup_action: "Manylion casglu",
+      delivered: {
+        title: "Wedi'i danfon",
+        lead: "Mae eich archeb wedi'i chwblhau. Diolch am eich pryniant.",
+        lead_dated: "Danfonwyd eich archeb ar {date}.",
+        lead_return: "Gellir dychwelyd eitemau cymwys tan {date}.",
+      },
+      cancelled: { title: "Archeb wedi'i chanslo", lead: "Cafodd yr archeb hon ei chanslo." },
+    },
+
+    credit_notes: {
+      title: "Nodiadau credyd",
+      invoice: "Anfoneb wreiddiol",
+      issued: "Cyhoeddwyd {date}",
+      full: "Ad-daliad llawn",
+      partial: "Ad-daliad rhannol",
+      preview: "Gweld y PDF",
+      preview_named: "Gweld y PDF ar gyfer nodyn credyd {number}",
+      download: "Lawrlwytho'r PDF",
+      download_named: "Lawrlwytho'r PDF ar gyfer nodyn credyd {number}",
+      unavailable: "Nid oedd modd llwytho'r nodiadau credyd.",
+      denied: "Nid yw nodiadau credyd ar gael gyda'r mynediad hwn i'r archeb.",
+      pdf_unavailable: "Nid oedd modd agor y PDF hwn. Rhowch gynnig arall arni.",
+      retry: "Ceisio eto",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Taliad",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Rydym wedi derbyn eich taliad, ond nid yw wedi’i ddal eto.",
       settle_the_earlier_bill_first: "Talu’r bil cynharach yn gyntaf!",
+      total: "Cyfanswm",
+      invoice_pdf: "Lawrlwytho'r anfoneb (PDF)",
+      details: "Manylion talu",
+      subscribed: "Tanysgrifiad yn weithredol",
+      unsubscribed: "Tanysgrifiad wedi'i ganslo",
+      not_paid_yet: "Heb ei dalu eto",
+      by_subscription: "Drwy danysgrifiad",
+      portal: "Rheoli tanysgrifiad",
+      portal_note: "Hanes bilio, cynlluniau cyfredol a dulliau talu wedi'u cadw.",
+    },
+    billing: {
+      title: "Manylion bilio",
+      tax_id: "Rhif treth",
+    },
+    chat: {
+      empty: "Cwestiynau am yr archeb hon? Anfonwch neges at y gwerthwr yma.",
+      placeholder: "Ysgrifennwch neges at y gwerthwr",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Cynnydd y gwasanaeth",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Ceisiadau dychwelyd",
+    },
+    files: {
+      scan_note: "Sganiwch ffeiliau a lawrlwythwyd gyda'ch meddalwedd gwrthfeirws cyn eu hagor.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Tynnu'r archeb yn ôl",
+      withdrawn: "Mae'r archeb hon wedi'i thynnu'n ôl.",
+      until: "Gallwch dynnu'r archeb hon yn ôl tan {date}.",
+      expired: "Mae'r cyfnod tynnu'n ôl ar gyfer yr archeb hon wedi dod i ben.",
+      expired_on: "Daeth y cyfnod tynnu'n ôl ar gyfer yr archeb hon i ben ar {date}.",
+      no_auto_refund:
+        "Nid yw ad-daliad awtomatig ar gael ar gyfer y dull talu hwn. Cysylltwch â'r gwerthwr.",
+      action: "Tynnu'r archeb yn ôl",
+      confirm_title: "Cadarnhau tynnu'r archeb yn ôl",
+      confirm_message:
+        "Mae'r weithred hon yn gofyn am ad-daliad awtomatig llawn o'r swm a dalwyd. Os nad yw'r archeb wedi'i hanfon, caiff ei chanslo'n awtomatig.",
+      confirm_check:
+        "Rwy'n cadarnhau fy mod am dynnu'r archeb hon yn ôl a gofyn am ad-daliad llawn.",
+      confirm_action: "Cadarnhau tynnu'n ôl",
+      submitted: "Mae'r cais i dynnu'r archeb yn ôl wedi'i gyflwyno.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Cadarnhau Derbynneb Cynnyrch",
       confirm_received_info:
         "Cliciwch ar y botwm cadarnhau os cawsoch yr archeb. Os oes angen, byddwch yn gallu cyflwyno atgyfeiriad os byddwch yn derbyn cadarnhad.",
+      confirm_title: "Wedi cael eich archeb?",
+      confirm_pickup_title: "Wedi casglu eich archeb?",
+      confirm_auto: "Fel arall, caiff ei chwblhau'n awtomatig {when}.",
       Recipient: "Derbynnydd",
       bill: "Anfoneb",
       name: "Enw",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Amser dosbarthu",
       tracking_code: "Cod olrhain",
       tracking_url: "URL Olrhain",
+      copy: "Copïo",
+      copied: "Wedi'i gopïo",
+      track_carrier: "Olrhain ar wefan y cludwr",
+      delivered_on: "Danfonwyd {date}.",
+      picked_up_on: "Casglwyd {date}.",
+      cancelled_before_ship:
+        "Cafodd yr archeb hon ei chanslo cyn ei hanfon. Ni fydd dim yn cael ei ddanfon.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Diweddariadau'r llwyth",
+        pickup_title: "Diweddariadau casglu",
+        carrier: "Anfonwyd gyda",
+        service: "Gwasanaeth cludo",
+        courier: "Negesydd y siop",
+        store: "Danfon gan y siop",
+        call_courier: "Ffonio'r negesydd",
+        waiting: "Bydd diweddariadau olrhain yn ymddangos yma unwaith y caiff yr archeb ei hanfon.",
+        waiting_pickup:
+          "Byddwch yn gweld yma pan fydd eich archeb yn barod i'w chasglu.",
+        placed: "Archeb wedi'i gosod",
+        scheduled: "Casgliad gan y cludwr wedi'i drefnu",
+        sent_service: "Wedi'i drosglwyddo i {carrier}",
+        sent_courier: "Wedi'i drosglwyddo i'r negesydd",
+        sent_store: "Anfonwyd gan {seller}",
+        ready: "Yn barod i'w chasglu",
+        ready_note: "Mae eich archeb yn aros amdanoch yn y man casglu.",
+        transit: "Ar y ffordd",
+        transit_service:
+          "Mae {carrier} yn cludo eich pecyn. Bydd sganiau newydd y cludwr yn ymddangos yma.",
+        transit_courier: "Mae {carrier} ar y ffordd gyda'ch archeb.",
+        transit_store:
+          "Mae {seller} yn danfon yr archeb hon ei hun. Does dim olrhain byw ar gyfer y dull hwn.",
+        scan: "Diweddariad gan y cludwr",
+        cod_paid: "Taliad wedi'i gasglu wrth ddanfon",
+        delivered: "Wedi'i danfon",
+        delivered_note: "Wedi'i roi i'r derbynnydd",
+        picked_up: "Wedi'i chasglu",
+        picked_up_note: "Wedi'i chasglu o'r man casglu",
+        returned: "Wedi'i ddychwelyd i'r gwerthwr",
+        returned_note: "Anfonwyd y pecyn yn ôl ac ni chyrhaeddodd chi.",
+        canceled: "Llwyth wedi'i ganslo",
+        canceled_note: "Canslodd y gwerthwr neu'r cludwr y llwyth hwn.",
+        next_delivery: "Danfon",
+        next_pickup: "Casglu",
+      },
 
       notifications: {
         confirm_delivery: "Mae eich archeb wedi'i gadarnhau.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Gwarant o wreiddioldeb nwyddau",
       return: "Dychwelyd",
+      return_item: "Dychwelyd eitem",
+      customized: "Wedi'i addasu",
+      waiting_confirm: "Yn aros i'r gwerthwr gadarnhau'r eitem hon",
+      returnable_until: "Gellir ei dychwelyd tan {date}",
+      return_requested: "Cais dychwelyd wedi'i wneud",
+      view_request: "Gweld y cais",
       table: {
         product: "Enw Cynnyrch",
         count: "Cyfri",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Crynodeb o'r archeb",
+    bill_unavailable: "Nid oedd modd cyfrifo eich cyfanswm.",
+    retry_bill: "Ceisio eto",
     title: "Cert Siopa",
     total_price: "Cyfanswm",
     shipping: "Cost cludo",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Dewiswch eich rhanbarth treth",
     },
     same_billing_address: "Gwybodaeth bilio yr un peth â gwybodaeth Derbynnydd",
+    invoice_recipient: "Derbynnydd yr anfoneb",
     same_billing_address_desc:
       "Mae'r cyfeiriad bilio yr un fath â'r cyfeiriad cludo.",
     custom_billing_info: "Gwahanol wybodaeth bilio",
     custom_billing_info_desc:
       "Gallwch nodi eich rhif TRETH a gosod cyfeiriad gwahanol ar gyfer bilio.",
     basket_empty: "Mae'r fasged yn wag",
+    browse_products: "Parhau i siopa",
     extra_shipping_count: "Byddwch yn derbyn pecynnau {count}.",
     select_location_error:
       "Darganfyddwch y man derbyn y llwyth ar y map a chliciwch ar y dangosydd yng nghanol y map i bennu union gyfeiriad y derbynnydd.",
 
     billing_business_desc: "Mae'n gyfrif busnes gyda rhif TRETH.",
     billing_personal_desc: "Mae'n gyfrif personol.",
+    business_vat: {
+      enter_details: "Rhowch fanylion bilio",
+      street_address: "Cyfeiriad stryd",
+      number_hint: "Ar gyfer dilysu TAW yr UE, cynhwyswch rag-ddodiad y wlad.",
+      verification_details:
+        "Mae dilysu'n anfon eich rhif TAW a manylion eich busnes i System Cyfnewid Gwybodaeth TAW yr UE (VIES).",
+      verify: "Dilysu rhif TAW",
+      complete_details: "Rhowch enw cofrestredig eich busnes a'r cyfeiriad bilio llawn i ddilysu.",
+      verified: "Mae'r rhif TAW a manylion y busnes wedi'u dilysu. Mae rheolau treth safonol yn berthnasol i'r archeb hon.",
+      reverse_charge: "TAW wedi'i dilysu. Mae'r tâl gwrthdro yn berthnasol i eitemau cymwys yn yr archeb hon.",
+      invalid: "Nid oedd modd dilysu'r rhif TAW. Gwiriwch y rhif a'r wlad. Mae rheolau treth safonol yn berthnasol.",
+      unavailable: "Nid yw dilysu TAW ar gael dros dro. Mae rheolau treth safonol yn berthnasol.",
+      identity_unconfirmed: "Nid oedd VIES yn gallu cadarnhau manylion y busnes hwn. Gwiriwch eich enw a'ch cyfeiriad cofrestredig. Mae rheolau treth safonol yn berthnasol.",
+      not_eligible: "Nid yw'r archeb hon yn gymwys ar gyfer dilysu TAW yr UE. Mae rheolau treth safonol yn berthnasol.",
+      save_failed: "Nid oedd modd cadw eich newidiadau bilio.",
+      retry_save: "Ceisio cadw eto",
+    },
 
     no_billing_title: "Dim bilio",
     no_billing_desc: "Gadewch y cyfeiriad bilio yn wag.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Awr",
     count_input: "Cyfri",
+    edit_add_ons: "Golygu ychwanegion",
 
     price_changed: "Mae'r pris wedi newid. pris newydd:",
     offer: "Cael {count}x eitem gan {percent}% i ffwrdd",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Dewis cwpon",
     coupon_code: "Cod cwpon",
     add_coupon: "Ychwanegu cwpon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Adalw trefn allanol",
     address_included: "Rhannu eitemau basged + Cyfeiriad",
     address_excluded: "Rhannwch eitemau basged yn unig",
+    shared_cart_title: "Eich basged a rannwyd",
+    shared_cart_help: "Adolygwch y cynhyrchion hyn a'u hychwanegu at eich basged pan fyddwch yn barod.",
+    shared_cart_quantity: "Nifer: {count}",
+    shared_cart_action: "Ychwanegu at fy masged",
+    shared_cart_added: "Eitemau wedi'u hychwanegu at eich basged",
+    shared_cart_add_failed: "Nid oedd modd ychwanegu'r eitemau. Rhowch gynnig arall arni.",
+    shared_cart_unavailable: "Nid yw'r ddolen basged hon ar gael. Gofynnwch i'r siop anfon dolen newydd atoch.",
   },
 
   /** {@see ProductVariantsView} **/

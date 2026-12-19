@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Vásárlás a boltban",
+    buy_handoff: "A vásárlás befejezéséhez folytassa a boltban.",
+    open_image: "Termékkép megnyitása",
+    select_media: "{number}. médiaelem kiválasztása",
+    previous_media: "Előző médiaelem",
+    next_media: "Következő médiaelem",
+    price_unavailable: "Az ár nem érhető el",
+    price_unavailable_help: "Ehhez a választáshoz nem érhető el ár. Az aktuális árért nyissa meg a boltot.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Nagyon rossz", "Szegény", "Normál", "Jó", "Kiváló"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Számlázott mennyiség · {count} {unit}",
+    estimated_total: "Becsült végösszeg",
+    enter_area: "Adja meg a szélességet és a hosszúságot",
+    enter_volume: "Adja meg a szélességet, a hosszúságot és a magasságot",
+    check_dimensions: "Ellenőrizze a megjelölt méreteket",
+    minimum_size: "Minimálisan számlázott mennyiség · {count} {unit}",
+    invalid_dimension: "Érvényes érték: {range} {unit}",
+    min_dimension: "Legalább {min} {unit}",
+    max_dimension: "Legfeljebb {max} {unit}",
+    size_unavailable: "Ez a méret kívül esik az elérhető mennyiségen. Ellenőrizze a méreteket.",
+    update_size: "Méret frissítése a kosárban",
     waiting_for_availability: "Várakozás az elérhetőségre",
     inform_me_when_available: "Erre vársz?",
     pay_buy: "Fizessen és vásároljon",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Irányítószám / PIN",
     zip_pin_not_available_msg: "Ezen a helyen nem érhető el!",
     zip_pin_placeholder: "Válasszon irányítószámot/PIN-kódot...",
+    sales_location: "Honnan vásárol?",
+    sales_location_country: "Ország",
+    sales_location_state: "Állam vagy régió",
+    sales_location_postal: "Irányítószám",
+    sales_location_use: "Ennek a helynek a használata",
+    sales_location_saved: "Hely kiválasztva",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Saját üzletek",
       go_to_admin: "{shop_name} kezelése",
       exit_from: "Kijelentkezés {shop_name}",
+      logout_failed: "A kijelentkezés nem sikerült. Próbálja újra.",
       chips: "{chips} Zseton",
     },
     login_to_shop: "Bejelentkezés az Áruházba",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Rendelés",
 
+    hero: {
+      placed: "Leadva: {date}",
+      items: "{count} tétel | {count} tétel",
+      track: "Csomag követése",
+      cancel_countdown: "A rendelés törléséig hátralévő idő:",
+      pay: { title: "Fejezze be a fizetést", lead: "Rendelését mentettük. Fizessen most, és továbbítjuk az eladónak." },
+      review: { title: "Rendelés beérkezett", lead: "Az eladó átnézi a rendelését, és hamarosan visszaigazolja." },
+      confirmed: { title: "Rendelés visszaigazolva", lead: "Az eladó visszaigazolta a rendelését, és megkezdi az előkészítését." },
+      preparing: { title: "Rendelése előkészítés alatt", lead: "Az eladó összekészíti a rendelését." },
+      sent: { title: "Úton van Önhöz", lead: "Rendelését feladták. Kövesse nyomon az alábbi követési adatokkal." },
+      pickup: { title: "Átvehető", lead: "Rendelése az átvételi ponton várja Önt." },
+      pickup_action: "Átvételi adatok",
+      delivered: {
+        title: "Kézbesítve",
+        lead: "Rendelése teljesült. Köszönjük a vásárlást.",
+        lead_dated: "Rendelése kézbesítve: {date}.",
+        lead_return: "A jogosult tételek visszaküldési határideje: {date}.",
+      },
+      cancelled: { title: "Rendelés törölve", lead: "Ezt a rendelést törölték." },
+    },
+
+    credit_notes: {
+      title: "Jóváíró számlák",
+      invoice: "Eredeti számla",
+      issued: "Kiállítva: {date}",
+      full: "Teljes visszatérítés",
+      partial: "Részleges visszatérítés",
+      preview: "PDF megtekintése",
+      preview_named: "Jóváíró számla PDF megtekintése: {number}",
+      download: "PDF letöltése",
+      download_named: "Jóváíró számla PDF letöltése: {number}",
+      unavailable: "A jóváíró számlákat nem sikerült betölteni.",
+      denied: "Ezzel a rendelési hozzáféréssel a jóváíró számlák nem érhetők el.",
+      pdf_unavailable: "A PDF nem nyitható meg. Próbálja újra.",
+      retry: "Újra",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Fizetés",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Megkaptuk a fizetését, de még nem véglegesítettük.",
       settle_the_earlier_bill_first: "Előbb rendezze a korábbi számlát!",
+      total: "Összesen",
+      invoice_pdf: "Számla letöltése (PDF)",
+      details: "Fizetési adatok",
+      subscribed: "Előfizetés aktív",
+      unsubscribed: "Előfizetés lemondva",
+      not_paid_yet: "Még nincs kifizetve",
+      by_subscription: "Előfizetéssel",
+      portal: "Előfizetés kezelése",
+      portal_note: "Számlázási előzmények, aktuális csomagok és mentett fizetési módok.",
+    },
+    billing: {
+      title: "Számlázási adatok",
+      tax_id: "Adószám",
+    },
+    chat: {
+      empty: "Kérdése van a rendeléssel kapcsolatban? Írjon itt az eladónak.",
+      placeholder: "Üzenet az eladónak",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "A szolgáltatás állapota",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Visszaküldési kérelmek",
+    },
+    files: {
+      scan_note: "Megnyitás előtt ellenőrizze a letöltött fájlokat víruskeresővel.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Elállás a rendeléstől",
+      withdrawn: "Elállt ettől a rendeléstől.",
+      until: "Ettől a rendeléstől eddig állhat el: {date}.",
+      expired: "A rendelés elállási határideje lejárt.",
+      expired_on: "A rendelés elállási határideje lejárt: {date}.",
+      no_auto_refund:
+        "Ennél a fizetési módnál nincs automatikus visszatérítés. Kérjük, vegye fel a kapcsolatot az eladóval.",
+      action: "Elállás a rendeléstől",
+      confirm_title: "Elállás megerősítése",
+      confirm_message:
+        "Ezzel teljes automatikus visszatérítést kér a kifizetett összegre. Ha a rendelést még nem adták fel, automatikusan törlődik.",
+      confirm_check:
+        "Megerősítem, hogy elállok ettől a rendeléstől, és teljes visszatérítést kérek.",
+      confirm_action: "Elállás megerősítése",
+      submitted: "Elállási nyilatkozatát elküldtük.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Erősítse meg a termék átvételét",
       confirm_received_info:
         "Kattintson a megerősítő gombra, ha megkapta a rendelést. Ha szükséges, beutalót küldhet, ha visszaigazolást kap.",
+      confirm_title: "Megkapta a rendelését?",
+      confirm_pickup_title: "Átvette a rendelését?",
+      confirm_auto: "Ellenkező esetben automatikusan lezárul: {when}.",
       Recipient: "Befogadó",
       bill: "Számla",
       name: "Név",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Szállítási idő",
       tracking_code: "Azonosító kód",
       tracking_url: "Nyomkövetési URL",
+      copy: "Másolás",
+      copied: "Másolva",
+      track_carrier: "Követés a szállító oldalán",
+      delivered_on: "Kézbesítve: {date}.",
+      picked_up_on: "Átvéve: {date}.",
+      cancelled_before_ship:
+        "Ezt a rendelést feladás előtt törölték. Nem lesz kézbesítés.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Szállítási állapot",
+        pickup_title: "Átvételi állapot",
+        carrier: "Szállító",
+        service: "Szállítási szolgáltatás",
+        courier: "Bolti futár",
+        store: "Bolti kiszállítás",
+        call_courier: "Futár hívása",
+        waiting: "A követési információk a feladás után itt jelennek meg.",
+        waiting_pickup:
+          "Itt látja majd, amikor a rendelése átvehető.",
+        placed: "Rendelés leadva",
+        scheduled: "Szállítói csomagfelvétel ütemezve",
+        sent_service: "Átadva: {carrier}",
+        sent_courier: "Átadva a futárnak",
+        sent_store: "Feladta: {seller}",
+        ready: "Átvehető",
+        ready_note: "Rendelése az átvételi ponton várja Önt.",
+        transit: "Szállítás alatt",
+        transit_service:
+          "Csomagját szállítja: {carrier}. Az új szállítói események itt jelennek meg.",
+        transit_courier: "Úton van a rendelésével: {carrier}.",
+        transit_store:
+          "Ezt a rendelést saját maga szállítja ki: {seller}. Ennél a módnál nincs élő követés.",
+        scan: "Szállítói frissítés",
+        cod_paid: "Utánvét beszedve",
+        delivered: "Kézbesítve",
+        delivered_note: "Átadva a címzettnek",
+        picked_up: "Átvéve",
+        picked_up_note: "Átvéve az átvételi ponton",
+        returned: "Visszaküldve az eladónak",
+        returned_note: "A csomagot visszaküldték, nem jutott el Önhöz.",
+        canceled: "Szállítás törölve",
+        canceled_note: "Az eladó vagy a szállító törölte ezt a szállítást.",
+        next_delivery: "Kézbesítés",
+        next_pickup: "Átvétel",
+      },
 
       notifications: {
         confirm_delivery: "Megrendelését visszaigazoltuk.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garancia az áru eredetiségére",
       return: "Visszatérés",
+      return_item: "Tétel visszaküldése",
+      customized: "Testreszabott",
+      waiting_confirm: "Ez a tétel az eladó visszaigazolására vár",
+      returnable_until: "Visszaküldhető eddig: {date}",
+      return_requested: "Visszaküldés kérelmezve",
+      view_request: "Kérelem megtekintése",
       table: {
         product: "termék név",
         count: "Számol",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Rendelés összesítése",
+    bill_unavailable: "Nem sikerült kiszámítani a végösszeget.",
+    retry_bill: "Próbálja újra",
     title: "Bevásárlókocsi",
     total_price: "Teljes összeg",
     shipping: "Szállítási költség",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Válassza ki adózási régióját",
     },
     same_billing_address: "Számlázási adatok megegyeznek a Címzett adataival",
+    invoice_recipient: "Számla címzettje",
     same_billing_address_desc:
       "A számlázási cím megegyezik a szállítási címmel.",
     custom_billing_info: "Különböző számlázási adatok",
     custom_billing_info_desc:
       "Megadhatja az adószámát, és beállíthat egy másik címet a számlázáshoz.",
     basket_empty: "A kosár üres",
+    browse_products: "Vásárlás folytatása",
     extra_shipping_count: "{count} csomagot fog kapni.",
     select_location_error:
       "Keresse meg a térképen a küldemény átvételének helyét, és kattintson a térkép közepén található jelzőre a címzett pontos címének meghatározásához.",
 
     billing_business_desc: "Ez egy üzleti számla adószámmal.",
     billing_personal_desc: "Ez egy személyes fiók.",
+    business_vat: {
+      enter_details: "Adja meg a számlázási adatokat",
+      street_address: "Utca, házszám",
+      number_hint: "Az uniós közösségi adószám ellenőrzéséhez adja meg az országkódot is.",
+      verification_details:
+        "Az ellenőrzés során közösségi adószámát és cégadatait elküldjük az EU héa-információcsere-rendszerének (VIES).",
+      verify: "Közösségi adószám ellenőrzése",
+      complete_details: "Az ellenőrzéshez adja meg a cég bejegyzett nevét és teljes számlázási címét.",
+      verified: "A közösségi adószám és a cégadatok ellenőrizve. A rendelésre a szokásos adószabályok vonatkoznak.",
+      reverse_charge: "Adószám ellenőrizve. A rendelés jogosult tételeire fordított adózás vonatkozik.",
+      invalid: "A közösségi adószámot nem sikerült érvényesíteni. Ellenőrizze a számot és az országot. A szokásos adószabályok érvényesek.",
+      unavailable: "Az adószám-ellenőrzés átmenetileg nem érhető el. A szokásos adószabályok érvényesek.",
+      identity_unconfirmed: "A VIES nem tudta megerősíteni ezeket a cégadatokat. Ellenőrizze a bejegyzett nevet és címet. A szokásos adószabályok érvényesek.",
+      not_eligible: "Ez a rendelés nem jogosult uniós adószám-ellenőrzésre. A szokásos adószabályok érvényesek.",
+      save_failed: "A számlázási módosításokat nem sikerült menteni.",
+      retry_save: "Mentés újra",
+    },
 
     no_billing_title: "Nincs számlázás",
     no_billing_desc: "Hagyja üresen a számlázási címet.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Óra",
     count_input: "Számol",
+    edit_add_ons: "Kiegészítők szerkesztése",
 
     price_changed: "Az ár változott. új ár:",
     offer: "Szerezzen {count}x tételt {percent}%-kal",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Kupon kiválasztása",
     coupon_code: "Kupon kód",
     add_coupon: "Kupon hozzáadása",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Külső rendelés lekérése",
     address_included: "Megosztás kosár tételek + Cím",
     address_excluded: "Csak a kosár tételeit ossza meg",
+    shared_cart_title: "Megosztott kosár",
+    shared_cart_help: "Nézze át ezeket a termékeket, és tegye őket a kosarába, amikor készen áll.",
+    shared_cart_quantity: "Mennyiség: {count}",
+    shared_cart_action: "Hozzáadás a kosaramhoz",
+    shared_cart_added: "A tételek a kosárba kerültek",
+    shared_cart_add_failed: "A tételeket nem sikerült hozzáadni. Próbálja újra.",
+    shared_cart_unavailable: "Ez a kosárlink nem érhető el. Kérjen új linket a bolttól.",
   },
 
   /** {@see ProductVariantsView} **/

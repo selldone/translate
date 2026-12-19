@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Am Geschäft kafen",
+    buy_handoff: "Gitt weider an de Geschäft, fir Ären Akaf ofzeschléissen.",
+    open_image: "Produitsbild opmaachen",
+    select_media: "Medium {number} auswielen",
+    previous_media: "Viregt Medium",
+    next_media: "Nächst Medium",
+    price_unavailable: "Präis net verfügbar",
+    price_unavailable_help: "De Präis fir dës Auswiel ass net verfügbar. Maacht de Geschäft op, fir den aktuelle Präis ze kontrolléieren.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Ganz aarm", "Aarmséileg", "Duerchschnëttlech", "Gutt", "exzellent"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Verrechent Quantitéit · {count} {unit}",
+    estimated_total: "Geschate Gesamtbetrag",
+    enter_area: "Breet a Längt aginn",
+    enter_volume: "Breet, Längt an Héicht aginn",
+    check_dimensions: "Kontrolléiert déi markéiert Moossen",
+    minimum_size: "Mindestverrechnung · {count} {unit}",
+    invalid_dimension: "Gitt {range} {unit} an",
+    min_dimension: "Mindestens {min} {unit}",
+    max_dimension: "Héchstens {max} {unit}",
+    size_unavailable: "Dës Gréisst läit ausserhalb vun der verfügbarer Quantitéit. Kontrolléiert d'Moossen.",
+    update_size: "Gréisst am Kuerf aktualiséieren",
     waiting_for_availability: "Waarden op Disponibilitéit",
     inform_me_when_available: "Waart op dëst?",
     pay_buy: "Bezuelen & Kafen",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Postleitzuel / PIN",
     zip_pin_not_available_msg: "Op dëser Plaz net verfügbar!",
     zip_pin_placeholder: "Postleitzuel/PIN-Code auswielen...",
+    sales_location: "Vu wou aus kaaft Dir?",
+    sales_location_country: "Land",
+    sales_location_state: "Staat oder Regioun",
+    sales_location_postal: "Postleitzuel",
+    sales_location_use: "Dës Plaz benotzen",
+    sales_location_saved: "Plaz ausgewielt",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Meng Geschäfter",
       go_to_admin: "Verwalten {shop_name}",
       exit_from: "Ausloggen {shop_name}",
+      logout_failed: "Ofmellen huet net geklappt. Probéiert w.e.g. nach eng Kéier.",
       chips: "{chips} Jetonen",
     },
     login_to_shop: "Am Buttek umellen",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Uerdnung",
 
+    hero: {
+      placed: "Bestallt den {date}",
+      items: "{count} Artikel | {count} Artikelen",
+      track: "Pak verfollegen",
+      cancel_countdown: "Zäit, déi bleift, ier dës Bestellung annuléiert gëtt:",
+      pay: { title: "Bezuelung ofschléissen", lead: "Är Bestellung ass gespäichert. Bezuelt elo a mir schécken se un de Verkeefer." },
+      review: { title: "Bestellung kritt", lead: "De Verkeefer kuckt Är Bestellung no a bestätegt se geschwënn." },
+      confirmed: { title: "Bestellung bestätegt", lead: "De Verkeefer huet Är Bestellung bestätegt a fänkt elo mat der Virbereedung un." },
+      preparing: { title: "Är Bestellung gëtt virbereet", lead: "De Verkeefer mécht Är Bestellung prett." },
+      sent: { title: "Ënnerwee bei Iech", lead: "Är Bestellung gouf verschéckt. Verfollegt se mat den Trackingdetailer hei ënnen." },
+      pickup: { title: "Prett fir ofzehuelen", lead: "Är Bestellung waart um Ofhuelpunkt op Iech." },
+      pickup_action: "Detailer zum Ofhuelen",
+      delivered: {
+        title: "Geliwwert",
+        lead: "Är Bestellung ass ofgeschloss. Merci fir Ären Akaf.",
+        lead_dated: "Är Bestellung gouf den {date} geliwwert.",
+        lead_return: "Berechtegt Artikele kënne bis den {date} retournéiert ginn.",
+      },
+      cancelled: { title: "Bestellung annuléiert", lead: "Dës Bestellung gouf annuléiert." },
+    },
+
+    credit_notes: {
+      title: "Gutschrëften",
+      invoice: "Original-Rechnung",
+      issued: "Ausgestallt den {date}",
+      full: "Komplett Réckerstattung",
+      partial: "Deelweis Réckerstattung",
+      preview: "PDF ukucken",
+      preview_named: "PDF vun der Gutschrëft {number} ukucken",
+      download: "PDF eroflueden",
+      download_named: "PDF vun der Gutschrëft {number} eroflueden",
+      unavailable: "D'Gutschrëfte konnten net geluede ginn.",
+      denied: "Gutschrëfte si mat dësem Bestellungszougang net verfügbar.",
+      pdf_unavailable: "Dëse PDF konnt net opgemaach ginn. Probéiert nach eng Kéier.",
+      retry: "Nach eng Kéier probéieren",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Bezuelen",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Mir hunn Är Bezuelung kritt, mee si gouf nach net agezunn.",
       settle_the_earlier_bill_first: "Begläicht als éischt déi viregt Rechnung!",
+      total: "Gesamtbetrag",
+      invoice_pdf: "Rechnung eroflueden (PDF)",
+      details: "Bezuelungsdetailer",
+      subscribed: "Abonnement aktiv",
+      unsubscribed: "Abonnement gekënnegt",
+      not_paid_yet: "Nach net bezuelt",
+      by_subscription: "Per Abonnement",
+      portal: "Abonnement verwalten",
+      portal_note: "Rechnungshistorique, aktuell Pläng a gespäichert Bezuelmethoden.",
+    },
+    billing: {
+      title: "Rechnungsdetailer",
+      tax_id: "Steiernummer",
+    },
+    chat: {
+      empty: "Froen zu dëser Bestellung? Schreift dem Verkeefer hei.",
+      placeholder: "Schreift dem Verkeefer e Message",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Fortschrëtt vum Service",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Retourufroen",
+    },
+    files: {
+      scan_note: "Scannt erofgeluede Fichiere mat Ärem Antivirus, ier Dir se opmaacht.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Widderruff vun der Bestellung",
+      withdrawn: "Dës Bestellung gouf widderruff.",
+      until: "Dir kënnt dës Bestellung bis den {date} widderruffen.",
+      expired: "D'Widderruffsfrist fir dës Bestellung ass ofgelaf.",
+      expired_on: "D'Widderruffsfrist fir dës Bestellung ass den {date} ofgelaf.",
+      no_auto_refund:
+        "Fir dës Bezuelmethod gëtt keng automatesch Réckerstattung ënnerstëtzt. Kontaktéiert w.e.g. de Verkeefer.",
+      action: "Bestellung widderruffen",
+      confirm_title: "Widderruff vun der Bestellung bestätegen",
+      confirm_message:
+        "Mat dëser Aktioun gëtt eng komplett automatesch Réckerstattung vum bezuelte Betrag ugefrot. Wann d'Bestellung nach net verschéckt gouf, gëtt se automatesch annuléiert.",
+      confirm_check:
+        "Ech bestätegen, datt ech dës Bestellung widderruffen an eng komplett Réckerstattung ufroe wëll.",
+      confirm_action: "Widderruff bestätegen",
+      submitted: "De Widderruff vun der Bestellung gouf ofgeschéckt.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Produitsempfang bestätegen",
       confirm_received_info:
         "Klickt op d'Confirmatiounsknäppchen wann Dir d'Bestellung kritt hutt. Wann néideg, kënnt Dir e Referral ofginn wann Dir eng Bestätegung kritt.",
+      confirm_title: "Hutt Dir Är Bestellung kritt?",
+      confirm_pickup_title: "Hutt Dir Är Bestellung ofgeholl?",
+      confirm_auto: "Soss gëtt se automatesch {when} ofgeschloss.",
       Recipient: "Empfänger",
       bill: "Rechnung",
       name: "Numm",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Liwwerzäit",
       tracking_code: "Tracking Code",
       tracking_url: "Tracking URL",
+      copy: "Kopéieren",
+      copied: "Kopéiert",
+      track_carrier: "Um Site vum Transporteur verfollegen",
+      delivered_on: "Geliwwert den {date}.",
+      picked_up_on: "Ofgeholl den {date}.",
+      cancelled_before_ship:
+        "Dës Bestellung gouf annuléiert, ier se verschéckt gouf. Et gëtt näischt geliwwert.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Versandupdates",
+        pickup_title: "Ofhuelupdates",
+        carrier: "Verschéckt mat",
+        service: "Versandservice",
+        courier: "Kurier vum Geschäft",
+        store: "Liwwerung vum Geschäft",
+        call_courier: "Kurier uruffen",
+        waiting: "Trackingupdates erschéngen hei, soubal d'Bestellung verschéckt ass.",
+        waiting_pickup:
+          "Hei gesitt Dir, wann Är Bestellung prett fir ofzehuelen ass.",
+        placed: "Bestellung opginn",
+        scheduled: "Ofhuele vum Transporteur geplangt",
+        sent_service: "Un {carrier} iwwerginn",
+        sent_courier: "Dem Kurier iwwerginn",
+        sent_store: "Verschéckt vun {seller}",
+        ready: "Prett fir ofzehuelen",
+        ready_note: "Är Bestellung waart um Ofhuelpunkt op Iech.",
+        transit: "Ënnerwee",
+        transit_service:
+          "{carrier} transportéiert Äre Pak. Nei Scans vum Transporteur erschéngen hei.",
+        transit_courier: "{carrier} ass mat Ärer Bestellung ënnerwee.",
+        transit_store:
+          "{seller} liwwert dës Bestellung selwer. Dës Method huet kee Live-Tracking.",
+        scan: "Update vum Transporteur",
+        cod_paid: "Bezuelung bei der Liwwerung kasséiert",
+        delivered: "Geliwwert",
+        delivered_note: "Dem Empfänger iwwerginn",
+        picked_up: "Ofgeholl",
+        picked_up_note: "Um Ofhuelpunkt ofgeholl",
+        returned: "Un de Verkeefer zréckgeschéckt",
+        returned_note: "De Pak gouf zréckgeschéckt an ass net bei Iech ukomm.",
+        canceled: "Versand annuléiert",
+        canceled_note: "De Verkeefer oder den Transporteur huet dëse Versand annuléiert.",
+        next_delivery: "Liwwerung",
+        next_pickup: "Ofhuelen",
+      },
 
       notifications: {
         confirm_delivery: "Är Bestellung ass bestätegt.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Garantie vun Originalitéit vun Wueren",
       return: "Retour",
+      return_item: "Artikel retournéieren",
+      customized: "Personaliséiert",
+      waiting_confirm: "Waart op d'Bestätegung vum Verkeefer fir dësen Artikel",
+      returnable_until: "Retour méiglech bis den {date}",
+      return_requested: "Retour ugefrot",
+      view_request: "Ufro ukucken",
       table: {
         product: "Produit Numm",
         count: "Grof",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Iwwersiicht vun der Bestellung",
+    bill_unavailable: "Mir konnten Äre Gesamtbetrag net berechnen.",
+    retry_bill: "Nach eng Kéier probéieren",
     title: "Akaafsweenschen",
     total_price: "Gesamtbetrag",
     shipping: "Transportkäschten",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Wielt Är Steierregioun",
     },
     same_billing_address: "Rechnungsinfo d'selwecht wéi Empfängerinformatioun",
+    invoice_recipient: "Rechnungsempfänger",
     same_billing_address_desc:
       "D'Rechnungsadress ass d'selwecht wéi d'Versandadress.",
     custom_billing_info: "Verschidde Rechnungsinformatiounen",
     custom_billing_info_desc:
       "Dir kënnt Är TAX Nummer aginn an eng aner Adress fir Rechnung setzen.",
     basket_empty: "Kuerf ass eidel",
+    browse_products: "Weider akafen",
     extra_shipping_count: "Dir kritt {count} Packagen.",
     select_location_error:
       "Fannt d'Plaz vun der Empfang vun der Sendung op der Kaart a klickt op den Indikator an der Mëtt vun der Kaart fir déi exakt Adress vum Empfänger ze bestëmmen.",
 
     billing_business_desc: "Et ass e Business Kont mat enger TAX Zuel.",
     billing_personal_desc: "Et ass e perséinleche Kont.",
+    business_vat: {
+      enter_details: "Rechnungsdetailer aginn",
+      street_address: "Strooss an Hausnummer",
+      number_hint: "Fir d'EU-TVA-Verifikatioun gitt de Landprefix mat an.",
+      verification_details:
+        "Bei der Verifikatioun ginn Är TVA-Nummer an Är Firmendetailer un den EU-System fir den Austausch vun TVA-Informatiounen (VIES) geschéckt.",
+      verify: "TVA-Nummer verifizéieren",
+      complete_details: "Gitt de registréierten Numm vun Ärer Firma an déi komplett Rechnungsadress an, fir ze verifizéieren.",
+      verified: "TVA-Nummer a Firmendetailer verifizéiert. Fir dës Bestellung gëllen déi normal Steierreegelen.",
+      reverse_charge: "TVA verifizéiert. Fir berechtegt Artikelen an dëser Bestellung gëllt d'Ëmkéier vun der Steierschold (Reverse Charge).",
+      invalid: "D'TVA-Nummer konnt net validéiert ginn. Kontrolléiert d'Nummer an d'Land. Déi normal Steierreegele gëllen.",
+      unavailable: "D'TVA-Verifikatioun ass temporär net verfügbar. Déi normal Steierreegele gëllen.",
+      identity_unconfirmed: "VIES konnt dës Firmendetailer net bestätegen. Kontrolléiert de registréierten Numm an d'Adress. Déi normal Steierreegele gëllen.",
+      not_eligible: "Dës Bestellung ass net berechtegt fir d'EU-TVA-Verifikatioun. Déi normal Steierreegele gëllen.",
+      save_failed: "Är Rechnungsännerunge konnten net gespäichert ginn.",
+      retry_save: "Nach eng Kéier späicheren",
+    },
 
     no_billing_title: "Keng Rechnung",
     no_billing_desc: "Loosst d'Rechnungsadress eidel.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Stonn",
     count_input: "Grof",
+    edit_add_ons: "Zousätz änneren",
 
     price_changed: "Präis huet geännert. neie Präis:",
     offer: "Kritt {count}x Artikel mat {percent}% Rabatt",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Coupon auswielen",
     coupon_code: "Bong-Code",
     add_coupon: "Bong derbäisetzen",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Recuperéieren extern Uerdnung",
     address_included: "Deelen Kuerf Artikelen + Adress",
     address_excluded: "Deelt nëmmen Kuerfartikelen",
+    shared_cart_title: "Äre gedeelte Kuerf",
+    shared_cart_help: "Kuckt Iech dës Produiten un a setzt se an Äre Kuerf, wann Dir prett sidd.",
+    shared_cart_quantity: "Quantitéit: {count}",
+    shared_cart_action: "A mäi Kuerf setzen",
+    shared_cart_added: "Artikelen an Äre Kuerf gesat",
+    shared_cart_add_failed: "D'Artikele konnten net derbäigesat ginn. Probéiert w.e.g. nach eng Kéier.",
+    shared_cart_unavailable: "Dëse Kuerf-Link ass net verfügbar. Frot de Geschäft, Iech en neie Link ze schécken.",
   },
 
   /** {@see ProductVariantsView} **/

@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Beli di kedai",
+    buy_handoff: "Teruskan ke kedai untuk melengkapkan pembelian anda.",
+    open_image: "Buka imej produk",
+    select_media: "Pilih media {number}",
+    previous_media: "Media sebelumnya",
+    next_media: "Media seterusnya",
+    price_unavailable: "Harga tidak tersedia",
+    price_unavailable_help: "Harga untuk pilihan ini tidak tersedia. Buka kedai untuk menyemak harga semasa.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Sangat miskin", "miskin", "Biasalah", "Baik", "Cemerlang"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Kuantiti dibilkan · {count} {unit}",
+    estimated_total: "Anggaran jumlah",
+    enter_area: "Masukkan lebar dan panjang",
+    enter_volume: "Masukkan lebar, panjang dan tinggi",
+    check_dimensions: "Semak ukuran yang ditanda",
+    minimum_size: "Minimum pengebilan · {count} {unit}",
+    invalid_dimension: "Masukkan {range} {unit}",
+    min_dimension: "Sekurang-kurangnya {min} {unit}",
+    max_dimension: "Tidak melebihi {max} {unit}",
+    size_unavailable: "Saiz ini di luar kuantiti yang tersedia. Semak ukurannya.",
+    update_size: "Kemas kini saiz dalam troli",
     waiting_for_availability: "Menunggu ketersediaan",
     inform_me_when_available: "Menunggu ini?",
     pay_buy: "Bayar & Beli",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "ZIP / PIN",
     zip_pin_not_available_msg: "Tidak tersedia di lokasi ini!",
     zip_pin_placeholder: "Pilih Kod ZIP/PIN...",
+    sales_location: "Dari mana anda membeli?",
+    sales_location_country: "Negara",
+    sales_location_state: "Negeri atau wilayah",
+    sales_location_postal: "Poskod",
+    sales_location_use: "Guna lokasi ini",
+    sales_location_saved: "Lokasi dipilih",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Kedai Saya",
       go_to_admin: "Urus {shop_name}",
       exit_from: "Log keluar {shop_name}",
+      logout_failed: "Tidak dapat log keluar. Sila cuba lagi.",
       chips: "{chips} Cip",
     },
     login_to_shop: "Log masuk ke Kedai",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Pesanan",
 
+    hero: {
+      placed: "Dipesan {date}",
+      items: "{count} item | {count} item",
+      track: "Jejak bungkusan",
+      cancel_countdown: "Masa yang tinggal sebelum pesanan ini dibatalkan:",
+      pay: { title: "Lengkapkan bayaran anda", lead: "Pesanan anda telah disimpan. Bayar sekarang dan kami akan menghantarnya kepada penjual." },
+      review: { title: "Pesanan diterima", lead: "Penjual sedang menyemak pesanan anda dan akan mengesahkannya sebentar lagi." },
+      confirmed: { title: "Pesanan disahkan", lead: "Penjual telah mengesahkan pesanan anda dan akan mula menyediakannya." },
+      preparing: { title: "Pesanan anda sedang disediakan", lead: "Penjual sedang menyediakan pesanan anda." },
+      sent: { title: "Dalam perjalanan kepada anda", lead: "Pesanan anda telah dihantar. Ikutinya dengan butiran penjejakan di bawah." },
+      pickup: { title: "Sedia untuk diambil", lead: "Pesanan anda sedang menunggu di lokasi pengambilan." },
+      pickup_action: "Butiran pengambilan",
+      delivered: {
+        title: "Telah diterima",
+        lead: "Pesanan anda telah selesai. Terima kasih atas pembelian anda.",
+        lead_dated: "Pesanan anda telah sampai pada {date}.",
+        lead_return: "Item yang layak boleh dipulangkan sehingga {date}.",
+      },
+      cancelled: { title: "Pesanan dibatalkan", lead: "Pesanan ini telah dibatalkan." },
+    },
+
+    credit_notes: {
+      title: "Nota kredit",
+      invoice: "Invois asal",
+      issued: "Dikeluarkan {date}",
+      full: "Bayaran balik penuh",
+      partial: "Bayaran balik separa",
+      preview: "Lihat PDF",
+      preview_named: "Lihat PDF nota kredit {number}",
+      download: "Muat turun PDF",
+      download_named: "Muat turun PDF nota kredit {number}",
+      unavailable: "Nota kredit tidak dapat dimuatkan.",
+      denied: "Nota kredit tidak tersedia dengan akses pesanan ini.",
+      pdf_unavailable: "PDF ini tidak dapat dibuka. Cuba lagi.",
+      retry: "Cuba lagi",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Bayaran",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Kami telah menerima pembayaran anda, tetapi ia belum selesai diproses.",
       settle_the_earlier_bill_first: "Selesaikan bil terdahulu dahulu!",
+      total: "Jumlah",
+      invoice_pdf: "Muat turun invois (PDF)",
+      details: "Butiran bayaran",
+      subscribed: "Langganan aktif",
+      unsubscribed: "Langganan dibatalkan",
+      not_paid_yet: "Belum dibayar",
+      by_subscription: "Melalui langganan",
+      portal: "Urus langganan",
+      portal_note: "Sejarah pengebilan, pelan semasa dan kaedah pembayaran yang disimpan.",
+    },
+    billing: {
+      title: "Butiran pengebilan",
+      tax_id: "ID cukai",
+    },
+    chat: {
+      empty: "Ada soalan tentang pesanan ini? Hantar mesej kepada penjual di sini.",
+      placeholder: "Tulis mesej kepada penjual",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Kemajuan perkhidmatan",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Permintaan pemulangan",
+    },
+    files: {
+      scan_note: "Imbas fail yang dimuat turun dengan antivirus anda sebelum membukanya.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Penarikan balik pesanan",
+      withdrawn: "Pesanan ini telah ditarik balik.",
+      until: "Anda boleh menarik balik pesanan ini sehingga {date}.",
+      expired: "Tempoh penarikan balik untuk pesanan ini telah tamat.",
+      expired_on: "Tempoh penarikan balik untuk pesanan ini telah tamat pada {date}.",
+      no_auto_refund:
+        "Bayaran balik automatik tidak disokong untuk kaedah pembayaran ini. Sila hubungi penjual.",
+      action: "Tarik balik pesanan",
+      confirm_title: "Sahkan penarikan balik pesanan",
+      confirm_message:
+        "Tindakan ini meminta bayaran balik automatik penuh untuk amaun yang telah dibayar. Jika pesanan belum dihantar, ia akan dibatalkan secara automatik.",
+      confirm_check:
+        "Saya mengesahkan bahawa saya mahu menarik balik pesanan ini dan meminta bayaran balik penuh.",
+      confirm_action: "Sahkan penarikan balik",
+      submitted: "Penarikan balik pesanan telah dihantar.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Sahkan Resit Produk",
       confirm_received_info:
         "Klik butang pengesahan jika anda menerima pesanan. Jika perlu, anda boleh menghantar rujukan jika anda menerima pengesahan.",
+      confirm_title: "Sudah terima pesanan anda?",
+      confirm_pickup_title: "Sudah ambil pesanan anda?",
+      confirm_auto: "Jika tidak, pesanan akan selesai secara automatik {when}.",
       Recipient: "Penerima",
       bill: "Invois",
       name: "nama",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Masa penghantaran",
       tracking_code: "Kod Penjejakan",
       tracking_url: "URL Penjejakan",
+      copy: "Salin",
+      copied: "Disalin",
+      track_carrier: "Jejak di laman web kurier",
+      delivered_on: "Diterima {date}.",
+      picked_up_on: "Diambil {date}.",
+      cancelled_before_ship:
+        "Pesanan ini dibatalkan sebelum dihantar. Tiada apa-apa yang akan dihantar.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Kemas kini penghantaran",
+        pickup_title: "Kemas kini pengambilan",
+        carrier: "Dihantar melalui",
+        service: "Perkhidmatan penghantaran",
+        courier: "Kurier kedai",
+        store: "Penghantaran oleh kedai",
+        call_courier: "Hubungi kurier",
+        waiting: "Kemas kini penjejakan akan dipaparkan di sini sebaik sahaja pesanan dihantar.",
+        waiting_pickup:
+          "Anda akan melihat di sini apabila pesanan anda sedia untuk diambil.",
+        placed: "Pesanan dibuat",
+        scheduled: "Pengambilan oleh kurier dijadualkan",
+        sent_service: "Diserahkan kepada {carrier}",
+        sent_courier: "Diserahkan kepada kurier",
+        sent_store: "Dihantar oleh {seller}",
+        ready: "Sedia untuk diambil",
+        ready_note: "Pesanan anda sedang menunggu di lokasi pengambilan.",
+        transit: "Dalam transit",
+        transit_service:
+          "{carrier} sedang membawa bungkusan anda. Imbasan baharu daripada kurier akan dipaparkan di sini.",
+        transit_courier: "{carrier} sedang dalam perjalanan dengan pesanan anda.",
+        transit_store:
+          "{seller} menghantar sendiri pesanan ini. Kaedah ini tidak mempunyai penjejakan langsung.",
+        scan: "Kemas kini kurier",
+        cod_paid: "Bayaran dikutip semasa penghantaran",
+        delivered: "Telah diterima",
+        delivered_note: "Diserahkan kepada penerima",
+        picked_up: "Telah diambil",
+        picked_up_note: "Diambil di lokasi pengambilan",
+        returned: "Dipulangkan kepada penjual",
+        returned_note: "Bungkusan telah dihantar balik dan tidak sampai kepada anda.",
+        canceled: "Penghantaran dibatalkan",
+        canceled_note: "Penjual atau kurier telah membatalkan penghantaran ini.",
+        next_delivery: "Penghantaran",
+        next_pickup: "Pengambilan",
+      },
 
       notifications: {
         confirm_delivery: "Pesanan anda disahkan.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Jaminan keaslian barangan",
       return: "Kembali",
+      return_item: "Pulangkan item",
+      customized: "Disesuaikan",
+      waiting_confirm: "Menunggu penjual mengesahkan item ini",
+      returnable_until: "Boleh dipulangkan sehingga {date}",
+      return_requested: "Pemulangan diminta",
+      view_request: "Lihat permintaan",
       table: {
         product: "Nama Produk",
         count: "Kira",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Ringkasan pesanan",
+    bill_unavailable: "Kami tidak dapat mengira jumlah anda.",
+    retry_bill: "Cuba lagi",
     title: "Troli Beli Belah",
     total_price: "Jumlah keseluruhan",
     shipping: "Kos penghantaran",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Pilih kawasan cukai anda",
     },
     same_billing_address: "Maklumat pengebilan sama seperti maklumat Penerima",
+    invoice_recipient: "Penerima invois",
     same_billing_address_desc:
       "Alamat pengebilan adalah sama dengan alamat penghantaran.",
     custom_billing_info: "Maklumat pengebilan yang berbeza",
     custom_billing_info_desc:
       "Anda boleh memasukkan nombor CUKAI anda dan menetapkan alamat lain untuk pengebilan.",
     basket_empty: "Bakul kosong",
+    browse_products: "Teruskan membeli-belah",
     extra_shipping_count: "Anda akan menerima {count} pakej.",
     select_location_error:
       "Cari tempat penerimaan penghantaran pada peta dan klik pada penunjuk di tengah peta untuk menentukan alamat sebenar penerima.",
 
     billing_business_desc: "Ia adalah akaun perniagaan dengan nombor CUKAI.",
     billing_personal_desc: "Ia adalah akaun peribadi.",
+    business_vat: {
+      enter_details: "Masukkan butiran pengebilan",
+      street_address: "Alamat jalan",
+      number_hint: "Untuk pengesahan VAT EU, sertakan awalan negara.",
+      verification_details:
+        "Pengesahan akan menghantar nombor VAT dan butiran perniagaan anda ke Sistem Pertukaran Maklumat VAT EU (VIES).",
+      verify: "Sahkan nombor VAT",
+      complete_details: "Masukkan nama perniagaan berdaftar dan alamat pengebilan penuh anda untuk pengesahan.",
+      verified: "Nombor VAT dan butiran perniagaan telah disahkan. Peraturan cukai standard terpakai untuk pesanan ini.",
+      reverse_charge: "VAT disahkan. Caj balikan terpakai untuk item yang layak dalam pesanan ini.",
+      invalid: "Nombor VAT tidak dapat disahkan. Semak nombor dan negara. Peraturan cukai standard terpakai.",
+      unavailable: "Pengesahan VAT tidak tersedia buat sementara waktu. Peraturan cukai standard terpakai.",
+      identity_unconfirmed: "VIES tidak dapat mengesahkan butiran perniagaan ini. Semak nama dan alamat berdaftar anda. Peraturan cukai standard terpakai.",
+      not_eligible: "Pesanan ini tidak layak untuk pengesahan VAT EU. Peraturan cukai standard terpakai.",
+      save_failed: "Perubahan pengebilan anda tidak dapat disimpan.",
+      retry_save: "Cuba simpan semula",
+    },
 
     no_billing_title: "Tiada pengebilan",
     no_billing_desc: "Biarkan alamat pengebilan kosong.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Jam",
     count_input: "Kira",
+    edit_add_ons: "Edit tambahan",
 
     price_changed: "Harga telah berubah. harga baru:",
     offer: "Dapatkan potongan {count}x item sebanyak {percent}%.",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Pilih kupon",
     coupon_code: "Kod Kupon",
     add_coupon: "Tambah kupon",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Dapatkan semula pesanan luaran",
     address_included: "Kongsi barang bakul + Alamat",
     address_excluded: "Kongsi barang bakul sahaja",
+    shared_cart_title: "Troli yang dikongsi dengan anda",
+    shared_cart_help: "Semak produk ini dan tambahkannya ke troli anda apabila anda sudah bersedia.",
+    shared_cart_quantity: "Kuantiti: {count}",
+    shared_cart_action: "Tambah ke troli saya",
+    shared_cart_added: "Item ditambah ke troli anda",
+    shared_cart_add_failed: "Item tidak dapat ditambah. Sila cuba lagi.",
+    shared_cart_unavailable: "Pautan troli ini tidak tersedia. Minta kedai menghantar pautan baharu kepada anda.",
   },
 
   /** {@see ProductVariantsView} **/

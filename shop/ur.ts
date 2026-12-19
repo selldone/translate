@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "اسٹور میں خریدیں",
+    buy_handoff: "خریداری مکمل کرنے کے لیے اسٹور پر جائیں۔",
+    open_image: "پروڈکٹ کی تصویر کھولیں",
+    select_media: "میڈیا {number} منتخب کریں",
+    previous_media: "پچھلا میڈیا",
+    next_media: "اگلا میڈیا",
+    price_unavailable: "قیمت دستیاب نہیں",
+    price_unavailable_help: "اس انتخاب کی قیمت دستیاب نہیں ہے۔ موجودہ قیمت دیکھنے کے لیے اسٹور کھولیں۔",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["بہت خراب", "خراب", "درمیانہ", "اچھا", "بہترین"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "بل کی جانے والی مقدار · {count} {unit}",
+    estimated_total: "تخمینی کل",
+    enter_area: "چوڑائی اور لمبائی درج کریں",
+    enter_volume: "چوڑائی، لمبائی اور اونچائی درج کریں",
+    check_dimensions: "نشان زدہ پیمائشیں چیک کریں",
+    minimum_size: "بلنگ کی کم از کم حد · {count} {unit}",
+    invalid_dimension: "{range} {unit} درج کریں",
+    min_dimension: "کم از کم {min} {unit}",
+    max_dimension: "زیادہ سے زیادہ {max} {unit}",
+    size_unavailable: "یہ سائز دستیاب مقدار سے باہر ہے۔ پیمائشیں چیک کریں۔",
+    update_size: "ٹوکری میں سائز اپ ڈیٹ کریں",
     waiting_for_availability: "دستیابی کا انتظار ہے۔",
     inform_me_when_available: "اس کا انتظار کر رہے ہیں؟",
     pay_buy: "ادائیگی کریں اور خریدیں۔",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "زپ کوڈ / PIN",
     zip_pin_not_available_msg: "یہ مقام دستیاب نہیں ہے!",
     zip_pin_placeholder: "زپ/PIN کوڈ منتخب کریں...",
+    sales_location: "آپ کہاں سے خرید رہے ہیں؟",
+    sales_location_country: "ملک",
+    sales_location_state: "صوبہ یا علاقہ",
+    sales_location_postal: "زپ یا پوسٹل کوڈ",
+    sales_location_use: "یہ مقام استعمال کریں",
+    sales_location_saved: "مقام منتخب ہو گیا",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "میرے اسٹورز",
       go_to_admin: "{shop_name} کا نظم کریں",
       exit_from: "لاگ آؤٹ {shop_name}",
+      logout_failed: "لاگ آؤٹ نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔",
       chips: "{chips} ٹوکن",
     },
     login_to_shop: "اسٹور میں لاگ ان کریں۔",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "ترتیب",
 
+    hero: {
+      placed: "{date} کو دیا گیا",
+      items: "{count} آئٹم | {count} آئٹمز",
+      track: "پیکج ٹریک کریں",
+      cancel_countdown: "اس آرڈر کے منسوخ ہونے میں باقی وقت:",
+      pay: { title: "اپنی ادائیگی مکمل کریں", lead: "آپ کا آرڈر محفوظ ہو گیا ہے۔ ابھی ادائیگی کریں اور ہم اسے بیچنے والے کو بھیج دیں گے۔" },
+      review: { title: "آرڈر موصول ہو گیا", lead: "بیچنے والا آپ کے آرڈر کا جائزہ لے رہا ہے اور جلد ہی اس کی تصدیق کرے گا۔" },
+      confirmed: { title: "آرڈر کی تصدیق ہو گئی", lead: "بیچنے والے نے آپ کے آرڈر کی تصدیق کر دی ہے اور اسے تیار کرنا شروع کرے گا۔" },
+      preparing: { title: "آپ کا آرڈر تیار کیا جا رہا ہے", lead: "بیچنے والا آپ کا آرڈر تیار کر رہا ہے۔" },
+      sent: { title: "آپ کی طرف روانہ", lead: "آپ کا آرڈر بھیج دیا گیا ہے۔ نیچے دی گئی ٹریکنگ تفصیلات سے اسے ٹریک کریں۔" },
+      pickup: { title: "وصولی کے لیے تیار", lead: "آپ کا آرڈر پک اپ پوائنٹ پر آپ کا منتظر ہے۔" },
+      pickup_action: "پک اپ کی تفصیلات",
+      delivered: {
+        title: "ڈیلیور ہو گیا",
+        lead: "آپ کا آرڈر مکمل ہو گیا ہے۔ خریداری کا شکریہ۔",
+        lead_dated: "آپ کا آرڈر {date} کو ڈیلیور ہو گیا۔",
+        lead_return: "اہل آئٹمز {date} تک واپس کیے جا سکتے ہیں۔",
+      },
+      cancelled: { title: "آرڈر منسوخ ہو گیا", lead: "یہ آرڈر منسوخ کر دیا گیا تھا۔" },
+    },
+
+    credit_notes: {
+      title: "کریڈٹ نوٹس",
+      invoice: "اصل انوائس",
+      issued: "{date} کو جاری کیا گیا",
+      full: "مکمل رقم کی واپسی",
+      partial: "جزوی رقم کی واپسی",
+      preview: "PDF دیکھیں",
+      preview_named: "کریڈٹ نوٹ {number} کی PDF دیکھیں",
+      download: "PDF ڈاؤن لوڈ کریں",
+      download_named: "کریڈٹ نوٹ {number} کی PDF ڈاؤن لوڈ کریں",
+      unavailable: "کریڈٹ نوٹس لوڈ نہیں ہو سکے۔",
+      denied: "آرڈر تک اس رسائی کے ساتھ کریڈٹ نوٹس دستیاب نہیں ہیں۔",
+      pdf_unavailable: "یہ PDF نہیں کھل سکی۔ دوبارہ کوشش کریں۔",
+      retry: "دوبارہ کوشش کریں",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "ادائیگی",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "ہمیں آپ کی ادائیگی موصول ہو گئی ہے، لیکن یہ ابھی تک پکڑا نہیں گیا ہے۔",
       settle_the_earlier_bill_first: "پہلے پہلے کا بل طے کریں!",
+      total: "کل",
+      invoice_pdf: "انوائس ڈاؤن لوڈ کریں (PDF)",
+      details: "ادائیگی کی تفصیلات",
+      subscribed: "سبسکرپشن فعال ہے",
+      unsubscribed: "سبسکرپشن منسوخ ہو گئی",
+      not_paid_yet: "ابھی ادائیگی نہیں ہوئی",
+      by_subscription: "سبسکرپشن کے ذریعے",
+      portal: "سبسکرپشن کا انتظام کریں",
+      portal_note: "بلنگ کی تاریخ، موجودہ پلانز اور محفوظ کردہ ادائیگی کے طریقے۔",
+    },
+    billing: {
+      title: "بلنگ کی تفصیلات",
+      tax_id: "ٹیکس آئی ڈی",
+    },
+    chat: {
+      empty: "اس آرڈر کے بارے میں سوالات ہیں؟ یہاں بیچنے والے کو پیغام بھیجیں۔",
+      placeholder: "بیچنے والے کو پیغام لکھیں",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "سروس کی پیش رفت",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "واپسی کی درخواستیں",
+    },
+    files: {
+      scan_note: "ڈاؤن لوڈ کی گئی فائلیں کھولنے سے پہلے اپنے اینٹی وائرس سے اسکین کریں۔",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "آرڈر سے دستبرداری",
+      withdrawn: "اس آرڈر سے دستبرداری ہو چکی ہے۔",
+      until: "آپ {date} تک اس آرڈر سے دستبردار ہو سکتے ہیں۔",
+      expired: "اس آرڈر کے لیے دستبرداری کی مدت ختم ہو چکی ہے۔",
+      expired_on: "اس آرڈر کے لیے دستبرداری کی مدت {date} کو ختم ہو گئی۔",
+      no_auto_refund:
+        "اس ادائیگی کے طریقے کے لیے خودکار رقم کی واپسی دستیاب نہیں ہے۔ براہ کرم بیچنے والے سے رابطہ کریں۔",
+      action: "آرڈر سے دستبردار ہوں",
+      confirm_title: "آرڈر سے دستبرداری کی تصدیق کریں",
+      confirm_message:
+        "یہ عمل ادا شدہ رقم کی مکمل خودکار واپسی کی درخواست کرتا ہے۔ اگر آرڈر ابھی نہیں بھیجا گیا تو یہ خود بخود منسوخ ہو جائے گا۔",
+      confirm_check:
+        "میں تصدیق کرتا ہوں کہ میں اس آرڈر سے دستبردار ہونا اور مکمل رقم کی واپسی کی درخواست کرنا چاہتا ہوں۔",
+      confirm_action: "دستبرداری کی تصدیق کریں",
+      submitted: "آرڈر سے دستبرداری کی درخواست جمع ہو گئی ہے۔",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "پروڈکٹ کی رسید کی تصدیق کریں۔",
       confirm_received_info:
         "اگر آپ کو آرڈر موصول ہوا تو تصدیق کے بٹن پر کلک کریں۔ اگر ضرورت ہو تو، آپ کو تصدیق موصول ہونے پر آپ ریفرل جمع کروا سکیں گے۔",
+      confirm_title: "آرڈر مل گیا؟",
+      confirm_pickup_title: "آرڈر وصول کر لیا؟",
+      confirm_auto: "ورنہ یہ {when} خود بخود مکمل ہو جائے گا۔",
       Recipient: "وصول کنندہ",
       bill: "رسید",
       name: "نام",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "ڈیلیوری کا وقت",
       tracking_code: "ٹریکنگ کوڈ",
       tracking_url: "ٹریکنگ یو آر ایل",
+      copy: "کاپی کریں",
+      copied: "کاپی ہو گیا",
+      track_carrier: "کیریئر کی سائٹ پر ٹریک کریں",
+      delivered_on: "{date} کو ڈیلیور ہوا۔",
+      picked_up_on: "{date} کو وصول کیا گیا۔",
+      cancelled_before_ship:
+        "یہ آرڈر بھیجے جانے سے پہلے منسوخ کر دیا گیا تھا۔ کچھ بھی ڈیلیور نہیں کیا جائے گا۔",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "شپمنٹ اپ ڈیٹس",
+        pickup_title: "پک اپ اپ ڈیٹس",
+        carrier: "ترسیل بذریعہ",
+        service: "شپنگ سروس",
+        courier: "اسٹور کا کوریئر",
+        store: "اسٹور کی ڈیلیوری",
+        call_courier: "کوریئر کو کال کریں",
+        waiting: "آرڈر بھیجے جانے کے بعد ٹریکنگ اپ ڈیٹس یہاں دکھائی دیں گی۔",
+        waiting_pickup:
+          "جب آپ کا آرڈر وصولی کے لیے تیار ہوگا تو آپ یہاں دیکھ سکیں گے۔",
+        placed: "آرڈر دیا گیا",
+        scheduled: "کیریئر کا پک اپ طے ہو گیا",
+        sent_service: "{carrier} کے حوالے کیا گیا",
+        sent_courier: "کوریئر کے حوالے کیا گیا",
+        sent_store: "{seller} نے بھیجا",
+        ready: "وصولی کے لیے تیار",
+        ready_note: "آپ کا آرڈر پک اپ پوائنٹ پر آپ کا منتظر ہے۔",
+        transit: "راستے میں",
+        transit_service:
+          "{carrier} آپ کا پیکج لے جا رہا ہے۔ کیریئر کے نئے اسکین یہاں دکھائی دیں گے۔",
+        transit_courier: "{carrier} آپ کا آرڈر لے کر راستے میں ہے۔",
+        transit_store:
+          "{seller} یہ آرڈر خود ڈیلیور کرتا ہے۔ اس طریقے میں لائیو ٹریکنگ نہیں ہے۔",
+        scan: "کیریئر اپ ڈیٹ",
+        cod_paid: "ادائیگی ڈیلیوری پر وصول کی گئی",
+        delivered: "ڈیلیور ہو گیا",
+        delivered_note: "وصول کنندہ کے حوالے کیا گیا",
+        picked_up: "وصول کر لیا گیا",
+        picked_up_note: "پک اپ پوائنٹ سے وصول کیا گیا",
+        returned: "بیچنے والے کو واپس بھیج دیا گیا",
+        returned_note: "پیکج واپس بھیج دیا گیا اور آپ تک نہیں پہنچا۔",
+        canceled: "شپمنٹ منسوخ ہو گئی",
+        canceled_note: "بیچنے والے یا کیریئر نے یہ شپمنٹ منسوخ کر دی۔",
+        next_delivery: "ڈیلیوری",
+        next_pickup: "پک اپ",
+      },
 
       notifications: {
         confirm_delivery: "آپ کے آرڈر کی تصدیق ہو گئی ہے۔",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "سامان کی اصلیت کی گارنٹی",
       return: "واپسی",
+      return_item: "آئٹم واپس کریں",
+      customized: "حسبِ ضرورت",
+      waiting_confirm: "بیچنے والے کی جانب سے اس آئٹم کی تصدیق کا انتظار ہے",
+      returnable_until: "{date} تک قابلِ واپسی",
+      return_requested: "واپسی کی درخواست کی گئی",
+      view_request: "درخواست دیکھیں",
       table: {
         product: "پروڈکٹ کا نام",
         count: "شمار",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "آرڈر کا خلاصہ",
+    bill_unavailable: "ہم آپ کی کل رقم کا حساب نہیں لگا سکے۔",
+    retry_bill: "دوبارہ کوشش کریں",
     title: "خریداری کی ٹوکری",
     total_price: "کل رقم",
     shipping: "شپنگ کی قیمت",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "اپنے ٹیکس کا علاقہ منتخب کریں۔",
     },
     same_billing_address: "بلنگ کی معلومات وصول کنندہ کی معلومات جیسی ہے۔",
+    invoice_recipient: "انوائس وصول کنندہ",
     same_billing_address_desc:
       "بلنگ ایڈریس شپنگ ایڈریس جیسا ہی ہے۔",
     custom_billing_info: "بلنگ کی مختلف معلومات",
     custom_billing_info_desc:
       "آپ اپنا ٹیکس نمبر درج کر سکتے ہیں اور بلنگ کے لیے ایک مختلف پتہ سیٹ کر سکتے ہیں۔",
     basket_empty: "ٹوکری خالی ہے۔",
+    browse_products: "خریداری جاری رکھیں",
     extra_shipping_count: "آپ کو {count} پیکیج موصول ہوں گے۔",
     select_location_error:
       "نقشے پر کھیپ کی وصولی کی جگہ تلاش کریں اور وصول کنندہ کا درست پتہ معلوم کرنے کے لیے نقشے کے بیچ میں اشارے پر کلک کریں۔",
 
     billing_business_desc: "یہ ایک کاروباری اکاؤنٹ ہے جس میں ٹیکس نمبر ہے۔",
     billing_personal_desc: "یہ ایک ذاتی اکاؤنٹ ہے۔",
+    business_vat: {
+      enter_details: "بلنگ کی تفصیلات درج کریں",
+      street_address: "گلی کا پتہ",
+      number_hint: "یورپی یونین VAT کی تصدیق کے لیے ملک کا سابقہ شامل کریں۔",
+      verification_details:
+        "تصدیق کے دوران آپ کا VAT نمبر اور کاروباری تفصیلات یورپی یونین کے VAT انفارمیشن ایکسچینج سسٹم (VIES) کو بھیجی جاتی ہیں۔",
+      verify: "VAT نمبر کی تصدیق کریں",
+      complete_details: "تصدیق کے لیے اپنے کاروبار کا رجسٹرڈ نام اور مکمل بلنگ پتہ درج کریں۔",
+      verified: "VAT نمبر اور کاروباری تفصیلات کی تصدیق ہو گئی۔ اس آرڈر پر معیاری ٹیکس قواعد لاگو ہوتے ہیں۔",
+      reverse_charge: "VAT کی تصدیق ہو گئی۔ اس آرڈر کے اہل آئٹمز پر ریورس چارج لاگو ہوتا ہے۔",
+      invalid: "VAT نمبر کی توثیق نہیں ہو سکی۔ نمبر اور ملک چیک کریں۔ معیاری ٹیکس قواعد لاگو ہوتے ہیں۔",
+      unavailable: "VAT کی تصدیق عارضی طور پر دستیاب نہیں ہے۔ معیاری ٹیکس قواعد لاگو ہوتے ہیں۔",
+      identity_unconfirmed: "VIES ان کاروباری تفصیلات کی تصدیق نہیں کر سکا۔ اپنا رجسٹرڈ نام اور پتہ چیک کریں۔ معیاری ٹیکس قواعد لاگو ہوتے ہیں۔",
+      not_eligible: "یہ آرڈر یورپی یونین VAT کی تصدیق کا اہل نہیں ہے۔ معیاری ٹیکس قواعد لاگو ہوتے ہیں۔",
+      save_failed: "آپ کی بلنگ تبدیلیاں محفوظ نہیں ہو سکیں۔",
+      retry_save: "دوبارہ محفوظ کرنے کی کوشش کریں",
+    },
 
     no_billing_title: "کوئی بلنگ نہیں۔",
     no_billing_desc: "بلنگ ایڈریس کو خالی چھوڑ دیں۔",
@@ -451,6 +638,7 @@ export default {
     items_unit: "عدد",
     lead_unit: "گھنٹہ",
     count_input: "شمار",
+    edit_add_ons: "ایڈ آنز میں ترمیم کریں",
 
     price_changed: "قیمت بدل گئی ہے۔ نئی قیمت:",
     offer: "{count} آئٹم {percent}% رعایت کے ساتھ حاصل کریں",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "کوپن منتخب کریں",
     coupon_code: "کوپن کوڈ",
     add_coupon: "کوپن شامل کریں۔",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "بیرونی آرڈر بازیافت کریں۔",
     address_included: "باسکٹ آئٹمز + ایڈریس شیئر کریں۔",
     address_excluded: "صرف ٹوکری کی اشیاء کا اشتراک کریں۔",
+    shared_cart_title: "آپ کی شیئر کی گئی ٹوکری",
+    shared_cart_help: "ان پروڈکٹس کا جائزہ لیں اور جب آپ تیار ہوں تو انہیں اپنی ٹوکری میں شامل کریں۔",
+    shared_cart_quantity: "مقدار: {count}",
+    shared_cart_action: "میری ٹوکری میں شامل کریں",
+    shared_cart_added: "آئٹمز آپ کی ٹوکری میں شامل کر دیے گئے",
+    shared_cart_add_failed: "آئٹمز شامل نہیں ہو سکے۔ براہ کرم دوبارہ کوشش کریں۔",
+    shared_cart_unavailable: "ٹوکری کا یہ لنک دستیاب نہیں ہے۔ اسٹور سے نیا لنک بھیجنے کو کہیں۔",
   },
 
   /** {@see ProductVariantsView} **/

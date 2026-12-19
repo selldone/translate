@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "스토어에서 구매",
+    buy_handoff: "스토어로 이동해 구매를 완료하세요.",
+    open_image: "상품 이미지 열기",
+    select_media: "미디어 {number} 선택",
+    previous_media: "이전 미디어",
+    next_media: "다음 미디어",
+    price_unavailable: "가격 정보 없음",
+    price_unavailable_help: "선택한 옵션의 가격을 확인할 수 없습니다. 스토어에서 현재 가격을 확인하세요.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["매우 가난한", "가난한", "정상", "좋은", "훌륭한"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "청구 수량 · {count} {unit}",
+    estimated_total: "예상 합계",
+    enter_area: "너비와 길이를 입력하세요",
+    enter_volume: "너비, 길이, 높이를 입력하세요",
+    check_dimensions: "표시된 치수를 확인하세요",
+    minimum_size: "최소 청구 수량 · {count} {unit}",
+    invalid_dimension: "{range} {unit} 범위로 입력하세요",
+    min_dimension: "최소 {min} {unit}",
+    max_dimension: "최대 {max} {unit}",
+    size_unavailable: "이 크기는 구매 가능한 수량을 벗어납니다. 치수를 확인하세요.",
+    update_size: "장바구니의 크기 변경",
     waiting_for_availability: "사용 가능 여부를 기다리는 중",
     inform_me_when_available: "이것을 기다리고 있습니까?",
     pay_buy: "지불 및 구매",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "우편번호 / PIN",
     zip_pin_not_available_msg: "이 위치에서는 이용할 수 없습니다!",
     zip_pin_placeholder: "우편번호/PIN 코드를 선택하세요...",
+    sales_location: "어디에서 구매하시나요?",
+    sales_location_country: "국가",
+    sales_location_state: "주/지역",
+    sales_location_postal: "우편번호",
+    sales_location_use: "이 위치 사용",
+    sales_location_saved: "위치 선택됨",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "내 상점",
       go_to_admin: "{shop_name} 관리",
       exit_from: "{shop_name} 로그아웃",
+      logout_failed: "로그아웃하지 못했습니다. 다시 시도하세요.",
       chips: "{chips} 칩",
     },
     login_to_shop: "스토어에 로그인",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "주문하다",
 
+    hero: {
+      placed: "{date} 주문",
+      items: "상품 {count}개 | 상품 {count}개",
+      track: "배송 조회",
+      cancel_countdown: "이 주문이 취소되기까지 남은 시간:",
+      pay: { title: "결제를 완료하세요", lead: "주문이 저장되었습니다. 지금 결제하시면 판매자에게 주문을 전달합니다." },
+      review: { title: "주문 접수 완료", lead: "판매자가 주문을 검토 중이며 곧 확정할 예정입니다." },
+      confirmed: { title: "주문 확정", lead: "판매자가 주문을 확정했으며 곧 준비를 시작합니다." },
+      preparing: { title: "주문 상품 준비 중", lead: "판매자가 주문 상품을 준비하고 있습니다." },
+      sent: { title: "배송 중", lead: "주문 상품이 발송되었습니다. 아래 배송 조회 정보로 확인하세요." },
+      pickup: { title: "픽업 준비 완료", lead: "주문 상품이 픽업 장소에서 기다리고 있습니다." },
+      pickup_action: "픽업 정보",
+      delivered: {
+        title: "배송 완료",
+        lead: "주문이 완료되었습니다. 구매해 주셔서 감사합니다.",
+        lead_dated: "주문 상품이 {date}에 배송되었습니다.",
+        lead_return: "대상 상품은 {date}까지 반품할 수 있습니다.",
+      },
+      cancelled: { title: "주문 취소됨", lead: "이 주문은 취소되었습니다." },
+    },
+
+    credit_notes: {
+      title: "환불 명세서",
+      invoice: "원본 인보이스",
+      issued: "발행일: {date}",
+      full: "전액 환불",
+      partial: "부분 환불",
+      preview: "PDF 보기",
+      preview_named: "환불 명세서 {number} PDF 보기",
+      download: "PDF 다운로드",
+      download_named: "환불 명세서 {number} PDF 다운로드",
+      unavailable: "환불 명세서를 불러오지 못했습니다.",
+      denied: "현재 주문 접근 권한으로는 환불 명세서를 볼 수 없습니다.",
+      pdf_unavailable: "이 PDF를 열 수 없습니다. 다시 시도하세요.",
+      retry: "다시 시도",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "지불",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "결제를 받았지만 아직 매입 처리되지 않았습니다.",
       settle_the_earlier_bill_first: "먼저 이전 청구서를 정산하세요!",
+      total: "합계",
+      invoice_pdf: "인보이스 다운로드(PDF)",
+      details: "결제 정보",
+      subscribed: "구독 중",
+      unsubscribed: "구독 취소됨",
+      not_paid_yet: "미결제",
+      by_subscription: "구독 결제",
+      portal: "구독 관리",
+      portal_note: "결제 내역, 현재 요금제, 저장된 결제 수단.",
+    },
+    billing: {
+      title: "청구 정보",
+      tax_id: "납세자 번호",
+    },
+    chat: {
+      empty: "이 주문에 대해 궁금한 점이 있으신가요? 여기에서 판매자에게 메시지를 보내세요.",
+      placeholder: "판매자에게 보낼 메시지를 입력하세요",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "서비스 진행 상황",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "반품 요청",
+    },
+    files: {
+      scan_note: "다운로드한 파일은 열기 전에 백신 프로그램으로 검사하세요.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "주문 철회",
+      withdrawn: "이 주문은 철회되었습니다.",
+      until: "{date}까지 이 주문을 철회할 수 있습니다.",
+      expired: "이 주문의 철회 기간이 만료되었습니다.",
+      expired_on: "이 주문의 철회 기간은 {date}에 종료되었습니다.",
+      no_auto_refund:
+        "이 결제 수단은 자동 환불을 지원하지 않습니다. 판매자에게 문의하세요.",
+      action: "주문 철회",
+      confirm_title: "주문 철회 확인",
+      confirm_message:
+        "이 작업은 결제 금액 전액에 대한 자동 환불을 요청합니다. 주문이 아직 발송되지 않았다면 자동으로 취소됩니다.",
+      confirm_check:
+        "이 주문을 철회하고 전액 환불을 요청하는 것을 확인합니다.",
+      confirm_action: "철회 확인",
+      submitted: "주문 철회가 접수되었습니다.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "제품 수령 확인",
       confirm_received_info:
         "주문을 받으셨다면 확인 버튼을 클릭하세요. 필요한 경우 확인을 받으면 추천서를 제출할 수 있습니다.",
+      confirm_title: "주문 상품을 받으셨나요?",
+      confirm_pickup_title: "주문 상품을 픽업하셨나요?",
+      confirm_auto: "확인하지 않으면 {when} 자동으로 완료됩니다.",
       Recipient: "받는 사람",
       bill: "송장",
       name: "이름",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "배달 시간",
       tracking_code: "추적 코드",
       tracking_url: "추적 URL",
+      copy: "복사",
+      copied: "복사됨",
+      track_carrier: "배송사 사이트에서 조회",
+      delivered_on: "{date} 배송 완료.",
+      picked_up_on: "{date} 픽업 완료.",
+      cancelled_before_ship:
+        "이 주문은 발송 전에 취소되었습니다. 배송되는 상품은 없습니다.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "배송 현황",
+        pickup_title: "픽업 현황",
+        carrier: "배송 업체",
+        service: "배송 서비스",
+        courier: "스토어 배달원",
+        store: "스토어 직접 배송",
+        call_courier: "배달원에게 전화",
+        waiting: "주문이 발송되면 여기에 배송 조회 정보가 표시됩니다.",
+        waiting_pickup:
+          "주문 상품의 픽업 준비가 완료되면 여기에 표시됩니다.",
+        placed: "주문 완료",
+        scheduled: "배송사 집하 예정",
+        sent_service: "{carrier}에 인계됨",
+        sent_courier: "배달원에게 인계됨",
+        sent_store: "{seller}에서 발송",
+        ready: "픽업 준비 완료",
+        ready_note: "주문 상품이 픽업 장소에서 기다리고 있습니다.",
+        transit: "배송 중",
+        transit_service:
+          "{carrier}에서 상품을 배송하고 있습니다. 새로운 배송 스캔 정보가 여기에 표시됩니다.",
+        transit_courier: "{carrier} 님이 주문 상품을 배달하는 중입니다.",
+        transit_store:
+          "{seller}에서 이 주문을 직접 배송합니다. 이 배송 방법은 실시간 조회를 지원하지 않습니다.",
+        scan: "배송사 업데이트",
+        cod_paid: "배송 시 대금 수령 완료",
+        delivered: "배송 완료",
+        delivered_note: "수령인에게 전달됨",
+        picked_up: "픽업 완료",
+        picked_up_note: "픽업 장소에서 수령함",
+        returned: "판매자에게 반송됨",
+        returned_note: "상품이 반송되어 고객님께 전달되지 않았습니다.",
+        canceled: "배송 취소됨",
+        canceled_note: "판매자 또는 배송사가 이 배송을 취소했습니다.",
+        next_delivery: "배송",
+        next_pickup: "픽업",
+      },
 
       notifications: {
         confirm_delivery: "주문이 확인되었습니다.",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "상품의 독창성 보증",
       return: "반품",
+      return_item: "상품 반품",
+      customized: "맞춤 설정됨",
+      waiting_confirm: "판매자의 상품 확인 대기 중",
+      returnable_until: "{date}까지 반품 가능",
+      return_requested: "반품 요청됨",
+      view_request: "요청 보기",
       table: {
         product: "상품명",
         count: "세다",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "주문 요약",
+    bill_unavailable: "합계 금액을 계산하지 못했습니다.",
+    retry_bill: "다시 시도",
     title: "쇼핑 카트",
     total_price: "총액",
     shipping: "배송비",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "세금 지역 선택",
     },
     same_billing_address: "수신자 정보와 동일한 청구 정보",
+    invoice_recipient: "인보이스 수령인",
     same_billing_address_desc:
       "청구 주소는 배송 주소와 동일합니다.",
     custom_billing_info: "다른 결제 정보",
     custom_billing_info_desc:
       "TAX 번호를 입력하고 청구를 위해 다른 주소를 설정할 수 있습니다.",
     basket_empty: "바구니가 비어 있습니다",
+    browse_products: "쇼핑 계속하기",
     extra_shipping_count: "{count}개의 패키지를 받게 됩니다.",
     select_location_error:
       "지도에서 화물 수령 장소를 찾아 지도 중앙에 있는 표시를 클릭하면 정확한 수령인 주소를 알 수 있습니다.",
 
     billing_business_desc: "TAX 번호가 있는 비즈니스 계정입니다.",
     billing_personal_desc: "개인 계정입니다.",
+    business_vat: {
+      enter_details: "청구 정보 입력",
+      street_address: "도로명 주소",
+      number_hint: "EU 부가가치세(VAT) 확인을 위해 국가 코드 접두어를 포함하세요.",
+      verification_details:
+        "확인 시 부가가치세 번호와 사업자 정보가 EU VAT 정보 교환 시스템(VIES)으로 전송됩니다.",
+      verify: "부가가치세 번호 확인",
+      complete_details: "확인하려면 등록된 사업자명과 전체 청구 주소를 입력하세요.",
+      verified: "부가가치세 번호와 사업자 정보가 확인되었습니다. 이 주문에는 일반 세금 규정이 적용됩니다.",
+      reverse_charge: "부가가치세 번호가 확인되었습니다. 이 주문의 대상 상품에는 역과세(리버스 차지)가 적용됩니다.",
+      invalid: "부가가치세 번호를 확인할 수 없습니다. 번호와 국가를 확인하세요. 일반 세금 규정이 적용됩니다.",
+      unavailable: "부가가치세 번호 확인을 일시적으로 사용할 수 없습니다. 일반 세금 규정이 적용됩니다.",
+      identity_unconfirmed: "VIES에서 이 사업자 정보를 확인하지 못했습니다. 등록된 상호와 주소를 확인하세요. 일반 세금 규정이 적용됩니다.",
+      not_eligible: "이 주문은 EU 부가가치세 확인 대상이 아닙니다. 일반 세금 규정이 적용됩니다.",
+      save_failed: "청구 정보 변경 사항을 저장하지 못했습니다.",
+      retry_save: "다시 저장",
+    },
 
     no_billing_title: "청구 없음",
     no_billing_desc: "청구 주소를 비워 둡니다.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "엑스",
     lead_unit: "시간",
     count_input: "세다",
+    edit_add_ons: "추가 옵션 편집",
 
     price_changed: "가격이 변경되었습니다. 새로운 가격:",
     offer: "{percent}% 할인된 {count}x개 항목 받기",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "쿠폰 선택",
     coupon_code: "쿠폰 코드",
     add_coupon: "쿠폰 추가",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "외부 주문 검색",
     address_included: "장바구니 항목 공유 + 주소",
     address_excluded: "장바구니 항목만 공유",
+    shared_cart_title: "공유된 장바구니",
+    shared_cart_help: "상품을 확인하고 준비되면 장바구니에 담으세요.",
+    shared_cart_quantity: "수량: {count}",
+    shared_cart_action: "내 장바구니에 담기",
+    shared_cart_added: "장바구니에 상품을 담았습니다",
+    shared_cart_add_failed: "상품을 담지 못했습니다. 다시 시도하세요.",
+    shared_cart_unavailable: "이 장바구니 링크는 사용할 수 없습니다. 스토어에 새 링크를 요청하세요.",
   },
 
   /** {@see ProductVariantsView} **/

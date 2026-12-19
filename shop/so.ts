@@ -13,6 +13,16 @@
  */
 
 export default {
+  product_embed: {
+    buy_in_store: "Ka iibso dukaanka",
+    buy_handoff: "U gudub dukaanka si aad u dhammaystirto iibsigaaga.",
+    open_image: "Fur sawirka alaabta",
+    select_media: "Dooro warbaahinta {number}",
+    previous_media: "Warbaahintii hore",
+    next_media: "Warbaahinta xigta",
+    price_unavailable: "Qiimaha lama heli karo",
+    price_unavailable_help: "Qiimaha doorashadan lama heli karo. Fur dukaanka si aad u hubiso qiimaha hadda.",
+  },
   /** @see SShopProductRatingView **/
   surveys: ["Aad u liita", "Miskiin", "Caadi ah", "Wacan", "Aad u fiican"],
 
@@ -119,6 +129,17 @@ export default {
   /** @see SShopBuyButton **/
 
   buy_button: {
+    measured: "Tirada lagu dalacayo · {count} {unit}",
+    estimated_total: "Wadarta la qiyaasay",
+    enter_area: "Geli ballaca iyo dhererka",
+    enter_volume: "Geli ballaca, dhererka iyo joogga",
+    check_dimensions: "Hubi cabbirrada la calaamadeeyay",
+    minimum_size: "Ugu yaraan lagu dalacayo · {count} {unit}",
+    invalid_dimension: "Geli {range} {unit}",
+    min_dimension: "Ugu yaraan {min} {unit}",
+    max_dimension: "Ugu badnaan {max} {unit}",
+    size_unavailable: "Cabbirkan wuu ka baxsan yahay tirada la heli karo. Hubi cabbirrada.",
+    update_size: "Cusboonaysii cabbirka gaariga",
     waiting_for_availability: "Sugitaanka helitaanka",
     inform_me_when_available: "Tani ma sugaysaa?",
     pay_buy: "Bixi & Iibso",
@@ -139,6 +160,12 @@ export default {
     zip_pin_input: "Koodhka ZIP / PIN",
     zip_pin_not_available_msg: "Lagama heli karo goobtan!",
     zip_pin_placeholder: "Dooro koodhka ZIP/PIN...",
+    sales_location: "Xaggee wax ka iibsanaysaa?",
+    sales_location_country: "Dalka",
+    sales_location_state: "Gobolka ama degaanka",
+    sales_location_postal: "Koodhka boostada ama ZIP",
+    sales_location_use: "Isticmaal goobtan",
+    sales_location_saved: "Goobta waa la doortay",
   },
 
   /** @see StorefrontPageProduct **/
@@ -172,6 +199,7 @@ export default {
       my_shops: "Dukaamadayda",
       go_to_admin: "Maamul {shop_name}",
       exit_from: "Ka bax {shop_name}",
+      logout_failed: "Lagama bixi karin. Fadlan isku day mar kale.",
       chips: "{chips} dhibco",
     },
     login_to_shop: "Soo gal bakhaarka",
@@ -246,6 +274,43 @@ export default {
   order_page: {
     title: "Dalbo",
 
+    hero: {
+      placed: "La dalbaday {date}",
+      items: "{count} shay | {count} shay",
+      track: "La soco xirmada",
+      cancel_countdown: "Waqtiga ka hadhay ka hor inta aan dalabkan la baajin:",
+      pay: { title: "Dhammaystir lacag-bixintaada", lead: "Dalabkaaga waa la kaydiyay. Hadda bixi, waxaanan u diri doonnaa iibiyaha." },
+      review: { title: "Dalabka waa la helay", lead: "Iibiyuhu wuxuu dib u eegayaa dalabkaaga wuuna xaqiijin doonaa dhawaan." },
+      confirmed: { title: "Dalabka waa la xaqiijiyay", lead: "Iibiyuhu wuu xaqiijiyay dalabkaaga wuxuuna bilaabi doonaa diyaarintiisa." },
+      preparing: { title: "Dalabkaaga waa la diyaarinayaa", lead: "Iibiyuhu wuxuu diyaarinayaa dalabkaaga." },
+      sent: { title: "Wuu kuu soo socdaa", lead: "Dalabkaaga waa la diray. Kula soco faahfaahinta raadraaca ee hoose." },
+      pickup: { title: "Diyaar u ah in la qaato", lead: "Dalabkaagu wuxuu kugu sugayaa goobta laga qaato." },
+      pickup_action: "Faahfaahinta qaadashada",
+      delivered: {
+        title: "Waa la gaarsiiyay",
+        lead: "Dalabkaagu waa dhammaystiran yahay. Waad ku mahadsan tahay iibsigaaga.",
+        lead_dated: "Dalabkaaga waxaa la gaarsiiyay {date}.",
+        lead_return: "Alaabta xaqa u leh waa la soo celin karaa ilaa {date}.",
+      },
+      cancelled: { title: "Dalabka waa la baajiyay", lead: "Dalabkan waa la baajiyay." },
+    },
+
+    credit_notes: {
+      title: "Qoraallada lacag-celinta",
+      invoice: "Qaansheegta asalka ah",
+      issued: "La soo saaray {date}",
+      full: "Lacag-celin buuxda",
+      partial: "Lacag-celin qayb ah",
+      preview: "Eeg PDF",
+      preview_named: "Eeg PDF-ka qoraalka lacag-celinta {number}",
+      download: "Soo deji PDF",
+      download_named: "Soo deji PDF-ka qoraalka lacag-celinta {number}",
+      unavailable: "Qoraallada lacag-celinta lama soo rari karin.",
+      denied: "Qoraallada lacag-celinta lagama heli karo helitaankan dalabka.",
+      pdf_unavailable: "PDF-kan lama furi karin. Isku day mar kale.",
+      retry: "Isku day mar kale",
+    },
+
     /** {@see SShopCustomerOrderPaymentWidget} **/
     payment: {
       title: "Lacag bixinta",
@@ -272,6 +337,52 @@ export default {
       payment_is_in_require_capture_message:
         "Waxaan helnay lacag-bixintaada, laakiin wali lama xaqiijin.",
       settle_the_earlier_bill_first: "Marka hore bixi biilka hore!",
+      total: "Wadarta",
+      invoice_pdf: "Soo deji qaansheegta (PDF)",
+      details: "Faahfaahinta lacag-bixinta",
+      subscribed: "Is-diiwaangelintu way shaqaynaysaa",
+      unsubscribed: "Is-diiwaangelinta waa la baajiyay",
+      not_paid_yet: "Weli lama bixin",
+      by_subscription: "Is-diiwaangelin ahaan",
+      portal: "Maamul is-diiwaangelinta",
+      portal_note: "Taariikhda biilasha, qorshayaasha hadda iyo hababka lacag-bixinta ee la kaydiyay.",
+    },
+    billing: {
+      title: "Faahfaahinta biilka",
+      tax_id: "Lambarka canshuurta",
+    },
+    chat: {
+      empty: "Su'aalo ma ka qabtaa dalabkan? Halkan fariin ugu dir iibiyaha.",
+      placeholder: "U qor fariin iibiyaha",
+    },
+    /** {@see SShopServiceTasks} **/
+    service: {
+      title: "Horumarka adeegga",
+    },
+    /** {@see SOrderReturnRequests} **/
+    returns: {
+      title: "Codsiyada soo celinta",
+    },
+    files: {
+      scan_note: "Ku baadh faylasha la soo dejiyay antivirus-kaaga ka hor intaadan furin.",
+    },
+    /** {@see SShopCustomerOrderWithdraw} **/
+    withdraw: {
+      title: "Ka noqoshada dalabka",
+      withdrawn: "Dalabkan waa laga noqday.",
+      until: "Waad ka noqon kartaa dalabkan ilaa {date}.",
+      expired: "Muddadii laga noqon karay dalabkan way dhammaatay.",
+      expired_on: "Muddadii laga noqon karay dalabkan waxay dhammaatay {date}.",
+      no_auto_refund:
+        "Lacag-celin toos ah lagama taageero habkan lacag-bixinta. Fadlan la xiriir iibiyaha.",
+      action: "Ka noqo dalabka",
+      confirm_title: "Xaqiiji ka noqoshada dalabka",
+      confirm_message:
+        "Tallaabadani waxay codsanaysaa lacag-celin toos ah oo buuxda oo ah lacagta la bixiyay. Haddii dalabka aan weli la dirin, si toos ah ayaa loo baajin doonaa.",
+      confirm_check:
+        "Waxaan xaqiijinayaa inaan rabo inaan ka noqdo dalabkan oo aan codsado lacag-celin buuxda.",
+      confirm_action: "Xaqiiji ka noqoshada",
+      submitted: "Ka noqoshada dalabka waa la gudbiyay.",
     },
     /** {@see SShopCustomerDeliveryInfoWidget} **/
     delivery: {
@@ -280,6 +391,9 @@ export default {
       confirm_received_action: "Xaqiiji rasiidka alaabta",
       confirm_received_info:
         "Guji badhanka xaqiijinta haddii aad heshay dalabka. Haddii loo baahdo, waxaad awoodi doontaa inaad soo gudbiso tixraac haddii aad hesho xaqiijin.",
+      confirm_title: "Ma heshay dalabkaaga?",
+      confirm_pickup_title: "Ma qaadatay dalabkaaga?",
+      confirm_auto: "Haddii kale si toos ah ayuu u dhammaystirmi doonaa {when}.",
       Recipient: "Qaataha",
       bill: "qaansheeg",
       name: "Magaca",
@@ -297,6 +411,51 @@ export default {
       delivery_time: "Waqtiga dirida",
       tracking_code: "Koodhka raadraaca",
       tracking_url: "Raadinta URL",
+      copy: "Koobiyee",
+      copied: "Waa la koobiyeeyay",
+      track_carrier: "Kala soco bogga shirkadda gaadiidka",
+      delivered_on: "La gaarsiiyay {date}.",
+      picked_up_on: "La qaatay {date}.",
+      cancelled_before_ship:
+        "Dalabkan waa la baajiyay ka hor intaan la dirin. Waxba lama keeni doono.",
+      /** {@see SOrderShipmentUpdates} **/
+      updates: {
+        title: "Wararka shixnadda",
+        pickup_title: "Wararka qaadashada",
+        carrier: "Lagu diray",
+        service: "Adeegga rarka",
+        courier: "Gaarsiiyaha dukaanka",
+        store: "Gaarsiinta dukaanka",
+        call_courier: "Wac gaarsiiyaha",
+        waiting: "Wararka raadraaca halkan ayay ka muuqan doonaan marka dalabka la diro.",
+        waiting_pickup:
+          "Halkan ayaad ka arki doontaa marka dalabkaagu diyaar u yahay in la qaato.",
+        placed: "Dalabka waa la sameeyay",
+        scheduled: "Qaadashada shirkadda gaadiidka waa la qorsheeyay",
+        sent_service: "Loo dhiibay {carrier}",
+        sent_courier: "Loo dhiibay gaarsiiyaha",
+        sent_store: "Waxaa diray {seller}",
+        ready: "Diyaar u ah in la qaato",
+        ready_note: "Dalabkaagu wuxuu kugu sugayaa goobta laga qaato.",
+        transit: "Jidka ayuu ku jiraa",
+        transit_service:
+          "{carrier} ayaa sida xirmadaada. Wararka cusub ee shirkadda gaadiidka halkan ayay ka muuqan doonaan.",
+        transit_courier: "{carrier} wuxuu kuu wadaa dalabkaaga.",
+        transit_store:
+          "{seller} ayaa isagu keenaya dalabkan. Habkani ma laha raadraac toos ah.",
+        scan: "Warka shirkadda gaadiidka",
+        cod_paid: "Lacagta waa la qaaday markii la keenay",
+        delivered: "Waa la gaarsiiyay",
+        delivered_note: "Loo dhiibay qaataha",
+        picked_up: "Waa la qaatay",
+        picked_up_note: "Laga qaatay goobta laga qaato",
+        returned: "Loo celiyay iibiyaha",
+        returned_note: "Xirmada dib ayaa loo celiyay mana kuu soo gaadhin.",
+        canceled: "Shixnadda waa la baajiyay",
+        canceled_note: "Iibiyaha ama shirkadda gaadiidka ayaa baajiyay shixnaddan.",
+        next_delivery: "Gaarsiin",
+        next_pickup: "Qaadasho",
+      },
 
       notifications: {
         confirm_delivery: "Dalabkaaga waa la xaqiijiyay",
@@ -306,6 +465,12 @@ export default {
     basket_items: {
       original_warranty: "Dammaanadda asalka alaabta",
       return: "Soo noqo",
+      return_item: "Soo celi shayga",
+      customized: "La habeeyay",
+      waiting_confirm: "Waxaa la sugayaa in iibiyuhu xaqiijiyo shaygan",
+      returnable_until: "Waa la soo celin karaa ilaa {date}",
+      return_requested: "Soo celin ayaa la codsaday",
+      view_request: "Eeg codsiga",
       table: {
         product: "Magaca Alaabta",
         count: "Tiri",
@@ -393,6 +558,9 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    order_summary: "Soo koobidda dalabka",
+    bill_unavailable: "Ma xisaabin karin wadartaada.",
+    retry_bill: "Isku day mar kale",
     title: "Gaariga wax iibsiga",
     total_price: "Tirada guud",
     shipping: "Qiimaha dhoofinta",
@@ -428,18 +596,37 @@ export default {
       select_billing_state: "Dooro gobolkaaga canshuurta",
     },
     same_billing_address: "Macluumaadka biilasha la mid ah macluumaadka qaataha",
+    invoice_recipient: "Qaataha qaansheegta",
     same_billing_address_desc:
       "Ciwaanka biilasha waxa uu la mid yahay ciwaanka rarida",
     custom_billing_info: "Macluumaadka biilasha kala duwan",
     custom_billing_info_desc:
       "Waxaad geli kartaa lambarkaaga canshuurta oo waxaad dejin kartaa ciwaan kale oo biilasha ah.",
     basket_empty: "Danbiil waa madhan",
+    browse_products: "Sii wad wax iibsiga",
     extra_shipping_count: "Waxaad heli doontaa baakado {count}",
     select_location_error:
       "Ka hel goobta rasiidka rasiidka oo ku yaal khariidada oo guji tusaha badhtanka qariirada si aad u go'aamiso ciwaanka saxda ah ee qaataha.",
 
     billing_business_desc: "Waa akoon ganacsi oo leh lambar canshuureed.",
     billing_personal_desc: "Waa xisaab shakhsi.",
+    business_vat: {
+      enter_details: "Geli faahfaahinta biilka",
+      street_address: "Cinwaanka waddada",
+      number_hint: "Xaqiijinta VAT-da Midowga Yurub, ku dar horgalaha dalka.",
+      verification_details:
+        "Xaqiijintu waxay lambarkaaga VAT iyo faahfaahinta ganacsigaaga u dirtaa Nidaamka Isweydaarsiga Macluumaadka VAT ee Midowga Yurub (VIES).",
+      verify: "Xaqiiji lambarka VAT",
+      complete_details: "Geli magaca ganacsigaaga ee diiwaangashan iyo cinwaanka biilka oo dhammaystiran si aad u xaqiijiso.",
+      verified: "Lambarka VAT iyo faahfaahinta ganacsiga waa la xaqiijiyay. Xeerarka canshuurta caadiga ah ayaa khuseeya dalabkan.",
+      reverse_charge: "VAT waa la xaqiijiyay. Dalacaadda rogan (reverse charge) ayaa khuseysa alaabta xaqa u leh ee dalabkan.",
+      invalid: "Lambarka VAT lama xaqiijin karin. Hubi lambarka iyo dalka. Xeerarka canshuurta caadiga ah ayaa khuseeya.",
+      unavailable: "Xaqiijinta VAT si ku meel gaar ah looma heli karo. Xeerarka canshuurta caadiga ah ayaa khuseeya.",
+      identity_unconfirmed: "VIES ma xaqiijin karin faahfaahinta ganacsigan. Hubi magacaaga iyo cinwaankaaga diiwaangashan. Xeerarka canshuurta caadiga ah ayaa khuseeya.",
+      not_eligible: "Dalabkani uma qalmo xaqiijinta VAT-da Midowga Yurub. Xeerarka canshuurta caadiga ah ayaa khuseeya.",
+      save_failed: "Isbeddelada biilkaaga lama kaydin karin.",
+      retry_save: "Isku day kaydinta mar kale",
+    },
 
     no_billing_title: "Wax biil ah ma jiro",
     no_billing_desc: "Ciwaanka qaansheegadka ka dhig faaruq.",
@@ -451,6 +638,7 @@ export default {
     items_unit: "x",
     lead_unit: "Saacada",
     count_input: "Tiri",
+    edit_add_ons: "Wax ka beddel waxyaabaha lagu daray",
 
     price_changed: "Qiimaha ayaa isbedelay. qiimo cusub:",
     offer: "Hel {count}x shay {percent}% dhimis",
@@ -620,6 +808,7 @@ export default {
 
   /** {@see SStorefrontCouponsList} **/
   coupons: {
+    choose_coupon: "Dooro kuubon",
     coupon_code: "Koodhka kunka",
     add_coupon: "Ku dar kuuban",
   },
@@ -753,6 +942,13 @@ export default {
     retrieve_dialog_title: "Soo celi amarka dibadda",
     address_included: "La wadaag alaabta dambiisha + Cinwaanka",
     address_excluded: "Wadaag kaliya alaabta dambiisha",
+    shared_cart_title: "Gaariga laguula wadaagay",
+    shared_cart_help: "Dib u eeg alaabtan oo ku dar gaarigaaga markaad diyaar tahay.",
+    shared_cart_quantity: "Tirada: {count}",
+    shared_cart_action: "Ku dar gaarigayga",
+    shared_cart_added: "Alaabta waa lagu daray gaarigaaga",
+    shared_cart_add_failed: "Alaabta lama dari karin. Fadlan isku day mar kale.",
+    shared_cart_unavailable: "Xiriirka gaarigan lama heli karo. Weydii dukaanka inuu kuu soo diro xiriir cusub.",
   },
 
   /** {@see ProductVariantsView} **/
