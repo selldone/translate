@@ -47463,6 +47463,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       authentication_sms_recipient: "Selldone SMS codes to one phone",
       authentication_sms_resend: "Selldone SMS-code resend cooldown",
       authentication_sms_attempts: "Checks of one Selldone SMS code",
+      other_dashboard_reads: "Customer clubs, customer activity, search and Live View",
       other_database_sync: "Database synchronization",
       other_email_test: "Shop email-service test",
       other_email_campaign_test: "Email campaign test sends",

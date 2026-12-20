@@ -47622,6 +47622,7 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
       authentication_sms_recipient: "کدهای پیامکی سلدون به یک شماره",
       authentication_sms_resend: "فاصله ارسال مجدد کد پیامکی سلدون",
       authentication_sms_attempts: "دفعات بررسی یک کد پیامکی سلدون",
+      other_dashboard_reads: "باشگاه مشتریان، فعالیت مشتریان، جست‌وجو و نمای زنده",
       other_database_sync: "همگام‌سازی پایگاه داده",
       other_email_test: "آزمایش سرویس ایمیل فروشگاه",
       other_email_campaign_test: "ارسال آزمایشی کمپین ایمیل",
