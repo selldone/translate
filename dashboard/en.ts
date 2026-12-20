@@ -47422,7 +47422,7 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     rows: {
       api_user: "Signed-in requests",
       api_guest: "Anonymous requests",
-      api_web_feedback_attempts: "Web feedback submission attempts",
+      api_web_feedback_attempts: "Web and mobile feedback submission attempts",
       api_system_status: "Selldone status",
       xapi_user: "Signed-in customers",
       xapi_guest: "Anonymous visitors",
