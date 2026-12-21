@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Датаны үзгәртү",
       "weekly_times": "Атналык уңайлы вакытлар",
       "included_work": "Кергән эшләр",
+      "steps": "{count} адым",
       "access_period": "Керү чоры",
       "starting_balance": "Башлангыч баланс",
     },

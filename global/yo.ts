@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Yi ọjọ pada",
       "weekly_times": "Awọn akoko ọsẹ ti o fẹ",
       "included_work": "Iṣẹ to wa ninu rẹ",
+      "steps": "Ìgbésẹ̀ {count}",
       "access_period": "Akoko iwọle",
       "starting_balance": "Owo ibẹrẹ",
     },

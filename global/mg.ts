@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Ovay ny daty",
       "weekly_times": "Ora tianao isan-kerinandro",
       "included_work": "Asa tafiditra",
+      "steps": "Dingana {count}",
       "access_period": "Fe-potoana fidirana",
       "starting_balance": "Tahiry am-piandohana",
     },

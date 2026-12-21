@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Hindura itariki",
       "weekly_times": "Ibihe by'icyumweru wifuza",
       "included_work": "Imirimo irimo",
+      "steps": "Intambwe {count}",
       "access_period": "Igihe cyo gukoresha",
       "starting_balance": "Amafaranga yo gutangiriraho",
     },

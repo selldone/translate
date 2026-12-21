@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Beddel taariikhda",
       "weekly_times": "Waqtiyada toddobaadlaha ah ee la doorbiday",
       "included_work": "Shaqada ku jirta",
+      "steps": "{count} tallaabo",
       "access_period": "Muddada gelitaanka",
       "starting_balance": "Haraaga bilowga",
     },

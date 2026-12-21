@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Изменить дату",
       "weekly_times": "Удобное время в течение недели",
       "included_work": "Включенные работы",
+      "steps": "{count} шаг | {count} шага",
       "access_period": "Период доступа",
       "starting_balance": "Начальный баланс",
     },

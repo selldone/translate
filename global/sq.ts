@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Ndrysho datën",
       "weekly_times": "Oraret javore të preferuara",
       "included_work": "Puna e përfshirë",
+      "steps": "{count} hap | {count} hapa",
       "access_period": "Periudha e qasjes",
       "starting_balance": "Bilanci fillestar",
     },

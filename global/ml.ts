@@ -2209,6 +2209,7 @@ export default {
       "change_date": "തീയതി മാറ്റുക",
       "weekly_times": "മുൻഗണനയുള്ള പ്രതിവാര സമയങ്ങൾ",
       "included_work": "ഉൾപ്പെടുത്തിയ ജോലി",
+      "steps": "{count} ഘട്ടം | {count} ഘട്ടങ്ങൾ",
       "access_period": "ആക്സസ് കാലയളവ്",
       "starting_balance": "പ്രാരംഭ ബാലൻസ്",
     },

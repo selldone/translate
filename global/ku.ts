@@ -2208,6 +2208,7 @@ export default {
       "change_date": "Dîrokê biguherînin",
       "weekly_times": "Demên heftane yên tercîhkirî",
       "included_work": "Karê tê de",
+      "steps": "{count} gav",
       "access_period": "Dema gihîştinê",
       "starting_balance": "Balansa destpêkê",
     },

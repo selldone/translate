@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Күнді өзгерту",
       "weekly_times": "Апталық қалаулы уақыттар",
       "included_work": "Кіретін жұмыстар",
+      "steps": "{count} қадам",
       "access_period": "Қолжетімділік кезеңі",
       "starting_balance": "Бастапқы баланс",
     },

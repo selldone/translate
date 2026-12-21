@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ቀን ይቀይሩ",
       "weekly_times": "ተመራጭ ሳምንታዊ ሰዓቶች",
       "included_work": "የተካተተ ሥራ",
+      "steps": "{count} ደረጃ | {count} ደረጃዎች",
       "access_period": "የመዳረሻ ጊዜ",
       "starting_balance": "የመነሻ ቀሪ ሂሳብ",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Փոխել ամսաթիվը",
       "weekly_times": "Նախընտրելի շաբաթական ժամեր",
       "included_work": "Ներառված աշխատանքներ",
+      "steps": "{count} քայլ",
       "access_period": "Հասանելիության ժամկետ",
       "starting_balance": "Սկզբնական մնացորդ",
     },

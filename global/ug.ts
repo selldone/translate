@@ -2209,6 +2209,7 @@ export default {
       "change_date": "چېسلانى ئۆزگەرتىش",
       "weekly_times": "ياقتۇرىدىغان ھەپتىلىك ۋاقىتلار",
       "included_work": "ئۆز ئىچىگە ئالغان خىزمەت",
+      "steps": "{count} قەدەم",
       "access_period": "زىيارەت مۇددىتى",
       "starting_balance": "دەسلەپكى قالدۇق",
     },

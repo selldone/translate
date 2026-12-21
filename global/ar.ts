@@ -2209,6 +2209,7 @@ export default {
       "change_date": "تغيير التاريخ",
       "weekly_times": "الأوقات الأسبوعية المفضّلة",
       "included_work": "الأعمال المشمولة",
+      "steps": "{count} خطوة | {count} خطوات",
       "access_period": "فترة الوصول",
       "starting_balance": "الرصيد الابتدائي",
     },

@@ -2208,6 +2208,7 @@ export default {
       "change_date": "Datum wizigje",
       "weekly_times": "Foarkar wyklikse tiden",
       "included_work": "Ynbegrepen wurk",
+      "steps": "{count} stap | {count} stappen",
       "access_period": "Tagongsperioade",
       "starting_balance": "Startsaldo",
     },

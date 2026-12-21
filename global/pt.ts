@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Alterar data",
       "weekly_times": "Horários semanais preferidos",
       "included_work": "Serviços incluídos",
+      "steps": "{count} etapa | {count} etapas",
       "access_period": "Período de acesso",
       "starting_balance": "Saldo inicial",
     },

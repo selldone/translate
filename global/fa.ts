@@ -2578,6 +2578,7 @@ export default {
       change_date: "تغییر تاریخ",
       weekly_times: "زمان‌های ترجیحی در هفته",
       included_work: "کارهای این خدمت",
+      steps: "{count} مرحله",
       access_period: "مدت دسترسی",
       starting_balance: "اعتبار اولیه",
     },

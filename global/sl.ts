@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Spremeni datum",
       "weekly_times": "Želeni tedenski termini",
       "included_work": "Vključeno delo",
+      "steps": "{count} korak | {count} koraki",
       "access_period": "Obdobje dostopa",
       "starting_balance": "Začetno stanje",
     },

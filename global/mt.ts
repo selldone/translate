@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Ibdel id-data",
       "weekly_times": "Ħinijiet preferuti fil-ġimgħa",
       "included_work": "Xogħol inkluż",
+      "steps": "{count} pass | {count} passi",
       "access_period": "Perjodu ta' aċċess",
       "starting_balance": "Bilanċ inizjali",
     },

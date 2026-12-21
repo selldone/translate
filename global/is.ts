@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Breyta dagsetningu",
       "weekly_times": "Æskilegir tímar í viku",
       "included_work": "Innifalin vinna",
+      "steps": "{count} skref",
       "access_period": "Aðgangstímabil",
       "starting_balance": "Upphafsstaða",
     },

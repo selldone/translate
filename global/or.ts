@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ତାରିଖ ବଦଳାନ୍ତୁ",
       "weekly_times": "ପସନ୍ଦର ସାପ୍ତାହିକ ସମୟ",
       "included_work": "ଅନ୍ତର୍ଭୁକ୍ତ କାର୍ଯ୍ୟ",
+      "steps": "{count}ଟି ପଦକ୍ଷେପ",
       "access_period": "ଆକ୍ସେସ୍ ଅବଧି",
       "starting_balance": "ପ୍ରାରମ୍ଭିକ ବାଲାନ୍ସ",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ປ່ຽນວັນທີ",
       "weekly_times": "ເວລາປະຈຳອາທິດທີ່ຕ້ອງການ",
       "included_work": "ວຽກທີ່ລວມຢູ່",
+      "steps": "{count} ຂັ້ນຕອນ",
       "access_period": "ໄລຍະເວລາເຂົ້າໃຊ້",
       "starting_balance": "ຍອດເງິນເລີ່ມຕົ້ນ",
     },

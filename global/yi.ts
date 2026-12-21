@@ -2209,6 +2209,7 @@ export default {
       "change_date": "בײַט די דאַטע",
       "weekly_times": "בילכערדיקע וועכנטלעכע צײַטן",
       "included_work": "אַרײַנגערעכנטע אַרבעט",
+      "steps": "{count} שריט",
       "access_period": "צוטריט־פּעריאָדע",
       "starting_balance": "אָנהייב־באַלאַנס",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Cambià a data",
       "weekly_times": "Orarii settimanali preferiti",
       "included_work": "Travagliu inclusu",
+      "steps": "{count} tappa | {count} tappe",
       "access_period": "Periodu d'accessu",
       "starting_balance": "Saldu iniziale",
     },

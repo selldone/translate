@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Datum ändern",
       "weekly_times": "Bevorzugte Zeiten pro Woche",
       "included_work": "Enthaltene Leistungen",
+      "steps": "{count} Schritt | {count} Schritte",
       "access_period": "Zugangszeitraum",
       "starting_balance": "Anfangsguthaben",
     },

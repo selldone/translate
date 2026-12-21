@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Aldatu data",
       "weekly_times": "Asteko ordutegi hobetsiak",
       "included_work": "Barne hartutako lana",
+      "steps": "{count} urrats",
       "access_period": "Sarbide-epea",
       "starting_balance": "Hasierako saldoa",
     },

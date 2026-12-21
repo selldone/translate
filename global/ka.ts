@@ -2209,6 +2209,7 @@ export default {
       "change_date": "თარიღის შეცვლა",
       "weekly_times": "სასურველი ყოველკვირეული დრო",
       "included_work": "შემავალი სამუშაოები",
+      "steps": "{count} ნაბიჯი",
       "access_period": "წვდომის პერიოდი",
       "starting_balance": "საწყისი ბალანსი",
     },

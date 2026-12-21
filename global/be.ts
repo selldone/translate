@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Змяніць дату",
       "weekly_times": "Пажаданы час штотыдзень",
       "included_work": "Уключаныя работы",
+      "steps": "{count} крок | {count} крокі",
       "access_period": "Перыяд доступу",
       "starting_balance": "Пачатковы баланс",
     },

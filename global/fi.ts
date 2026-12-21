@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Vaihda päivä",
       "weekly_times": "Toivotut viikoittaiset ajat",
       "included_work": "Sisältyvä työ",
+      "steps": "{count} vaihe | {count} vaihetta",
       "access_period": "Käyttöoikeusjakso",
       "starting_balance": "Alkusaldo",
     },

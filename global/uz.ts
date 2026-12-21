@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Sanani o'zgartirish",
       "weekly_times": "Haftalik qulay vaqtlar",
       "included_work": "Kiritilgan ishlar",
+      "steps": "{count} qadam",
       "access_period": "Kirish muddati",
       "starting_balance": "Boshlang'ich balans",
     },

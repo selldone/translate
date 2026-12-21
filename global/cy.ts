@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Newid y dyddiad",
       "weekly_times": "Amseroedd wythnosol dewisol",
       "included_work": "Gwaith wedi'i gynnwys",
+      "steps": "{count} cam | {count} cam",
       "access_period": "Cyfnod mynediad",
       "starting_balance": "Balans cychwynnol",
     },

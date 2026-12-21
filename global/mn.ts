@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Огноо өөрчлөх",
       "weekly_times": "Долоо хоногийн тохиромжтой цаг",
       "included_work": "Багтсан ажил",
+      "steps": "{count} алхам",
       "access_period": "Хандах хугацаа",
       "starting_balance": "Эхний үлдэгдэл",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "தேதியை மாற்றவும்",
       "weekly_times": "விருப்பமான வாராந்திர நேரங்கள்",
       "included_work": "சேர்க்கப்பட்ட பணிகள்",
+      "steps": "{count} படி | {count} படிகள்",
       "access_period": "அணுகல் காலம்",
       "starting_balance": "தொடக்க இருப்பு",
     },

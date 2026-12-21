@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ရက်စွဲ ပြောင်းရန်",
       "weekly_times": "နှစ်သက်သော အပတ်စဉ်အချိန်များ",
       "included_work": "ပါဝင်သော လုပ်ငန်းများ",
+      "steps": "အဆင့် {count} ဆင့်",
       "access_period": "အသုံးပြုခွင့်ကာလ",
       "starting_balance": "စတင်လက်ကျန်ငွေ",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "نېټه بدله کړئ",
       "weekly_times": "غوره اونیز وختونه",
       "included_work": "شامل کار",
+      "steps": "{count} ګام | {count} ګامونه",
       "access_period": "د لاسرسي موده",
       "starting_balance": "پیلنی بیلانس",
     },

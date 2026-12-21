@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Промени датум",
       "weekly_times": "Претпочитани неделни термини",
       "included_work": "Вклучена работа",
+      "steps": "{count} чекор | {count} чекори",
       "access_period": "Период на пристап",
       "starting_balance": "Почетно салдо",
     },

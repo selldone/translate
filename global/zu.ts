@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Shintsha usuku",
       "weekly_times": "Izikhathi ozincamelayo masonto onke",
       "included_work": "Umsebenzi ofakiwe",
+      "steps": "Isinyathelo esingu-{count} | Izinyathelo ezingu-{count}",
       "access_period": "Isikhathi sokufinyelela",
       "starting_balance": "Ibhalansi yokuqala",
     },

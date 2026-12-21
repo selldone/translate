@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Athraigh an dáta",
       "weekly_times": "Amanna seachtainiúla is fearr leat",
       "included_work": "Obair san áireamh",
+      "steps": "{count} chéim | {count} céim",
       "access_period": "Tréimhse rochtana",
       "starting_balance": "Iarmhéid tosaigh",
     },

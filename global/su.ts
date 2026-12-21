@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Robih tanggal",
       "weekly_times": "Waktos mingguan anu dipikaresep",
       "included_work": "Pagawéan anu kaasup",
+      "steps": "{count} léngkah",
       "access_period": "Waktos aksés",
       "starting_balance": "Saldo awal",
     },

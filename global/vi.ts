@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Đổi ngày",
       "weekly_times": "Khung giờ ưa thích hằng tuần",
       "included_work": "Công việc bao gồm",
+      "steps": "{count} bước",
       "access_period": "Thời hạn truy cập",
       "starting_balance": "Số dư ban đầu",
     },

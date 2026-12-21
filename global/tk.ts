@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Senäni üýtgetmek",
       "weekly_times": "Hepdelik amatly wagtlar",
       "included_work": "Girýän işler",
+      "steps": "{count} ädim",
       "access_period": "Elýeterlilik döwri",
       "starting_balance": "Başlangyç balans",
     },

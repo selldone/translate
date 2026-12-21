@@ -2835,6 +2835,7 @@ export default {
       change_date: "Change date",
       weekly_times: "Preferred weekly times",
       included_work: "Included work",
+      steps: "{count} step | {count} steps",
       access_period: "Access period",
       starting_balance: "Starting balance",
     },

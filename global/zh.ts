@@ -2208,6 +2208,7 @@ export default {
       "change_date": "更改日期",
       "weekly_times": "每周首选时间",
       "included_work": "包含的服务内容",
+      "steps": "{count} 个步骤",
       "access_period": "使用期限",
       "starting_balance": "初始余额",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "తేదీని మార్చండి",
       "weekly_times": "ఇష్టపడే వారపు సమయాలు",
       "included_work": "చేర్చబడిన పని",
+      "steps": "{count} దశ | {count} దశలు",
       "access_period": "యాక్సెస్ వ్యవధి",
       "starting_balance": "ప్రారంభ బ్యాలెన్స్",
     },

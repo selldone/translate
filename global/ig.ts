@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Gbanwee ụbọchị",
       "weekly_times": "Oge kwa izu masịrị gị",
       "included_work": "Ọrụ agụnyere",
+      "steps": "Nzọụkwụ {count}",
       "access_period": "Oge nnweta",
       "starting_balance": "Ego mbido",
     },

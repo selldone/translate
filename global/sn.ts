@@ -2208,6 +2208,7 @@ export default {
       "change_date": "Chinja zuva",
       "weekly_times": "Nguva dzaunoda vhiki nevhiki",
       "included_work": "Basa rinosanganisirwa",
+      "steps": "Nhanho {count}",
       "access_period": "Nguva yekuwana mukana",
       "starting_balance": "Bharanzi yekutanga",
     },

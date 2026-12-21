@@ -2209,6 +2209,7 @@ export default {
       "change_date": "તારીખ બદલો",
       "weekly_times": "પસંદગીના સાપ્તાહિક સમય",
       "included_work": "સામેલ કામ",
+      "steps": "{count} પગલું | {count} પગલાં",
       "access_period": "ઍક્સેસ અવધિ",
       "starting_balance": "શરૂઆતનું બૅલેન્સ",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Datum änneren",
       "weekly_times": "Bevorzugt wöchentlech Zäiten",
       "included_work": "Abegraff Aarbecht",
+      "steps": "{count} Schrëtt | {count} Schrëtt",
       "access_period": "Zougangsperiod",
       "starting_balance": "Startsolde",
     },

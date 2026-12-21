@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Schimbă data",
       "weekly_times": "Intervale săptămânale preferate",
       "included_work": "Lucrări incluse",
+      "steps": "{count} pas | {count} pași",
       "access_period": "Perioadă de acces",
       "starting_balance": "Sold inițial",
     },

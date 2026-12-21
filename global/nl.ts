@@ -2208,6 +2208,7 @@ export default {
       "change_date": "Datum wijzigen",
       "weekly_times": "Gewenste tijden per week",
       "included_work": "Inbegrepen werkzaamheden",
+      "steps": "{count} stap | {count} stappen",
       "access_period": "Toegangsperiode",
       "starting_balance": "Beginsaldo",
     },

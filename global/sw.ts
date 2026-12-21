@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Badilisha tarehe",
       "weekly_times": "Nyakati unazopendelea kila wiki",
       "included_work": "Kazi iliyojumuishwa",
+      "steps": "Hatua {count}",
       "access_period": "Kipindi cha ufikiaji",
       "starting_balance": "Salio la kuanzia",
     },

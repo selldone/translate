@@ -2209,6 +2209,7 @@ export default {
       "change_date": "දිනය වෙනස් කරන්න",
       "weekly_times": "කැමති සතිපතා වේලාවන්",
       "included_work": "ඇතුළත් වැඩ",
+      "steps": "පියවර {count}",
       "access_period": "ප්‍රවේශ කාල සීමාව",
       "starting_balance": "ආරම්භක ශේෂය",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "שנה תאריך",
       "weekly_times": "זמנים שבועיים מועדפים",
       "included_work": "עבודה כלולה",
+      "steps": "{count} שלב | {count} שלבים",
       "access_period": "תקופת גישה",
       "starting_balance": "יתרה התחלתית",
     },

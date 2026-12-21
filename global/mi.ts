@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Hurihia te rā",
       "weekly_times": "Ngā wā ā-wiki e pai ana ki a koe",
       "included_work": "Ngā mahi kua whakaurua",
+      "steps": "{count} hipanga",
       "access_period": "Te wā urunga",
       "starting_balance": "Toenga tīmatanga",
     },

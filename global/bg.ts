@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Промяна на датата",
       "weekly_times": "Предпочитани часове през седмицата",
       "included_work": "Включена работа",
+      "steps": "{count} стъпка | {count} стъпки",
       "access_period": "Период на достъп",
       "starting_balance": "Начален баланс",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Промени датум",
       "weekly_times": "Жељени недељни термини",
       "included_work": "Укључени радови",
+      "steps": "{count} корак | {count} корака",
       "access_period": "Период приступа",
       "starting_balance": "Почетно стање",
     },

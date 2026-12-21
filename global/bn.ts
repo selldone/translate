@@ -2209,6 +2209,7 @@ export default {
       "change_date": "তারিখ পরিবর্তন করুন",
       "weekly_times": "পছন্দের সাপ্তাহিক সময়",
       "included_work": "অন্তর্ভুক্ত কাজ",
+      "steps": "{count}টি ধাপ",
       "access_period": "অ্যাক্সেসের মেয়াদ",
       "starting_balance": "শুরুর ব্যালান্স",
     },

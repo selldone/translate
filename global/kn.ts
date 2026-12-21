@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ದಿನಾಂಕ ಬದಲಾಯಿಸಿ",
       "weekly_times": "ಆದ್ಯತೆಯ ವಾರದ ಸಮಯಗಳು",
       "included_work": "ಒಳಗೊಂಡಿರುವ ಕೆಲಸ",
+      "steps": "{count} ಹಂತ | {count} ಹಂತಗಳು",
       "access_period": "ಪ್ರವೇಶ ಅವಧಿ",
       "starting_balance": "ಆರಂಭಿಕ ಬ್ಯಾಲೆನ್ಸ್",
     },

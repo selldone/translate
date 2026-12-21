@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Тағйири сана",
       "weekly_times": "Вақтҳои дилхоҳи ҳафтаина",
       "included_work": "Корҳои дохилшуда",
+      "steps": "{count} қадам",
       "access_period": "Давраи дастрасӣ",
       "starting_balance": "Тавозуни ибтидоӣ",
     },

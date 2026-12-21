@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Ändra datum",
       "weekly_times": "Önskade tider per vecka",
       "included_work": "Ingående arbete",
+      "steps": "{count} steg",
       "access_period": "Åtkomstperiod",
       "starting_balance": "Startsaldo",
     },

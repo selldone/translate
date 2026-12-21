@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Fetola letsatsi",
       "weekly_times": "Linako tse ratoang tsa beke le beke",
       "included_work": "Mosebetsi o kenyelelitsoeng",
+      "steps": "Mohato o {count} | Mehato e {count}",
       "access_period": "Nako ea phihlello",
       "starting_balance": "Bhalanse ea ho qala",
     },

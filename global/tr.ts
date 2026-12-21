@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Tarihi değiştir",
       "weekly_times": "Tercih edilen haftalık saatler",
       "included_work": "Dahil olan işler",
+      "steps": "{count} adım",
       "access_period": "Erişim süresi",
       "starting_balance": "Başlangıç bakiyesi",
     },

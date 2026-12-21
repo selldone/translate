@@ -2209,6 +2209,7 @@ export default {
       "change_date": "날짜 변경",
       "weekly_times": "선호하는 주간 시간",
       "included_work": "포함된 작업",
+      "steps": "{count}단계",
       "access_period": "이용 기간",
       "starting_balance": "시작 잔액",
     },

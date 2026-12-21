@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Ganti tanggal",
       "weekly_times": "Wektu saben minggu sing dipilih",
       "included_work": "Pegaweyan sing klebu",
+      "steps": "{count} langkah",
       "access_period": "Wektu akses",
       "starting_balance": "Saldo awal",
     },

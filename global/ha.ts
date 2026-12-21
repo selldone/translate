@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Canja kwanan wata",
       "weekly_times": "Lokutan mako da aka fi so",
       "included_work": "Aikin da aka haɗa",
+      "steps": "Mataki {count}",
       "access_period": "Lokacin samun dama",
       "starting_balance": "Ma'auni na farko",
     },

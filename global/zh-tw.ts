@@ -2209,6 +2209,7 @@ export default {
       "change_date": "變更日期",
       "weekly_times": "每週偏好時段",
       "included_work": "包含的服務項目",
+      "steps": "{count} 個步驟",
       "access_period": "使用期間",
       "starting_balance": "初始餘額",
     },

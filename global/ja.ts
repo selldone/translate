@@ -2209,6 +2209,7 @@ export default {
       "change_date": "日付を変更",
       "weekly_times": "毎週の希望時間帯",
       "included_work": "含まれる作業",
+      "steps": "{count} ステップ",
       "access_period": "利用期間",
       "starting_balance": "初期残高",
     },

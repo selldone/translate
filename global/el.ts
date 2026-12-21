@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Αλλαγή ημερομηνίας",
       "weekly_times": "Προτιμώμενες εβδομαδιαίες ώρες",
       "included_work": "Εργασίες που περιλαμβάνονται",
+      "steps": "{count} βήμα | {count} βήματα",
       "access_period": "Περίοδος πρόσβασης",
       "starting_balance": "Αρχικό υπόλοιπο",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Chanje dat la",
       "weekly_times": "Lè ou prefere chak semèn",
       "included_work": "Travay ki enkli",
+      "steps": "{count} etap",
       "access_period": "Peryòd aksè",
       "starting_balance": "Balans kòmansman",
     },

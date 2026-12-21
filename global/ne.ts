@@ -2209,6 +2209,7 @@ export default {
       "change_date": "मिति परिवर्तन गर्नुहोस्",
       "weekly_times": "रुचाइएका साप्ताहिक समयहरू",
       "included_work": "समावेश गरिएको काम",
+      "steps": "{count} चरण",
       "access_period": "पहुँच अवधि",
       "starting_balance": "सुरुको ब्यालेन्स",
     },

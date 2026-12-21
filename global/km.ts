@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ប្ដូរកាលបរិច្ឆេទ",
       "weekly_times": "ពេលវេលាប្រចាំសប្ដាហ៍ដែលពេញចិត្ត",
       "included_work": "ការងារដែលរួមបញ្ចូល",
+      "steps": "{count} ជំហាន",
       "access_period": "រយៈពេលចូលប្រើ",
       "starting_balance": "សមតុល្យដំបូង",
     },

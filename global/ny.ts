@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Sinthani tsiku",
       "weekly_times": "Nthawi zomwe mumakonda sabata iliyonse",
       "included_work": "Ntchito yophatikizidwa",
+      "steps": "Gawo {count} | Magawo {count}",
       "access_period": "Nthawi yolowa",
       "starting_balance": "Balansi yoyambira",
     },

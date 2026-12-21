@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Skift dato",
       "weekly_times": "Foretrukne ugentlige tider",
       "included_work": "Inkluderet arbejde",
+      "steps": "{count} trin",
       "access_period": "Adgangsperiode",
       "starting_balance": "Startsaldo",
     },

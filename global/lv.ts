@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Mainīt datumu",
       "weekly_times": "Vēlamie laiki katru nedēļu",
       "included_work": "Iekļautie darbi",
+      "steps": "{count} solis | {count} soļi",
       "access_period": "Piekļuves periods",
       "starting_balance": "Sākuma atlikums",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "เปลี่ยนวันที่",
       "weekly_times": "เวลาที่ต้องการในแต่ละสัปดาห์",
       "included_work": "งานที่รวมอยู่",
+      "steps": "{count} ขั้นตอน",
       "access_period": "ระยะเวลาการเข้าใช้",
       "starting_balance": "ยอดคงเหลือเริ่มต้น",
     },

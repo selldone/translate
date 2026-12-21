@@ -2209,6 +2209,7 @@ export default {
       "change_date": "تاریخ تبدیل کریں",
       "weekly_times": "ترجیحی ہفتہ وار اوقات",
       "included_work": "شامل کام",
+      "steps": "{count} مرحلہ | {count} مراحل",
       "access_period": "رسائی کی مدت",
       "starting_balance": "ابتدائی بیلنس",
     },

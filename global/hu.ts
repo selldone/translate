@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Dátum módosítása",
       "weekly_times": "Preferált heti időpontok",
       "included_work": "Benne foglalt munkák",
+      "steps": "{count} lépés",
       "access_period": "Hozzáférési időszak",
       "starting_balance": "Kezdő egyenleg",
     },

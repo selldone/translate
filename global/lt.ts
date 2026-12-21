@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Keisti datą",
       "weekly_times": "Pageidaujamas laikas kas savaitę",
       "included_work": "Įtraukti darbai",
+      "steps": "{count} žingsnis | {count} žingsniai",
       "access_period": "Prieigos laikotarpis",
       "starting_balance": "Pradinis likutis",
     },

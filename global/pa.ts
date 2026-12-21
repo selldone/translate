@@ -2209,6 +2209,7 @@ export default {
       "change_date": "ਤਾਰੀਖ ਬਦਲੋ",
       "weekly_times": "ਤਰਜੀਹੀ ਹਫ਼ਤਾਵਾਰੀ ਸਮੇਂ",
       "included_work": "ਸ਼ਾਮਲ ਕੰਮ",
+      "steps": "{count} ਕਦਮ",
       "access_period": "ਪਹੁੰਚ ਦੀ ਮਿਆਦ",
       "starting_balance": "ਸ਼ੁਰੂਆਤੀ ਬਕਾਇਆ",
     },

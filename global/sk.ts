@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Zmeniť dátum",
       "weekly_times": "Preferované časy v týždni",
       "included_work": "Zahrnuté práce",
+      "steps": "{count} krok | {count} kroky",
       "access_period": "Obdobie prístupu",
       "starting_balance": "Počiatočný zostatok",
     },

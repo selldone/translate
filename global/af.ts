@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Verander datum",
       "weekly_times": "Voorkeur weeklikse tye",
       "included_work": "Ingeslote werk",
+      "steps": "{count} stap | {count} stappe",
       "access_period": "Toegangstydperk",
       "starting_balance": "Beginsaldo",
     },

@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Tukar tarikh",
       "weekly_times": "Masa mingguan pilihan",
       "included_work": "Kerja yang termasuk",
+      "steps": "{count} langkah",
       "access_period": "Tempoh akses",
       "starting_balance": "Baki permulaan",
     },

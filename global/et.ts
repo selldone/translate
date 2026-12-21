@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Muuda kuupäeva",
       "weekly_times": "Eelistatud iganädalased ajad",
       "included_work": "Sisalduv töö",
+      "steps": "{count} samm | {count} sammu",
       "access_period": "Juurdepääsuperiood",
       "starting_balance": "Algsaldo",
     },

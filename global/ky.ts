@@ -2209,6 +2209,7 @@ export default {
       "change_date": "Күндү өзгөртүү",
       "weekly_times": "Жумалык ыңгайлуу убакыттар",
       "included_work": "Кирген иштер",
+      "steps": "{count} кадам",
       "access_period": "Жеткиликтүүлүк мезгили",
       "starting_balance": "Баштапкы баланс",
     },
