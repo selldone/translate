@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Тып нумара",
       "rental_type": "Тып арэнды",
+      "choose_type_first": "Выберыце тып, каб убачыць вольныя даты.",
       "rental_left": "Даступна адзінак на ўвесь перыяд арэнды: {count}",
       "reservation": "Браніраванне",
       "reserved_units": "Колькасць: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Час вяртання",
       "rental_title": "Арэнда",
       "rental_intro": "Выберыце ў календары даты атрымання і вяртання.",
+      "rental_intro_hourly": "Выберыце дзень у календары, затым час атрымання і вяртання.",
       "units": "адз.",
       "dated_request_intro": "Выберыце дату і час, каб адправіць запыт на запіс.",
       "request_date": "Пажаданая дата",

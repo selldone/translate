@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Kamertipe",
       "rental_type": "Huurtipe",
+      "choose_type_first": "Kies 'n tipe om te sien watter datums beskikbaar is.",
       "rental_left": "Eenhede beskikbaar vir die volle huurtydperk: {count}",
       "reservation": "Bespreking",
       "reserved_units": "Hoeveelheid: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Terugbesorgtyd",
       "rental_title": "Huur",
       "rental_intro": "Kies afhaal- en terugbesorgdatums op die kalender.",
+      "rental_intro_hourly": "Kies 'n dag op die kalender, en dan die afhaal- en terugbringtye.",
       "units": "eenhede",
       "dated_request_intro": "Kies 'n datum en 'n tyd om 'n afspraak aan te vra.",
       "request_date": "Voorkeurdatum",

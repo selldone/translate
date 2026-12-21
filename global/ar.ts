@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "نوع الغرفة",
       "rental_type": "نوع الإيجار",
+      "choose_type_first": "اختر نوعًا لرؤية التواريخ المتاحة.",
       "rental_left": "الوحدات المتاحة لكامل فترة الإيجار: {count}",
       "reservation": "الحجز",
       "reserved_units": "الكمية: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "وقت الإرجاع",
       "rental_title": "الإيجار",
       "rental_intro": "اختر تاريخي الاستلام والإرجاع من التقويم.",
+      "rental_intro_hourly": "اختر يومًا من التقويم، ثم وقتي الاستلام والإرجاع.",
       "units": "وحدات",
       "dated_request_intro": "اختر تاريخًا ووقتًا لطلب موعد.",
       "request_date": "التاريخ المفضّل",

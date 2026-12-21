@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Karazana efitrano",
       "rental_type": "Karazana fanofana",
+      "choose_type_first": "Misafidiana karazana hahitana ireo daty malalaka.",
       "rental_left": "Singa misy ho an'ny fanofana manontolo: {count}",
       "reservation": "Famandrihana",
       "reserved_units": "Habetsahana: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Oran'ny famerenana",
       "rental_title": "Fanofana",
       "rental_intro": "Fidio eo amin'ny kalandrie ny daty fakana sy famerenana.",
+      "rental_intro_hourly": "Misafidiana andro ao amin'ny kalandrie, avy eo ny ora handraisana sy hamerenana.",
       "units": "singa",
       "dated_request_intro": "Fidio daty sy ora iray mba hangatahana fotoana fihaonana.",
       "request_date": "Daty tianao",

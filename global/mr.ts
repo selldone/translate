@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "खोलीचा प्रकार",
       "rental_type": "भाड्याचा प्रकार",
+      "choose_type_first": "रिकाम्या तारखा पाहण्यासाठी प्रकार निवडा.",
       "rental_left": "संपूर्ण भाडे कालावधीसाठी उपलब्ध युनिट: {count}",
       "reservation": "आरक्षण",
       "reserved_units": "प्रमाण: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "परत करण्याची वेळ",
       "rental_title": "भाडे",
       "rental_intro": "कॅलेंडरवर पिकअप आणि परत करण्याच्या तारखा निवडा.",
+      "rental_intro_hourly": "कॅलेंडरमध्ये एक दिवस निवडा, नंतर घेण्याची आणि परत करण्याची वेळ.",
       "units": "युनिट",
       "dated_request_intro": "अपॉइंटमेंटची विनंती करण्यासाठी तारीख आणि वेळ निवडा.",
       "request_date": "पसंतीची तारीख",

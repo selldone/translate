@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tipu di camera",
       "rental_type": "Tipu di lucazione",
+      "choose_type_first": "Sceglite un tipu per vede e date libere.",
       "rental_left": "Unità dispunibule per tutta a lucazione: {count}",
       "reservation": "Riservazione",
       "reserved_units": "Quantità: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Ora di resa",
       "rental_title": "Lucazione",
       "rental_intro": "Sceglite e date di ritiru è di resa nantu à u calendariu.",
+      "rental_intro_hourly": "Sceglite un ghjornu nant'à u calendariu, dopu l'ore di ritirata è di ritornu.",
       "units": "unità",
       "dated_request_intro": "Selezziunate una data è un'ora per dumandà un appuntamentu.",
       "request_date": "Data preferita",

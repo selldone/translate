@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "房型",
       "rental_type": "租借類型",
+      "choose_type_first": "請先選擇類型，以查看可預訂的日期。",
       "rental_left": "整個租期內可用數量：{count}",
       "reservation": "預訂",
       "reserved_units": "數量：{count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "歸還時間",
       "rental_title": "租借",
       "rental_intro": "在日曆上選擇取件和歸還日期。",
+      "rental_intro_hourly": "在日曆上選擇日期，然後選擇取件和歸還時間。",
       "units": "個",
       "dated_request_intro": "選擇日期和時間以申請預約。",
       "request_date": "偏好日期",

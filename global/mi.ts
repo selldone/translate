@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Momo rūma",
       "rental_type": "Momo rēti",
+      "choose_type_first": "Kōwhiria he momo kia kitea ngā rā wātea.",
       "rental_left": "Ngā waeine e wātea ana mō te rēti katoa: {count}",
       "reservation": "Tāpui",
       "reserved_units": "Rahinga: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Te wā whakahoki",
       "rental_title": "Rēti",
       "rental_intro": "Tīpakohia ngā rā tiki me ngā rā whakahoki i te maramataka.",
+      "rental_intro_hourly": "Kōwhiria he rā i te maramataka, kātahi ko ngā wā tiki me te whakahoki.",
       "units": "waeine",
       "dated_request_intro": "Tīpakohia he rā me tētahi wā hei tono whakaritenga.",
       "request_date": "Rā e pai ana",

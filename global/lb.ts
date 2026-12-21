@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Zëmmertyp",
       "rental_type": "Locatiounstyp",
+      "choose_type_first": "Wielt eng Aart, fir déi fräi Datumer ze gesinn.",
       "rental_left": "Verfügbar Eenheete fir déi ganz Locatioun: {count}",
       "reservation": "Reservatioun",
       "reserved_units": "Quantitéit: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Réckgabzäit",
       "rental_title": "Locatioun",
       "rental_intro": "Wielt am Kalenner d'Datumer fir d'Ofhuelen an d'Réckgab.",
+      "rental_intro_hourly": "Wielt en Dag am Kalenner, duerno d'Ofhuel- an d'Retourzäit.",
       "units": "Eenheeten",
       "dated_request_intro": "Wielt en Datum an eng Zäit, fir e Rendez-vous unzefroen.",
       "request_date": "Gewënschten Datum",

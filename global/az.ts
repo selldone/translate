@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Otaq növü",
       "rental_type": "İcarə növü",
+      "choose_type_first": "Boş tarixləri görmək üçün növ seçin.",
       "rental_left": "Bütün icarə müddəti üçün mövcud vahidlər: {count}",
       "reservation": "Rezervasiya",
       "reserved_units": "Miqdar: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Qaytarma vaxtı",
       "rental_title": "İcarə",
       "rental_intro": "Təqvimdə götürmə və qaytarma tarixlərini seçin.",
+      "rental_intro_hourly": "Təqvimdə gün seçin, sonra götürmə və qaytarma saatlarını seçin.",
       "units": "vahid",
       "dated_request_intro": "Qəbula yazılmaq üçün tarix və vaxt seçin.",
       "request_date": "Üstünlük verilən tarix",

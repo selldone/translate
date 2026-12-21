@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Værelsestype",
       "rental_type": "Lejetype",
+      "choose_type_first": "Vælg en type for at se, hvilke datoer der er ledige.",
       "rental_left": "Ledige enheder i hele lejeperioden: {count}",
       "reservation": "Reservation",
       "reserved_units": "Antal: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Afleveringstid",
       "rental_title": "Udlejning",
       "rental_intro": "Vælg afhentnings- og afleveringsdato i kalenderen.",
+      "rental_intro_hourly": "Vælg en dag i kalenderen, og derefter tidspunkter for afhentning og returnering.",
       "units": "enheder",
       "dated_request_intro": "Vælg en dato og et tidspunkt for at anmode om en aftale.",
       "request_date": "Foretrukken dato",

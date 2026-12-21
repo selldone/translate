@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Cineál seomra",
       "rental_type": "Cineál fruilithe",
+      "choose_type_first": "Roghnaigh cineál chun na dátaí atá saor a fheiceáil.",
       "rental_left": "Aonaid ar fáil don fhruiliú iomlán: {count}",
       "reservation": "Áirithint",
       "reserved_units": "Cainníocht: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Am tabhartha ar ais",
       "rental_title": "Fruiliú",
       "rental_intro": "Roghnaigh dátaí bailithe agus tabhartha ar ais ar an bhféilire.",
+      "rental_intro_hourly": "Roghnaigh lá ar an bhféilire, ansin na hamanna bailithe agus fillte.",
       "units": "aonaid",
       "dated_request_intro": "Roghnaigh dáta agus am chun coinne a iarraidh.",
       "request_date": "Dáta is fearr leat",

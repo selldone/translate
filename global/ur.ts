@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "کمرے کی قسم",
       "rental_type": "کرایے کی قسم",
+      "choose_type_first": "خالی تاریخیں دیکھنے کے لیے قسم منتخب کریں۔",
       "rental_left": "پورے کرایے کے لیے دستیاب یونٹس: {count}",
       "reservation": "ریزرویشن",
       "reserved_units": "مقدار: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "واپسی کا وقت",
       "rental_title": "کرایہ",
       "rental_intro": "کیلنڈر پر پک اپ اور واپسی کی تاریخیں منتخب کریں۔",
+      "rental_intro_hourly": "کیلنڈر میں ایک دن منتخب کریں، پھر لینے اور واپس کرنے کا وقت۔",
       "units": "یونٹس",
       "dated_request_intro": "اپائنٹمنٹ کی درخواست کے لیے تاریخ اور وقت منتخب کریں۔",
       "request_date": "ترجیحی تاریخ",

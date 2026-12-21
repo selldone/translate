@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Xona turi",
       "rental_type": "Ijara turi",
+      "choose_type_first": "Bo'sh sanalarni ko'rish uchun turini tanlang.",
       "rental_left": "Butun ijara muddatiga mavjud birliklar: {count}",
       "reservation": "Bron",
       "reserved_units": "Miqdori: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Qaytarish vaqti",
       "rental_title": "Ijara",
       "rental_intro": "Taqvimda olib ketish va qaytarish sanalarini tanlang.",
+      "rental_intro_hourly": "Taqvimdan kunni tanlang, so'ng olish va qaytarish vaqtini tanlang.",
       "units": "birlik",
       "dated_request_intro": "Qabulga yozilish uchun sana va vaqtni tanlang.",
       "request_date": "Qulay sana",

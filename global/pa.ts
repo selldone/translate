@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "ਕਮਰੇ ਦੀ ਕਿਸਮ",
       "rental_type": "ਕਿਰਾਏ ਦੀ ਕਿਸਮ",
+      "choose_type_first": "ਖਾਲੀ ਤਾਰੀਖਾਂ ਦੇਖਣ ਲਈ ਕਿਸਮ ਚੁਣੋ।",
       "rental_left": "ਪੂਰੇ ਕਿਰਾਏ ਦੀ ਮਿਆਦ ਲਈ ਉਪਲਬਧ ਯੂਨਿਟ: {count}",
       "reservation": "ਰਿਜ਼ਰਵੇਸ਼ਨ",
       "reserved_units": "ਮਾਤਰਾ: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "ਵਾਪਸੀ ਸਮਾਂ",
       "rental_title": "ਕਿਰਾਇਆ",
       "rental_intro": "ਕੈਲੰਡਰ ’ਤੇ ਪਿਕਅੱਪ ਅਤੇ ਵਾਪਸੀ ਦੀਆਂ ਤਾਰੀਖਾਂ ਚੁਣੋ।",
+      "rental_intro_hourly": "ਕੈਲੰਡਰ ਵਿੱਚ ਇੱਕ ਦਿਨ ਚੁਣੋ, ਫਿਰ ਲੈਣ ਅਤੇ ਵਾਪਸ ਕਰਨ ਦਾ ਸਮਾਂ।",
       "units": "ਯੂਨਿਟ",
       "dated_request_intro": "ਮੁਲਾਕਾਤ ਦੀ ਬੇਨਤੀ ਕਰਨ ਲਈ ਤਾਰੀਖ ਅਤੇ ਸਮਾਂ ਚੁਣੋ।",
       "request_date": "ਤਰਜੀਹੀ ਤਾਰੀਖ",

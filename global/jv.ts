@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Jinis kamar",
       "rental_type": "Jinis sewan",
+      "choose_type_first": "Pilih jinis kanggo ndeleng tanggal sing kosong.",
       "rental_left": "Unit sing kasedhiya kanggo kabeh wektu sewa: {count}",
       "reservation": "Reservasi",
       "reserved_units": "Jumlah: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Wektu mbalekake",
       "rental_title": "Sewan",
       "rental_intro": "Pilih tanggal njupuk lan mbalekake ing tanggalan.",
+      "rental_intro_hourly": "Pilih dina ing tanggalan, banjur jam njupuk lan mbalekake.",
       "units": "unit",
       "dated_request_intro": "Pilih tanggal lan wektu kanggo njaluk janjian.",
       "request_date": "Tanggal sing dikarepake",

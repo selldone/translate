@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tipo di camera",
       "rental_type": "Tipo di noleggio",
+      "choose_type_first": "Scegli un tipo per vedere le date libere.",
       "rental_left": "Unità disponibili per l'intero noleggio: {count}",
       "reservation": "Prenotazione",
       "reserved_units": "Quantità: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Orario di riconsegna",
       "rental_title": "Noleggio",
       "rental_intro": "Scegli le date di ritiro e riconsegna sul calendario.",
+      "rental_intro_hourly": "Scegli un giorno nel calendario, poi gli orari di ritiro e di riconsegna.",
       "units": "unità",
       "dated_request_intro": "Seleziona una data e un orario per richiedere un appuntamento.",
       "request_date": "Data preferita",

@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "રૂમનો પ્રકાર",
       "rental_type": "ભાડાનો પ્રકાર",
+      "choose_type_first": "કઈ તારીખો ખાલી છે તે જોવા માટે પ્રકાર પસંદ કરો.",
       "rental_left": "સંપૂર્ણ ભાડા અવધિ માટે ઉપલબ્ધ એકમો: {count}",
       "reservation": "આરક્ષણ",
       "reserved_units": "જથ્થો: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "પરત કરવાનો સમય",
       "rental_title": "ભાડું",
       "rental_intro": "કૅલેન્ડર પર પિકઅપ અને પરતની તારીખો પસંદ કરો.",
+      "rental_intro_hourly": "કેલેન્ડરમાં એક દિવસ પસંદ કરો, પછી લેવાનો અને પરત કરવાનો સમય.",
       "units": "એકમો",
       "dated_request_intro": "એપોઇન્ટમેન્ટની વિનંતી કરવા માટે તારીખ અને સમય પસંદ કરો.",
       "request_date": "પસંદગીની તારીખ",

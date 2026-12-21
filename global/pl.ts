@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Typ pokoju",
       "rental_type": "Typ wynajmu",
+      "choose_type_first": "Wybierz rodzaj, aby zobaczyć wolne terminy.",
       "rental_left": "Jednostki dostępne na cały okres wynajmu: {count}",
       "reservation": "Rezerwacja",
       "reserved_units": "Ilość: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Godzina zwrotu",
       "rental_title": "Wynajem",
       "rental_intro": "Wybierz w kalendarzu daty odbioru i zwrotu.",
+      "rental_intro_hourly": "Wybierz dzień w kalendarzu, a potem godzinę odbioru i zwrotu.",
       "units": "jedn.",
       "dated_request_intro": "Wybierz datę i godzinę, aby poprosić o wizytę.",
       "request_date": "Preferowana data",

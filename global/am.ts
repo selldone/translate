@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "የክፍል ዓይነት",
       "rental_type": "የኪራይ ዓይነት",
+      "choose_type_first": "ነጻ የሆኑ ቀኖችን ለማየት አይነት ይምረጡ።",
       "rental_left": "ለሙሉ የኪራይ ጊዜው የሚገኝ ብዛት፦ {count}",
       "reservation": "ቦታ ማስያዝ",
       "reserved_units": "ብዛት፦ {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "የመመለሻ ሰዓት",
       "rental_title": "ኪራይ",
       "rental_intro": "በቀን መቁጠሪያው ላይ የመውሰጃና የመመለሻ ቀኖችን ይምረጡ።",
+      "rental_intro_hourly": "በቀን መቁጠሪያው ላይ ቀን ይምረጡ፣ ከዚያ የመውሰጃ እና የመመለሻ ሰዓቶችን ይምረጡ።",
       "units": "ዩኒቶች",
       "dated_request_intro": "ቀጠሮ ለመጠየቅ ቀንና ሰዓት ይምረጡ።",
       "request_date": "ተመራጭ ቀን",

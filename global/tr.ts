@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Oda tipi",
       "rental_type": "Kiralama türü",
+      "choose_type_first": "Boş tarihleri görmek için bir tür seçin.",
       "rental_left": "Kiralama süresinin tamamı için müsait birim: {count}",
       "reservation": "Rezervasyon",
       "reserved_units": "Adet: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "İade saati",
       "rental_title": "Kiralama",
       "rental_intro": "Takvimden alış ve iade tarihlerini seçin.",
+      "rental_intro_hourly": "Takvimden bir gün seçin, ardından teslim alma ve iade saatlerini seçin.",
       "units": "birim",
       "dated_request_intro": "Randevu talep etmek için bir tarih ve saat seçin.",
       "request_date": "Tercih edilen tarih",

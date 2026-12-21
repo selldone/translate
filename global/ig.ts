@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Ụdị ọnụ ụlọ",
       "rental_type": "Ụdị mgbazinye",
+      "choose_type_first": "Họrọ ụdị iji hụ ụbọchị ndị dị n'efu.",
       "rental_left": "Nkeji dị maka oge mgbazinye niile: {count}",
       "reservation": "Ndoputa",
       "reserved_units": "Ọnụọgụ: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Oge nloghachi",
       "rental_title": "Mgbazinye",
       "rental_intro": "Họrọ ụbọchị nnara na nloghachi na kalenda.",
+      "rental_intro_hourly": "Họrọ ụbọchị na kalenda, wee họrọ oge ịnara na oge ịlaghachi.",
       "units": "nkeji",
       "dated_request_intro": "Họrọ ụbọchị na oge ka ị rịọ maka nhọpụta.",
       "request_date": "Ụbọchị masịrị gị",

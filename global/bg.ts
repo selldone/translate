@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Тип стая",
       "rental_type": "Тип наем",
+      "choose_type_first": "Изберете вид, за да видите свободните дати.",
       "rental_left": "Налични бройки за целия период на наема: {count}",
       "reservation": "Резервация",
       "reserved_units": "Количество: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Час на връщане",
       "rental_title": "Наем",
       "rental_intro": "Изберете датите на вземане и връщане в календара.",
+      "rental_intro_hourly": "Изберете ден в календара, след това час за вземане и връщане.",
       "units": "бр.",
       "dated_request_intro": "Изберете дата и час, за да заявите посещение.",
       "request_date": "Предпочитана дата",

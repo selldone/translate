@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "ประเภทห้อง",
       "rental_type": "ประเภทการเช่า",
+      "choose_type_first": "เลือกประเภทเพื่อดูวันที่ว่าง",
       "rental_left": "จำนวนที่ว่างตลอดระยะเวลาเช่า: {count}",
       "reservation": "การจอง",
       "reserved_units": "จำนวน: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "เวลาคืนของ",
       "rental_title": "การเช่า",
       "rental_intro": "เลือกวันที่รับและวันที่คืนบนปฏิทิน",
+      "rental_intro_hourly": "เลือกวันในปฏิทิน แล้วเลือกเวลารับและเวลาคืน",
       "units": "หน่วย",
       "dated_request_intro": "เลือกวันและเวลาเพื่อขอนัดหมาย",
       "request_date": "วันที่ต้องการ",

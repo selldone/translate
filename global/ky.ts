@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Бөлмөнүн түрү",
       "rental_type": "Ижаранын түрү",
+      "choose_type_first": "Бош күндөрдү көрүү үчүн түрүн тандаңыз.",
       "rental_left": "Ижаранын толук мөөнөтүнө жеткиликтүү бирдиктер: {count}",
       "reservation": "Брондоо",
       "reserved_units": "Саны: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Кайтаруу убактысы",
       "rental_title": "Ижара",
       "rental_intro": "Календардан алып кетүү жана кайтаруу күндөрүн тандаңыз.",
+      "rental_intro_hourly": "Календардан күндү тандаңыз, анан алуу жана кайтаруу убактысын.",
       "units": "бирдик",
       "dated_request_intro": "Жазылууну суроо үчүн күндү жана убакытты тандаңыз.",
       "request_date": "Ыңгайлуу күн",

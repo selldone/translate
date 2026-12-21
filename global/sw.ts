@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Aina ya chumba",
       "rental_type": "Aina ya ukodishaji",
+      "choose_type_first": "Chagua aina ili kuona tarehe zilizo wazi.",
       "rental_left": "Vitengo vinavyopatikana kwa muda wote wa ukodishaji: {count}",
       "reservation": "Uhifadhi",
       "reserved_units": "Kiasi: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Muda wa kurejesha",
       "rental_title": "Ukodishaji",
       "rental_intro": "Chagua tarehe za kuchukua na kurejesha kwenye kalenda.",
+      "rental_intro_hourly": "Chagua siku kwenye kalenda, kisha nyakati za kuchukua na kurudisha.",
       "units": "vitengo",
       "dated_request_intro": "Chagua tarehe na muda ili kuomba miadi.",
       "request_date": "Tarehe unayopendelea",

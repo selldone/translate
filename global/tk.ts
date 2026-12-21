@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Otagyň görnüşi",
       "rental_type": "Kärendäniň görnüşi",
+      "choose_type_first": "Boş senelerini görmek üçin görnüşini saýlaň.",
       "rental_left": "Kärendäniň doly möhletine elýeterli birlikler: {count}",
       "reservation": "Bron",
       "reserved_units": "Mukdary: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Gaýtarmak wagty",
       "rental_title": "Kärende",
       "rental_intro": "Senenamada alyp gitmek we gaýtarmak senelerini saýlaň.",
+      "rental_intro_hourly": "Senenamadan gün saýlaň, soňra alyş we gaýtaryş wagtlaryny saýlaň.",
       "units": "birlik",
       "dated_request_intro": "Kabula ýazylmak üçin sene we wagt saýlaň.",
       "request_date": "Amatly sene",

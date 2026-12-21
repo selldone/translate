@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Kambario tipas",
       "rental_type": "Nuomos tipas",
+      "choose_type_first": "Pasirinkite tipą, kad matytumėte laisvas datas.",
       "rental_left": "Visam nuomos laikotarpiui laisvų vienetų: {count}",
       "reservation": "Rezervacija",
       "reserved_units": "Kiekis: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Grąžinimo laikas",
       "rental_title": "Nuoma",
       "rental_intro": "Kalendoriuje pasirinkite atsiėmimo ir grąžinimo datas.",
+      "rental_intro_hourly": "Kalendoriuje pasirinkite dieną, tada paėmimo ir grąžinimo laiką.",
       "units": "vnt.",
       "dated_request_intro": "Pasirinkite datą ir laiką, kad pateiktumėte vizito užklausą.",
       "request_date": "Pageidaujama data",

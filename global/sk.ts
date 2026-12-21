@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Typ izby",
       "rental_type": "Typ prenájmu",
+      "choose_type_first": "Vyberte typ, aby ste videli voľné termíny.",
       "rental_left": "Jednotky dostupné počas celého prenájmu: {count}",
       "reservation": "Rezervácia",
       "reserved_units": "Množstvo: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Čas vrátenia",
       "rental_title": "Prenájom",
       "rental_intro": "V kalendári vyberte dátum vyzdvihnutia a vrátenia.",
+      "rental_intro_hourly": "Vyberte deň v kalendári a potom čas vyzdvihnutia a vrátenia.",
       "units": "jednotky",
       "dated_request_intro": "Vyberte dátum a čas a požiadajte o termín.",
       "request_date": "Preferovaný dátum",

@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tipe kamar",
       "rental_type": "Jenis sewa",
+      "choose_type_first": "Pilih jenis untuk melihat tanggal yang tersedia.",
       "rental_left": "Unit tersedia untuk seluruh masa sewa: {count}",
       "reservation": "Reservasi",
       "reserved_units": "Jumlah: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Waktu pengembalian",
       "rental_title": "Sewa",
       "rental_intro": "Pilih tanggal pengambilan dan pengembalian di kalender.",
+      "rental_intro_hourly": "Pilih hari di kalender, lalu jam pengambilan dan pengembalian.",
       "units": "unit",
       "dated_request_intro": "Pilih tanggal dan waktu untuk meminta janji temu.",
       "request_date": "Tanggal pilihan",

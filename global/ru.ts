@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Тип номера",
       "rental_type": "Тип аренды",
+      "choose_type_first": "Выберите тип, чтобы увидеть свободные даты.",
       "rental_left": "Доступно единиц на весь срок аренды: {count}",
       "reservation": "Бронирование",
       "reserved_units": "Количество: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Время возврата",
       "rental_title": "Аренда",
       "rental_intro": "Выберите в календаре даты получения и возврата.",
+      "rental_intro_hourly": "Выберите день в календаре, затем время получения и возврата.",
       "units": "ед.",
       "dated_request_intro": "Выберите дату и время, чтобы запросить запись.",
       "request_date": "Предпочтительная дата",

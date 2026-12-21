@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "कोठाको प्रकार",
       "rental_type": "भाडाको प्रकार",
+      "choose_type_first": "खाली मितिहरू हेर्न प्रकार छान्नुहोस्।",
       "rental_left": "पूरा भाडा अवधिका लागि उपलब्ध एकाइ: {count}",
       "reservation": "आरक्षण",
       "reserved_units": "परिमाण: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "फिर्ता समय",
       "rental_title": "भाडा",
       "rental_intro": "क्यालेन्डरमा पिकअप र फिर्ता मितिहरू छान्नुहोस्।",
+      "rental_intro_hourly": "क्यालेन्डरमा एउटा दिन छान्नुहोस्, त्यसपछि लिने र फिर्ता गर्ने समय।",
       "units": "एकाइ",
       "dated_request_intro": "अपोइन्टमेन्ट अनुरोध गर्न मिति र समय छान्नुहोस्।",
       "request_date": "रुचाइएको मिति",

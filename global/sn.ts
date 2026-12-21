@@ -2215,6 +2215,7 @@ export default {
     "capacity": {
       "room_type": "Rudzi rwekamuri",
       "rental_type": "Rudzi rwekuhaya",
+      "choose_type_first": "Sarudza rudzi kuti uone mazuva asina kutorwa.",
       "rental_left": "Zviripo kwenguva yese yekuhaya: {count}",
       "reservation": "Kubhuka",
       "reserved_units": "Huwandu: {count}",
@@ -2290,6 +2291,7 @@ export default {
       "return": "Nguva yekudzorera",
       "rental_title": "Kuhaya",
       "rental_intro": "Sarudza mazuva ekutora nekudzorera pakarenda.",
+      "rental_intro_hourly": "Sarudza zuva pakarenda, wobva wasarudza nguva yekutora neyekudzorera.",
       "units": "mayuniti",
       "dated_request_intro": "Sarudza zuva nenguva kuti ukumbire nguva yekusangana.",
       "request_date": "Zuva raunoda",

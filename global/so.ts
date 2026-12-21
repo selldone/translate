@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Nooca qolka",
       "rental_type": "Nooca kiraysiga",
+      "choose_type_first": "Dooro nooc si aad u aragto taariikhaha bannaan.",
       "rental_left": "Halbeegyada la heli karo muddada kiraysiga oo dhan: {count}",
       "reservation": "Ballansasho",
       "reserved_units": "Tirada: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Waqtiga celinta",
       "rental_title": "Kiraysi",
       "rental_intro": "Ka dooro taariikhaha qaadashada iyo celinta kalandarka.",
+      "rental_intro_hourly": "Ka dooro maalin kalandarka, kadibna waqtiyada qaadashada iyo celinta.",
       "units": "halbeegyo",
       "dated_request_intro": "Dooro taariikh iyo waqti si aad u codsato ballan.",
       "request_date": "Taariikhda la doorbiday",

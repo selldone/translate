@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Ubwoko bw'icyumba",
       "rental_type": "Ubwoko bw'ubukode",
+      "choose_type_first": "Hitamo ubwoko kugira ngo ubone amatariki ahari.",
       "rental_left": "Ibiboneka ku gihe cyose cy'ubukode: {count}",
       "reservation": "Kubika umwanya",
       "reserved_units": "Umubare: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Isaha yo gusubiza",
       "rental_title": "Ubukode",
       "rental_intro": "Hitamo amatariki yo gufata no gusubiza kuri kalendari.",
+      "rental_intro_hourly": "Hitamo umunsi kuri kalendari, hanyuma amasaha yo gufata no gusubiza.",
       "units": "ibice",
       "dated_request_intro": "Hitamo itariki n'isaha kugira ngo usabe gahunda.",
       "request_date": "Itariki wifuza",

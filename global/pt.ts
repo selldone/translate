@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tipo de quarto",
       "rental_type": "Tipo de aluguel",
+      "choose_type_first": "Escolha um tipo para ver quais datas estão livres.",
       "rental_left": "Unidades disponíveis para todo o período de aluguel: {count}",
       "reservation": "Reserva",
       "reserved_units": "Quantidade: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Horário de devolução",
       "rental_title": "Aluguel",
       "rental_intro": "Escolha as datas de retirada e devolução no calendário.",
+      "rental_intro_hourly": "Escolha um dia no calendário e depois os horários de retirada e devolução.",
       "units": "unidades",
       "dated_request_intro": "Selecione uma data e um horário para solicitar um agendamento.",
       "request_date": "Data preferida",

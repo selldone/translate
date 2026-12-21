@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Vrsta sobe",
       "rental_type": "Vrsta najema",
+      "choose_type_first": "Izberite vrsto, da vidite proste datume.",
       "rental_left": "Enote, razpoložljive za ves čas najema: {count}",
       "reservation": "Rezervacija",
       "reserved_units": "Količina: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Čas vračila",
       "rental_title": "Najem",
       "rental_intro": "V koledarju izberite datuma prevzema in vračila.",
+      "rental_intro_hourly": "V koledarju izberite dan, nato čas prevzema in vračila.",
       "units": "enote",
       "dated_request_intro": "Izberite datum in uro, da zaprosite za termin.",
       "request_date": "Želeni datum",

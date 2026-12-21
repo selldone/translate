@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Jenis bilik",
       "rental_type": "Jenis sewaan",
+      "choose_type_first": "Pilih jenis untuk melihat tarikh yang kosong.",
       "rental_left": "Unit tersedia untuk keseluruhan tempoh sewaan: {count}",
       "reservation": "Tempahan",
       "reserved_units": "Kuantiti: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Masa pemulangan",
       "rental_title": "Sewaan",
       "rental_intro": "Pilih tarikh pengambilan dan pemulangan pada kalendar.",
+      "rental_intro_hourly": "Pilih hari pada kalendar, kemudian masa ambil dan masa pulang.",
       "units": "unit",
       "dated_request_intro": "Pilih tarikh dan masa untuk meminta temu janji.",
       "request_date": "Tarikh pilihan",

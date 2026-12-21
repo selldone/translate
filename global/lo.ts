@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "ປະເພດຫ້ອງ",
       "rental_type": "ປະເພດການເຊົ່າ",
+      "choose_type_first": "ເລືອກປະເພດ ເພື່ອເບິ່ງວັນທີທີ່ຫວ່າງ.",
       "rental_left": "ຈຳນວນທີ່ວ່າງຕະຫຼອດການເຊົ່າ: {count}",
       "reservation": "ການຈອງ",
       "reserved_units": "ຈຳນວນ: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "ເວລາສົ່ງຄືນ",
       "rental_title": "ການເຊົ່າ",
       "rental_intro": "ເລືອກວັນທີຮັບ ແລະ ສົ່ງຄືນໃນປະຕິທິນ.",
+      "rental_intro_hourly": "ເລືອກມື້ໃນປະຕິທິນ, ແລ້ວເລືອກເວລາຮັບ ແລະ ເວລາສົ່ງຄືນ.",
       "units": "ໜ່ວຍ",
       "dated_request_intro": "ເລືອກວັນທີ ແລະ ເວລາເພື່ອຮ້ອງຂໍນັດໝາຍ.",
       "request_date": "ວັນທີທີ່ຕ້ອງການ",

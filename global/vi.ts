@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Loại phòng",
       "rental_type": "Loại hình thuê",
+      "choose_type_first": "Chọn loại để xem những ngày còn trống.",
       "rental_left": "Số lượng còn trống cho toàn bộ thời gian thuê: {count}",
       "reservation": "Đặt chỗ",
       "reserved_units": "Số lượng: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Giờ trả đồ",
       "rental_title": "Thuê",
       "rental_intro": "Chọn ngày nhận và ngày trả trên lịch.",
+      "rental_intro_hourly": "Chọn một ngày trên lịch, sau đó chọn giờ nhận và giờ trả.",
       "units": "đơn vị",
       "dated_request_intro": "Chọn ngày và giờ để yêu cầu lịch hẹn.",
       "request_date": "Ngày mong muốn",

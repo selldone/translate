@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Huonetyyppi",
       "rental_type": "Vuokraustyyppi",
+      "choose_type_first": "Valitse tyyppi nähdäksesi vapaat päivät.",
       "rental_left": "Vapaana koko vuokra-ajaksi: {count}",
       "reservation": "Varaus",
       "reserved_units": "Määrä: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Palautusaika",
       "rental_title": "Vuokraus",
       "rental_intro": "Valitse nouto- ja palautuspäivä kalenterista.",
+      "rental_intro_hourly": "Valitse päivä kalenterista ja sitten nouto- ja palautusaika.",
       "units": "yksikköä",
       "dated_request_intro": "Valitse päivä ja aika pyytääksesi ajanvarausta.",
       "request_date": "Toivottu päivä",

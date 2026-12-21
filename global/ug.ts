@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "ياتاق تۈرى",
       "rental_type": "ئىجارە تۈرى",
+      "choose_type_first": "بوش چېسلالارنى كۆرۈش ئۈچۈن تۈرىنى تاللاڭ.",
       "rental_left": "پۈتۈن ئىجارە مۇددىتىگە بار بىرلىكلەر: {count}",
       "reservation": "ئالدىن بېكىتىش",
       "reserved_units": "سانى: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "قايتۇرۇش ۋاقتى",
       "rental_title": "ئىجارە",
       "rental_intro": "كالېنداردىن ئېلىش ۋە قايتۇرۇش چېسلاسىنى تاللاڭ.",
+      "rental_intro_hourly": "كالېنداردىن بىر كۈننى تاللاڭ، ئاندىن ئېلىش ۋە قايتۇرۇش ۋاقتىنى تاللاڭ.",
       "units": "بىرلىك",
       "dated_request_intro": "ئۇچرىشىش ئىلتىماس قىلىش ئۈچۈن بىر چېسلا ۋە ۋاقىت تاللاڭ.",
       "request_date": "ياقتۇرىدىغان چېسلا",

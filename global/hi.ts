@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "कमरे का प्रकार",
       "rental_type": "रेंटल का प्रकार",
+      "choose_type_first": "खाली तारीखें देखने के लिए एक प्रकार चुनें।",
       "rental_left": "पूरी रेंटल अवधि के लिए उपलब्ध यूनिट: {count}",
       "reservation": "आरक्षण",
       "reserved_units": "मात्रा: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "वापसी का समय",
       "rental_title": "रेंटल",
       "rental_intro": "कैलेंडर पर पिकअप और वापसी की तारीखें चुनें।",
+      "rental_intro_hourly": "कैलेंडर में एक दिन चुनें, फिर लेने और लौटाने का समय।",
       "units": "यूनिट",
       "dated_request_intro": "अपॉइंटमेंट का अनुरोध करने के लिए तारीख और समय चुनें।",
       "request_date": "पसंदीदा तारीख",

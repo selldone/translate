@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Lloji i dhomës",
       "rental_type": "Lloji i qirasë",
+      "choose_type_first": "Zgjidhni një lloj për të parë datat e lira.",
       "rental_left": "Njësi të disponueshme për gjithë periudhën e qirasë: {count}",
       "reservation": "Rezervimi",
       "reserved_units": "Sasia: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Ora e kthimit",
       "rental_title": "Qiraja",
       "rental_intro": "Zgjidhni në kalendar datat e marrjes dhe të kthimit.",
+      "rental_intro_hourly": "Zgjidhni një ditë në kalendar, pastaj orët e marrjes dhe të kthimit.",
       "units": "njësi",
       "dated_request_intro": "Zgjidhni një datë dhe një orë për të kërkuar një takim.",
       "request_date": "Data e preferuar",

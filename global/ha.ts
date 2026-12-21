@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Nau'in ɗaki",
       "rental_type": "Nau'in haya",
+      "choose_type_first": "Zaɓi nau'i don ganin kwanakin da ke akwai.",
       "rental_left": "Raka'o'in da ake da su don duk lokacin haya: {count}",
       "reservation": "Ajiyar wuri",
       "reserved_units": "Adadi: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Lokacin mayarwa",
       "rental_title": "Haya",
       "rental_intro": "Zaɓi kwanakin ɗauka da mayarwa a kalanda.",
+      "rental_intro_hourly": "Zaɓi rana a kalanda, sannan lokacin karɓa da na mayarwa.",
       "units": "raka'o'i",
       "dated_request_intro": "Zaɓi rana da lokaci don neman alƙawari.",
       "request_date": "Ranar da aka fi so",

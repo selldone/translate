@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Тип собе",
       "rental_type": "Тип закупа",
+      "choose_type_first": "Изаберите врсту да бисте видели слободне датуме.",
       "rental_left": "Јединице доступне за цео закуп: {count}",
       "reservation": "Резервација",
       "reserved_units": "Количина: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Време враћања",
       "rental_title": "Закуп",
       "rental_intro": "У календару изаберите датуме преузимања и враћања.",
+      "rental_intro_hourly": "Изаберите дан у календару, а затим време преузимања и враћања.",
       "units": "јединице",
       "dated_request_intro": "Изаберите датум и време да бисте затражили термин.",
       "request_date": "Жељени датум",

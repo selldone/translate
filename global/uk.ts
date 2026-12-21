@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Тип номера",
       "rental_type": "Тип оренди",
+      "choose_type_first": "Виберіть тип, щоб побачити вільні дати.",
       "rental_left": "Доступно одиниць на весь період оренди: {count}",
       "reservation": "Бронювання",
       "reserved_units": "Кількість: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Час повернення",
       "rental_title": "Оренда",
       "rental_intro": "Виберіть у календарі дати отримання й повернення.",
+      "rental_intro_hourly": "Виберіть день у календарі, а потім час отримання й повернення.",
       "units": "од.",
       "dated_request_intro": "Виберіть дату й час, щоб надіслати запит на запис.",
       "request_date": "Бажана дата",

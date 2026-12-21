@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Zimmertyp",
       "rental_type": "Mietart",
+      "choose_type_first": "Wählen Sie eine Art, um die freien Termine zu sehen.",
       "rental_left": "Verfügbare Einheiten für die gesamte Mietdauer: {count}",
       "reservation": "Reservierung",
       "reserved_units": "Menge: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Rückgabezeit",
       "rental_title": "Miete",
       "rental_intro": "Wählen Sie Abhol- und Rückgabedatum im Kalender.",
+      "rental_intro_hourly": "Wählen Sie einen Tag im Kalender und dann die Abhol- und Rückgabezeit.",
       "units": "Einheiten",
       "dated_request_intro": "Wählen Sie ein Datum und eine Uhrzeit, um einen Termin anzufragen.",
       "request_date": "Wunschdatum",

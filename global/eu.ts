@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Logela mota",
       "rental_type": "Alokairu mota",
+      "choose_type_first": "Aukeratu mota bat zein data dauden libre ikusteko.",
       "rental_left": "Alokairu osorako unitate erabilgarriak: {count}",
       "reservation": "Erreserba",
       "reserved_units": "Kantitatea: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Itzultze-ordua",
       "rental_title": "Alokairua",
       "rental_intro": "Aukeratu jasotze- eta itzultze-datak egutegian.",
+      "rental_intro_hourly": "Aukeratu egun bat egutegian, eta gero jasotzeko eta itzultzeko orduak.",
       "units": "unitate",
       "dated_request_intro": "Hautatu data eta ordu bat hitzordua eskatzeko.",
       "request_date": "Data hobetsia",

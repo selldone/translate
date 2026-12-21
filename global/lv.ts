@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Numura tips",
       "rental_type": "Nomas veids",
+      "choose_type_first": "Izvēlieties veidu, lai redzētu brīvos datumus.",
       "rental_left": "Pieejamās vienības visam nomas periodam: {count}",
       "reservation": "Rezervācija",
       "reserved_units": "Daudzums: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Atgriešanas laiks",
       "rental_title": "Noma",
       "rental_intro": "Kalendārā izvēlieties saņemšanas un atgriešanas datumus.",
+      "rental_intro_hourly": "Kalendārā izvēlieties dienu, pēc tam saņemšanas un atgriešanas laiku.",
       "units": "gab.",
       "dated_request_intro": "Izvēlieties datumu un laiku, lai pieprasītu vizīti.",
       "request_date": "Vēlamais datums",

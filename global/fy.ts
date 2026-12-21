@@ -2215,6 +2215,7 @@ export default {
     "capacity": {
       "room_type": "Keamertype",
       "rental_type": "Hiertype",
+      "choose_type_first": "Kies in type om te sjen hokker datums frij binne.",
       "rental_left": "Beskikbere ienheden foar de hiele hierperioade: {count}",
       "reservation": "Reservearring",
       "reserved_units": "Oantal: {count}",
@@ -2290,6 +2291,7 @@ export default {
       "return": "Weromjeftetiid",
       "rental_title": "Hier",
       "rental_intro": "Kies de ophel- en weromjeftedatums yn de kalinder.",
+      "rental_intro_hourly": "Kies in dei yn de kalinder, en dan de ophel- en weromtiden.",
       "units": "ienheden",
       "dated_request_intro": "Selektearje in datum en in tiid om in ôfspraak oan te freegjen.",
       "request_date": "Foarkarsdatum",

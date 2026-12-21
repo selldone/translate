@@ -2585,6 +2585,7 @@ export default {
     capacity: {
       room_type: "نوع اتاق",
       rental_type: "نوع مورد اجاره",
+      choose_type_first: "برای دیدن تاریخ‌های آزاد، اول نوع را انتخاب کنید.",
       rental_left: "تعداد واحدهای آزاد در تمام مدت اجاره: {count}",
       reservation: "رزرو",
       reserved_units: "تعداد: {count}",
@@ -2633,7 +2634,7 @@ export default {
     },
     booking: {
       title: "رزرو",
-      message: "بازه زمانی روزهایی کهمیخواهید رزرو انجام دهید را در تقویم زیر مشخص نمایید.",
+      message: "بازه‌ی روزهایی را که می‌خواهید رزرو کنید در تقویم زیر انتخاب کنید.",
     },
     availability: {
       dates_title: "تاریخ و دسترس‌پذیری",
@@ -2660,6 +2661,7 @@ export default {
       return: "ساعت بازگشت",
       rental_title: "اجاره",
       rental_intro: "تاریخ‌های تحویل و بازگرداندن مورد اجاره را در تقویم انتخاب کنید.",
+      rental_intro_hourly: "یک روز را در تقویم انتخاب کنید، سپس ساعت تحویل و بازگرداندن را.",
       units: "واحد",
       dated_request_intro: "برای درخواست نوبت، تاریخ و ساعت را انتخاب کنید.",
       request_date: "تاریخ پیشنهادی",

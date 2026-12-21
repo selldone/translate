@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tipus d'habitació",
       "rental_type": "Tipus de lloguer",
+      "choose_type_first": "Tria un tipus per veure quines dates estan lliures.",
       "rental_left": "Unitats disponibles per a tot el lloguer: {count}",
       "reservation": "Reserva",
       "reserved_units": "Quantitat: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Hora de devolució",
       "rental_title": "Lloguer",
       "rental_intro": "Tria les dates de recollida i devolució al calendari.",
+      "rental_intro_hourly": "Tria un dia al calendari i després l'hora de recollida i de retorn.",
       "units": "unitats",
       "dated_request_intro": "Selecciona una data i una hora per sol·licitar una cita.",
       "request_date": "Data preferida",

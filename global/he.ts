@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "סוג חדר",
       "rental_type": "סוג השכרה",
+      "choose_type_first": "בחרו סוג כדי לראות אילו תאריכים פנויים.",
       "rental_left": "יחידות זמינות לכל תקופת ההשכרה: {count}",
       "reservation": "שריון",
       "reserved_units": "כמות: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "שעת החזרה",
       "rental_title": "השכרה",
       "rental_intro": "בחר תאריכי איסוף והחזרה בלוח השנה.",
+      "rental_intro_hourly": "בחרו יום בלוח השנה, ואז את שעות האיסוף וההחזרה.",
       "units": "יחידות",
       "dated_request_intro": "בחר תאריך ושעה כדי לבקש תור.",
       "request_date": "תאריך מועדף",

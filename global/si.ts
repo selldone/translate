@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "කාමර වර්ගය",
       "rental_type": "කුලී වර්ගය",
+      "choose_type_first": "නිදහස් දින බැලීමට වර්ගයක් තෝරන්න.",
       "rental_left": "සම්පූර්ණ කුලී කාලය සඳහා ලබා ගත හැකි ඒකක: {count}",
       "reservation": "වෙන්කිරීම",
       "reserved_units": "ප්‍රමාණය: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "ආපසු භාර දීමේ වේලාව",
       "rental_title": "කුලිය",
       "rental_intro": "දින දර්ශනයෙන් ලබා ගැනීමේ සහ ආපසු භාර දීමේ දින තෝරන්න.",
+      "rental_intro_hourly": "දින දර්ශනයෙන් දිනයක් තෝරා, පසුව ලබා ගන්නා සහ ආපසු දෙන වේලාවන් තෝරන්න.",
       "units": "ඒකක",
       "dated_request_intro": "හමුවීමක් ඉල්ලීමට දිනයක් සහ වේලාවක් තෝරන්න.",
       "request_date": "කැමති දිනය",

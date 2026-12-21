@@ -2215,6 +2215,7 @@ export default {
     "capacity": {
       "room_type": "Cureyê odeyê",
       "rental_type": "Cureyê kirêkirinê",
+      "choose_type_first": "Cureyekî hilbijêre da ku rojên vala bibînî.",
       "rental_left": "Yekîneyên berdest ji bo tevahiya kirêkirinê: {count}",
       "reservation": "Rezervasyon",
       "reserved_units": "Hejmar: {count}",
@@ -2290,6 +2291,7 @@ export default {
       "return": "Dema vegerandinê",
       "rental_title": "Kirêkirin",
       "rental_intro": "Li ser salnameyê dîrokên wergirtin û vegerandinê hilbijêrin.",
+      "rental_intro_hourly": "Rojekê di salnameyê de hilbijêre, paşê demên wergirtin û vegerandinê.",
       "units": "yekîne",
       "dated_request_intro": "Ji bo daxwaza randevûyê dîrokek û demekê hilbijêrin.",
       "request_date": "Dîroka tercîhkirî",

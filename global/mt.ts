@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tip ta' kamra",
       "rental_type": "Tip ta' kiri",
+      "choose_type_first": "Agħżel tip biex tara liema dati huma liberi.",
       "rental_left": "Unitajiet disponibbli għall-kiri kollu: {count}",
       "reservation": "Riżervazzjoni",
       "reserved_units": "Kwantità: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Ħin tar-ritorn",
       "rental_title": "Kiri",
       "rental_intro": "Agħżel id-dati tal-ġbir u tar-ritorn fuq il-kalendarju.",
+      "rental_intro_hourly": "Agħżel jum fil-kalendarju, imbagħad il-ħinijiet tal-ġbir u tar-ritorn.",
       "units": "unitajiet",
       "dated_request_intro": "Agħżel data u ħin biex titlob appuntament.",
       "request_date": "Data preferuta",

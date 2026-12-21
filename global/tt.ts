@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Бүлмә төре",
       "rental_type": "Аренда төре",
+      "choose_type_first": "Буш көннәрне күрү өчен төрен сайлагыз.",
       "rental_left": "Аренданың тулы чорына булган берәмлекләр: {count}",
       "reservation": "Бронь",
       "reserved_units": "Саны: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Кайтару вакыты",
       "rental_title": "Аренда",
       "rental_intro": "Календарьда алып китү һәм кайтару даталарын сайлагыз.",
+      "rental_intro_hourly": "Календарьдан көнне сайлагыз, аннары алу һәм кайтару вакытын.",
       "units": "берәмлек",
       "dated_request_intro": "Кабул итүгә язылу өчен дата һәм вакыт сайлагыз.",
       "request_date": "Уңайлы дата",

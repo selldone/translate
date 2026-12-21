@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Toa tüüp",
       "rental_type": "Rendi tüüp",
+      "choose_type_first": "Valige tüüp, et näha vabu kuupäevi.",
       "rental_left": "Kogu rendiperioodiks saadaval ühikuid: {count}",
       "reservation": "Broneering",
       "reserved_units": "Kogus: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Tagastamise aeg",
       "rental_title": "Rent",
       "rental_intro": "Valige kalendrist kättesaamise ja tagastamise kuupäevad.",
+      "rental_intro_hourly": "Valige kalendrist päev ning seejärel kättesaamise ja tagastamise aeg.",
       "units": "ühikut",
       "dated_request_intro": "Aja broneerimise taotlemiseks valige kuupäev ja kellaaeg.",
       "request_date": "Eelistatud kuupäev",

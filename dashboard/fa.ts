@@ -33340,6 +33340,8 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
         // ━━━━━━━━━━━━━━━━ Per-order limit and stock ━━━━━━━━━━━━━━━━
         limit_title: "سقف تعداد در هر سفارش",
         in_stock: "موجودی",
+        step_decrease: "کاهش {field}",
+        step_increase: "افزایش {field}",
         limit_help_rooms: "بیشترین تعداد اتاقی که یک مشتری می‌تواند در یک سفارش رزرو کند. صفر فروش را متوقف می‌کند.",
         limit_help_items: "بیشترین تعداد کالایی که یک مشتری می‌تواند در یک سفارش اجاره کند. صفر فروش را متوقف می‌کند.",
         limit_help_places: "بیشترین تعداد جایی که یک مشتری می‌تواند در یک سفارش رزرو کند. صفر فروش را متوقف می‌کند.",
@@ -33571,6 +33573,7 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
         length_from_hours: "دست‌کم {count} ساعت",
         length_up_to_days: "حداکثر {count} روز",
         length_up_to_hours: "حداکثر {count} ساعت",
+        deposit: "ودیعه",
         deposit_per_item: "{amount} برای هر کالا",
         billing: "پرداخت",
         billing_once: "یک پرداخت · بدون تمدید خودکار",

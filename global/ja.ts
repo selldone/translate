@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "客室タイプ",
       "rental_type": "レンタルの種類",
+      "choose_type_first": "空いている日付を見るには、種類を選択してください。",
       "rental_left": "レンタル期間全体で利用可能な数：{count}",
       "reservation": "予約",
       "reserved_units": "数量：{count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "返却時間",
       "rental_title": "レンタル",
       "rental_intro": "カレンダーで受け取り日と返却日を選択してください。",
+      "rental_intro_hourly": "カレンダーで日付を選び、受け取りと返却の時刻を選んでください。",
       "units": "個",
       "dated_request_intro": "日付と時間を選択して予約をリクエストしてください。",
       "request_date": "希望日",

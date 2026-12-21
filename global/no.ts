@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Romtype",
       "rental_type": "Leietype",
+      "choose_type_first": "Velg en type for å se hvilke datoer som er ledige.",
       "rental_left": "Enheter tilgjengelig for hele leieperioden: {count}",
       "reservation": "Reservasjon",
       "reserved_units": "Antall: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Innleveringstid",
       "rental_title": "Utleie",
       "rental_intro": "Velg hente- og innleveringsdato i kalenderen.",
+      "rental_intro_hourly": "Velg en dag i kalenderen, og deretter hente- og returtidspunkt.",
       "units": "enheter",
       "dated_request_intro": "Velg en dato og et klokkeslett for å be om en time.",
       "request_date": "Ønsket dato",

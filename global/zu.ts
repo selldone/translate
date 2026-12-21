@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Uhlobo lwegumbi",
       "rental_type": "Uhlobo lokuqasha",
+      "choose_type_first": "Khetha uhlobo ukuze ubone izinsuku ezitholakalayo.",
       "rental_left": "Amayunithi atholakalayo kuso sonke isikhathi sokuqasha: {count}",
       "reservation": "Ukubhukha",
       "reserved_units": "Inani: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Isikhathi sokubuyisa",
       "rental_title": "Ukuqasha",
       "rental_intro": "Khetha izinsuku zokulanda nokubuyisa kukhalenda.",
+      "rental_intro_hourly": "Khetha usuku kukhalenda, bese ukhetha izikhathi zokuthatha nokubuyisa.",
       "units": "amayunithi",
       "dated_request_intro": "Khetha usuku nesikhathi ukuze ucele ukubonana.",
       "request_date": "Usuku olincamelayo",

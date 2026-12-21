@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "ରୁମ୍ ପ୍ରକାର",
       "rental_type": "ଭଡ଼ା ପ୍ରକାର",
+      "choose_type_first": "ଖାଲି ତାରିଖଗୁଡ଼ିକ ଦେଖିବା ପାଇଁ ପ୍ରକାର ବାଛନ୍ତୁ।",
       "rental_left": "ସମ୍ପୂର୍ଣ୍ଣ ଭଡ଼ା ଅବଧି ପାଇଁ ଉପଲବ୍ଧ ୟୁନିଟ୍: {count}",
       "reservation": "ସଂରକ୍ଷଣ",
       "reserved_units": "ପରିମାଣ: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "ଫେରସ୍ତ ସମୟ",
       "rental_title": "ଭଡ଼ା",
       "rental_intro": "କ୍ୟାଲେଣ୍ଡରରେ ପିକଅପ୍ ଏବଂ ଫେରସ୍ତ ତାରିଖ ବାଛନ୍ତୁ।",
+      "rental_intro_hourly": "କ୍ୟାଲେଣ୍ଡରରେ ଗୋଟିଏ ଦିନ ବାଛନ୍ତୁ, ତାପରେ ନେବା ଏବଂ ଫେରାଇବା ସମୟ।",
       "units": "ୟୁନିଟ୍",
       "dated_request_intro": "ଏକ ଆପଏଣ୍ଟମେଣ୍ଟ ଅନୁରୋଧ କରିବାକୁ ଏକ ତାରିଖ ଏବଂ ସମୟ ବାଛନ୍ତୁ।",
       "request_date": "ପସନ୍ଦର ତାରିଖ",

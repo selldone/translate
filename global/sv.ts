@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Rumstyp",
       "rental_type": "Hyrestyp",
+      "choose_type_first": "Välj en typ för att se vilka datum som är lediga.",
       "rental_left": "Enheter tillgängliga för hela hyresperioden: {count}",
       "reservation": "Bokning",
       "reserved_units": "Antal: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Återlämningstid",
       "rental_title": "Uthyrning",
       "rental_intro": "Välj datum för upphämtning och återlämning i kalendern.",
+      "rental_intro_hourly": "Välj en dag i kalendern och sedan tid för upphämtning och återlämning.",
       "units": "enheter",
       "dated_request_intro": "Välj ett datum och en tid för att begära en bokning.",
       "request_date": "Önskat datum",

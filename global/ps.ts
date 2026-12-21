@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "د کوټې ډول",
       "rental_type": "د کرایې ډول",
+      "choose_type_first": "د خالي نیټو لیدو لپاره ډول وټاکئ.",
       "rental_left": "د ټولې کرایې لپاره شته واحدونه: {count}",
       "reservation": "ریزرو",
       "reserved_units": "مقدار: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "د بېرته سپارلو وخت",
       "rental_title": "کرایه",
       "rental_intro": "په کلیز کې د اخیستو او بېرته سپارلو نېټې وټاکئ.",
+      "rental_intro_hourly": "په کلیز کې یوه ورځ وټاکئ، بیا د اخیستلو او بیرته ورکولو وختونه.",
       "units": "واحدونه",
       "dated_request_intro": "د ملاقات د غوښتنې لپاره یوه نېټه او وخت وټاکئ.",
       "request_date": "غوره نېټه",

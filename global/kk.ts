@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Бөлме түрі",
       "rental_type": "Жалға алу түрі",
+      "choose_type_first": "Бос күндерді көру үшін түрін таңдаңыз.",
       "rental_left": "Жалға алудың толық мерзіміне қолжетімді бірліктер: {count}",
       "reservation": "Брондау",
       "reserved_units": "Саны: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Қайтару уақыты",
       "rental_title": "Жалға алу",
       "rental_intro": "Күнтізбеден алып кету және қайтару күндерін таңдаңыз.",
+      "rental_intro_hourly": "Күнтізбеден күнді таңдаңыз, содан кейін алу және қайтару уақытын.",
       "units": "бірлік",
       "dated_request_intro": "Жазылуды сұрау үшін күн мен уақытты таңдаңыз.",
       "request_date": "Қалаулы күн",

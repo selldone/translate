@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Өрөөний төрөл",
       "rental_type": "Түрээсийн төрөл",
+      "choose_type_first": "Сул өдрүүдийг харахын тулд төрлөө сонгоно уу.",
       "rental_left": "Түрээсийн бүх хугацаанд боломжтой нэгж: {count}",
       "reservation": "Урьдчилсан захиалга",
       "reserved_units": "Тоо ширхэг: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Буцаах цаг",
       "rental_title": "Түрээс",
       "rental_intro": "Хуанлиас авах болон буцаах огноог сонгоно уу.",
+      "rental_intro_hourly": "Хуанлиас өдрөө сонгоод, дараа нь авах болон буцаах цагаа сонгоно уу.",
       "units": "нэгж",
       "dated_request_intro": "Цаг товлохын тулд огноо, цагаа сонгоно уу.",
       "request_date": "Тохиромжтой огноо",

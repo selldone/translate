@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Mtundu wa chipinda",
       "rental_type": "Mtundu wa kubwereka",
+      "choose_type_first": "Sankhani mtundu kuti muwone masiku omwe ali omasuka.",
       "rental_left": "Zomwe zilipo pa nthawi yonse yobwereka: {count}",
       "reservation": "Kusungitsa malo",
       "reserved_units": "Kuchuluka: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Nthawi yobweza",
       "rental_title": "Kubwereka",
       "rental_intro": "Sankhani masiku otenga ndi obweza pa kalendala.",
+      "rental_intro_hourly": "Sankhani tsiku pa kalendala, kenako nthawi yotenga ndi yobweza.",
       "units": "zinthu",
       "dated_request_intro": "Sankhani tsiku ndi nthawi kuti mupemphe nthawi yokumana.",
       "request_date": "Tsiku lomwe mumakonda",

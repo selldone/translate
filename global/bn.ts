@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "রুমের ধরন",
       "rental_type": "ভাড়ার ধরন",
+      "choose_type_first": "কোন তারিখগুলো খালি আছে দেখতে একটি ধরন বেছে নিন।",
       "rental_left": "পুরো ভাড়ার মেয়াদে উপলভ্য ইউনিট: {count}",
       "reservation": "রিজার্ভেশন",
       "reserved_units": "পরিমাণ: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "ফেরতের সময়",
       "rental_title": "ভাড়া",
       "rental_intro": "ক্যালেন্ডারে পিকআপ ও ফেরতের তারিখ বেছে নিন।",
+      "rental_intro_hourly": "ক্যালেন্ডারে একটি দিন বেছে নিন, তারপর নেওয়া ও ফেরত দেওয়ার সময়।",
       "units": "ইউনিট",
       "dated_request_intro": "অ্যাপয়েন্টমেন্টের অনুরোধ করতে একটি তারিখ ও সময় বেছে নিন।",
       "request_date": "পছন্দের তারিখ",

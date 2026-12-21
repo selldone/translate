@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Vrsta sobe",
       "rental_type": "Vrsta najma",
+      "choose_type_first": "Odaberite vrstu da biste vidjeli slobodne datume.",
       "rental_left": "Jedinice dostupne za cijeli najam: {count}",
       "reservation": "Rezervacija",
       "reserved_units": "Količina: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Vrijeme povrata",
       "rental_title": "Najam",
       "rental_intro": "U kalendaru odaberite datume preuzimanja i povrata.",
+      "rental_intro_hourly": "Odaberite dan u kalendaru, a zatim vrijeme preuzimanja i povrata.",
       "units": "jedinice",
       "dated_request_intro": "Odaberite datum i vrijeme kako biste zatražili termin.",
       "request_date": "Željeni datum",

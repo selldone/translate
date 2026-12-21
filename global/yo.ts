@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Iru yara",
       "rental_type": "Iru iyalo",
+      "choose_type_first": "Yan irú kan láti rí àwọn ọjọ́ tó ṣófo.",
       "rental_left": "Awọn ẹyọ to wa fun gbogbo akoko iyalo: {count}",
       "reservation": "Ifiṣura",
       "reserved_units": "Iye: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Akoko idapada",
       "rental_title": "Iyalo",
       "rental_intro": "Yan awọn ọjọ gbigba ati idapada lori kalẹnda.",
+      "rental_intro_hourly": "Yan ọjọ kan lori kalẹnda, lẹhinna akoko gbigba ati ipadabọ.",
       "units": "ẹyọ",
       "dated_request_intro": "Yan ọjọ ati akoko lati beere fun ipade.",
       "request_date": "Ọjọ ti o fẹ",

@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Mofuta oa kamore",
       "rental_type": "Mofuta oa khiriso",
+      "choose_type_first": "Khetha mofuta ho bona matsatsi a fumanehang.",
       "rental_left": "Liyuniti tse fumanehang bakeng sa khiriso eohle: {count}",
       "reservation": "Pehelo",
       "reserved_units": "Bongata: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Nako ea ho khutlisa",
       "rental_title": "Khiriso",
       "rental_intro": "Khetha matsatsi a ho lata le ho khutlisa khalendareng.",
+      "rental_intro_hourly": "Kgetha letsatsi khalendareng, ebe o kgetha dinako tsa ho nka le ho kgutlisa.",
       "units": "liyuniti",
       "dated_request_intro": "Khetha letsatsi le nako ho kopa kopano.",
       "request_date": "Letsatsi le ratoang",

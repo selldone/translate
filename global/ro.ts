@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Tip de cameră",
       "rental_type": "Tip de închiriere",
+      "choose_type_first": "Alegeți un tip pentru a vedea datele libere.",
       "rental_left": "Unități disponibile pentru întreaga închiriere: {count}",
       "reservation": "Rezervare",
       "reserved_units": "Cantitate: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Ora returnării",
       "rental_title": "Închiriere",
       "rental_intro": "Alegeți în calendar datele de preluare și de returnare.",
+      "rental_intro_hourly": "Alegeți o zi în calendar, apoi orele de ridicare și de returnare.",
       "units": "unități",
       "dated_request_intro": "Selectați o dată și o oră pentru a solicita o programare.",
       "request_date": "Data preferată",

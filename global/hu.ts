@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Szobatípus",
       "rental_type": "Bérlés típusa",
+      "choose_type_first": "Válasszon típust a szabad dátumok megtekintéséhez.",
       "rental_left": "A teljes bérlésre elérhető egységek: {count}",
       "reservation": "Foglalás",
       "reserved_units": "Mennyiség: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Visszaadás ideje",
       "rental_title": "Bérlés",
       "rental_intro": "Válassza ki a naptárban az átvétel és a visszaadás dátumát.",
+      "rental_intro_hourly": "Válasszon napot a naptárban, majd az átvétel és a visszahozatal idejét.",
       "units": "egység",
       "dated_request_intro": "Időpontkéréshez válasszon dátumot és időt.",
       "request_date": "Preferált dátum",

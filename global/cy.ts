@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Math o ystafell",
       "rental_type": "Math o logi",
+      "choose_type_first": "Dewiswch fath i weld pa ddyddiadau sydd ar gael.",
       "rental_left": "Unedau ar gael ar gyfer y cyfnod llogi cyfan: {count}",
       "reservation": "Neilltuad",
       "reserved_units": "Nifer: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Amser dychwelyd",
       "rental_title": "Llogi",
       "rental_intro": "Dewiswch ddyddiadau casglu a dychwelyd ar y calendr.",
+      "rental_intro_hourly": "Dewiswch ddiwrnod ar y calendr, yna'r amseroedd casglu a dychwelyd.",
       "units": "unedau",
       "dated_request_intro": "Dewiswch ddyddiad ac amser i ofyn am apwyntiad.",
       "request_date": "Dyddiad dewisol",

@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "객실 유형",
       "rental_type": "대여 유형",
+      "choose_type_first": "비어 있는 날짜를 보려면 유형을 선택하세요.",
       "rental_left": "전체 대여 기간 동안 이용 가능한 수량: {count}",
       "reservation": "예약",
       "reserved_units": "수량: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "반납 시간",
       "rental_title": "대여",
       "rental_intro": "캘린더에서 픽업 날짜와 반납 날짜를 선택하세요.",
+      "rental_intro_hourly": "달력에서 날짜를 고른 다음 픽업 시간과 반납 시간을 고르세요.",
       "units": "개",
       "dated_request_intro": "날짜와 시간을 선택해 예약을 요청하세요.",
       "request_date": "희망 날짜",

@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Herbergistegund",
       "rental_type": "Leigutegund",
+      "choose_type_first": "Veldu tegund til að sjá lausar dagsetningar.",
       "rental_left": "Einingar lausar allt leigutímabilið: {count}",
       "reservation": "Bókun",
       "reserved_units": "Magn: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Skilatími",
       "rental_title": "Leiga",
       "rental_intro": "Veldu dagsetningar afhendingar og skila í dagatalinu.",
+      "rental_intro_hourly": "Veldu dag í dagatalinu og síðan sóttíma og skilatíma.",
       "units": "einingar",
       "dated_request_intro": "Veldu dagsetningu og tíma til að óska eftir bókun.",
       "request_date": "Æskileg dagsetning",

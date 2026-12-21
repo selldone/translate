@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Սենյակի տեսակ",
       "rental_type": "Վարձույթի տեսակ",
+      "choose_type_first": "Ընտրեք տեսակը՝ ազատ ամսաթվերը տեսնելու համար։",
       "rental_left": "Ամբողջ վարձույթի համար հասանելի միավորներ՝ {count}",
       "reservation": "Ամրագրում",
       "reserved_units": "Քանակ՝ {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Վերադարձի ժամ",
       "rental_title": "Վարձույթ",
       "rental_intro": "Օրացույցում ընտրեք ստացման և վերադարձի ամսաթվերը։",
+      "rental_intro_hourly": "Ընտրեք օր օրացույցում, ապա վերցնելու և վերադարձնելու ժամերը։",
       "units": "միավոր",
       "dated_request_intro": "Ընտրեք ամսաթիվ և ժամ՝ այց պատվիրելու համար։",
       "request_date": "Նախընտրելի ամսաթիվ",

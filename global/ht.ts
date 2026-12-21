@@ -2216,6 +2216,7 @@ export default {
     "capacity": {
       "room_type": "Kalite chanm",
       "rental_type": "Kalite lokasyon",
+      "choose_type_first": "Chwazi yon kalite pou w wè ki dat ki lib.",
       "rental_left": "Inite ki disponib pou tout lokasyon an: {count}",
       "reservation": "Rezèvasyon",
       "reserved_units": "Kantite: {count}",
@@ -2291,6 +2292,7 @@ export default {
       "return": "Lè retou",
       "rental_title": "Lokasyon",
       "rental_intro": "Chwazi dat ranmasaj ak dat retou sou kalandriye a.",
+      "rental_intro_hourly": "Chwazi yon jou nan kalandriye a, apre sa lè pou pran ak lè pou remèt.",
       "units": "inite",
       "dated_request_intro": "Chwazi yon dat ak yon lè pou mande yon randevou.",
       "request_date": "Dat ou prefere",
