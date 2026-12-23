@@ -34492,7 +34492,6 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
       use_store_accept: "حذف قوانین",
     },
     checks: {
-      see: "ببینید مکان خریدار کجا بررسی می‌شود",
       title: "مکان خریدار کجا بررسی می‌شود",
       tags: {
         always: "همیشه",

@@ -34283,7 +34283,6 @@ Show a working preview and prepare a static Cloudflare deployment following the 
       use_store_accept: "Remove rules",
     },
     checks: {
-      see: "See where the location is checked",
       title: "Where the buyer’s location is checked",
       tags: {
         always: "Always",
