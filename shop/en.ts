@@ -627,6 +627,10 @@ export default {
       save_failed: "Your billing changes could not be saved.",
       retry_save: "Retry saving",
     },
+    removed_items: {
+      title: "Not included in this order",
+      hint: "You can still buy the rest of your cart. If your location or address is wrong, correct it and the item comes back.",
+    },
 
     no_billing_title: "Skip billing details",
     no_billing_desc: "Leave billing address empty.",
