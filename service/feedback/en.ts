@@ -15,26 +15,55 @@
 export default {
   /** @see FeedbackPopup **/
   feedback: {
-    title: "Are you happy?",
-    sad_reasons: [
-      "Hard to work with!",
-      "I did not find what I was looking for!",
-      "I need help.",
-      "I need someone to do everything.",
-      "I want to add domain for free!",
-    ],
-    happy_message:
-      "If you need more features or applications, write them in our community page.",
-    happy_title: "Thank you",
-    sad_title: "Why aren't you happy?",
-    sad_title_score_mode:
-      "Last question, why don't you recommend Selldone to others?",
+    region: "Your opinion of Selldone",
+    question: "How likely are you to recommend Selldone to a friend?",
+    lowest: "Not at all",
+    highest: "Definitely",
+    out_of: "{score} out of 10",
+    no_score: "?",
+    change: "Change score",
+    more: "Anything else? (optional)",
+    skip: "Skip",
+    send: "Send",
 
-    sad_other: "Another reason? Tell us...",
-    yes_trail: "I'll introduce it to others.",
-    meh_trail: "Not bad, I have no idea.",
-    no_trail: "There are some problems.",
-    score_question:
-      "From 1 to 10, how much do you like Selldone?",
+    // Score 0 to 6
+    low: {
+      question: "What should we fix first?",
+      reasons: [
+        "Hard to use",
+        "A feature is missing",
+        "Something is broken",
+        "It’s slow",
+        "Price",
+        "I need help setting up",
+      ],
+      thanks: "Thanks for telling us",
+      next: "If you need a hand now, start here.",
+      community: "Ask in the Selldone community",
+      setup: "Let our team set up your shop",
+    },
+    // Score 7 and 8
+    mid: {
+      question: "What would make it a 10?",
+      reasons: [
+        "Easier to use",
+        "More features",
+        "Faster",
+        "Better price",
+        "More guides",
+      ],
+      thanks: "Thank you",
+      next: "If you have an idea that would help, share it in the community.",
+      community: "Share an idea",
+    },
+    // Score 9 and 10
+    high: {
+      question: "What do you like most?",
+      reasons: ["Easy to use", "Features", "Design", "Price", "Support"],
+      thanks: "Thank you!",
+      next: "Happy to have you with us. See what’s new here.",
+      x: "Selldone on X",
+      linkedin: "Selldone on LinkedIn",
+    },
   },
 };
