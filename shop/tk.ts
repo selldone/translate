@@ -627,6 +627,10 @@ export default {
       save_failed: "Hasaplaşyk maglumatlaryndaky üýtgeşmeleri saklap bolmady.",
       retry_save: "Gaýtadan saklamak",
     },
+    removed_items: {
+      title: "Bu sargyda girmeýär",
+      hint: "Sebediňizdäki galan harytlary henizem satyn alyp bilersiňiz. Ýerleşişiňiz ýa-da salgyňyz nädogry bolsa, ony düzediň, şonda haryt sebede gaýdyp geler.",
+    },
 
     no_billing_title: "Hasaplaşyk ýok",
     no_billing_desc: "Hasaplaşyk salgysyny boş goýuň.",

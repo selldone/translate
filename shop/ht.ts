@@ -627,6 +627,10 @@ export default {
       save_failed: "Nou pa t kapab anrejistre chanjman faktirasyon ou yo.",
       retry_save: "Eseye anrejistre ankò",
     },
+    removed_items: {
+      title: "Pa enkli nan lòd sa a",
+      hint: "Ou ka toujou achte rès atik ki nan panye ou. Si kote ou ye a oswa adrès ou pa kòrèk, korije li epi atik la ap retounen nan panye a.",
+    },
 
     no_billing_title: "Pa gen bòdwo",
     no_billing_desc: "Kite adrès facturation vid.",

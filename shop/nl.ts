@@ -627,6 +627,10 @@ export default {
       save_failed: "Uw wijzigingen in de factuurgegevens konden niet worden opgeslagen.",
       retry_save: "Opnieuw opslaan",
     },
+    removed_items: {
+      title: "Niet opgenomen in deze bestelling",
+      hint: "U kunt de rest van uw winkelwagen gewoon kopen. Klopt uw locatie of adres niet, pas dit dan aan en het artikel komt terug in uw winkelwagen.",
+    },
 
     no_billing_title: "Geen facturering",
     no_billing_desc: "Laat het factuuradres leeg.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Kāore i taea te tiaki i ō huringa nama.",
       retry_save: "Ngana anō ki te tiaki",
     },
+    removed_items: {
+      title: "Kāore i roto i tēnei ota",
+      hint: "Ka taea tonu e koe te hoko i ngā toenga o tō kaata. Mēnā kei te hē tō wāhi, tō wāhitau rānei, whakatikahia, ka hoki mai te tūemi ki tō kaata.",
+    },
 
     no_billing_title: "Kaore he nama",
     no_billing_desc: "Waiho kia noho kau te wahitau nama.",

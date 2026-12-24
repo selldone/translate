@@ -627,6 +627,10 @@ export default {
       save_failed: "Modificările datelor de facturare nu au putut fi salvate.",
       retry_save: "Reîncearcă salvarea",
     },
+    removed_items: {
+      title: "Neinclus în această comandă",
+      hint: "Puteți cumpăra în continuare restul coșului. Dacă locația sau adresa dvs. este greșită, corectați-o și articolul va reveni în coș.",
+    },
 
     no_billing_title: "Fără facturare",
     no_billing_desc: "Lăsați adresa de facturare goală.",

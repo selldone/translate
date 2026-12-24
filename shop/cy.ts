@@ -627,6 +627,10 @@ export default {
       save_failed: "Nid oedd modd cadw eich newidiadau bilio.",
       retry_save: "Ceisio cadw eto",
     },
+    removed_items: {
+      title: "Heb ei gynnwys yn yr archeb hon",
+      hint: "Gallwch brynu gweddill eich basged o hyd. Os yw eich lleoliad neu'ch cyfeiriad yn anghywir, cywirwch ef a bydd yr eitem yn dychwelyd i'ch basged.",
+    },
 
     no_billing_title: "Dim bilio",
     no_billing_desc: "Gadewch y cyfeiriad bilio yn wag.",

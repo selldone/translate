@@ -627,6 +627,10 @@ export default {
       save_failed: "Perubahan pengebilan anda tidak dapat disimpan.",
       retry_save: "Cuba simpan semula",
     },
+    removed_items: {
+      title: "Tidak termasuk dalam pesanan ini",
+      hint: "Anda masih boleh membeli item lain dalam troli anda. Jika lokasi atau alamat anda salah, betulkannya dan item itu akan kembali ke troli.",
+    },
 
     no_billing_title: "Tiada pengebilan",
     no_billing_desc: "Biarkan alamat pengebilan kosong.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Utshintsho lwakho lokuhlawulisa alukwazanga ukugcinwa.",
       retry_save: "Zama ukugcina kwakhona",
     },
+    removed_items: {
+      title: "Ayiqukwanga kulo myalelo",
+      hint: "Usengakwazi ukuthenga ezinye izinto ezikwinqwelo yakho. Ukuba indawo okanye idilesi yakho ayichanekanga, yilungise yaye loo nto iya kubuyela kwinqwelo yakho.",
+    },
 
     no_billing_title: "Akukho ntlawulo",
     no_billing_desc: "Shiya idilesi yamatyala ingenanto.",

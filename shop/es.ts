@@ -627,6 +627,10 @@ export default {
       save_failed: "No se pudieron guardar los cambios de facturación.",
       retry_save: "Reintentar guardar",
     },
+    removed_items: {
+      title: "No incluido en este pedido",
+      hint: "Aún puedes comprar el resto de tu carrito. Si tu ubicación o dirección es incorrecta, corrígela y el artículo volverá al carrito.",
+    },
 
     no_billing_title: "Sin facturación",
     no_billing_desc: "Deja la dirección de facturación vacía.",

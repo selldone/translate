@@ -627,6 +627,10 @@ export default {
       save_failed: "Guhertinên we yên fatûreyê nehatin tomarkirin.",
       retry_save: "Dîsa tomar bikin",
     },
+    removed_items: {
+      title: "Di vê siparîşê de nîne",
+      hint: "Hûn hîn jî dikarin tiştên din ên di selika xwe de bikirin. Heke cih an navnîşana we şaş be, wê rast bikin û ew tişt dê vegere selikê.",
+    },
 
     no_billing_title: "Bê faktûre",
     no_billing_desc: "Navnîşana fatûreyê vala bihêle.",

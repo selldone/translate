@@ -627,6 +627,10 @@ export default {
       save_failed: "Mabadiliko ya bili yako hayakuweza kuhifadhiwa.",
       retry_save: "Jaribu kuhifadhi tena",
     },
+    removed_items: {
+      title: "Haijajumuishwa katika agizo hili",
+      hint: "Bado unaweza kununua bidhaa nyingine zilizo kwenye kikapu chako. Ikiwa eneo au anwani yako si sahihi, irekebishe na bidhaa itarudi kwenye kikapu.",
+    },
 
     no_billing_title: "Hakuna malipo",
     no_billing_desc: "Acha anwani ya bili tupu.",

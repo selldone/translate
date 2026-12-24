@@ -627,6 +627,10 @@ export default {
       save_failed: "Liphetoho tsa hau tsa tefiso ha lia ka tsa bolokoa.",
       retry_save: "Leka ho boloka hape",
     },
+    removed_items: {
+      title: "Ha e kenyelelitsoe odareng ena",
+      hint: "U ntse u ka reka lintho tse ling tse karikeng ea hau. Haeba sebaka kapa aterese ea hau e fosahetse, e lokise 'me ntho eo e tla khutlela karikeng ea hau.",
+    },
 
     no_billing_title: "Ha ho tefiso",
     no_billing_desc: "Tlohela aterese ea tefiso e se na letho.",

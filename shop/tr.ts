@@ -627,6 +627,10 @@ export default {
       save_failed: "Fatura değişiklikleriniz kaydedilemedi.",
       retry_save: "Kaydetmeyi tekrar dene",
     },
+    removed_items: {
+      title: "Bu siparişe dahil değil",
+      hint: "Sepetinizdeki diğer ürünleri yine de satın alabilirsiniz. Konumunuz veya adresiniz yanlışsa düzeltin, ürün sepetinize geri döner.",
+    },
 
     no_billing_title: "faturalandırma yok",
     no_billing_desc: "Fatura adresini boş bırakın.",

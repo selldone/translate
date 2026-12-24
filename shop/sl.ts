@@ -627,6 +627,10 @@ export default {
       save_failed: "Sprememb podatkov za račun ni bilo mogoče shraniti.",
       retry_save: "Poskusi znova shraniti",
     },
+    removed_items: {
+      title: "Ni vključeno v to naročilo",
+      hint: "Preostale izdelke iz košarice lahko še vedno kupite. Če so podatki o lokaciji ali naslovu napačni, jih popravite in izdelek se bo vrnil v košarico.",
+    },
 
     no_billing_title: "Brez zaračunavanja",
     no_billing_desc: "Naslov za izstavitev računa pustite prazen.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Ndryshimet e faturimit nuk u ruajtën.",
       retry_save: "Riprovo ruajtjen",
     },
+    removed_items: {
+      title: "Nuk përfshihet në këtë porosi",
+      hint: "Mund ta blini ende pjesën tjetër të shportës suaj. Nëse vendndodhja ose adresa juaj është e gabuar, korrigjojeni dhe artikulli do të kthehet në shportë.",
+    },
 
     no_billing_title: "Nuk ka faturim",
     no_billing_desc: "Lëreni adresën e faturimit bosh.",

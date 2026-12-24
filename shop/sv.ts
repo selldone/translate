@@ -627,6 +627,10 @@ export default {
       save_failed: "Dina faktureringsändringar kunde inte sparas.",
       retry_save: "Försök spara igen",
     },
+    removed_items: {
+      title: "Ingår inte i den här beställningen",
+      hint: "Du kan fortfarande köpa resten av din kundvagn. Om din plats eller adress är fel kan du rätta den, så kommer artikeln tillbaka i kundvagnen.",
+    },
 
     no_billing_title: "Ingen fakturering",
     no_billing_desc: "Lämna faktureringsadressen tom.",

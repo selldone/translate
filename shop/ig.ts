@@ -627,6 +627,10 @@ export default {
       save_failed: "Enweghị ike ichekwa mgbanwe ịgba ụgwọ gị.",
       retry_save: "Nwaa ichekwa ọzọ",
     },
+    removed_items: {
+      title: "Agụnyeghị n'iwu a",
+      hint: "Ị ka nwere ike ịzụ ihe ndị ọzọ dị na nkata gị. Ọ bụrụ na ebe ị nọ ma ọ bụ adreesị gị ezighi ezi, mezie ya, ihe ahụ ga-alọghachi na nkata gị.",
+    },
 
     no_billing_title: "Enweghị ụgwọ ịgba ụgwọ",
     no_billing_desc: "Hapụ adreesị ịgba ụgwọ efu.",

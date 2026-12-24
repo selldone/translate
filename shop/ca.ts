@@ -627,6 +627,10 @@ export default {
       save_failed: "No s'han pogut desar els canvis de facturació.",
       retry_save: "Torna a desar",
     },
+    removed_items: {
+      title: "No inclòs en aquesta comanda",
+      hint: "Encara pots comprar la resta de la cistella. Si la teva ubicació o adreça és incorrecta, corregeix-la i l'article tornarà a la cistella.",
+    },
 
     no_billing_title: "Sense facturació",
     no_billing_desc: "Deixa l'adreça de facturació buida.",

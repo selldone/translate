@@ -627,6 +627,10 @@ export default {
       save_failed: "Não foi possível salvar as alterações de cobrança.",
       retry_save: "Tentar salvar novamente",
     },
+    removed_items: {
+      title: "Não incluído neste pedido",
+      hint: "Você ainda pode comprar o restante do carrinho. Se o seu local ou endereço estiver errado, corrija-o e o item voltará ao carrinho.",
+    },
 
     no_billing_title: "sem cobrança",
     no_billing_desc: "Deixe o endereço de cobrança em branco.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Ba a iya adana canje-canjen lissafin kuɗinku ba.",
       retry_save: "Sake gwada adanawa",
     },
+    removed_items: {
+      title: "Ba a haɗa a wannan odar ba",
+      hint: "Har yanzu kuna iya sayen sauran kayan da ke cikin keken siyayyarku. Idan wurinku ko adireshinku ba daidai ba ne, ku gyara shi, kayan zai dawo cikin keken.",
+    },
 
     no_billing_title: "Babu lissafin kuɗi",
     no_billing_desc: "Bar adireshin lissafin fanko.",

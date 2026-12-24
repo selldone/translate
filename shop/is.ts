@@ -627,6 +627,10 @@ export default {
       save_failed: "Ekki tókst að vista breytingar á reikningsupplýsingum.",
       retry_save: "Reyna að vista aftur",
     },
+    removed_items: {
+      title: "Ekki með í þessari pöntun",
+      hint: "Þú getur samt keypt aðrar vörur í körfunni. Ef staðsetningin eða heimilisfangið er rangt skaltu leiðrétta það og varan birtist aftur í körfunni.",
+    },
 
     no_billing_title: "Engin innheimta",
     no_billing_desc: "Skildu heimilisfang innheimtu eftir autt.",

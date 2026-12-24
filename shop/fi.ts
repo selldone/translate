@@ -627,6 +627,10 @@ export default {
       save_failed: "Laskutustietojen muutoksia ei voitu tallentaa.",
       retry_save: "Yritä tallentaa uudelleen",
     },
+    removed_items: {
+      title: "Ei sisälly tähän tilaukseen",
+      hint: "Voit silti ostaa muut ostoskorisi tuotteet. Jos sijaintisi tai osoitteesi on väärin, korjaa se, niin tuote palaa ostoskoriin.",
+    },
 
     no_billing_title: "Ei laskutusta",
     no_billing_desc: "Jätä laskutusosoite tyhjäksi.",

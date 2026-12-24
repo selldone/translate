@@ -627,6 +627,10 @@ export default {
       save_failed: "請求先情報の変更を保存できませんでした。",
       retry_save: "もう一度保存",
     },
+    removed_items: {
+      title: "この注文に含まれない商品",
+      hint: "カート内のほかの商品は引き続き購入できます。地域または住所が間違っている場合は、修正すると商品がカートに戻ります。",
+    },
 
     no_billing_title: "課金なし",
     no_billing_desc: "請求先住所は空のままにしておきます。",

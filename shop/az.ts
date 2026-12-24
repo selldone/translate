@@ -627,6 +627,10 @@ export default {
       save_failed: "Faktura dəyişiklikləriniz yadda saxlanılmadı.",
       retry_save: "Yenidən saxla",
     },
+    removed_items: {
+      title: "Bu sifarişə daxil deyil",
+      hint: "Səbətinizdəki qalan məhsulları yenə də ala bilərsiniz. Məkanınız və ya ünvanınız səhvdirsə, onu düzəldin və məhsul səbətə qayıdacaq.",
+    },
 
     no_billing_title: "Faktura yoxdur",
     no_billing_desc: "Faktura ünvanını boş buraxın.",

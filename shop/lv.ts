@@ -627,6 +627,10 @@ export default {
       save_failed: "Neizdevās saglabāt norēķinu informācijas izmaiņas.",
       retry_save: "Mēģināt saglabāt vēlreiz",
     },
+    removed_items: {
+      title: "Nav iekļauts šajā pasūtījumā",
+      hint: "Pārējās groza preces joprojām varat iegādāties. Ja jūsu atrašanās vieta vai adrese ir nepareiza, izlabojiet to, un prece atgriezīsies grozā.",
+    },
 
     no_billing_title: "Nav norēķinu",
     no_billing_desc: "Atstājiet norēķinu adresi tukšu.",

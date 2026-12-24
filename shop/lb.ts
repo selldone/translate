@@ -627,6 +627,10 @@ export default {
       save_failed: "Är Rechnungsännerunge konnten net gespäichert ginn.",
       retry_save: "Nach eng Kéier späicheren",
     },
+    removed_items: {
+      title: "Net an dëser Bestellung abegraff",
+      hint: "Dir kënnt de Rescht vun Ärem Kuerf ëmmer nach kafen. Wann Är Plaz oder Adress net stëmmt, korrigéiert se, an den Artikel kënnt zréck an de Kuerf.",
+    },
 
     no_billing_title: "Keng Rechnung",
     no_billing_desc: "Loosst d'Rechnungsadress eidel.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Jou faktuurveranderinge kon nie gestoor word nie.",
       retry_save: "Probeer weer stoor",
     },
+    removed_items: {
+      title: "Nie by hierdie bestelling ingesluit nie",
+      hint: "Jy kan steeds die res van jou mandjie koop. As jou ligging of adres verkeerd is, maak dit reg en die artikel kom terug in jou mandjie.",
+    },
 
     no_billing_title: "Geen faktuur nie",
     no_billing_desc: "Laat faktuuradres leeg.",

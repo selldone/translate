@@ -627,6 +627,10 @@ export default {
       save_failed: "Dine ændringer af faktureringsoplysningerne kunne ikke gemmes.",
       retry_save: "Prøv at gemme igen",
     },
+    removed_items: {
+      title: "Ikke med i denne ordre",
+      hint: "Du kan stadig købe resten af din kurv. Hvis din placering eller adresse er forkert, kan du rette den, så kommer varen tilbage i kurven.",
+    },
 
     no_billing_title: "Ingen fakturering",
     no_billing_desc: "Lad faktureringsadressen være tom.",

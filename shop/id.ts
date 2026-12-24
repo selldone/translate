@@ -627,6 +627,10 @@ export default {
       save_failed: "Perubahan penagihan Anda tidak dapat disimpan.",
       retry_save: "Coba simpan lagi",
     },
+    removed_items: {
+      title: "Tidak termasuk dalam pesanan ini",
+      hint: "Anda tetap bisa membeli barang lain di keranjang. Jika lokasi atau alamat Anda salah, perbaiki dan barang tersebut akan kembali ke keranjang.",
+    },
 
     no_billing_title: "Tidak ada penagihan",
     no_billing_desc: "Kosongkan alamat penagihan.",

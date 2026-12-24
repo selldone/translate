@@ -627,6 +627,10 @@ export default {
       save_failed: "Teie arveldusandmete muudatusi ei õnnestunud salvestada.",
       retry_save: "Proovi uuesti salvestada",
     },
+    removed_items: {
+      title: "Ei sisaldu selles tellimuses",
+      hint: "Ülejäänud ostukorvi saate ikkagi osta. Kui teie asukoht või aadress on vale, parandage see ja toode ilmub ostukorvi tagasi.",
+    },
 
     no_billing_title: "Ei mingit arveldust",
     no_billing_desc: "Jätke arveldusaadress tühjaks.",

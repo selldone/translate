@@ -627,6 +627,10 @@ export default {
       save_failed: "Vos modifications de facturation n’ont pas pu être enregistrées.",
       retry_save: "Réessayer l’enregistrement",
     },
+    removed_items: {
+      title: "Non inclus dans cette commande",
+      hint: "Vous pouvez toujours acheter le reste de votre panier. Si votre emplacement ou votre adresse comporte une erreur, corrigez-la et l’article reviendra dans votre panier.",
+    },
 
     no_billing_title: "Pas de facturation",
     no_billing_desc: "Laissez l'adresse de facturation vide.",

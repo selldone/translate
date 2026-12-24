@@ -627,6 +627,10 @@ export default {
       save_failed: "Nepavyko išsaugoti atsiskaitymo duomenų pakeitimų.",
       retry_save: "Bandyti išsaugoti dar kartą",
     },
+    removed_items: {
+      title: "Neįtraukta į šį užsakymą",
+      hint: "Likusias krepšelio prekes vis tiek galite įsigyti. Jei jūsų vieta arba adresas neteisingi, pataisykite juos ir prekė grįš į krepšelį.",
+    },
 
     no_billing_title: "Jokio atsiskaitymo",
     no_billing_desc: "Atsiskaitymo adresą palikite tuščią.",

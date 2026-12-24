@@ -627,6 +627,10 @@ export default {
       save_failed: "Shanduko dzako dzebhiri hadzina kukwanisa kuchengetwa.",
       retry_save: "Edza kuchengeta zvakare",
     },
+    removed_items: {
+      title: "Hazvisi muodha iyi",
+      hint: "Uchiri kugona kutenga zvimwe zvinhu zviri mungoro yako. Kana nzvimbo yako kana kero yako isina kururama, igadzirise, chinhu chacho chodzoka mungoro yako.",
+    },
 
     no_billing_title: "Hapana kubhadhara",
     no_billing_desc: "Siya kero yekubhadhara isina chinhu.",

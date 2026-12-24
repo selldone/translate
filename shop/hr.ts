@@ -627,6 +627,10 @@ export default {
       save_failed: "Promjene podataka za račun nije moguće spremiti.",
       retry_save: "Ponovno pokušaj spremiti",
     },
+    removed_items: {
+      title: "Nije uključeno u ovu narudžbu",
+      hint: "I dalje možete kupiti ostatak košarice. Ako su vaša lokacija ili adresa pogrešne, ispravite ih i artikl će se vratiti u košaricu.",
+    },
 
     no_billing_title: "Nema naplate",
     no_billing_desc: "Ostavite adresu za naplatu praznu.",

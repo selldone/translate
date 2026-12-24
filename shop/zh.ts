@@ -627,6 +627,10 @@ export default {
       save_failed: "无法保存您的账单信息更改。",
       retry_save: "重新保存",
     },
+    removed_items: {
+      title: "未包含在此订单中",
+      hint: "您仍可购买购物车中的其他商品。如果您的位置或地址有误，请更正，该商品就会回到购物车。",
+    },
 
     no_billing_title: "无需账单",
     no_billing_desc: "将账单地址留空。",

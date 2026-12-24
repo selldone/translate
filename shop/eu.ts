@@ -627,6 +627,10 @@ export default {
       save_failed: "Ezin izan dira fakturazio-aldaketak gorde.",
       retry_save: "Saiatu berriro gordetzen",
     },
+    removed_items: {
+      title: "Ez dago eskaera honetan sartuta",
+      hint: "Saskiko gainerako artikuluak eros ditzakezu oraindik. Zure kokapena edo helbidea okerra bada, zuzendu eta artikulua saskira itzuliko da.",
+    },
 
     no_billing_title: "Fakturaziorik ez",
     no_billing_desc: "Utzi fakturazio helbidea hutsik.",

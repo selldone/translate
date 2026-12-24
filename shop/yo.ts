@@ -627,6 +627,10 @@ export default {
       save_failed: "A ko le fi awọn ayipada ìdíyelé rẹ pamọ.",
       retry_save: "Gbiyanju fifipamọ lẹẹkansi",
     },
+    removed_items: {
+      title: "Ko si ninu aṣẹ yii",
+      hint: "O ṣi le ra awọn nkan to ku ninu agbọn rẹ. Ti ipo tabi adirẹsi rẹ ko ba tọ, ṣe atunṣe rẹ, nkan naa yoo si pada si agbọn rẹ.",
+    },
 
     no_billing_title: "Ko si ìdíyelé",
     no_billing_desc: "Fi adirẹsi ìdíyelé silẹ ofo.",

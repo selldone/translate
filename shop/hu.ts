@@ -627,6 +627,10 @@ export default {
       save_failed: "A számlázási módosításokat nem sikerült menteni.",
       retry_save: "Mentés újra",
     },
+    removed_items: {
+      title: "Nem része ennek a rendelésnek",
+      hint: "A kosarában lévő többi terméket továbbra is megvásárolhatja. Ha a megadott hely vagy cím hibás, javítsa ki, és a termék visszakerül a kosárba.",
+    },
 
     no_billing_title: "Nincs számlázás",
     no_billing_desc: "Hagyja üresen a számlázási címet.",

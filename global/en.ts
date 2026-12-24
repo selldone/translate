@@ -1202,7 +1202,7 @@ export default {
   },
 
   placeholders: {
-    name: "Jone Cox",
+    name: "John Cox",
     email: "your-mail{'@'}mail.com",
     phone: "+1 000 0000",
     language: "Select language..",

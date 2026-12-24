@@ -627,6 +627,10 @@ export default {
       save_failed: "Không thể lưu các thay đổi thông tin xuất hóa đơn.",
       retry_save: "Thử lưu lại",
     },
+    removed_items: {
+      title: "Không có trong đơn hàng này",
+      hint: "Bạn vẫn có thể mua các sản phẩm còn lại trong giỏ hàng. Nếu vị trí hoặc địa chỉ của bạn chưa đúng, hãy sửa lại và sản phẩm sẽ trở lại giỏ hàng.",
+    },
 
     no_billing_title: "không thanh toán",
     no_billing_desc: "Để trống địa chỉ thanh toán.",

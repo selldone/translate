@@ -627,6 +627,10 @@ export default {
       save_failed: "無法儲存您的帳單資訊變更。",
       retry_save: "重新儲存",
     },
+    removed_items: {
+      title: "未包含在此訂單中",
+      hint: "您仍可購買購物車中的其他商品。如果您的位置或地址有誤，請更正，該商品就會回到購物車。",
+    },
 
     no_billing_title: "無計費",
     no_billing_desc: "將賬單地址留空。",

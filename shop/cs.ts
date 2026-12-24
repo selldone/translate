@@ -627,6 +627,10 @@ export default {
       save_failed: "Změny fakturačních údajů se nepodařilo uložit.",
       retry_save: "Zkusit uložit znovu",
     },
+    removed_items: {
+      title: "Není součástí této objednávky",
+      hint: "Zbytek košíku si můžete i tak koupit. Pokud máte špatně zadané místo nebo adresu, opravte je a položka se vrátí do košíku.",
+    },
 
     no_billing_title: "Žádné účtování",
     no_billing_desc: "Fakturační adresu ponechte prázdnou.",

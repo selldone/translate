@@ -1095,7 +1095,7 @@ export default {
     "RequireCapture": "Memerlukan penangkapan",
   },
   "placeholders": {
-    "name": "Jone Cox",
+    "name": "John Cox",
     "email": "email-anda{'@'}mail.com",
     "phone": "+1 000 0000",
     "language": "Pilih bahasa..",

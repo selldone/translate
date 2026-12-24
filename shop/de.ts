@@ -627,6 +627,10 @@ export default {
       save_failed: "Ihre Rechnungsänderungen konnten nicht gespeichert werden.",
       retry_save: "Erneut speichern",
     },
+    removed_items: {
+      title: "Nicht in dieser Bestellung enthalten",
+      hint: "Sie können den Rest Ihres Warenkorbs weiterhin kaufen. Wenn Ihr Standort oder Ihre Adresse nicht stimmt, korrigieren Sie die Angabe, und der Artikel erscheint wieder im Warenkorb.",
+    },
 
     no_billing_title: "Keine Rechnung",
     no_billing_desc: "Rechnungsadresse leer lassen.",

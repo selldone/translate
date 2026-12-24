@@ -627,6 +627,10 @@ export default {
       save_failed: "Endringene i fakturaopplysningene kunne ikke lagres.",
       retry_save: "Prøv å lagre igjen",
     },
+    removed_items: {
+      title: "Ikke med i denne bestillingen",
+      hint: "Du kan fortsatt kjøpe resten av handlekurven. Hvis plasseringen eller adressen din er feil, kan du rette den, så kommer varen tilbake i handlekurven.",
+    },
 
     no_billing_title: "Ingen fakturering",
     no_billing_desc: "La faktureringsadressen stå tom.",

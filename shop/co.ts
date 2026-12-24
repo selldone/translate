@@ -627,6 +627,10 @@ export default {
       save_failed: "Ùn hè statu pussibule di salvà i vostri cambiamenti di fatturazione.",
       retry_save: "Pruvà torna à salvà",
     },
+    removed_items: {
+      title: "Micca inclusu in st'ordine",
+      hint: "Pudete sempre cumprà u restu di u vostru carrettu. Sè u vostru locu o u vostru indirizzu hè sbagliatu, currigitelu è l'articulu tornerà in u carrettu.",
+    },
 
     no_billing_title: "Nisuna fattura",
     no_billing_desc: "Lasciate l'indirizzu di fatturazione viotu.",

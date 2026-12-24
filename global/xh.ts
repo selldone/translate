@@ -1095,7 +1095,7 @@ export default {
     "RequireCapture": "Require Capture",
   },
   "placeholders": {
-    "name": "UJone Cox",
+    "name": "UJohn Cox",
     "email": "your-mail{'@'}mail.com",
     "phone": "+1 000 0000",
     "language": "Khetha ulwimi..",

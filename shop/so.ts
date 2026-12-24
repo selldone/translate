@@ -627,6 +627,10 @@ export default {
       save_failed: "Isbeddelada biilkaaga lama kaydin karin.",
       retry_save: "Isku day kaydinta mar kale",
     },
+    removed_items: {
+      title: "Kuma jirto dalabkan",
+      hint: "Weli waad iibsan kartaa alaabta kale ee gaarigaaga ku jirta. Haddii goobtaada ama cinwaankaagu khaldan yahay, sax, alaabtuna waxay ku soo noqon doontaa gaarigaaga.",
+    },
 
     no_billing_title: "Wax biil ah ma jiro",
     no_billing_desc: "Ciwaanka qaansheegadka ka dhig faaruq.",

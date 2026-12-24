@@ -627,6 +627,10 @@ export default {
       save_failed: "Impossibile salvare le modifiche alla fatturazione.",
       retry_save: "Riprova a salvare",
     },
+    removed_items: {
+      title: "Non incluso in questo ordine",
+      hint: "Puoi comunque acquistare il resto del carrello. Se la tua località o il tuo indirizzo non è corretto, correggilo e l'articolo tornerà nel carrello.",
+    },
 
     no_billing_title: "Nessuna fatturazione",
     no_billing_desc: "Lascia vuoto l'indirizzo di fatturazione.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Níorbh fhéidir d’athruithe billeála a shábháil.",
       retry_save: "Bain triail eile as an sábháil",
     },
+    removed_items: {
+      title: "Nach bhfuil san áireamh san ordú seo",
+      hint: "Is féidir leat an chuid eile de do chairt a cheannach fós. Má tá do shuíomh nó do sheoladh mícheart, ceartaigh é agus fillfidh an mhír ar do chairt.",
+    },
 
     no_billing_title: "Gan aon bhilleáil",
     no_billing_desc: "Fág an seoladh billeála folamh.",

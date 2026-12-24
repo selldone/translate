@@ -627,6 +627,10 @@ export default {
       save_failed: "Il-bidliet fil-fatturazzjoni ma setgħux jiġu salvati.",
       retry_save: "Erġa' pprova ssalva",
     },
+    removed_items: {
+      title: "Mhux inkluż f’din l-ordni",
+      hint: "Xorta tista’ tixtri l-bqija tal-karrettun tiegħek. Jekk il-post jew l-indirizz tiegħek huwa ħażin, ikkoreġih u l-oġġett jerġa’ jidħol fil-karrettun.",
+    },
 
     no_billing_title: "Ebda kontijiet",
     no_billing_desc: "Ħalli l-indirizz tal-kontijiet vojt.",

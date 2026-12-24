@@ -627,6 +627,10 @@ export default {
       save_failed: "Owahan tagihan sampeyan ora bisa disimpen.",
       retry_save: "Coba nyimpen maneh",
     },
+    removed_items: {
+      title: "Ora kalebu ing pesenan iki",
+      hint: "Sampeyan isih bisa tuku barang liyane ing kranjang. Yen lokasi utawa alamat sampeyan salah, benerna, banjur barange bakal bali menyang kranjang.",
+    },
 
     no_billing_title: "Ora ana tagihan",
     no_billing_desc: "Ninggalake alamat tagihan kosong.",

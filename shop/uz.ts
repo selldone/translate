@@ -627,6 +627,10 @@ export default {
       save_failed: "Hisob-kitob ma'lumotlaridagi o'zgarishlarni saqlab bo'lmadi.",
       retry_save: "Qayta saqlash",
     },
+    removed_items: {
+      title: "Bu buyurtmaga kiritilmagan",
+      hint: "Savatingizdagi qolgan mahsulotlarni baribir xarid qilishingiz mumkin. Joylashuvingiz yoki manzilingiz noto'g'ri bo'lsa, uni to'g'rilang va mahsulot savatga qaytadi.",
+    },
 
     no_billing_title: "To‘lov yo‘q",
     no_billing_desc: "Hisob-kitob manzilini bo'sh qoldiring.",

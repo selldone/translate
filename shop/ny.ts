@@ -627,6 +627,10 @@ export default {
       save_failed: "Zosintha zanu zolipirira sizinasungidwe.",
       retry_save: "Yesaninso kusunga",
     },
+    removed_items: {
+      title: "Sizinaphatikizidwe mu oda iyi",
+      hint: "Mutha kugulabe zinthu zina zomwe zili mu ngolo yanu. Ngati malo anu kapena adilesi yanu ndi yolakwika, konzani ndipo chinthucho chidzabwerera mu ngolo yanu.",
+    },
 
     no_billing_title: "Palibe malipiro",
     no_billing_desc: "Siyani adilesi yolipirira yopanda kanthu.",

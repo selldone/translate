@@ -627,6 +627,10 @@ export default {
       save_failed: "Non se puideron gardar os cambios de facturación.",
       retry_save: "Tentar gardar de novo",
     },
+    removed_items: {
+      title: "Non incluído neste pedido",
+      hint: "Aínda podes mercar o resto do teu carriño. Se a túa localización ou o teu enderezo son incorrectos, corríxeos e o artigo volverá ao carriño.",
+    },
 
     no_billing_title: "Sen facturación",
     no_billing_desc: "Deixa o enderezo de facturación baleiro.",

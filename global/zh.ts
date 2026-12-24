@@ -1094,7 +1094,7 @@ export default {
     "RequireCapture": "需要捕获",
   },
   "placeholders": {
-    "name": "Jone Cox",
+    "name": "John Cox",
     "email": "your-mail{'@'}mail.com",
     "phone": "+1 000 0000",
     "language": "选择语言..",

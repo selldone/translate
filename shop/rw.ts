@@ -627,6 +627,10 @@ export default {
       save_failed: "Impinduka z'amakuru yo kwishyuza ntizashoboye kubikwa.",
       retry_save: "Ongera ugerageze kubika",
     },
+    removed_items: {
+      title: "Ntibiri muri iri tumiza",
+      hint: "Uracyashobora kugura ibindi bisigaye mu igare ryawe. Niba aho uherereye cyangwa aderesi yawe atari byo, bikosore maze icyo kintu kigaruke mu igare.",
+    },
 
     no_billing_title: "Nta fagitire",
     no_billing_desc: "Kureka aderesi yubusa.",

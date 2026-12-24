@@ -627,6 +627,10 @@ export default {
       save_failed: "Jo faktuerwizigingen koene net bewarre wurde.",
       retry_save: "Nochris bewarje",
     },
+    removed_items: {
+      title: "Net opnommen yn dizze bestelling",
+      hint: "Jo kinne de rest fan jo winkelwein noch gewoan keapje. As jo lokaasje of adres net kloppet, ferbetterje it dan en it artikel komt werom yn jo winkelwein.",
+    },
 
     no_billing_title: "Gjin fakturearring",
     no_billing_desc: "Lit faktueradres leech.",

@@ -627,6 +627,10 @@ export default {
       save_failed: "Izinguquko zakho zokukhokhisa azikwazanga ukulondolozwa.",
       retry_save: "Zama ukulondoloza futhi",
     },
+    removed_items: {
+      title: "Akufakiwe kuleli oda",
+      hint: "Usengakwazi ukuthenga okunye okusenqoleni yakho. Uma indawo yakho noma ikheli lakho kungalungile, kulungise bese into ibuyela enqoleni yakho.",
+    },
 
     no_billing_title: "Akukho nkokhelo",
     no_billing_desc: "Shiya ikheli lokukhokha lingenalutho.",

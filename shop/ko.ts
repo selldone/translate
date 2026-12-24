@@ -627,6 +627,10 @@ export default {
       save_failed: "청구 정보 변경 사항을 저장하지 못했습니다.",
       retry_save: "다시 저장",
     },
+    removed_items: {
+      title: "이 주문에 포함되지 않은 상품",
+      hint: "장바구니의 나머지 상품은 그대로 구매할 수 있습니다. 위치나 주소가 잘못되었다면 수정하세요. 그러면 상품이 장바구니에 다시 담깁니다.",
+    },
 
     no_billing_title: "청구 없음",
     no_billing_desc: "청구 주소를 비워 둡니다.",

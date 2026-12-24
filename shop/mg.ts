@@ -627,6 +627,10 @@ export default {
       save_failed: "Tsy voatahiry ny fanovana nataonao tamin'ny faktiora.",
       retry_save: "Andramo indray ny fitahirizana",
     },
+    removed_items: {
+      title: "Tsy tafiditra ao anatin'ity kaomandy ity",
+      hint: "Mbola azonao vidina ny entana hafa ao amin'ny haronao. Raha diso ny toerana misy anao na ny adiresinao, dia ahitsio izany ary hiverina ao amin'ny harona ilay entana.",
+    },
 
     no_billing_title: "Tsy misy faktiora",
     no_billing_desc: "Avelao ho foana ny adiresy faktiora.",

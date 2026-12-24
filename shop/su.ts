@@ -627,6 +627,10 @@ export default {
       save_failed: "Parobahan tagihan anjeun teu tiasa disimpen.",
       retry_save: "Cobian nyimpen deui",
     },
+    removed_items: {
+      title: "Teu kalebet dina pesenan ieu",
+      hint: "Anjeun masih tiasa mésér barang sanésna dina karanjang. Upami lokasi atanapi alamat anjeun lepat, mangga lereskeun, barangna bakal balik deui kana karanjang.",
+    },
 
     no_billing_title: "Taya tagihan",
     no_billing_desc: "Ninggalkeun alamat tagihan kosong.",

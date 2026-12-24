@@ -627,6 +627,10 @@ export default {
       save_failed: "Nie udało się zapisać zmian w danych rozliczeniowych.",
       retry_save: "Zapisz ponownie",
     },
+    removed_items: {
+      title: "Nieuwzględnione w tym zamówieniu",
+      hint: "Nadal możesz kupić pozostałe produkty z koszyka. Jeśli Twoja lokalizacja lub adres są nieprawidłowe, popraw je, a produkt wróci do koszyka.",
+    },
 
     no_billing_title: "Brak rozliczeń",
     no_billing_desc: "Pozostaw adres rozliczeniowy pusty.",
