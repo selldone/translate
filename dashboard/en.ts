@@ -15150,6 +15150,31 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     },
     denied: "No access to orders in this store",
     denied_hint: "Ask the store owner for the Orders permission.",
+    install: {
+      title: "Your orders, in your hand",
+      text: "Get the Selldone app. After that, one press on this button opens {code} there.",
+      hand: "Open an order in your hand with one tap",
+      wrist: "Tick off items on your wrist while you pack",
+      screen: "See the order on the big screen in the packing room",
+      title_next: "Your store, in your pocket",
+      text_next:
+        "Get the Selldone app. With the next update, this button also opens {code} on your device.",
+      notify: "Know about a new order the moment it arrives",
+      orders: "Move orders forward from anywhere",
+      stock: "Check your stock right at the shelf",
+      next: "Coming with the next update",
+      phone: "Phone",
+      tablet: "Tablet",
+      comma: ", ",
+      scan: "QR code for {store}",
+      get: "Get Selldone on {store}",
+      have: "Already have the app? Update it, open it once and sign in with this same account. Your device then appears here.",
+      have_next:
+        "Already have the app? Keep it up to date. After the next update, your device appears here by itself.",
+      found: "You are connected",
+      found_text: "Show {code} on your device now.",
+      show: "Show {code}",
+    },
   },
   /** {@see BPageOrderPhysical} **/
   /** {@see BPageOrderVirtual} **/
