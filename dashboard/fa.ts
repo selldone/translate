@@ -36842,7 +36842,6 @@ APIها را از مستندات سلدان در https://selldone.com/documents 
     title: "فرم سفارش",
     subtitle: "اطلاعات ارسال‌شده برای هر محصول را بررسی کنید.",
     read_only: "فقط خواندنی",
-    order_label: "سفارش",
     quantity: "تعداد",
     product: "محصول",
     product_details: "مشخصات محصول",

@@ -36644,7 +36644,6 @@ Show a working preview and prepare a static Cloudflare deployment following the 
     title: "Order form",
     subtitle: "Review the information supplied with each product.",
     read_only: "Read only",
-    order_label: "Order",
     quantity: "Quantity",
     product: "Product",
     product_details: "Product details",
