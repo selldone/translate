@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scanați fișierele descărcate cu antivirusul înainte de a le deschide.",
+      count: "{count} fișier | Fișiere: {count}",
+      contact: "Contactați magazinul",
+      paused: "Descărcările sunt întrerupte.",
+      paused_until: "Descărcările sunt întrerupte până la {date}.",
+      paused_note: "Fișierul dvs. este în siguranță, iar comanda rămâne în contul dvs. Contactați magazinul.",
+      paused_until_note: "Descărcările magazinului s-au epuizat deocamdată. Fișierul dvs. este în siguranță, iar comanda rămâne în contul dvs. Contactați magazinul dacă aveți nevoie de un fișier mai devreme.",
+      paused_list_note: "Contactați magazinul dacă aveți nevoie de un fișier mai devreme.",
+      gone: "Acest fișier nu mai este disponibil.",
+      gone_note: "Contactați magazinul. Comanda și chitanța rămân în contul dvs.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

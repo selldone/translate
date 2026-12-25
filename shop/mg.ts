@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Zahao amin'ny antivirus-nao ireo rakitra nalainao alohan'ny hanokafanao azy.",
+      count: "rakitra {count} | rakitra {count}",
+      contact: "Mifandraisa amin’ny fivarotana",
+      paused: "Naato ny fisintonana.",
+      paused_until: "Naato hatramin’ny {date} ny fisintonana.",
+      paused_note: "Voatahiry tsara ny rakitrao ary mijanona ao amin’ny kaontinao ny kaomandinao. Mifandraisa amin’ny fivarotana.",
+      paused_until_note: "Lany aloha ny fisintonana azon’ny fivarotana ampiasaina. Voatahiry tsara ny rakitrao ary mijanona ao amin’ny kaontinao ny kaomandinao. Mifandraisa amin’ny fivarotana raha mila rakitra haingana kokoa ianao.",
+      paused_list_note: "Mifandraisa amin’ny fivarotana raha mila rakitra haingana kokoa ianao.",
+      gone: "Tsy misy intsony ity rakitra ity.",
+      gone_note: "Mifandraisa amin’ny fivarotana. Mijanona ao amin’ny kaontinao ny kaomandinao sy ny rosiany.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

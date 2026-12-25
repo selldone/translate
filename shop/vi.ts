@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Hãy quét các tệp đã tải xuống bằng phần mềm diệt virus trước khi mở.",
+      count: "{count} tệp | {count} tệp",
+      contact: "Liên hệ cửa hàng",
+      paused: "Lượt tải xuống đang tạm dừng.",
+      paused_until: "Lượt tải xuống tạm dừng đến {date}.",
+      paused_note: "Tệp của bạn vẫn an toàn và đơn hàng vẫn ở trong tài khoản của bạn. Hãy liên hệ cửa hàng.",
+      paused_until_note: "Cửa hàng hiện đã dùng hết lượt tải xuống. Tệp của bạn vẫn an toàn và đơn hàng vẫn ở trong tài khoản của bạn. Hãy liên hệ cửa hàng nếu bạn cần tệp sớm hơn.",
+      paused_list_note: "Hãy liên hệ cửa hàng nếu bạn cần tệp sớm hơn.",
+      gone: "Tệp này không còn nữa.",
+      gone_note: "Hãy liên hệ cửa hàng. Đơn hàng và biên nhận vẫn ở trong tài khoản của bạn.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

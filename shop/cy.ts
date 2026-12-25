@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Sganiwch ffeiliau a lawrlwythwyd gyda'ch meddalwedd gwrthfeirws cyn eu hagor.",
+      count: "{count} ffeil | {count} ffeil",
+      contact: "Cysylltu â’r siop",
+      paused: "Mae lawrlwythiadau wedi’u hoedi.",
+      paused_until: "Mae lawrlwythiadau wedi’u hoedi tan {date}.",
+      paused_note: "Mae eich ffeil yn ddiogel ac mae eich archeb yn aros yn eich cyfrif. Cysylltwch â’r siop.",
+      paused_until_note: "Mae lawrlwythiadau’r siop wedi dod i ben am y tro. Mae eich ffeil yn ddiogel ac mae eich archeb yn aros yn eich cyfrif. Cysylltwch â’r siop os oes angen ffeil arnoch yn gynt.",
+      paused_list_note: "Cysylltwch â’r siop os oes angen ffeil arnoch yn gynt.",
+      gone: "Nid yw’r ffeil hon ar gael mwyach.",
+      gone_note: "Cysylltwch â’r siop. Mae eich archeb a’i derbynneb yn aros yn eich cyfrif.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

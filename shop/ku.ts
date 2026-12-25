@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Pelên daxistî berî vekirinê bi antîvîrûsa xwe kontrol bikin.",
+      count: "{count} pel | {count} pel",
+      contact: "Bi dikanê re têkilî daynin",
+      paused: "Daxistin hatine rawestandin.",
+      paused_until: "Daxistin heta {date} hatine rawestandin.",
+      paused_note: "Pela we ewle ye û siparîşa we di hesabê we de dimîne. Bi dikanê re têkilî daynin.",
+      paused_until_note: "Mafê daxistinê yê dikanê ji bo niha qediyaye. Pela we ewle ye û siparîşa we di hesabê we de dimîne. Heke pel ji we re zûtir lazim be, bi dikanê re têkilî daynin.",
+      paused_list_note: "Heke pel ji we re zûtir lazim be, bi dikanê re têkilî daynin.",
+      gone: "Ev pel êdî ne berdest e.",
+      gone_note: "Bi dikanê re têkilî daynin. Siparîş û meqbûza wê di hesabê we de dimînin.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Ýüklenen faýllary açmazdan öň antiwirus bilen barlaň.",
+      count: "{count} faýl | {count} faýl",
+      contact: "Dükan bilen habarlaşmak",
+      paused: "Ýükläp almak wagtlaýyn duruzyldy.",
+      paused_until: "Ýükläp almak {date} senesine çenli duruzyldy.",
+      paused_note: "Faýlyňyz howpsuz we sargydyňyz hasabyňyzda galýar. Dükan bilen habarlaşyň.",
+      paused_until_note: "Dükanyň ýükläp almak çägi häzirlikçe gutardy. Faýlyňyz howpsuz we sargydyňyz hasabyňyzda galýar. Faýl size has ir gerek bolsa, dükan bilen habarlaşyň.",
+      paused_list_note: "Faýl size has ir gerek bolsa, dükan bilen habarlaşyň.",
+      gone: "Bu faýl indi elýeterli däl.",
+      gone_note: "Dükan bilen habarlaşyň. Sargydyňyz we onuň kwitansiýasy hasabyňyzda galýar.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

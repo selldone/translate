@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Przed otwarciem pobranych plików przeskanuj je programem antywirusowym.",
+      count: "Pliki: {count} | Pliki: {count}",
+      contact: "Skontaktuj się ze sklepem",
+      paused: "Pobieranie jest wstrzymane.",
+      paused_until: "Pobieranie jest wstrzymane do {date}.",
+      paused_note: "Twój plik jest bezpieczny, a zamówienie pozostaje na Twoim koncie. Skontaktuj się ze sklepem.",
+      paused_until_note: "Limit pobrań sklepu został na razie wykorzystany. Twój plik jest bezpieczny, a zamówienie pozostaje na Twoim koncie. Skontaktuj się ze sklepem, jeśli potrzebujesz pliku wcześniej.",
+      paused_list_note: "Skontaktuj się ze sklepem, jeśli potrzebujesz pliku wcześniej.",
+      gone: "Ten plik nie jest już dostępny.",
+      gone_note: "Skontaktuj się ze sklepem. Zamówienie i potwierdzenie zakupu pozostają na Twoim koncie.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

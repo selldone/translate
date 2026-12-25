@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Kontrollige allalaaditud faile enne avamist viirusetõrjega.",
+      count: "{count} fail | {count} faili",
+      contact: "Võtke poega ühendust",
+      paused: "Allalaadimised on peatatud.",
+      paused_until: "Allalaadimised on peatatud kuni {date}.",
+      paused_note: "Teie fail on alles ja tellimus jääb teie kontole. Võtke ühendust poega.",
+      paused_until_note: "Poe allalaadimiste maht on praeguseks täis. Teie fail on alles ja tellimus jääb teie kontole. Kui vajate faili varem, võtke ühendust poega.",
+      paused_list_note: "Kui vajate faili varem, võtke ühendust poega.",
+      gone: "See fail pole enam saadaval.",
+      gone_note: "Võtke ühendust poega. Teie tellimus ja selle kviitung jäävad teie kontole.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

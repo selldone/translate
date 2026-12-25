@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Prüfen Sie heruntergeladene Dateien mit Ihrem Virenschutz, bevor Sie sie öffnen.",
+      count: "{count} Datei | {count} Dateien",
+      contact: "Shop kontaktieren",
+      paused: "Downloads sind pausiert.",
+      paused_until: "Downloads sind bis {date} pausiert.",
+      paused_note: "Ihre Datei ist sicher und Ihre Bestellung bleibt in Ihrem Konto. Kontaktieren Sie den Shop.",
+      paused_until_note: "Die Downloads des Shops sind vorerst aufgebraucht. Ihre Datei ist sicher und Ihre Bestellung bleibt in Ihrem Konto. Kontaktieren Sie den Shop, wenn Sie eine Datei früher brauchen.",
+      paused_list_note: "Kontaktieren Sie den Shop, wenn Sie eine Datei früher brauchen.",
+      gone: "Diese Datei ist nicht mehr verfügbar.",
+      gone_note: "Kontaktieren Sie den Shop. Ihre Bestellung und der Beleg bleiben in Ihrem Konto.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

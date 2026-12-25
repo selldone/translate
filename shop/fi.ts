@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Tarkista ladatut tiedostot virustorjuntaohjelmalla ennen kuin avaat ne.",
+      count: "{count} tiedosto | {count} tiedostoa",
+      contact: "Ota yhteyttä kauppaan",
+      paused: "Lataukset ovat tauolla.",
+      paused_until: "Lataukset ovat tauolla {date} asti.",
+      paused_note: "Tiedostosi on tallessa ja tilauksesi säilyy tililläsi. Ota yhteyttä kauppaan.",
+      paused_until_note: "Kaupan lataukset on toistaiseksi käytetty. Tiedostosi on tallessa ja tilauksesi säilyy tililläsi. Jos tarvitset tiedoston aiemmin, ota yhteyttä kauppaan.",
+      paused_list_note: "Jos tarvitset tiedoston aiemmin, ota yhteyttä kauppaan.",
+      gone: "Tämä tiedosto ei ole enää saatavilla.",
+      gone_note: "Ota yhteyttä kauppaan. Tilauksesi ja sen kuitti säilyvät tililläsi.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skandeer afgelaaide lêers met jou antivirus voordat jy dit oopmaak.",
+      count: "{count} lêer | {count} lêers",
+      contact: "Kontak die winkel",
+      paused: "Aflaaie is onderbreek.",
+      paused_until: "Aflaaie is onderbreek tot {date}.",
+      paused_note: "Jou lêer is veilig en jou bestelling bly in jou rekening. Kontak die winkel.",
+      paused_until_note: "Die winkel se aflaaie is vir eers opgebruik. Jou lêer is veilig en jou bestelling bly in jou rekening. Kontak die winkel as jy ’n lêer vroeër nodig het.",
+      paused_list_note: "Kontak die winkel as jy ’n lêer vroeër nodig het.",
+      gone: "Hierdie lêer is nie meer beskikbaar nie.",
+      gone_note: "Kontak die winkel. Jou bestelling en die kwitansie bly in jou rekening.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

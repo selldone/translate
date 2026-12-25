@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scan downloaded files with your antivirus before you open them.",
+      count: "{count} file | {count} files",
+      contact: "Contact the store",
+      paused: "Downloads are paused.",
+      paused_until: "Downloads are paused until {date}.",
+      paused_note: "Your file is safe and your order stays in your account. Contact the store.",
+      paused_until_note: "The store’s downloads are used up for now. Your file is safe and your order stays in your account. Contact the store if you need it sooner.",
+      paused_list_note: "Contact the store if you need a file sooner.",
+      gone: "This file is no longer available.",
+      gone_note: "Contact the store. Your order and its receipt stay in your account.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

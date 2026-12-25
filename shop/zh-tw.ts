@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "開啟下載的檔案前，請先用防毒軟體掃描。",
+      count: "{count} 個檔案 | {count} 個檔案",
+      contact: "聯絡商店",
+      paused: "下載已暫停。",
+      paused_until: "下載暫停至 {date}。",
+      paused_note: "您的檔案很安全，訂單會保留在您的帳戶中。請聯絡商店。",
+      paused_until_note: "商店目前的下載額度已用完。您的檔案很安全，訂單會保留在您的帳戶中。如需提早取得檔案，請聯絡商店。",
+      paused_list_note: "如需提早取得檔案，請聯絡商店。",
+      gone: "此檔案已無法使用。",
+      gone_note: "請聯絡商店。您的訂單和收據會保留在您的帳戶中。",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

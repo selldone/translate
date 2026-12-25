@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Verificate i schedarii scaricati cù u vostru antivirus nanzu d'apreli.",
+      count: "{count} schedariu | {count} schedarii",
+      contact: "Cuntattate u magazinu",
+      paused: "I scaricamenti sò in pausa.",
+      paused_until: "I scaricamenti sò in pausa finu à u {date}.",
+      paused_note: "U vostru schedariu hè sicuru è u vostru ordine ferma in u vostru contu. Cuntattate u magazinu.",
+      paused_until_note: "I scaricamenti di u magazinu sò esauriti per avà. U vostru schedariu hè sicuru è u vostru ordine ferma in u vostru contu. Cuntattate u magazinu s’è vo avete bisognu di un schedariu prima.",
+      paused_list_note: "Cuntattate u magazinu s’è vo avete bisognu di un schedariu prima.",
+      gone: "Stu schedariu ùn hè più dispunibule.",
+      gone_note: "Cuntattate u magazinu. U vostru ordine è a so ricevuta fermanu in u vostru contu.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

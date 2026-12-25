@@ -10068,7 +10068,7 @@ export default {
       },
       operations: {
         title: "Operaciones",
-        description: "Clientes, mensajerías y vendedores del marketplace.",
+        description: "Clientes, mensajerías, vendedores del marketplace y archivos subidos.",
       },
       orders_community: {
         title: "Pedidos y comunidad",
@@ -10107,6 +10107,8 @@ export default {
         "Los pedidos estándar, de Avocado y de Hyper consumen una unidad la primera vez que un pedido abierto pasa a Reservado o COD. Un pedido de Avocado creado por el vendedor que empieza como Reservado y un carrito de suscripción recién creado como Reservado consumen una unidad al crearse. Los reintentos y los cambios de estado posteriores no vuelven a contar, y la cancelación, la expiración o el reembolso no devuelven la unidad.",
       pos_order:
         "Un pedido de POS consume una unidad la primera vez que pasa de Abierto a Reservado o COD. Los reintentos y los cambios de estado posteriores no vuelven a contar, y la cancelación no devuelve la unidad.",
+      file:
+        "Se usa una unidad cada vez que se guarda un archivo nuevo para esta tienda, incluidas las imágenes importadas y las generadas con IA. Reemplazar una imagen guarda un archivo nuevo y normalmente usa una unidad. Las miniaturas y los archivos de los clientes no usan nada. Eliminar un archivo no devuelve su unidad durante el período de cuota actual. El espacio de almacenamiento de tu plan es un límite aparte.",
       unknown:
         "Esta cuota existe en el registro compartido, pero su regla de recuento no se ha documentado en esta versión del panel.",
     },
@@ -10209,6 +10211,11 @@ export default {
         title: "Vendedor",
         description:
           "Vendedores realmente nuevos creados manualmente, por importación o por solicitud de vendedor. Las filas de vendedores existentes no cuentan.",
+      },
+      File: {
+        title: "Archivo subido",
+        description:
+          "Imágenes, videos, modelos 3D y otros archivos nuevos subidos o importados para esta tienda. Los archivos de los clientes no cuentan.",
       },
     },
   },

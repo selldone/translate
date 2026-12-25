@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Verifique os arquivos baixados com seu antivírus antes de abri-los.",
+      count: "{count} arquivo | {count} arquivos",
+      contact: "Entrar em contato com a loja",
+      paused: "Os downloads estão pausados.",
+      paused_until: "Os downloads estão pausados até {date}.",
+      paused_note: "Seu arquivo está seguro e seu pedido continua na sua conta. Entre em contato com a loja.",
+      paused_until_note: "Os downloads da loja se esgotaram por enquanto. Seu arquivo está seguro e seu pedido continua na sua conta. Entre em contato com a loja se precisar de um arquivo antes.",
+      paused_list_note: "Entre em contato com a loja se precisar de um arquivo antes.",
+      gone: "Este arquivo não está mais disponível.",
+      gone_note: "Entre em contato com a loja. Seu pedido e o recibo continuam na sua conta.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

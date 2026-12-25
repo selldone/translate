@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skennja l-fajls imniżżla bl-antivirus tiegħek qabel ma tiftaħhom.",
+      count: "{count} fajl | Fajls: {count}",
+      contact: "Ikkuntattja lill-ħanut",
+      paused: "It-tniżżil huwa mwaqqaf għalissa.",
+      paused_until: "It-tniżżil huwa mwaqqaf sa {date}.",
+      paused_note: "Il-fajl tiegħek huwa sigur u l-ordni tibqa’ fil-kont tiegħek. Ikkuntattja lill-ħanut.",
+      paused_until_note: "It-tniżżil tal-ħanut spiċċa għalissa. Il-fajl tiegħek huwa sigur u l-ordni tibqa’ fil-kont tiegħek. Ikkuntattja lill-ħanut jekk għandek bżonn fajl qabel.",
+      paused_list_note: "Ikkuntattja lill-ħanut jekk għandek bżonn fajl qabel.",
+      gone: "Dan il-fajl m’għadux disponibbli.",
+      gone_note: "Ikkuntattja lill-ħanut. L-ordni tiegħek u l-irċevuta tagħha jibqgħu fil-kont tiegħek.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

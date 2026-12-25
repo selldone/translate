@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Megnyitás előtt ellenőrizze a letöltött fájlokat víruskeresővel.",
+      count: "{count} fájl | {count} fájl",
+      contact: "Kapcsolat a bolttal",
+      paused: "A letöltések szünetelnek.",
+      paused_until: "A letöltések szünetelnek eddig: {date}.",
+      paused_note: "A fájlja biztonságban van, a rendelése pedig a fiókjában marad. Vegye fel a kapcsolatot a bolttal.",
+      paused_until_note: "A bolt letöltési kerete egyelőre elfogyott. A fájlja biztonságban van, a rendelése pedig a fiókjában marad. Ha hamarabb van szüksége egy fájlra, vegye fel a kapcsolatot a bolttal.",
+      paused_list_note: "Ha hamarabb van szüksége egy fájlra, vegye fel a kapcsolatot a bolttal.",
+      gone: "Ez a fájl már nem érhető el.",
+      gone_note: "Vegye fel a kapcsolatot a bolttal. A rendelése és a nyugtája a fiókjában marad.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

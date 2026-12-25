@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Yuklab olingan fayllarni ochishdan oldin antivirus bilan tekshiring.",
+      count: "{count} ta fayl | {count} ta fayl",
+      contact: "Do'kon bilan bog'lanish",
+      paused: "Yuklab olish vaqtincha to'xtatilgan.",
+      paused_until: "Yuklab olish {date} kunigacha to'xtatilgan.",
+      paused_note: "Faylingiz xavfsiz, buyurtmangiz esa hisobingizda qoladi. Do'kon bilan bog'laning.",
+      paused_until_note: "Do'konning yuklab olish limiti hozircha tugagan. Faylingiz xavfsiz, buyurtmangiz esa hisobingizda qoladi. Fayl sizga ertaroq kerak bo'lsa, do'kon bilan bog'laning.",
+      paused_list_note: "Fayl sizga ertaroq kerak bo'lsa, do'kon bilan bog'laning.",
+      gone: "Bu fayl endi mavjud emas.",
+      gone_note: "Do'kon bilan bog'laning. Buyurtmangiz va uning kvitansiyasi hisobingizda qoladi.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skena amafayela alandiwe nge-antivirus yakho ngaphambi kokuwavula.",
+      count: "ifayela elingu-{count} | amafayela angu-{count}",
+      contact: "Xhumana nesitolo",
+      paused: "Ukulanda kumisiwe okwesikhashana.",
+      paused_until: "Ukulanda kumisiwe kuze kube ngu-{date}.",
+      paused_note: "Ifayela lakho liphephile futhi i-oda lakho lihlala ku-akhawunti yakho. Xhumana nesitolo.",
+      paused_until_note: "Umkhawulo wokulanda wesitolo uphelile okwamanje. Ifayela lakho liphephile futhi i-oda lakho lihlala ku-akhawunti yakho. Xhumana nesitolo uma udinga ifayela ngaphambi kwalokho.",
+      paused_list_note: "Xhumana nesitolo uma udinga ifayela ngaphambi kwalokho.",
+      gone: "Leli fayela alisatholakali.",
+      gone_note: "Xhumana nesitolo. I-oda lakho nerisidi yalo kuhlala ku-akhawunti yakho.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

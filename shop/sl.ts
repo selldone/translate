@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Prenesene datoteke pred odpiranjem preglejte s protivirusnim programom.",
+      count: "{count} datoteka | Datoteke: {count}",
+      contact: "Stik s trgovino",
+      paused: "Prenosi so začasno ustavljeni.",
+      paused_until: "Prenosi so ustavljeni do {date}.",
+      paused_note: "Vaša datoteka je varna, naročilo pa ostane v vašem računu. Obrnite se na trgovino.",
+      paused_until_note: "Prenosi trgovine so za zdaj porabljeni. Vaša datoteka je varna, naročilo pa ostane v vašem računu. Če datoteko potrebujete prej, se obrnite na trgovino.",
+      paused_list_note: "Če datoteko potrebujete prej, se obrnite na trgovino.",
+      gone: "Ta datoteka ni več na voljo.",
+      gone_note: "Obrnite se na trgovino. Naročilo in potrdilo ostaneta v vašem računu.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

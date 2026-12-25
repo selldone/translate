@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Prije otvaranja skenirajte preuzete datoteke antivirusnim programom.",
+      count: "{count} datoteka | Datoteke: {count}",
+      contact: "Kontaktirajte trgovinu",
+      paused: "Preuzimanja su pauzirana.",
+      paused_until: "Preuzimanja su pauzirana do {date}.",
+      paused_note: "Vaša je datoteka sigurna, a narudžba ostaje na vašem računu. Kontaktirajte trgovinu.",
+      paused_until_note: "Preuzimanja trgovine zasad su potrošena. Vaša je datoteka sigurna, a narudžba ostaje na vašem računu. Kontaktirajte trgovinu ako vam datoteka treba ranije.",
+      paused_list_note: "Kontaktirajte trgovinu ako vam datoteka treba ranije.",
+      gone: "Ova datoteka više nije dostupna.",
+      gone_note: "Kontaktirajte trgovinu. Vaša narudžba i potvrda ostaju na vašem računu.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

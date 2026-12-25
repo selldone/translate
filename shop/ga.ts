@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scan na comhaid íoslódáilte le bogearraí frithvíreas sula n-osclaíonn tú iad.",
+      count: "Comhad: {count} | Comhaid: {count}",
+      contact: "Déan teagmháil leis an siopa",
+      paused: "Tá íoslódálacha ar sos.",
+      paused_until: "Tá íoslódálacha ar sos go dtí {date}.",
+      paused_note: "Tá do chomhad slán agus fanann d’ordú i do chuntas. Déan teagmháil leis an siopa.",
+      paused_until_note: "Tá íoslódálacha an tsiopa ídithe faoi láthair. Tá do chomhad slán agus fanann d’ordú i do chuntas. Déan teagmháil leis an siopa má theastaíonn comhad uait níos luaithe.",
+      paused_list_note: "Déan teagmháil leis an siopa má theastaíonn comhad uait níos luaithe.",
+      gone: "Níl an comhad seo ar fáil a thuilleadh.",
+      gone_note: "Déan teagmháil leis an siopa. Fanann d’ordú agus a admháil i do chuntas.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

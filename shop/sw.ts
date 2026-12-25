@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Changanua faili zilizopakuliwa kwa kingavirusi chako kabla ya kuzifungua.",
+      count: "Faili {count} | Faili {count}",
+      contact: "Wasiliana na duka",
+      paused: "Upakuaji umesitishwa.",
+      paused_until: "Upakuaji umesitishwa hadi {date}.",
+      paused_note: "Faili yako iko salama na agizo lako linabaki kwenye akaunti yako. Wasiliana na duka.",
+      paused_until_note: "Kiwango cha upakuaji cha duka kimeisha kwa sasa. Faili yako iko salama na agizo lako linabaki kwenye akaunti yako. Wasiliana na duka ikiwa unahitaji faili mapema.",
+      paused_list_note: "Wasiliana na duka ikiwa unahitaji faili mapema.",
+      gone: "Faili hii haipatikani tena.",
+      gone_note: "Wasiliana na duka. Agizo lako na risiti yake vinabaki kwenye akaunti yako.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scan downloade bestannen mei jo antyvirus foardat jo se iepenje.",
+      count: "{count} bestân | {count} bestannen",
+      contact: "Nim kontakt op mei de winkel",
+      paused: "Downloads binne pauzearre.",
+      paused_until: "Downloads binne pauzearre oant {date}.",
+      paused_note: "Jo bestân is feilich en jo bestelling bliuwt yn jo akkount. Nim kontakt op mei de winkel.",
+      paused_until_note: "De downloads fan de winkel binne foar no op. Jo bestân is feilich en jo bestelling bliuwt yn jo akkount. Nim kontakt op mei de winkel as jo in bestân earder nedich hawwe.",
+      paused_list_note: "Nim kontakt op mei de winkel as jo in bestân earder nedich hawwe.",
+      gone: "Dit bestân is net mear beskikber.",
+      gone_note: "Nim kontakt op mei de winkel. Jo bestelling en de kwitânsje bliuwe yn jo akkount.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

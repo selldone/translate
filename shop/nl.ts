@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scan gedownloade bestanden met uw antivirusprogramma voordat u ze opent.",
+      count: "{count} bestand | {count} bestanden",
+      contact: "Neem contact op met de winkel",
+      paused: "Downloads zijn gepauzeerd.",
+      paused_until: "Downloads zijn gepauzeerd tot {date}.",
+      paused_note: "Je bestand is veilig en je bestelling blijft in je account. Neem contact op met de winkel.",
+      paused_until_note: "De downloads van de winkel zijn voorlopig op. Je bestand is veilig en je bestelling blijft in je account. Neem contact op met de winkel als je een bestand eerder nodig hebt.",
+      paused_list_note: "Neem contact op met de winkel als je een bestand eerder nodig hebt.",
+      gone: "Dit bestand is niet meer beschikbaar.",
+      gone_note: "Neem contact op met de winkel. Je bestelling en het ontvangstbewijs blijven in je account.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

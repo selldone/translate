@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Analiza os ficheiros descargados co antivirus antes de abrilos.",
+      count: "{count} ficheiro | {count} ficheiros",
+      contact: "Contactar coa tenda",
+      paused: "As descargas están en pausa.",
+      paused_until: "As descargas están en pausa ata o {date}.",
+      paused_note: "O teu ficheiro está a salvo e o pedido segue na túa conta. Contacta coa tenda.",
+      paused_until_note: "De momento, a tenda esgotou as descargas. O teu ficheiro está a salvo e o pedido segue na túa conta. Contacta coa tenda se necesitas un ficheiro antes.",
+      paused_list_note: "Contacta coa tenda se necesitas un ficheiro antes.",
+      gone: "Este ficheiro xa non está dispoñible.",
+      gone_note: "Contacta coa tenda. O teu pedido e o seu recibo seguen na túa conta.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

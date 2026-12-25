@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Ku baadh faylasha la soo dejiyay antivirus-kaaga ka hor intaadan furin.",
+      count: "{count} fayl | {count} fayl",
+      contact: "La xiriir dukaanka",
+      paused: "Soo dejinta waa la hakiyay.",
+      paused_until: "Soo dejinta waa la hakiyay ilaa {date}.",
+      paused_note: "Faylkaagu waa ammaan, dalabkaaguna wuxuu ku jirayaa akoonkaaga. La xiriir dukaanka.",
+      paused_until_note: "Xadka soo dejinta ee dukaanka hadda waa dhammaaday. Faylkaagu waa ammaan, dalabkaaguna wuxuu ku jirayaa akoonkaaga. La xiriir dukaanka haddii aad fayl u baahan tahay ka hor.",
+      paused_list_note: "La xiriir dukaanka haddii aad fayl u baahan tahay ka hor.",
+      gone: "Faylkan lama heli karo hadda ka dib.",
+      gone_note: "La xiriir dukaanka. Dalabkaaga iyo rasiidkiisu waxay ku jirayaan akoonkaaga.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

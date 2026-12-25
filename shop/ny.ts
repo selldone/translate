@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Fufuzani mafayilo omwe mwatsitsa ndi antivayirasi yanu musanawatsegule.",
+      count: "Fayilo {count} | Mafayilo {count}",
+      contact: "Lumikizanani ndi sitolo",
+      paused: "Kutsitsa kwayimitsidwa.",
+      paused_until: "Kutsitsa kwayimitsidwa mpaka {date}.",
+      paused_note: "Fayilo yanu ndi yotetezeka ndipo oda yanu ikhalabe mu akaunti yanu. Lumikizanani ndi sitolo.",
+      paused_until_note: "Malire otsitsa a sitolo atha pakadali pano. Fayilo yanu ndi yotetezeka ndipo oda yanu ikhalabe mu akaunti yanu. Lumikizanani ndi sitolo ngati mukufuna fayilo mwachangu.",
+      paused_list_note: "Lumikizanani ndi sitolo ngati mukufuna fayilo mwachangu.",
+      gone: "Fayiloyi sikupezekanso.",
+      gone_note: "Lumikizanani ndi sitolo. Oda yanu ndi chiphaso chake zikhalabe mu akaunti yanu.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

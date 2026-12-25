@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skena iifayile ozikhuphelileyo nge-antivirus yakho phambi kokuba uzivule.",
+      count: "ifayile e-{count} | iifayile ezi-{count}",
+      contact: "Qhagamshelana nevenkile",
+      paused: "Ukukhuphela kumisiwe okwethutyana.",
+      paused_until: "Ukukhuphela kumisiwe de kube ngu-{date}.",
+      paused_note: "Ifayile yakho ikhuselekile kwaye umyalelo wakho uhlala kwiakhawunti yakho. Qhagamshelana nevenkile.",
+      paused_until_note: "Umda wokukhuphela wevenkile uphelile okwangoku. Ifayile yakho ikhuselekile kwaye umyalelo wakho uhlala kwiakhawunti yakho. Qhagamshelana nevenkile ukuba udinga ifayile kwangethuba.",
+      paused_list_note: "Qhagamshelana nevenkile ukuba udinga ifayile kwangethuba.",
+      gone: "Le fayile ayisafumaneki.",
+      gone_note: "Qhagamshelana nevenkile. Umyalelo wakho nerisithi yawo zihlala kwiakhawunti yakho.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

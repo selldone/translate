@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Pirms lejupielādēto failu atvēršanas pārbaudiet tos ar pretvīrusu programmu.",
+      count: "{count} fails | Faili: {count}",
+      contact: "Sazināties ar veikalu",
+      paused: "Lejupielādes ir apturētas.",
+      paused_until: "Lejupielādes ir apturētas līdz {date}.",
+      paused_note: "Jūsu fails ir drošībā, un pasūtījums paliek jūsu kontā. Sazinieties ar veikalu.",
+      paused_until_note: "Veikala lejupielādes pagaidām ir izlietotas. Jūsu fails ir drošībā, un pasūtījums paliek jūsu kontā. Ja fails vajadzīgs ātrāk, sazinieties ar veikalu.",
+      paused_list_note: "Ja fails vajadzīgs ātrāk, sazinieties ar veikalu.",
+      gone: "Šis fails vairs nav pieejams.",
+      gone_note: "Sazinieties ar veikalu. Jūsu pasūtījums un tā čeks paliek jūsu kontā.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

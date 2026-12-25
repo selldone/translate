@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Aztertu deskargatutako fitxategiak antibirusarekin ireki aurretik.",
+      count: "{count} fitxategi | {count} fitxategi",
+      contact: "Jarri harremanetan dendarekin",
+      paused: "Deskargak etenda daude.",
+      paused_until: "Deskargak etenda daude {date} arte.",
+      paused_note: "Zure fitxategia seguru dago eta eskaera zure kontuan geratzen da. Jarri harremanetan dendarekin.",
+      paused_until_note: "Dendaren deskargak agortu dira oraingoz. Zure fitxategia seguru dago eta eskaera zure kontuan geratzen da. Fitxategi bat lehenago behar baduzu, jarri harremanetan dendarekin.",
+      paused_list_note: "Fitxategi bat lehenago behar baduzu, jarri harremanetan dendarekin.",
+      gone: "Fitxategi hau ez dago jada erabilgarri.",
+      gone_note: "Jarri harremanetan dendarekin. Zure eskaera eta ordainagiria zure kontuan geratzen dira.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

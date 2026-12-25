@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Analitza els fitxers baixats amb l'antivirus abans d'obrir-los.",
+      count: "{count} fitxer | {count} fitxers",
+      contact: "Contacta amb la botiga",
+      paused: "Les descàrregues estan en pausa.",
+      paused_until: "Les descàrregues estan en pausa fins al {date}.",
+      paused_note: "El teu fitxer està segur i la comanda es queda al teu compte. Contacta amb la botiga.",
+      paused_until_note: "De moment, la botiga ha esgotat les descàrregues. El teu fitxer està segur i la comanda es queda al teu compte. Contacta amb la botiga si necessites un fitxer abans.",
+      paused_list_note: "Contacta amb la botiga si necessites un fitxer abans.",
+      gone: "Aquest fitxer ja no està disponible.",
+      gone_note: "Contacta amb la botiga. La comanda i el rebut es queden al teu compte.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

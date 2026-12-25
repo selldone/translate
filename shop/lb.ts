@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Scannt erofgeluede Fichiere mat Ärem Antivirus, ier Dir se opmaacht.",
+      count: "{count} Fichier | {count} Fichieren",
+      contact: "De Buttek kontaktéieren",
+      paused: "D’Downloads si pauséiert.",
+      paused_until: "D’Downloads si bis den {date} pauséiert.",
+      paused_note: "Äre Fichier ass sécher an Är Bestellung bleift an Ärem Kont. Kontaktéiert de Buttek.",
+      paused_until_note: "D’Downloads vum Buttek si fir de Moment opgebraucht. Äre Fichier ass sécher an Är Bestellung bleift an Ärem Kont. Kontaktéiert de Buttek, wann Dir e Fichier méi fréi braucht.",
+      paused_list_note: "Kontaktéiert de Buttek, wann Dir e Fichier méi fréi braucht.",
+      gone: "Dëse Fichier ass net méi disponibel.",
+      gone_note: "Kontaktéiert de Buttek. Är Bestellung an d’Quittung bleiwen an Ärem Kont.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

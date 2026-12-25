@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skanna nedladdade filer med ditt antivirusprogram innan du öppnar dem.",
+      count: "{count} fil | {count} filer",
+      contact: "Kontakta butiken",
+      paused: "Nedladdningar är pausade.",
+      paused_until: "Nedladdningar är pausade till {date}.",
+      paused_note: "Din fil är säker och din beställning finns kvar på ditt konto. Kontakta butiken.",
+      paused_until_note: "Butikens nedladdningar är slut för tillfället. Din fil är säker och din beställning finns kvar på ditt konto. Kontakta butiken om du behöver en fil tidigare.",
+      paused_list_note: "Kontakta butiken om du behöver en fil tidigare.",
+      gone: "Den här filen är inte längre tillgänglig.",
+      gone_note: "Kontakta butiken. Din beställning och kvittot finns kvar på ditt konto.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

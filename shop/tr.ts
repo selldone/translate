@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "İndirilen dosyaları açmadan önce antivirüs programınızla tarayın.",
+      count: "{count} dosya | {count} dosya",
+      contact: "Mağazayla iletişime geç",
+      paused: "İndirmeler duraklatıldı.",
+      paused_until: "İndirmeler {date} tarihine kadar duraklatıldı.",
+      paused_note: "Dosyanız güvende ve siparişiniz hesabınızda kalıyor. Mağazayla iletişime geçin.",
+      paused_until_note: "Mağazanın indirme hakkı şimdilik doldu. Dosyanız güvende ve siparişiniz hesabınızda kalıyor. Bir dosyaya daha erken ihtiyacınız varsa mağazayla iletişime geçin.",
+      paused_list_note: "Bir dosyaya daha erken ihtiyacınız varsa mağazayla iletişime geçin.",
+      gone: "Bu dosya artık mevcut değil.",
+      gone_note: "Mağazayla iletişime geçin. Siparişiniz ve makbuzu hesabınızda kalıyor.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

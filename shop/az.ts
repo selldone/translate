@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Yüklənmiş faylları açmazdan əvvəl antivirusla yoxlayın.",
+      count: "{count} fayl | {count} fayl",
+      contact: "Mağaza ilə əlaqə",
+      paused: "Yükləmələr dayandırılıb.",
+      paused_until: "Yükləmələr {date} tarixinədək dayandırılıb.",
+      paused_note: "Faylınız təhlükəsizdir və sifarişiniz hesabınızda qalır. Mağaza ilə əlaqə saxlayın.",
+      paused_until_note: "Mağazanın yükləmə limiti hələlik bitib. Faylınız təhlükəsizdir və sifarişiniz hesabınızda qalır. Fayl sizə daha tez lazımdırsa, mağaza ilə əlaqə saxlayın.",
+      paused_list_note: "Fayl sizə daha tez lazımdırsa, mağaza ilə əlaqə saxlayın.",
+      gone: "Bu fayl artıq əlçatan deyil.",
+      gone_note: "Mağaza ilə əlaqə saxlayın. Sifarişiniz və qəbzi hesabınızda qalır.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

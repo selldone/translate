@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Pindai file sing diundhuh nganggo antivirus sadurunge dibukak.",
+      count: "{count} file | {count} file",
+      contact: "Hubungi toko",
+      paused: "Undhuhan diselani dhisik.",
+      paused_until: "Undhuhan diselani nganti {date}.",
+      paused_note: "File sampeyan aman lan pesenan tetep ana ing akun sampeyan. Hubungi toko.",
+      paused_until_note: "Jatah undhuhan toko saiki wis entek. File sampeyan aman lan pesenan tetep ana ing akun sampeyan. Hubungi toko yen sampeyan butuh file luwih cepet.",
+      paused_list_note: "Hubungi toko yen sampeyan butuh file luwih cepet.",
+      gone: "File iki wis ora kasedhiya.",
+      gone_note: "Hubungi toko. Pesenan lan resine tetep ana ing akun sampeyan.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

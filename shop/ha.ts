@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Ku duba fayilolin da kuka sauke da manhajar riga-kafi kafin ku buɗe su.",
+      count: "fayil {count} | fayiloli {count}",
+      contact: "Tuntuɓi shagon",
+      paused: "An dakatar da saukewa na ɗan lokaci.",
+      paused_until: "An dakatar da saukewa har zuwa {date}.",
+      paused_note: "Fayil ɗinku yana nan lafiya kuma odarku tana cikin asusunku. Ku tuntuɓi shagon.",
+      paused_until_note: "Adadin saukewar shagon ya ƙare a yanzu. Fayil ɗinku yana nan lafiya kuma odarku tana cikin asusunku. Ku tuntuɓi shagon idan kuna buƙatar fayil da wuri.",
+      paused_list_note: "Ku tuntuɓi shagon idan kuna buƙatar fayil da wuri.",
+      gone: "Wannan fayil ba ya samuwa yanzu.",
+      gone_note: "Ku tuntuɓi shagon. Odarku da rasitinta suna nan cikin asusunku.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

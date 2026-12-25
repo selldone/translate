@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skanoni skedarët e shkarkuar me antivirus para se t’i hapni.",
+      count: "{count} skedar | {count} skedarë",
+      contact: "Kontakto dyqanin",
+      paused: "Shkarkimet janë pezulluar.",
+      paused_until: "Shkarkimet janë pezulluar deri më {date}.",
+      paused_note: "Skedari juaj është i sigurt dhe porosia mbetet në llogarinë tuaj. Kontaktoni dyqanin.",
+      paused_until_note: "Shkarkimet e dyqanit janë shpenzuar për momentin. Skedari juaj është i sigurt dhe porosia mbetet në llogarinë tuaj. Kontaktoni dyqanin nëse ju duhet një skedar më herët.",
+      paused_list_note: "Kontaktoni dyqanin nëse ju duhet një skedar më herët.",
+      gone: "Ky skedar nuk është më i disponueshëm.",
+      gone_note: "Kontaktoni dyqanin. Porosia dhe fatura e saj mbeten në llogarinë tuaj.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

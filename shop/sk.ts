@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Stiahnuté súbory pred otvorením skontrolujte antivírusom.",
+      count: "{count} súbor | Súbory: {count}",
+      contact: "Kontaktovať obchod",
+      paused: "Sťahovanie je pozastavené.",
+      paused_until: "Sťahovanie je pozastavené do {date}.",
+      paused_note: "Váš súbor je v bezpečí a objednávka zostáva vo vašom účte. Kontaktujte obchod.",
+      paused_until_note: "Obchod má sťahovanie zatiaľ vyčerpané. Váš súbor je v bezpečí a objednávka zostáva vo vašom účte. Ak súbor potrebujete skôr, kontaktujte obchod.",
+      paused_list_note: "Ak súbor potrebujete skôr, kontaktujte obchod.",
+      gone: "Tento súbor už nie je dostupný.",
+      gone_note: "Kontaktujte obchod. Objednávka aj doklad zostávajú vo vašom účte.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

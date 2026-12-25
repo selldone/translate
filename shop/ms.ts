@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Imbas fail yang dimuat turun dengan antivirus anda sebelum membukanya.",
+      count: "{count} fail | {count} fail",
+      contact: "Hubungi kedai",
+      paused: "Muat turun dijeda.",
+      paused_until: "Muat turun dijeda sehingga {date}.",
+      paused_note: "Fail anda selamat dan pesanan anda kekal dalam akaun anda. Hubungi kedai.",
+      paused_until_note: "Muat turun kedai telah habis digunakan buat masa ini. Fail anda selamat dan pesanan anda kekal dalam akaun anda. Hubungi kedai jika anda memerlukan fail lebih awal.",
+      paused_list_note: "Hubungi kedai jika anda memerlukan fail lebih awal.",
+      gone: "Fail ini tidak lagi tersedia.",
+      gone_note: "Hubungi kedai. Pesanan anda dan resitnya kekal dalam akaun anda.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

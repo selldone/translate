@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Ongorora mafaira awadhawunirodha neantivirus yako usati wavhura.",
+      count: "Faira {count} | Mafaira {count}",
+      contact: "Taura nechitoro",
+      paused: "Kudhawunirodha kwakambomiswa.",
+      paused_until: "Kudhawunirodha kwakambomiswa kusvika {date}.",
+      paused_note: "Faira rako rakachengeteka uye odha yako inoramba iri muakaundi yako. Taura nechitoro.",
+      paused_until_note: "Muganhu wekudhawunirodha wechitoro wapera parizvino. Faira rako rakachengeteka uye odha yako inoramba iri muakaundi yako. Taura nechitoro kana uchida faira nekukurumidza.",
+      paused_list_note: "Taura nechitoro kana uchida faira nekukurumidza.",
+      gone: "Faira iri harichawanikwi.",
+      gone_note: "Taura nechitoro. Odha yako nerisiti yayo zvinoramba zviri muakaundi yako.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

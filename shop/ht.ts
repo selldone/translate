@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Analize fichye ou telechaje yo ak antivirus ou anvan ou louvri yo.",
+      count: "{count} fichye | {count} fichye",
+      contact: "Kontakte magazen an",
+      paused: "Telechajman yo sou poz.",
+      paused_until: "Telechajman yo sou poz jiska {date}.",
+      paused_note: "Fichye ou an sekirite epi lòd ou a rete nan kont ou. Kontakte magazen an.",
+      paused_until_note: "Magazen an fin itilize telechajman li yo pou kounye a. Fichye ou an sekirite epi lòd ou a rete nan kont ou. Kontakte magazen an si ou bezwen yon fichye pi bonè.",
+      paused_list_note: "Kontakte magazen an si ou bezwen yon fichye pi bonè.",
+      gone: "Fichye sa a pa disponib ankò.",
+      gone_note: "Kontakte magazen an. Lòd ou a ak resi li rete nan kont ou.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Skannaðu niðurhalaðar skrár með vírusvörn áður en þú opnar þær.",
+      count: "{count} skrá | {count} skrár",
+      contact: "Hafa samband við verslunina",
+      paused: "Niðurhal er í bið.",
+      paused_until: "Niðurhal er í bið til {date}.",
+      paused_note: "Skráin þín er örugg og pöntunin er áfram á reikningnum þínum. Hafðu samband við verslunina.",
+      paused_until_note: "Niðurhal verslunarinnar er uppurið í bili. Skráin þín er örugg og pöntunin er áfram á reikningnum þínum. Hafðu samband við verslunina ef þú þarft skrá fyrr.",
+      paused_list_note: "Hafðu samband við verslunina ef þú þarft skrá fyrr.",
+      gone: "Þessi skrá er ekki lengur tiltæk.",
+      gone_note: "Hafðu samband við verslunina. Pöntunin og kvittunin eru áfram á reikningnum þínum.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

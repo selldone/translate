@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Hlahloba lifaele tse jarollotsoeng ka antivirus ea hau pele u li bula.",
+      count: "faele e {count} | lifaele tse {count}",
+      contact: "Ikopanye le lebenkele",
+      paused: "Ho khoasolla ho emisitsoe.",
+      paused_until: "Ho khoasolla ho emisitsoe ho fihlela {date}.",
+      paused_note: "Faele ea hau e bolokehile ’me odara ea hau e lula akhaonteng ea hau. Ikopanye le lebenkele.",
+      paused_until_note: "Moeli oa lebenkele oa ho khoasolla o felile hajoale. Faele ea hau e bolokehile ’me odara ea hau e lula akhaonteng ea hau. Ikopanye le lebenkele haeba u hloka faele kapele.",
+      paused_list_note: "Ikopanye le lebenkele haeba u hloka faele kapele.",
+      gone: "Faele ena ha e sa fumaneha.",
+      gone_note: "Ikopanye le lebenkele. Odara ea hau le rasiti ea eona li lula akhaonteng ea hau.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

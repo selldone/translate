@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Jiri antivirus nyochaa faịlụ ndị ị budatara tupu ị mepee ha.",
+      count: "faịlụ {count} | faịlụ {count}",
+      contact: "Kpọtụrụ ụlọ ahịa",
+      paused: "A kwụsịtụrụ nbudata.",
+      paused_until: "A kwụsịtụrụ nbudata ruo {date}.",
+      paused_note: "Faịlụ gị dị nchebe, iwu gị ga-adịgidekwa n’akaụntụ gị. Kpọtụrụ ụlọ ahịa.",
+      paused_until_note: "Nbudata ụlọ ahịa a agwụla ugbu a. Faịlụ gị dị nchebe, iwu gị ga-adịgidekwa n’akaụntụ gị. Kpọtụrụ ụlọ ahịa ma ọ bụrụ na ị chọrọ faịlụ ngwa ngwa.",
+      paused_list_note: "Kpọtụrụ ụlọ ahịa ma ọ bụrụ na ị chọrọ faịlụ ngwa ngwa.",
+      gone: "Faịlụ a adịghịzi.",
+      gone_note: "Kpọtụrụ ụlọ ahịa. Iwu gị na nnata ya ga-adịgide n’akaụntụ gị.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

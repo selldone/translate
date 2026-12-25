@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Fi antivirus rẹ ṣayẹwo awọn faili ti o ṣe igbasilẹ ki o to ṣii wọn.",
+      count: "faili {count} | faili {count}",
+      contact: "Kan si ile itaja",
+      paused: "A ti da igbasilẹ duro fun igba diẹ.",
+      paused_until: "A ti da igbasilẹ duro titi di {date}.",
+      paused_note: "Faili rẹ wa ni ailewu, aṣẹ rẹ si wa ninu akọọlẹ rẹ. Kan si ile itaja.",
+      paused_until_note: "Igbasilẹ ile itaja ti tan fun bayi. Faili rẹ wa ni ailewu, aṣẹ rẹ si wa ninu akọọlẹ rẹ. Kan si ile itaja ti o ba nilo faili laipẹ.",
+      paused_list_note: "Kan si ile itaja ti o ba nilo faili laipẹ.",
+      gone: "Faili yii ko si mọ.",
+      gone_note: "Kan si ile itaja. Aṣẹ rẹ ati risiti rẹ wa ninu akọọlẹ rẹ.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

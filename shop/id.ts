@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Pindai file yang diunduh dengan antivirus sebelum membukanya.",
+      count: "{count} file | {count} file",
+      contact: "Hubungi toko",
+      paused: "Unduhan dijeda.",
+      paused_until: "Unduhan dijeda hingga {date}.",
+      paused_note: "File Anda aman dan pesanan Anda tetap ada di akun Anda. Hubungi toko.",
+      paused_until_note: "Kuota unduhan toko habis untuk saat ini. File Anda aman dan pesanan Anda tetap ada di akun Anda. Hubungi toko jika Anda memerlukan file lebih cepat.",
+      paused_list_note: "Hubungi toko jika Anda memerlukan file lebih cepat.",
+      gone: "File ini tidak lagi tersedia.",
+      gone_note: "Hubungi toko. Pesanan Anda dan tanda terimanya tetap ada di akun Anda.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

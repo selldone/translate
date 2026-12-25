@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Prieš atidarydami atsisiųstus failus, patikrinkite juos antivirusine programa.",
+      count: "{count} failas | Failų: {count}",
+      contact: "Susisiekti su parduotuve",
+      paused: "Atsisiuntimai pristabdyti.",
+      paused_until: "Atsisiuntimai pristabdyti iki {date}.",
+      paused_note: "Jūsų failas saugus, o užsakymas lieka jūsų paskyroje. Susisiekite su parduotuve.",
+      paused_until_note: "Parduotuvės atsisiuntimai kol kas išnaudoti. Jūsų failas saugus, o užsakymas lieka jūsų paskyroje. Jei failo reikia anksčiau, susisiekite su parduotuve.",
+      paused_list_note: "Jei failo reikia anksčiau, susisiekite su parduotuve.",
+      gone: "Šis failas nebepasiekiamas.",
+      gone_note: "Susisiekite su parduotuve. Jūsų užsakymas ir jo kvitas lieka jūsų paskyroje.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

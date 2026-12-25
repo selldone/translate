@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Matawaitia ngā kōnae kua tikiake mā tō pūmanawa ārai huaketo i mua i te whakatuwhera.",
+      count: "{count} kōnae | {count} kōnae",
+      contact: "Whakapā atu ki te toa",
+      paused: "Kua tārewa ngā tikiake.",
+      paused_until: "Kua tārewa ngā tikiake tae noa ki te {date}.",
+      paused_note: "Kei te haumaru tō kōnae, ā, ka noho tonu tō ota ki tō pūkete. Whakapā atu ki te toa.",
+      paused_until_note: "Kua pau ngā tikiake a te toa mō tēnei wā. Kei te haumaru tō kōnae, ā, ka noho tonu tō ota ki tō pūkete. Whakapā atu ki te toa mēnā e hiahia ana koe ki tētahi kōnae i mua atu.",
+      paused_list_note: "Whakapā atu ki te toa mēnā e hiahia ana koe ki tētahi kōnae i mua atu.",
+      gone: "Kāore tēnei kōnae e wātea ana ināianei.",
+      gone_note: "Whakapā atu ki te toa. Ka noho tonu tō ota me tōna rihiti ki tō pūkete.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

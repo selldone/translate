@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "Suzuma dosiye wakuyemo ukoresheje antivirusi mbere yo kuzifungura.",
+      count: "dosiye {count} | dosiye {count}",
+      contact: "Vugana n’iduka",
+      paused: "Gukuramo dosiye byahagaritswe.",
+      paused_until: "Gukuramo dosiye byahagaritswe kugeza ku {date}.",
+      paused_note: "Dosiye yawe irabitswe neza kandi itumiza ryawe riguma muri konti yawe. Vugana n’iduka.",
+      paused_until_note: "Umubare wo gukuramo dosiye w’iduka warangiye ubu. Dosiye yawe irabitswe neza kandi itumiza ryawe riguma muri konti yawe. Vugana n’iduka niba ukeneye dosiye mbere yaho.",
+      paused_list_note: "Vugana n’iduka niba ukeneye dosiye mbere yaho.",
+      gone: "Iyi dosiye ntikiboneka.",
+      gone_note: "Vugana n’iduka. Itumiza ryawe n’inyemezabwishyu yaryo biguma muri konti yawe.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {

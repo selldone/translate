@@ -365,6 +365,15 @@ export default {
     },
     files: {
       scan_note: "다운로드한 파일은 열기 전에 백신 프로그램으로 검사하세요.",
+      count: "파일 {count}개 | 파일 {count}개",
+      contact: "스토어에 문의",
+      paused: "다운로드가 일시 중지되었습니다.",
+      paused_until: "{date}까지 다운로드가 일시 중지됩니다.",
+      paused_note: "파일은 안전하게 보관되며 주문 내역은 계정에 그대로 남아 있습니다. 스토어에 문의하세요.",
+      paused_until_note: "스토어의 다운로드 한도를 현재 모두 사용했습니다. 파일은 안전하게 보관되며 주문 내역은 계정에 그대로 남아 있습니다. 파일이 더 빨리 필요하면 스토어에 문의하세요.",
+      paused_list_note: "파일이 더 빨리 필요하면 스토어에 문의하세요.",
+      gone: "이 파일은 더 이상 제공되지 않습니다.",
+      gone_note: "스토어에 문의하세요. 주문 내역과 영수증은 계정에 그대로 남아 있습니다.",
     },
     /** {@see SShopCustomerOrderWithdraw} **/
     withdraw: {
