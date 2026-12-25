@@ -520,7 +520,7 @@ export default {
 
   /** {@see StorefrontPageUserProfile} **/
   user_profile: {
-    title: "我的個人信息",
+    title: "我的個人資料",
     name: "姓名",
     email: "電子郵件",
     tel: "電話",
@@ -531,7 +531,7 @@ export default {
     subscription: "新聞訂閱",
     leave_shop: "離開此商店並移除所有客戶級別",
     leave_shop_action: "離開商店",
-    edit_personal_info: "編輯個人信息",
+    edit_personal_info: "編輯個人資料",
     leave_dialog: {
       title: "離開商店",
       message:
