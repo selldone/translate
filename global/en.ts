@@ -2961,7 +2961,7 @@ export default {
     AGREEMENT: {
       title: "Agreement Pricing",
       message:
-        "The final price of the products or services will not be changed by the seller after the order has been placed.",
+        "The seller sets the final price after receiving the request and before issuing the bill.",
     },
     BID: {
       title: "Bid / Auction",
