@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Vatengesi vari kubata odha iyi vanogona kuona kero yako yeimeri nezita kana nhamba yefoni yaunoisa.",
     order_summary: "Pfupiso yeodha",
     bill_unavailable: "Hatina kukwanisa kuverenga mari yako yese.",
     retry_bill: "Edza zvakare",

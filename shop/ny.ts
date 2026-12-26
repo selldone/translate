@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Ogulitsa amene akusamalira odalayi angathe kuona adiresi yanu ya imelo komanso dzina kapena nambala ya foni imene mwalemba.",
     order_summary: "Chidule cha oda",
     bill_unavailable: "Sitinathe kuwerengera ndalama zanu zonse.",
     retry_bill: "Yesaninso",

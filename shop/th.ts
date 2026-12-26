@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ผู้ขายที่ดูแลคำสั่งซื้อนี้จะเห็นอีเมลของคุณ รวมถึงชื่อหรือหมายเลขโทรศัพท์หากคุณกรอกไว้",
     order_summary: "สรุปคำสั่งซื้อ",
     bill_unavailable: "ไม่สามารถคำนวณยอดรวมได้",
     retry_bill: "ลองอีกครั้ง",

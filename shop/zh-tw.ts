@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "處理此訂單的賣家可以查看您的電子郵件地址，以及您填寫的姓名或電話號碼。",
     order_summary: "訂單摘要",
     bill_unavailable: "無法計算總金額。",
     retry_bill: "再試一次",

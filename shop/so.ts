@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Iibiyeyaasha qaabilsan dalabkan waxay arki karaan cinwaanka iimaylkaaga iyo magaca ama lambarka taleefanka ee aad geliso.",
     order_summary: "Soo koobidda dalabka",
     bill_unavailable: "Ma xisaabin karin wadartaada.",
     retry_bill: "Isku day mar kale",

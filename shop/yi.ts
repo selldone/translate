@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "די פֿאַרקויפֿער וואָס באַהאַנדלען די באַשטעלונג קענען זען אײַער אימעיל־אַדרעס און דעם נאָמען אָדער טעלעפֿאָן־נומער וואָס איר גיט אַרײַן.",
     order_summary: "אָרדער־איבערבליק",
     bill_unavailable: "מיר האָבן נישט געקענט אויסרעכענען אײַער סך־הכּל.",
     retry_bill: "פּרוּווט נאָך אַ מאָל",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Οι πωλητές που διεκπεραιώνουν αυτή την παραγγελία βλέπουν το email σας και τυχόν όνομα ή αριθμό τηλεφώνου που θα συμπληρώσετε.",
     order_summary: "Σύνοψη παραγγελίας",
     bill_unavailable: "Δεν μπορέσαμε να υπολογίσουμε το σύνολο.",
     retry_bill: "Δοκιμάστε ξανά",

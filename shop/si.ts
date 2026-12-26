@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "මෙම ඇණවුම භාර වෙළෙන්දන්ට ඔබේ ඊමේල් ලිපිනය සහ ඔබ ඇතුළත් කරන නම හෝ දුරකථන අංකය දැකිය හැකිය.",
     order_summary: "ඇණවුම් සාරාංශය",
     bill_unavailable: "ඔබේ එකතුව ගණනය කිරීමට අපට නොහැකි විය.",
     retry_bill: "නැවත උත්සාහ කරන්න",

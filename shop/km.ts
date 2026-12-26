@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "អ្នកលក់ដែលទទួលបន្ទុកការបញ្ជាទិញនេះអាចមើលឃើញអាសយដ្ឋានអ៊ីមែលរបស់អ្នក និងឈ្មោះ ឬលេខទូរសព្ទដែលអ្នកបញ្ចូល។",
     order_summary: "សេចក្ដីសង្ខេបការបញ្ជាទិញ",
     bill_unavailable: "យើងមិនអាចគណនាចំនួនសរុបរបស់អ្នកបានទេ។",
     retry_bill: "ព្យាយាមម្ដងទៀត",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "De verkopers die deze bestelling verwerken, zien je e-mailadres en de naam of het telefoonnummer dat je invult.",
     order_summary: "Besteloverzicht",
     bill_unavailable: "We konden uw totaal niet berekenen.",
     retry_bill: "Opnieuw proberen",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Àwọn olùtajà tó ń bójú tó àṣẹ yìí lè rí àdírẹ́sì ímeèlì rẹ àti orúkọ tàbí nọ́mbà fóònù tí o bá tẹ̀ síbí.",
     order_summary: "Akopọ aṣẹ",
     bill_unavailable: "A ko le ṣe iṣiro apapọ rẹ.",
     retry_bill: "Gbiyanju lẹẹkansi",

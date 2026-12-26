@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Bu buyurtmani bajaruvchi sotuvchilar elektron pochta manzilingiz va siz kiritgan ism yoki telefon raqamini ko‘ra oladi.",
     order_summary: "Buyurtma xulosasi",
     bill_unavailable: "Jami summani hisoblab bo'lmadi.",
     retry_bill: "Qayta urinish",

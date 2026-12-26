@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "يمكن للبائعين الذين ينفذون هذا الطلب الاطلاع على بريدك الإلكتروني وأي اسم أو رقم هاتف تدخله.",
     order_summary: "ملخص الطلب",
     bill_unavailable: "تعذّر علينا حساب الإجمالي.",
     retry_bill: "حاول مرة أخرى",

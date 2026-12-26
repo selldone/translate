@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Firoşkarên ku vê siparişê pêk tînin dikarin navnîşana e-nameya we û her nav an jimareya telefonê ya ku hûn têdixin bibînin.",
     order_summary: "Kurteya siparîşê",
     bill_unavailable: "Me nikarî giştiya we hesab bike.",
     retry_bill: "Dîsa biceribînin",

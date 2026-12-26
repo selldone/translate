@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Бул буйрутманы аткарган сатуучулар электрондук почта дарегиңизди жана сиз киргизген ысымды же телефон номерин көрө алышат.",
     order_summary: "Буйрутманын жыйынтыгы",
     bill_unavailable: "Жалпы сумманы эсептей алган жокпуз.",
     retry_bill: "Кайра аракет кылуу",

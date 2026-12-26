@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Bu sargydy ýerine ýetirýän satyjylar e-poçta salgyňyzy we girizen adyňyzy ýa-da telefon belgiňizi görüp bilerler.",
     order_summary: "Sargydyň jemi",
     bill_unavailable: "Jemi möçberi hasaplap bilmedik.",
     retry_bill: "Gaýtadan synanyşmak",

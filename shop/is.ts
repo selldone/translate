@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Seljendur sem sjá um þessa pöntun geta séð netfangið þitt og nafn eða símanúmer sem þú slærð inn.",
     order_summary: "Yfirlit pöntunar",
     bill_unavailable: "Ekki tókst að reikna út heildarupphæðina.",
     retry_bill: "Reyna aftur",

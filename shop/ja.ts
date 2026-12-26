@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "この注文を担当する販売者は、メールアドレスのほか、入力されたお名前や電話番号を確認できます。",
     order_summary: "注文内容",
     bill_unavailable: "合計金額を計算できませんでした。",
     retry_bill: "もう一度試す",

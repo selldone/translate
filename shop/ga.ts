@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Is féidir leis na díoltóirí a láimhseálann an t-ordú seo do sheoladh ríomhphoist agus aon ainm nó uimhir ghutháin a chuireann tú isteach a fheiceáil.",
     order_summary: "Achoimre ordaithe",
     bill_unavailable: "Níorbh fhéidir linn d’iomlán a ríomh.",
     retry_bill: "Bain triail eile as",

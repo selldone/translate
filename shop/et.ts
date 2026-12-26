@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Seda tellimust täitvad müüjad näevad sinu e-posti aadressi ja sinu sisestatud nime või telefoninumbrit.",
     order_summary: "Tellimuse kokkuvõte",
     bill_unavailable: "Me ei saanud teie kogusummat arvutada.",
     retry_bill: "Proovi uuesti",

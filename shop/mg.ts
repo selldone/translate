@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Ireo mpivarotra mikarakara ity kaomandy ity dia afaka mahita ny adiresy mailakao sy ny anarana na laharan-telefaonina ampidirinao.",
     order_summary: "Famintinana ny kaomandy",
     bill_unavailable: "Tsy voakajinay ny fitambaranao.",
     retry_bill: "Andramo indray",

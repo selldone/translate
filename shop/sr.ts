@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Продавци који обрађују ову поруџбину могу да виде вашу имејл адресу и име или број телефона ако их унесете.",
     order_summary: "Преглед поруџбине",
     bill_unavailable: "Нисмо могли да израчунамо укупан износ.",
     retry_bill: "Покушај поново",

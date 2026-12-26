@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Penjual yang mengurus pesanan ini boleh melihat alamat e-mel anda serta nama atau nombor telefon yang anda masukkan.",
     order_summary: "Ringkasan pesanan",
     bill_unavailable: "Kami tidak dapat mengira jumlah anda.",
     retry_bill: "Cuba lagi",

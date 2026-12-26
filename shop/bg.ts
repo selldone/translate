@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Продавачите, които изпълняват тази поръчка, виждат имейла ви и всяко име или телефонен номер, които въведете.",
     order_summary: "Обобщение на поръчката",
     bill_unavailable: "Не успяхме да изчислим общата сума.",
     retry_bill: "Опитайте отново",

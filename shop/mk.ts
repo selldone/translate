@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Продавачите што ја обработуваат оваа нарачка може да ја видат вашата е-пошта и името или телефонскиот број што ќе ги внесете.",
     order_summary: "Преглед на нарачката",
     bill_unavailable: "Не можевме да го пресметаме вкупниот износ.",
     retry_bill: "Обидете се повторно",

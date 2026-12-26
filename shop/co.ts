@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "I venditori chì trattanu st’ordine ponu vede u vostru indirizzu email è u nome o u numeru di telefunu chì inserite.",
     order_summary: "Riassuntu di l'ordine",
     bill_unavailable: "Ùn avemu micca pussutu calculà u vostru tutale.",
     retry_bill: "Pruvà torna",

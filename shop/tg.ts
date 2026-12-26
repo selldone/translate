@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Фурӯшандагоне, ки ин фармоишро иҷро мекунанд, суроғаи почтаи электронии шумо ва ном ё рақами телефони воридкардаатонро дида метавонанд.",
     order_summary: "Хулосаи фармоиш",
     bill_unavailable: "Маблағи умумиро ҳисоб карда натавонистем.",
     retry_bill: "Бори дигар кӯшиш кунед",

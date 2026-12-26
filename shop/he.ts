@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "המוכרים המטפלים בהזמנה זו יכולים לראות את כתובת הדוא״ל שלך ואת השם או מספר הטלפון שיוזנו כאן.",
     order_summary: "סיכום הזמנה",
     bill_unavailable: "לא הצלחנו לחשב את הסכום הכולל.",
     retry_bill: "נסה שוב",

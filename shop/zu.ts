@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Abathengisi abasingatha leli oda bangabona ikheli lakho le-imeyili negama noma inombolo yocingo oyifakayo.",
     order_summary: "Isifinyezo se-oda",
     bill_unavailable: "Asikwazanga ukubala isamba sakho.",
     retry_bill: "Zama futhi",

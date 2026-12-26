@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ఈ ఆర్డర్‌ను నిర్వహించే విక్రేతలు మీ ఈమెయిల్ చిరునామాతో పాటు మీరు నమోదు చేసే పేరు లేదా ఫోన్ నంబర్‌ను చూడగలరు.",
     order_summary: "ఆర్డర్ సారాంశం",
     bill_unavailable: "మీ మొత్తాన్ని లెక్కించలేకపోయాము.",
     retry_bill: "మళ్లీ ప్రయత్నించండి",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Người bán xử lý đơn hàng này có thể xem địa chỉ email và tên hoặc số điện thoại bạn nhập.",
     order_summary: "Tóm tắt đơn hàng",
     bill_unavailable: "Không thể tính tổng tiền của bạn.",
     retry_bill: "Thử lại",

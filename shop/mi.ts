@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Ka kite ngā kaihoko e whakahaere ana i tēnei ota i tō wāhitau īmēra me te ingoa, te nama waea rānei ka tāuru koe.",
     order_summary: "Whakarāpopototanga ota",
     bill_unavailable: "Kāore i taea e mātou te tātai i tō tapeke.",
     retry_bill: "Ngana anō",

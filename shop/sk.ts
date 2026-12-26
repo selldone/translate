@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Predajcovia, ktorí vybavujú túto objednávku, vidia váš e-mail a prípadne aj meno alebo telefónne číslo, ktoré zadáte.",
     order_summary: "Súhrn objednávky",
     bill_unavailable: "Celkovú sumu sa nepodarilo vypočítať.",
     retry_bill: "Skúsiť znova",

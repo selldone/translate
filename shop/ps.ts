@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "هغه پلورونکي چې دا فرمایش پوره کوي، ستاسو د برېښنالیک پته او هغه نوم یا د ټیلیفون شمېره لیدلی شي چې تاسو یې لیکئ.",
     order_summary: "د امر لنډیز",
     bill_unavailable: "موږ ستاسو ټولټال محاسبه نه کړای شو.",
     retry_bill: "بیا هڅه وکړئ",

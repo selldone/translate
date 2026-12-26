@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "આ ઓર્ડર સંભાળતા વિક્રેતાઓ તમારું ઇમેઇલ સરનામું અને તમે દાખલ કરેલું નામ કે ફોન નંબર જોઈ શકે છે.",
     order_summary: "ઓર્ડરનો સારાંશ",
     bill_unavailable: "અમે તમારી કુલ રકમની ગણતરી કરી શક્યા નહીં.",
     retry_bill: "ફરી પ્રયાસ કરો",

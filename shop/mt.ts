@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Il-bejjiegħa li jieħdu ħsieb din l-ordni jistgħu jaraw l-indirizz tal-email tiegħek u kwalunkwe isem jew numru tat-telefown li ddaħħal.",
     order_summary: "Sommarju tal-ordni",
     bill_unavailable: "Ma stajniex nikkalkulaw it-total tiegħek.",
     retry_bill: "Erġa' pprova",

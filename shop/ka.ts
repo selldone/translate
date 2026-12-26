@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ამ შეკვეთის შემსრულებელი გამყიდველები დაინახავენ თქვენს ელფოსტის მისამართს და თქვენ მიერ მითითებულ სახელს ან ტელეფონის ნომერს.",
     order_summary: "შეკვეთის შეჯამება",
     bill_unavailable: "ჯამური თანხის გამოთვლა ვერ მოხერხდა.",
     retry_bill: "ხელახლა ცდა",

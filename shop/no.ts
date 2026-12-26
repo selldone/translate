@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Selgerne som behandler denne bestillingen, kan se e-postadressen din og navnet eller telefonnummeret du oppgir.",
     order_summary: "Ordresammendrag",
     bill_unavailable: "Vi kunne ikke beregne totalbeløpet ditt.",
     retry_bill: "Prøv igjen",

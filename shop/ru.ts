@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Продавцы, которые выполняют этот заказ, видят ваш адрес электронной почты, а также имя и номер телефона, если вы их укажете.",
     order_summary: "Сводка заказа",
     bill_unavailable: "Не удалось рассчитать итоговую сумму.",
     retry_bill: "Попробовать снова",

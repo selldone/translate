@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ይህን ትዕዛዝ የሚያስተናግዱ ሻጮች ኢሜይልዎን እና የሚያስገቡትን ስም ወይም ስልክ ቁጥር ማየት ይችላሉ።",
     order_summary: "የትዕዛዝ ማጠቃለያ",
     bill_unavailable: "ጠቅላላ ሂሳብዎን ማስላት አልቻልንም።",
     retry_bill: "እንደገና ይሞክሩ",

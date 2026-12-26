@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "I venditori che gestiscono questo ordine possono vedere il tuo indirizzo email e il nome o il numero di telefono che inserisci.",
     order_summary: "Riepilogo dell'ordine",
     bill_unavailable: "Non è stato possibile calcolare il totale.",
     retry_bill: "Riprova",

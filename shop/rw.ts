@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Abacuruzi bashinzwe iri tumiza bashobora kubona aderesi ya imeri yawe n’izina cyangwa nimero ya telefoni wanditse.",
     order_summary: "Incamake y'itumiza",
     bill_unavailable: "Ntitwashoboye kubara igiteranyo cyawe.",
     retry_bill: "Ongera ugerageze",

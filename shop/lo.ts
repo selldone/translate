@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ຜູ້ຂາຍທີ່ດູແລຄຳສັ່ງຊື້ນີ້ສາມາດເຫັນອີເມວຂອງທ່ານ ແລະ ຊື່ ຫຼື ເບີໂທທີ່ທ່ານປ້ອນ.",
     order_summary: "ສະຫຼຸບຄຳສັ່ງຊື້",
     bill_unavailable: "ພວກເຮົາບໍ່ສາມາດຄຳນວນຍອດລວມຂອງທ່ານໄດ້.",
     retry_bill: "ລອງໃໝ່",

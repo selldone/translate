@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Eskaera hau kudeatzen duten saltzaileek zure helbide elektronikoa eta sartzen duzun izena edo telefono-zenbakia ikus ditzakete.",
     order_summary: "Eskaeraren laburpena",
     bill_unavailable: "Ezin izan dugu guztizkoa kalkulatu.",
     retry_bill: "Saiatu berriro",

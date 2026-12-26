@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Tätä tilausta käsittelevät myyjät näkevät sähköpostiosoitteesi sekä mahdollisesti antamasi nimen ja puhelinnumeron.",
     order_summary: "Tilauksen yhteenveto",
     bill_unavailable: "Kokonaissummaa ei voitu laskea.",
     retry_bill: "Yritä uudelleen",

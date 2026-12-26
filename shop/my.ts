@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ဤအော်ဒါကို ဆောင်ရွက်ပေးသည့် ရောင်းချသူများသည် သင့်အီးမေးလ်လိပ်စာနှင့် သင်ထည့်သွင်းသည့် အမည် သို့မဟုတ် ဖုန်းနံပါတ်ကို မြင်နိုင်ပါသည်။",
     order_summary: "အော်ဒါ အနှစ်ချုပ်",
     bill_unavailable: "သင့်စုစုပေါင်းငွေကို တွက်ချက်၍ မရပါ။",
     retry_bill: "ထပ်မံကြိုးစားရန်",

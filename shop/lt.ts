@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Šį užsakymą vykdantys pardavėjai mato jūsų el. pašto adresą ir jūsų įvestą vardą ar telefono numerį.",
     order_summary: "Užsakymo suvestinė",
     bill_unavailable: "Nepavyko apskaičiuoti bendros sumos.",
     retry_bill: "Bandyti dar kartą",

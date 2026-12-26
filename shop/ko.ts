@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "이 주문을 처리하는 판매자는 이메일 주소와 입력하신 이름 또는 전화번호를 볼 수 있습니다.",
     order_summary: "주문 요약",
     bill_unavailable: "합계 금액을 계산하지 못했습니다.",
     retry_bill: "다시 시도",

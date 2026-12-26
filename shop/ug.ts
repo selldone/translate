@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "بۇ زاكازنى بىر تەرەپ قىلىدىغان ساتقۇچىلار ئېلخەت ئادرېسىڭىز ۋە سىز كىرگۈزگەن ئىسىم ياكى تېلېفون نومۇرىنى كۆرەلەيدۇ.",
     order_summary: "زاكاز خۇلاسىسى",
     bill_unavailable: "ئومۇمىي سوممىڭىزنى ھېسابلىيالمىدۇق.",
     retry_bill: "قايتا سىناڭ",

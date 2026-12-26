@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Barekisi ba sebetsanang le odara ena ba ka bona aterese ea hau ea imeile le lebitso kapa nomoro ea mohala eo u e kenyang.",
     order_summary: "Kakaretso ea odara",
     bill_unavailable: "Ha rea ka ra khona ho bala kakaretso ea hau.",
     retry_bill: "Leka hape",

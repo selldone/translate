@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Энэ захиалгыг гүйцэтгэх борлуулагчид таны цахим шуудангийн хаяг болон оруулсан нэр эсвэл утасны дугаарыг харах боломжтой.",
     order_summary: "Захиалгын хураангуй",
     bill_unavailable: "Бид таны нийт дүнг тооцоолж чадсангүй.",
     retry_bill: "Дахин оролдох",

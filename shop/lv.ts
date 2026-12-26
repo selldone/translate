@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Pārdevēji, kas apstrādā šo pasūtījumu, redz jūsu e-pasta adresi un jūsu ievadīto vārdu vai tālruņa numuru.",
     order_summary: "Pasūtījuma kopsavilkums",
     bill_unavailable: "Neizdevās aprēķināt kopsummu.",
     retry_bill: "Mēģināt vēlreiz",

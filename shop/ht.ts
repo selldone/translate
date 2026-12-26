@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Vandè k ap jere kòmand sa a ka wè adrès imèl ou ak nenpòt non oswa nimewo telefòn ou antre.",
     order_summary: "Rezime lòd la",
     bill_unavailable: "Nou pa t kapab kalkile total ou.",
     retry_bill: "Eseye ankò",

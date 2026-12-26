@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "A rendelést teljesítő eladók láthatják az e-mail-címedet, valamint a nevedet és a telefonszámodat, ha megadod őket.",
     order_summary: "Rendelés összesítése",
     bill_unavailable: "Nem sikerült kiszámítani a végösszeget.",
     retry_bill: "Próbálja újra",

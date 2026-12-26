@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Vânzătorii care se ocupă de această comandă vă pot vedea adresa de e-mail și numele sau numărul de telefon pe care îl introduceți.",
     order_summary: "Sumarul comenzii",
     bill_unavailable: "Nu am putut calcula totalul.",
     retry_bill: "Încearcă din nou",

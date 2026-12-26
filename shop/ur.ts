@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "یہ آرڈر مکمل کرنے والے فروخت کنندگان آپ کا ای میل پتا اور آپ کا درج کردہ نام یا فون نمبر دیکھ سکتے ہیں۔",
     order_summary: "آرڈر کا خلاصہ",
     bill_unavailable: "ہم آپ کی کل رقم کا حساب نہیں لگا سکے۔",
     retry_bill: "دوبارہ کوشش کریں",

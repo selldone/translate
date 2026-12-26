@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "ଏହି ଅର୍ଡର ସମ୍ଭାଳୁଥିବା ବିକ୍ରେତାମାନେ ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣା ଏବଂ ଆପଣ ଦେଇଥିବା ନାମ କିମ୍ବା ଫୋନ୍ ନମ୍ବର ଦେଖିପାରିବେ।",
     order_summary: "ଅର୍ଡର ସାରାଂଶ",
     bill_unavailable: "ଆମେ ଆପଣଙ୍କ ମୋଟ ହିସାବ କରିପାରିଲୁ ନାହିଁ।",
     retry_bill: "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",

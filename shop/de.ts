@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Die Anbieter, die diese Bestellung bearbeiten, sehen deine E-Mail-Adresse und, falls angegeben, deinen Namen und deine Telefonnummer.",
     order_summary: "Bestellübersicht",
     bill_unavailable: "Wir konnten Ihre Gesamtsumme nicht berechnen.",
     retry_bill: "Erneut versuchen",

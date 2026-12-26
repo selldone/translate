@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Masu sayar da ke kula da wannan oda za su iya ganin adireshin imel ɗinka da duk suna ko lambar waya da ka shigar.",
     order_summary: "Taƙaitaccen oda",
     bill_unavailable: "Ba mu iya lissafa jimillarku ba.",
     retry_bill: "Sake gwadawa",

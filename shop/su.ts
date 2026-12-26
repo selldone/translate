@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Nu ngajual anu ngurus pesenan ieu tiasa ningali alamat surélék anjeun sareng nami atanapi nomer telepon anu anjeun lebetkeun.",
     order_summary: "Ringkesan pesenan",
     bill_unavailable: "Kami teu tiasa ngitung jumlah anjeun.",
     retry_bill: "Cobian deui",

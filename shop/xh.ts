@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Abathengisi abasingatha le odolo banokubona idilesi yeimeyile yakho kunye negama okanye inombolo yefowuni oyifakayo.",
     order_summary: "Isishwankathelo somyalelo",
     bill_unavailable: "Asikwazanga ukubala iyonke yakho.",
     retry_bill: "Zama kwakhona",

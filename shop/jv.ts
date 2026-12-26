@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Bakul sing ngurusi pesenan iki bisa ndeleng alamat email lan jeneng utawa nomer telpon sing sampeyan lebokake.",
     order_summary: "Ringkesan pesenan",
     bill_unavailable: "Kita ora bisa ngetung gunggung sampeyan.",
     retry_bill: "Coba maneh",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Bu sifarişi yerinə yetirən satıcılar e-poçt ünvanınızı və daxil etdiyiniz adı və ya telefon nömrəsini görə bilərlər.",
     order_summary: "Sifariş xülasəsi",
     bill_unavailable: "Ümumi məbləği hesablaya bilmədik.",
     retry_bill: "Yenidən cəhd et",

@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Wauzaji wanaoshughulikia agizo hili wanaweza kuona anwani yako ya barua pepe na jina au nambari ya simu utakayoweka.",
     order_summary: "Muhtasari wa agizo",
     bill_unavailable: "Hatukuweza kukokotoa jumla yako.",
     retry_bill: "Jaribu tena",

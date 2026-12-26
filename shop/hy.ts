@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Այս պատվերը կատարող վաճառողները կարող են տեսնել ձեր էլ․ հասցեն, ինչպես նաև ձեր նշած անունը կամ հեռախոսահամարը։",
     order_summary: "Պատվերի ամփոփում",
     bill_unavailable: "Չհաջողվեց հաշվարկել ընդհանուր գումարը։",
     retry_bill: "Կրկին փորձել",

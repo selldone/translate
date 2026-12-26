@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "D’Verkeefer, déi dës Bestellung verschaffen, kënnen Är E-Mail-Adress an den Numm oder d’Telefonsnummer gesinn, déi Dir agitt.",
     order_summary: "Iwwersiicht vun der Bestellung",
     bill_unavailable: "Mir konnten Äre Gesamtbetrag net berechnen.",
     retry_bill: "Nach eng Kéier probéieren",

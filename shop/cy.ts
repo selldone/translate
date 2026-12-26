@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Gall y gwerthwyr sy’n delio â’r archeb hon weld eich cyfeiriad e-bost ac unrhyw enw neu rif ffôn a nodwch.",
     order_summary: "Crynodeb o'r archeb",
     bill_unavailable: "Nid oedd modd cyfrifo eich cyfanswm.",
     retry_bill: "Ceisio eto",

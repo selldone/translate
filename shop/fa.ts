@@ -572,6 +572,7 @@ export default {
 
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "فروشندگانی که این سفارش را انجام می‌دهند ایمیل شما را می‌بینند. اگر نام یا شماره تلفن وارد کنید، آن را هم می‌بینند.",
     browse_products: "ادامهٔ خرید",
     order_summary: "خلاصه سفارش",
     bill_unavailable: "محاسبه مبلغ سفارش انجام نشد.",

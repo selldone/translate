@@ -567,6 +567,7 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    vendor_service_contact_notice: "Shitësit që trajtojnë këtë porosi mund të shohin adresën tuaj të emailit dhe emrin ose numrin e telefonit që vendosni.",
     order_summary: "Përmbledhja e porosisë",
     bill_unavailable: "Nuk mundëm ta llogaritnim totalin tuaj.",
     retry_bill: "Provo përsëri",
