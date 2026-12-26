@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Khách hàng không đến",
+      your_timezone: "Múi giờ của bạn",
+      provider_time: "Giờ của nhà cung cấp",
+      add_to_calendar: "Thêm vào lịch",
+      appointment_reminder: "Gửi email cho tôi một giờ trước cuộc hẹn",
       title: "Tiến độ dịch vụ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Tiền đặt cọc giữ chỗ",
+    service_balance: "Số tiền còn lại sau khi người bán xác nhận",
+    service_cancel_refund: "Hoàn tiền nếu bạn hủy",
+    service_no_show_refund: "Hoàn tiền nếu bạn không đến",
+    service_other_refund: "Tất cả các khoản thanh toán khác đều được hoàn lại đầy đủ.",
+    service_deposit_separate: "Vui lòng đặt riêng các dịch vụ yêu cầu đặt cọc.",
     vendor_service_contact_notice: "Người bán xử lý đơn hàng này có thể xem địa chỉ email và tên hoặc số điện thoại bạn nhập.",
     order_summary: "Tóm tắt đơn hàng",
     bill_unavailable: "Không thể tính tổng tiền của bạn.",

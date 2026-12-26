@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Tsy tonga ny mpanjifa",
+      your_timezone: "Faritra oranao",
+      provider_time: "Oran’ny mpanome tolotra",
+      add_to_calendar: "Ampio amin’ny kalandrie",
+      appointment_reminder: "Alefaso mailaka aho adiny iray alohan’ny fotoana",
       title: "Fandrosoan'ny serivisy",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Vola aloa mialoha amin’ny famandrihana",
+    service_balance: "Ambiny aorian’ny fanamafisan’ny mpivarotra",
+    service_cancel_refund: "Vola averina raha manafoana ianao",
+    service_no_show_refund: "Vola averina raha tsy tonga ianao",
+    service_other_refund: "Averina manontolo ny vola hafa rehetra naloa.",
+    service_deposit_separate: "Ataovy misaraka ny famandrihana tolotra mitaky vola aloa mialoha.",
     vendor_service_contact_notice: "Ireo mpivarotra mikarakara ity kaomandy ity dia afaka mahita ny adiresy mailakao sy ny anarana na laharan-telefaonina ampidirinao.",
     order_summary: "Famintinana ny kaomandy",
     bill_unavailable: "Tsy voakajinay ny fitambaranao.",

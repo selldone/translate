@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klienti nuk u paraqit",
+      your_timezone: "Zona juaj kohore",
+      provider_time: "Ora e ofruesit",
+      add_to_calendar: "Shto në kalendar",
+      appointment_reminder: "Më dërgo email një orë para takimit",
       title: "Ecuria e shërbimit",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Parapagimi për rezervimin",
+    service_balance: "Shuma e mbetur pas konfirmimit nga shitësi",
+    service_cancel_refund: "Rimbursimi në rast anulimi",
+    service_no_show_refund: "Rimbursimi nëse nuk paraqiteni",
+    service_other_refund: "Të gjitha pagesat e tjera rimbursohen plotësisht.",
+    service_deposit_separate: "Porosit veçmas shërbimet që kërkojnë parapagim.",
     vendor_service_contact_notice: "Shitësit që trajtojnë këtë porosi mund të shohin adresën tuaj të emailit dhe emrin ose numrin e telefonit që vendosni.",
     order_summary: "Përmbledhja e porosisë",
     bill_unavailable: "Nuk mundëm ta llogaritnim totalin tuaj.",

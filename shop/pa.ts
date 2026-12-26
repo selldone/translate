@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ਗਾਹਕ ਹਾਜ਼ਰ ਨਹੀਂ ਹੋਇਆ",
+      your_timezone: "ਤੁਹਾਡਾ ਸਮਾਂ ਖੇਤਰ",
+      provider_time: "ਸੇਵਾ ਪ੍ਰਦਾਤਾ ਦਾ ਸਮਾਂ",
+      add_to_calendar: "ਕੈਲੰਡਰ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+      appointment_reminder: "ਮੁਲਾਕਾਤ ਤੋਂ ਇੱਕ ਘੰਟਾ ਪਹਿਲਾਂ ਮੈਨੂੰ ਈਮੇਲ ਭੇਜੋ",
       title: "ਸੇਵਾ ਦੀ ਪ੍ਰਗਤੀ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ਬੁਕਿੰਗ ਲਈ ਪੇਸ਼ਗੀ ਰਕਮ",
+    service_balance: "ਵਿਕਰੇਤਾ ਦੀ ਪੁਸ਼ਟੀ ਤੋਂ ਬਾਅਦ ਬਾਕੀ ਰਕਮ",
+    service_cancel_refund: "ਰੱਦ ਕਰਨ ’ਤੇ ਰਿਫੰਡ",
+    service_no_show_refund: "ਹਾਜ਼ਰ ਨਾ ਹੋਣ ’ਤੇ ਰਿਫੰਡ",
+    service_other_refund: "ਬਾਕੀ ਸਾਰੇ ਭੁਗਤਾਨਾਂ ਦੀ ਪੂਰੀ ਰਕਮ ਵਾਪਸ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।",
+    service_deposit_separate: "ਜਿਨ੍ਹਾਂ ਸੇਵਾਵਾਂ ਲਈ ਪੇਸ਼ਗੀ ਰਕਮ ਲੋੜੀਂਦੀ ਹੈ, ਉਨ੍ਹਾਂ ਲਈ ਵੱਖਰਾ ਆਰਡਰ ਦਿਓ।",
     vendor_service_contact_notice: "ਇਹ ਆਰਡਰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਵਿਕਰੇਤਾ ਤੁਹਾਡਾ ਈਮੇਲ ਪਤਾ ਅਤੇ ਤੁਹਾਡੇ ਵੱਲੋਂ ਦਰਜ ਕੀਤਾ ਨਾਮ ਜਾਂ ਫ਼ੋਨ ਨੰਬਰ ਦੇਖ ਸਕਦੇ ਹਨ।",
     order_summary: "ਆਰਡਰ ਦਾ ਸਾਰ",
     bill_unavailable: "ਅਸੀਂ ਤੁਹਾਡੇ ਕੁੱਲ ਦੀ ਗਣਨਾ ਨਹੀਂ ਕਰ ਸਕੇ।",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klientas neatvyko",
+      your_timezone: "Jūsų laiko juosta",
+      provider_time: "Paslaugos teikėjo laikas",
+      add_to_calendar: "Pridėti prie kalendoriaus",
+      appointment_reminder: "Atsiųsti el. laišką likus valandai iki susitikimo",
       title: "Paslaugos eiga",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Rezervacijos avansas",
+    service_balance: "Likutis pardavėjui patvirtinus",
+    service_cancel_refund: "Grąžinama atšaukus",
+    service_no_show_refund: "Grąžinama neatvykus",
+    service_other_refund: "Visi kiti mokėjimai grąžinami visiškai.",
+    service_deposit_separate: "Paslaugas, kurioms reikia avanso, užsisakykite atskirai.",
     vendor_service_contact_notice: "Šį užsakymą vykdantys pardavėjai mato jūsų el. pašto adresą ir jūsų įvestą vardą ar telefono numerį.",
     order_summary: "Užsakymo suvestinė",
     bill_unavailable: "Nepavyko apskaičiuoti bendros sumos.",

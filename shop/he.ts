@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "הלקוח לא הגיע",
+      your_timezone: "אזור הזמן שלך",
+      provider_time: "השעה אצל נותן השירות",
+      add_to_calendar: "הוספה ליומן",
+      appointment_reminder: "שלחו לי אימייל שעה לפני התור",
       title: "התקדמות השירות",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "מקדמה להזמנה",
+    service_balance: "יתרה לאחר אישור המוכר",
+    service_cancel_refund: "החזר במקרה של ביטול",
+    service_no_show_refund: "החזר במקרה של אי־הגעה",
+    service_other_refund: "כל שאר התשלומים יוחזרו במלואם.",
+    service_deposit_separate: "יש להזמין בנפרד שירותים הדורשים מקדמה.",
     vendor_service_contact_notice: "המוכרים המטפלים בהזמנה זו יכולים לראות את כתובת הדוא״ל שלך ואת השם או מספר הטלפון שיוזנו כאן.",
     order_summary: "סיכום הזמנה",
     bill_unavailable: "לא הצלחנו לחשב את הסכום הכולל.",

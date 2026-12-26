@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Le client ne s’est pas présenté",
+      your_timezone: "Votre fuseau horaire",
+      provider_time: "Heure du prestataire",
+      add_to_calendar: "Ajouter au calendrier",
+      appointment_reminder: "Me prévenir par e-mail une heure avant le rendez-vous",
       title: "Avancement du service",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Acompte de réservation",
+    service_balance: "Solde après confirmation du vendeur",
+    service_cancel_refund: "Remboursement en cas d’annulation",
+    service_no_show_refund: "Remboursement en cas d’absence",
+    service_other_refund: "Les autres paiements sont intégralement remboursés.",
+    service_deposit_separate: "Commandez séparément les services qui nécessitent un acompte.",
     vendor_service_contact_notice: "Les vendeurs qui traitent cette commande voient votre adresse e-mail ainsi que le nom et le numéro de téléphone que vous renseignez, le cas échéant.",
     order_summary: "Récapitulatif de la commande",
     bill_unavailable: "Nous n’avons pas pu calculer votre total.",

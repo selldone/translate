@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Müşderi gelmedi",
+      your_timezone: "Siziň wagt guşagyňyz",
+      provider_time: "Hyzmat üpjün edijiniň wagty",
+      add_to_calendar: "Senenama goş",
+      appointment_reminder: "Duşuşykdan bir sagat öň maňa e-poçta iberiň",
       title: "Hyzmatyň ýagdaýy",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Sargyt üçin öňünden töleg",
+    service_balance: "Satyjy tassyklandan soň galan töleg",
+    service_cancel_refund: "Ýatyrsaňyz gaýtarylýan pul",
+    service_no_show_refund: "Gelmedik ýagdaýyňyzda gaýtarylýan pul",
+    service_other_refund: "Beýleki tölegleriň hemmesi dolulygyna gaýtarylýar.",
+    service_deposit_separate: "Öňünden töleg talap edýän hyzmatlary aýratyn sargyt ediň.",
     vendor_service_contact_notice: "Bu sargydy ýerine ýetirýän satyjylar e-poçta salgyňyzy we girizen adyňyzy ýa-da telefon belgiňizi görüp bilerler.",
     order_summary: "Sargydyň jemi",
     bill_unavailable: "Jemi möçberi hasaplap bilmedik.",

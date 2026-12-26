@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "De klant is net kommen",
+      your_timezone: "Jo tiidsône",
+      provider_time: "Tiid fan de oanbieder",
+      add_to_calendar: "Tafoegje oan de kalinder",
+      appointment_reminder: "Stjoer my in oere foar de ôfspraak in e-mail",
       title: "Fuortgong fan de tsjinst",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Oanbetelling foar de reservearring",
+    service_balance: "Restbedrach nei befêstiging troch de ferkeaper",
+    service_cancel_refund: "Werombetelling by annulearring",
+    service_no_show_refund: "Werombetelling as jo net komme",
+    service_other_refund: "Alle oare betellingen wurde folslein werombetelle.",
+    service_deposit_separate: "Bestel tsjinsten dêr’t in oanbetelling foar nedich is apart.",
     vendor_service_contact_notice: "Ferkeapers dy’t dizze bestelling ôfhannelje, kinne jo e-mailadres en de namme of it telefoannûmer sjen dat jo ynfolje.",
     order_summary: "Oersjoch fan de bestelling",
     bill_unavailable: "Wy koene jo totaal net berekkenje.",

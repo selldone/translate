@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Oníbàárà kò dé",
+      your_timezone: "Agbègbè àkókò rẹ",
+      provider_time: "Àkókò olùpèsè iṣẹ́",
+      add_to_calendar: "Fi kún kàlẹ́ńdà",
+      appointment_reminder: "Fi ímeèlì ránṣẹ́ sí mi ní wákàtí kan ṣáájú ìpàdé",
       title: "Ilọsiwaju iṣẹ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Owó ìdógò fún ìfipamọ́ àyè",
+    service_balance: "Owó tó kù lẹ́yìn ìmúdájú olùtajà",
+    service_cancel_refund: "Ìdápadà owó tí o bá fagilé",
+    service_no_show_refund: "Ìdápadà owó tí o kò bá wá",
+    service_other_refund: "A ó dá gbogbo àwọn owó mìíràn tí o san padà ní kíkún.",
+    service_deposit_separate: "Ṣe àṣẹ lọ́tọ̀ fún àwọn iṣẹ́ tó nílò owó ìdógò.",
     vendor_service_contact_notice: "Àwọn olùtajà tó ń bójú tó àṣẹ yìí lè rí àdírẹ́sì ímeèlì rẹ àti orúkọ tàbí nọ́mbà fóònù tí o bá tẹ̀ síbí.",
     order_summary: "Akopọ aṣẹ",
     bill_unavailable: "A ko le ṣe iṣiro apapọ rẹ.",

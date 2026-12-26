@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Stranka ni prišla",
+      your_timezone: "Vaš časovni pas",
+      provider_time: "Čas ponudnika",
+      add_to_calendar: "Dodaj v koledar",
+      appointment_reminder: "Pošljite mi e-pošto eno uro pred terminom",
       title: "Potek storitve",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Predplačilo za rezervacijo",
+    service_balance: "Preostanek po potrditvi prodajalca",
+    service_cancel_refund: "Vračilo ob odpovedi",
+    service_no_show_refund: "Vračilo ob neprihodu",
+    service_other_refund: "Vsa druga plačila se vrnejo v celoti.",
+    service_deposit_separate: "Storitve, ki zahtevajo predplačilo, naročite ločeno.",
     vendor_service_contact_notice: "Prodajalci, ki obdelujejo to naročilo, vidijo vaš e-poštni naslov in ime ali telefonsko številko, če ju vnesete.",
     order_summary: "Povzetek naročila",
     bill_unavailable: "Skupnega zneska ni bilo mogoče izračunati.",

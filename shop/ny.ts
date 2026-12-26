@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kasitomala sanabwere",
+      your_timezone: "Dera lanu la nthawi",
+      provider_time: "Nthawi ya wopereka chithandizo",
+      add_to_calendar: "Onjezani ku kalendala",
+      appointment_reminder: "Nditumizireni imelo ola limodzi nthawi yokumana isanafike",
       title: "Momwe ntchito ikuyendera",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Ndalama zosungitsira malo",
+    service_balance: "Ndalama zotsala wogulitsa akatsimikizira",
+    service_cancel_refund: "Ndalama zobwezedwa mukaletsa",
+    service_no_show_refund: "Ndalama zobwezedwa mukapanda kubwera",
+    service_other_refund: "Ndalama zina zonse zimabwezedwa zonse.",
+    service_deposit_separate: "Itanitsani padera ntchito zomwe zimafuna kulipiriratu.",
     vendor_service_contact_notice: "Ogulitsa amene akusamalira odalayi angathe kuona adiresi yanu ya imelo komanso dzina kapena nambala ya foni imene mwalemba.",
     order_summary: "Chidule cha oda",
     bill_unavailable: "Sitinathe kuwerengera ndalama zanu zonse.",

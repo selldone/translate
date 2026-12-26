@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Umthengi akafikanga",
+      your_timezone: "Ummandla wakho wexesha",
+      provider_time: "Ixesha lomboneleli wenkonzo",
+      add_to_calendar: "Yongeza kwikhalenda",
+      appointment_reminder: "Ndithumelele i-imeyile kwiyure enye phambi kwedinga",
       title: "Inkqubela yenkonzo",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Idiphozithi yokubhukisha",
+    service_balance: "Imali eseleyo emva kokuqinisekiswa ngumthengisi",
+    service_cancel_refund: "Imbuyiselo xa urhoxisa",
+    service_no_show_refund: "Imbuyiselo xa ungafikanga",
+    service_other_refund: "Zonke ezinye iintlawulo zibuyiselwa ngokupheleleyo.",
+    service_deposit_separate: "Faka iodolo eyahlukileyo yeenkonzo ezifuna idiphozithi.",
     vendor_service_contact_notice: "Abathengisi abasingatha le odolo banokubona idilesi yeimeyile yakho kunye negama okanye inombolo yefowuni oyifakayo.",
     order_summary: "Isishwankathelo somyalelo",
     bill_unavailable: "Asikwazanga ukubala iyonke yakho.",

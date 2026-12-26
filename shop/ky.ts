@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Кардар келген жок",
+      your_timezone: "Сиздин убакыт алкагыңыз",
+      provider_time: "Кызмат көрсөтүүчүнүн убактысы",
+      add_to_calendar: "Жылнаамага кошуу",
+      appointment_reminder: "Жолугушууга бир саат калганда мага электрондук кат жөнөтүңүз",
       title: "Кызматтын жүрүшү",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Ээлеп коюу үчүн алдын ала төлөм",
+    service_balance: "Сатуучу ырастагандан кийинки калдык",
+    service_cancel_refund: "Баш тартканда кайтарылуучу сумма",
+    service_no_show_refund: "Келбей калганда кайтарылуучу сумма",
+    service_other_refund: "Калган төлөмдөр толугу менен кайтарылат.",
+    service_deposit_separate: "Алдын ала төлөм талап кылган кызматтарга өзүнчө буйрутма бериңиз.",
     vendor_service_contact_notice: "Бул буйрутманы аткарган сатуучулар электрондук почта дарегиңизди жана сиз киргизген ысымды же телефон номерин көрө алышат.",
     order_summary: "Буйрутманын жыйынтыгы",
     bill_unavailable: "Жалпы сумманы эсептей алган жокпуз.",

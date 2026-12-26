@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Клієнт не з’явився",
+      your_timezone: "Ваш часовий пояс",
+      provider_time: "Час виконавця",
+      add_to_calendar: "Додати до календаря",
+      appointment_reminder: "Надіслати мені листа за годину до зустрічі",
       title: "Хід виконання послуги",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Передоплата за бронювання",
+    service_balance: "Залишок після підтвердження продавцем",
+    service_cancel_refund: "Повернення в разі скасування",
+    service_no_show_refund: "Повернення в разі неявки",
+    service_other_refund: "Решта платежів повертається в повному обсязі.",
+    service_deposit_separate: "Оформте послуги з передоплатою окремим замовленням.",
     vendor_service_contact_notice: "Продавці, які виконують це замовлення, бачать вашу електронну адресу, а також ім’я та номер телефону, якщо ви їх укажете.",
     order_summary: "Підсумок замовлення",
     bill_unavailable: "Не вдалося розрахувати суму.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Mijoz kelmadi",
+      your_timezone: "Vaqt mintaqangiz",
+      provider_time: "Xizmat ko‘rsatuvchining vaqti",
+      add_to_calendar: "Taqvimga qo‘shish",
+      appointment_reminder: "Uchrashuvdan bir soat oldin menga elektron xat yuboring",
       title: "Xizmat jarayoni",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Band qilish uchun oldindan toʻlov",
+    service_balance: "Sotuvchi tasdiqlagandan keyingi qoldiq",
+    service_cancel_refund: "Bekor qilsangiz qaytariladigan summa",
+    service_no_show_refund: "Kelmasangiz qaytariladigan summa",
+    service_other_refund: "Boshqa barcha toʻlovlar toʻliq qaytariladi.",
+    service_deposit_separate: "Oldindan toʻlov talab qiladigan xizmatlarga alohida buyurtma bering.",
     vendor_service_contact_notice: "Bu buyurtmani bajaruvchi sotuvchilar elektron pochta manzilingiz va siz kiritgan ism yoki telefon raqamini ko‘ra oladi.",
     order_summary: "Buyurtma xulosasi",
     bill_unavailable: "Jami summani hisoblab bo'lmadi.",

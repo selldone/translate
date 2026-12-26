@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "მომხმარებელი არ გამოცხადდა",
+      your_timezone: "თქვენი დროის სარტყელი",
+      provider_time: "მომსახურების მიმწოდებლის დრო",
+      add_to_calendar: "კალენდარში დამატება",
+      appointment_reminder: "შეხვედრამდე ერთი საათით ადრე გამომიგზავნეთ ელფოსტა",
       title: "მომსახურების მიმდინარეობა",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ჯავშნის წინასწარი გადახდა",
+    service_balance: "დარჩენილი თანხა გამყიდველის დადასტურების შემდეგ",
+    service_cancel_refund: "თანხის დაბრუნება გაუქმებისას",
+    service_no_show_refund: "თანხის დაბრუნება გამოუცხადებლობისას",
+    service_other_refund: "დანარჩენი გადახდები სრულად ანაზღაურდება.",
+    service_deposit_separate: "მომსახურებები, რომლებიც წინასწარ გადახდას მოითხოვს, ცალკე შეუკვეთეთ.",
     vendor_service_contact_notice: "ამ შეკვეთის შემსრულებელი გამყიდველები დაინახავენ თქვენს ელფოსტის მისამართს და თქვენ მიერ მითითებულ სახელს ან ტელეფონის ნომერს.",
     order_summary: "შეკვეთის შეჯამება",
     bill_unavailable: "ჯამური თანხის გამოთვლა ვერ მოხერხდა.",

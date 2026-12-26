@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "顧客未到場",
+      your_timezone: "您的時區",
+      provider_time: "服務提供者當地時間",
+      add_to_calendar: "加入行事曆",
+      appointment_reminder: "在預約時間前一小時以電子郵件提醒我",
       title: "服務進度",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "預約訂金",
+    service_balance: "賣家確認後應付尾款",
+    service_cancel_refund: "取消預約時的退款",
+    service_no_show_refund: "未到場時的退款",
+    service_other_refund: "其他款項將全額退還。",
+    service_deposit_separate: "需要支付訂金的服務請另外下單。",
     vendor_service_contact_notice: "處理此訂單的賣家可以查看您的電子郵件地址，以及您填寫的姓名或電話號碼。",
     order_summary: "訂單摘要",
     bill_unavailable: "無法計算總金額。",

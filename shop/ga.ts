@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Níor tháinig an custaiméir",
+      your_timezone: "Do chrios ama",
+      provider_time: "Am an tsoláthraí",
+      add_to_calendar: "Cuir leis an bhféilire",
+      appointment_reminder: "Seol ríomhphost chugam uair an chloig roimh an gcoinne",
       title: "Dul chun cinn na seirbhíse",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Éarlais áirithinte",
+    service_balance: "Iarmhéid tar éis don díoltóir deimhniú",
+    service_cancel_refund: "Aisíocaíocht má chuireann tú ar ceal",
+    service_no_show_refund: "Aisíocaíocht mura dtagann tú",
+    service_other_refund: "Aisíoctar gach íocaíocht eile ina hiomláine.",
+    service_deposit_separate: "Déan ordú ar leith le haghaidh seirbhísí a dteastaíonn éarlais uathu.",
     vendor_service_contact_notice: "Is féidir leis na díoltóirí a láimhseálann an t-ordú seo do sheoladh ríomhphoist agus aon ainm nó uimhir ghutháin a chuireann tú isteach a fheiceáil.",
     order_summary: "Achoimre ordaithe",
     bill_unavailable: "Níorbh fhéidir linn d’iomlán a ríomh.",

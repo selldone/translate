@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Moreki ha a ka a tla",
+      your_timezone: "Sebaka sa hao sa nako",
+      provider_time: "Nako ea mofani oa tšebeletso",
+      add_to_calendar: "Kenya khalendareng",
+      appointment_reminder: "Nthomelle imeile hora pele ho kopano",
       title: "Tsoelo-pele ea tšebeletso",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Tefo ea pele ea peheletso",
+    service_balance: "Chelete e setseng ka mor’a tiiso ea morekisi",
+    service_cancel_refund: "Puseletso ha o hlakola",
+    service_no_show_refund: "Puseletso ha o sa fihle",
+    service_other_refund: "Litefo tse ling kaofela li khutlisoa ka botlalo.",
+    service_deposit_separate: "Odara litšebeletso tse hlokang tefo ea pele ka thoko.",
     vendor_service_contact_notice: "Barekisi ba sebetsanang le odara ena ba ka bona aterese ea hau ea imeile le lebitso kapa nomoro ea mohala eo u e kenyang.",
     order_summary: "Kakaretso ea odara",
     bill_unavailable: "Ha rea ka ra khona ho bala kakaretso ea hau.",

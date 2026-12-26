@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Муштарӣ ҳозир нашуд",
+      your_timezone: "Минтақаи вақти шумо",
+      provider_time: "Вақти хизматрасон",
+      add_to_calendar: "Ба тақвим илова кардан",
+      appointment_reminder: "Як соат пеш аз вохӯрӣ ба ман почтаи электронӣ фиристед",
       title: "Раванди хизматрасонӣ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Пешпардохт барои брон",
+    service_balance: "Бақия пас аз тасдиқи фурӯшанда",
+    service_cancel_refund: "Баргардонидани маблағ ҳангоми бекоркунӣ",
+    service_no_show_refund: "Баргардонидани маблағ ҳангоми ҳозир нашудан",
+    service_other_refund: "Дигар пардохтҳо пурра баргардонида мешаванд.",
+    service_deposit_separate: "Хизматҳоеро, ки пешпардохт талаб мекунанд, ҷудогона фармоиш диҳед.",
     vendor_service_contact_notice: "Фурӯшандагоне, ки ин фармоишро иҷро мекунанд, суроғаи почтаи электронии шумо ва ном ё рақами телефони воридкардаатонро дида метавонанд.",
     order_summary: "Хулосаи фармоиш",
     bill_unavailable: "Маблағи умумиро ҳисоб карда натавонистем.",

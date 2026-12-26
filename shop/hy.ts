@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Հաճախորդը չի ներկայացել",
+      your_timezone: "Ձեր ժամային գոտին",
+      provider_time: "Ծառայություն մատուցողի ժամը",
+      add_to_calendar: "Ավելացնել օրացույցում",
+      appointment_reminder: "Հանդիպումից մեկ ժամ առաջ ինձ էլեկտրոնային նամակ ուղարկեք",
       title: "Ծառայության ընթացքը",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Ամրագրման կանխավճար",
+    service_balance: "Մնացորդը վաճառողի հաստատումից հետո",
+    service_cancel_refund: "Վերադարձ՝ չեղարկելու դեպքում",
+    service_no_show_refund: "Վերադարձ՝ չներկայանալու դեպքում",
+    service_other_refund: "Մնացած վճարներն ամբողջությամբ վերադարձվում են։",
+    service_deposit_separate: "Կանխավճար պահանջող ծառայությունները պատվիրեք առանձին։",
     vendor_service_contact_notice: "Այս պատվերը կատարող վաճառողները կարող են տեսնել ձեր էլ․ հասցեն, ինչպես նաև ձեր նշած անունը կամ հեռախոսահամարը։",
     order_summary: "Պատվերի ամփոփում",
     bill_unavailable: "Չհաջողվեց հաշվարկել ընդհանուր գումարը։",

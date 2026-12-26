@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Müştəri gəlmədi",
+      your_timezone: "Saat qurşağınız",
+      provider_time: "Xidmət təminatçısının vaxtı",
+      add_to_calendar: "Təqvimə əlavə et",
+      appointment_reminder: "Görüşdən bir saat əvvəl mənə e-poçt göndərin",
       title: "Xidmətin gedişatı",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Rezervasiya üçün ilkin ödəniş",
+    service_balance: "Satıcı təsdiqlədikdən sonra qalan məbləğ",
+    service_cancel_refund: "Ləğv zamanı geri ödəniş",
+    service_no_show_refund: "Gəlmədikdə geri ödəniş",
+    service_other_refund: "Digər ödənişlər tam geri qaytarılır.",
+    service_deposit_separate: "İlkin ödəniş tələb edən xidmətləri ayrıca sifariş edin.",
     vendor_service_contact_notice: "Bu sifarişi yerinə yetirən satıcılar e-poçt ünvanınızı və daxil etdiyiniz adı və ya telefon nömrəsini görə bilərlər.",
     order_summary: "Sifariş xülasəsi",
     bill_unavailable: "Ümumi məbləği hesablaya bilmədik.",

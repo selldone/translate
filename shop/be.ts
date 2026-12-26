@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Кліент не з’явіўся",
+      your_timezone: "Ваш гадзінны пояс",
+      provider_time: "Час выканаўцы",
+      add_to_calendar: "Дадаць у каляндар",
+      appointment_reminder: "Даслаць мне ліст за гадзіну да сустрэчы",
       title: "Ход выканання паслугі",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Перадаплата за браніраванне",
+    service_balance: "Рэшта пасля пацвярджэння прадаўцом",
+    service_cancel_refund: "Вяртанне пры скасаванні",
+    service_no_show_refund: "Вяртанне пры няяўцы",
+    service_other_refund: "Астатнія плацяжы вяртаюцца цалкам.",
+    service_deposit_separate: "Замоўце паслугі з перадаплатай асобна.",
     vendor_service_contact_notice: "Прадаўцы, якія выконваюць гэты заказ, бачаць ваш адрас электроннай пошты, а таксама імя і нумар тэлефона, калі вы іх укажаце.",
     order_summary: "Зводка замовы",
     bill_unavailable: "Не ўдалося разлічыць суму.",

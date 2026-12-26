@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "خېرىدار كەلمىدى",
+      your_timezone: "ۋاقىت رايونىڭىز",
+      provider_time: "مۇلازىمەت تەمىنلىگۈچىنىڭ ۋاقتى",
+      add_to_calendar: "يىلنامىگە قوشۇش",
+      appointment_reminder: "ئۇچرىشىشتىن بىر سائەت بۇرۇن ماڭا ئېلخەت ئەۋەتىڭ",
       title: "مۇلازىمەت ئىلگىرىلىشى",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ئالدىن زاكاز پۇلى",
+    service_balance: "ساتقۇچى جەزملەشتۈرگەندىن كېيىنكى قالدۇق پۇل",
+    service_cancel_refund: "ئەمەلدىن قالدۇرسىڭىز قايتۇرۇلىدىغان پۇل",
+    service_no_show_refund: "كەلمىسىڭىز قايتۇرۇلىدىغان پۇل",
+    service_other_refund: "باشقا بارلىق تۆلەملەر تولۇق قايتۇرۇلىدۇ.",
+    service_deposit_separate: "ئالدىن پۇل تۆلەشنى تەلەپ قىلىدىغان مۇلازىمەتلەرنى ئايرىم زاكاز قىلىڭ.",
     vendor_service_contact_notice: "بۇ زاكازنى بىر تەرەپ قىلىدىغان ساتقۇچىلار ئېلخەت ئادرېسىڭىز ۋە سىز كىرگۈزگەن ئىسىم ياكى تېلېفون نومۇرىنى كۆرەلەيدۇ.",
     order_summary: "زاكاز خۇلاسىسى",
     bill_unavailable: "ئومۇمىي سوممىڭىزنى ھېسابلىيالمىدۇق.",

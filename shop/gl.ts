@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "O cliente non se presentou",
+      your_timezone: "O teu fuso horario",
+      provider_time: "Hora do provedor",
+      add_to_calendar: "Engadir ao calendario",
+      appointment_reminder: "Enviarme un correo unha hora antes da cita",
       title: "Progreso do servizo",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Anticipo da reserva",
+    service_balance: "Saldo tras a confirmación do vendedor",
+    service_cancel_refund: "Reembolso se cancelas",
+    service_no_show_refund: "Reembolso se non te presentas",
+    service_other_refund: "O resto dos pagamentos reembólsase integramente.",
+    service_deposit_separate: "Pide por separado os servizos que requiren un anticipo.",
     vendor_service_contact_notice: "Os vendedores que xestionan este pedido poden ver o teu correo electrónico e o nome ou teléfono que indiques.",
     order_summary: "Resumo do pedido",
     bill_unavailable: "Non puidemos calcular o total.",

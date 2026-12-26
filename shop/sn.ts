@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Mutengi haana kuuya",
+      your_timezone: "Nzvimbo yako yenguva",
+      provider_time: "Nguva yemupi webasa",
+      add_to_calendar: "Wedzera pakarenda",
+      appointment_reminder: "Nditumirei email kwasara awa imwe chete kuti tisangane",
       title: "Kufambira mberi kwebasa",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Mari yechibatiso pakubhuka",
+    service_balance: "Mari yasara kana mutengesi asimbisa",
+    service_cancel_refund: "Mari inodzoserwa kana ukakanzura",
+    service_no_show_refund: "Mari inodzoserwa kana ukasauya",
+    service_other_refund: "Dzimwe mari dzose dzawakabhadhara dzinodzoserwa zvizere.",
+    service_deposit_separate: "Odha masevhisi anoda kubhadharirwa pachine nguva ari ega.",
     vendor_service_contact_notice: "Vatengesi vari kubata odha iyi vanogona kuona kero yako yeimeri nezita kana nhamba yefoni yaunoisa.",
     order_summary: "Pfupiso yeodha",
     bill_unavailable: "Hatina kukwanisa kuverenga mari yako yese.",

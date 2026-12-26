@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ደንበኛው አልተገኘም",
+      your_timezone: "የእርስዎ የሰዓት ሰቅ",
+      provider_time: "የአገልግሎት ሰጪው ሰዓት",
+      add_to_calendar: "ወደ ቀን መቁጠሪያ ያክሉ",
+      appointment_reminder: "ከቀጠሮው አንድ ሰዓት በፊት ኢሜይል ላክልኝ",
       title: "የአገልግሎት ሂደት",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "የቦታ ማስያዣ ቅድመ ክፍያ",
+    service_balance: "ሻጩ ካረጋገጠ በኋላ የሚከፈል ቀሪ ሂሳብ",
+    service_cancel_refund: "ሲሰርዙ የሚመለስ ገንዘብ",
+    service_no_show_refund: "ካልተገኙ የሚመለስ ገንዘብ",
+    service_other_refund: "ሌሎች ክፍያዎች በሙሉ ይመለሳሉ።",
+    service_deposit_separate: "ቅድመ ክፍያ የሚጠይቁ አገልግሎቶችን ለብቻ ይዘዙ።",
     vendor_service_contact_notice: "ይህን ትዕዛዝ የሚያስተናግዱ ሻጮች ኢሜይልዎን እና የሚያስገቡትን ስም ወይም ስልክ ቁጥር ማየት ይችላሉ።",
     order_summary: "የትዕዛዝ ማጠቃለያ",
     bill_unavailable: "ጠቅላላ ሂሳብዎን ማስላት አልቻልንም።",

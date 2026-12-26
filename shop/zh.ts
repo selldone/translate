@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "顾客未到场",
+      your_timezone: "您的时区",
+      provider_time: "服务提供者当地时间",
+      add_to_calendar: "添加到日历",
+      appointment_reminder: "在预约时间前一小时发邮件提醒我",
       title: "服务进度",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "预约定金",
+    service_balance: "卖家确认后应付尾款",
+    service_cancel_refund: "取消预约时的退款",
+    service_no_show_refund: "未到场时的退款",
+    service_other_refund: "其他款项将全额退还。",
+    service_deposit_separate: "需要支付定金的服务请单独下单。",
     vendor_service_contact_notice: "处理此订单的卖家可以查看您的电子邮箱地址，以及您填写的姓名或电话号码。",
     order_summary: "订单摘要",
     bill_unavailable: "无法计算总金额。",

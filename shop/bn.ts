@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "গ্রাহক উপস্থিত হননি",
+      your_timezone: "আপনার সময় অঞ্চল",
+      provider_time: "সেবাদাতার স্থানীয় সময়",
+      add_to_calendar: "ক্যালেন্ডারে যোগ করুন",
+      appointment_reminder: "অ্যাপয়েন্টমেন্টের এক ঘণ্টা আগে আমাকে ইমেল করুন",
       title: "সেবার অগ্রগতি",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "বুকিংয়ের অগ্রিম",
+    service_balance: "বিক্রেতার নিশ্চিতকরণের পর বাকি টাকা",
+    service_cancel_refund: "বাতিল করলে ফেরত",
+    service_no_show_refund: "উপস্থিত না হলে ফেরত",
+    service_other_refund: "অন্য সব পেমেন্টের পুরো টাকা ফেরত দেওয়া হয়।",
+    service_deposit_separate: "অগ্রিম দিতে হয় এমন পরিষেবা আলাদাভাবে অর্ডার করুন।",
     vendor_service_contact_notice: "যেসব বিক্রেতা এই অর্ডারটি পূরণ করবেন তাঁরা আপনার ইমেল ঠিকানা এবং আপনার দেওয়া নাম বা ফোন নম্বর দেখতে পাবেন।",
     order_summary: "অর্ডারের সারাংশ",
     bill_unavailable: "আমরা আপনার মোট হিসাব করতে পারিনি।",

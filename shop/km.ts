@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "អតិថិជនមិនបានមក",
+      your_timezone: "តំបន់ពេលវេលារបស់អ្នក",
+      provider_time: "ម៉ោងរបស់អ្នកផ្តល់សេវា",
+      add_to_calendar: "បន្ថែមទៅប្រតិទិន",
+      appointment_reminder: "ផ្ញើអ៊ីមែលមកខ្ញុំមួយម៉ោងមុនពេលណាត់ជួប",
       title: "វឌ្ឍនភាពសេវាកម្ម",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ប្រាក់កក់សម្រាប់ការកក់",
+    service_balance: "ប្រាក់នៅសល់ក្រោយពេលអ្នកលក់បញ្ជាក់",
+    service_cancel_refund: "ប្រាក់សងវិញបើអ្នកបោះបង់",
+    service_no_show_refund: "ប្រាក់សងវិញបើអ្នកមិនមក",
+    service_other_refund: "ការទូទាត់ផ្សេងទៀតទាំងអស់នឹងត្រូវសងវិញពេញចំនួន។",
+    service_deposit_separate: "សូមបញ្ជាទិញសេវាកម្មដែលតម្រូវឱ្យបង់ប្រាក់កក់ដោយឡែក។",
     vendor_service_contact_notice: "អ្នកលក់ដែលទទួលបន្ទុកការបញ្ជាទិញនេះអាចមើលឃើញអាសយដ្ឋានអ៊ីមែលរបស់អ្នក និងឈ្មោះ ឬលេខទូរសព្ទដែលអ្នកបញ្ចូល។",
     order_summary: "សេចក្ដីសង្ខេបការបញ្ជាទិញ",
     bill_unavailable: "យើងមិនអាចគណនាចំនួនសរុបរបស់អ្នកបានទេ។",

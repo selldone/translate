@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kunden møtte ikke opp",
+      your_timezone: "Din tidssone",
+      provider_time: "Leverandørens tid",
+      add_to_calendar: "Legg til i kalenderen",
+      appointment_reminder: "Send meg en e-post én time før avtalen",
       title: "Tjenestefremdrift",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Forskuddsbetaling ved reservasjon",
+    service_balance: "Restbeløp etter selgerens bekreftelse",
+    service_cancel_refund: "Refusjon ved avbestilling",
+    service_no_show_refund: "Refusjon hvis du ikke møter opp",
+    service_other_refund: "Alle andre betalinger refunderes i sin helhet.",
+    service_deposit_separate: "Bestill tjenester som krever forskuddsbetaling separat.",
     vendor_service_contact_notice: "Selgerne som behandler denne bestillingen, kan se e-postadressen din og navnet eller telefonnummeret du oppgir.",
     order_summary: "Ordresammendrag",
     bill_unavailable: "Vi kunne ikke beregne totalbeløpet ditt.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Клиент не явился",
+      your_timezone: "Ваш часовой пояс",
+      provider_time: "Время исполнителя",
+      add_to_calendar: "Добавить в календарь",
+      appointment_reminder: "Прислать мне письмо за час до встречи",
       title: "Ход выполнения услуги",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Предоплата за бронирование",
+    service_balance: "Остаток после подтверждения продавцом",
+    service_cancel_refund: "Возврат при отмене",
+    service_no_show_refund: "Возврат при неявке",
+    service_other_refund: "Остальные платежи возвращаются полностью.",
+    service_deposit_separate: "Оформите услуги с предоплатой отдельным заказом.",
     vendor_service_contact_notice: "Продавцы, которые выполняют этот заказ, видят ваш адрес электронной почты, а также имя и номер телефона, если вы их укажете.",
     order_summary: "Сводка заказа",
     bill_unavailable: "Не удалось рассчитать итоговую сумму.",

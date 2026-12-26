@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "El client no s’ha presentat",
+      your_timezone: "La teva zona horària",
+      provider_time: "Hora del proveïdor",
+      add_to_calendar: "Afegeix al calendari",
+      appointment_reminder: "Envia’m un correu una hora abans de la cita",
       title: "Progrés del servei",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Bestreta de la reserva",
+    service_balance: "Import pendent després de la confirmació del venedor",
+    service_cancel_refund: "Reemborsament per cancel·lació",
+    service_no_show_refund: "Reemborsament si no t’hi presentes",
+    service_other_refund: "La resta de pagaments es reemborsen íntegrament.",
+    service_deposit_separate: "Demana per separat els serveis que requereixen una bestreta.",
     vendor_service_contact_notice: "Els venedors que gestionen aquesta comanda poden veure el teu correu electrònic i el nom o el telèfon que introdueixis.",
     order_summary: "Resum de la comanda",
     bill_unavailable: "No hem pogut calcular el total.",

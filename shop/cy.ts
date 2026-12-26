@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Ni ddaeth y cwsmer",
+      your_timezone: "Eich cylchfa amser",
+      provider_time: "Amser y darparwr",
+      add_to_calendar: "Ychwanegu at y calendr",
+      appointment_reminder: "Anfonwch e-bost ataf awr cyn yr apwyntiad",
       title: "Cynnydd y gwasanaeth",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Blaendal archebu",
+    service_balance: "Y gweddill ar ôl i’r gwerthwr gadarnhau",
+    service_cancel_refund: "Ad-daliad os byddwch yn canslo",
+    service_no_show_refund: "Ad-daliad os na ddewch chi",
+    service_other_refund: "Ad-delir pob taliad arall yn llawn.",
+    service_deposit_separate: "Archebwch wasanaethau sydd angen blaendal ar wahân.",
     vendor_service_contact_notice: "Gall y gwerthwyr sy’n delio â’r archeb hon weld eich cyfeiriad e-bost ac unrhyw enw neu rif ffôn a nodwch.",
     order_summary: "Crynodeb o'r archeb",
     bill_unavailable: "Nid oedd modd cyfrifo eich cyfanswm.",

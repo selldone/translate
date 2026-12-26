@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Клиент келмеді",
+      your_timezone: "Сіздің уақыт белдеуіңіз",
+      provider_time: "Қызмет көрсетушінің уақыты",
+      add_to_calendar: "Күнтізбеге қосу",
+      appointment_reminder: "Кездесуден бір сағат бұрын маған электрондық хат жіберіңіз",
       title: "Қызмет барысы",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Брондау үшін алдын ала төлем",
+    service_balance: "Сатушы растағаннан кейінгі қалдық",
+    service_cancel_refund: "Бас тартқандағы қайтарым",
+    service_no_show_refund: "Келмегендегі қайтарым",
+    service_other_refund: "Қалған төлемдер толық қайтарылады.",
+    service_deposit_separate: "Алдын ала төлемді қажет ететін қызметтерге бөлек тапсырыс беріңіз.",
     vendor_service_contact_notice: "Осы тапсырысты орындайтын сатушылар электрондық пошта мекенжайыңызды және енгізген атыңызды немесе телефон нөміріңізді көре алады.",
     order_summary: "Тапсырыс қорытындысы",
     bill_unavailable: "Жалпы соманы есептей алмадық.",

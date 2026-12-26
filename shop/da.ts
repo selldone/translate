@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kunden udeblev",
+      your_timezone: "Din tidszone",
+      provider_time: "Udbyderens tid",
+      add_to_calendar: "Føj til kalender",
+      appointment_reminder: "Send mig en e-mail en time før aftalen",
       title: "Serviceforløb",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Forudbetaling ved reservation",
+    service_balance: "Restbeløb efter sælgerens bekræftelse",
+    service_cancel_refund: "Refusion ved afbestilling",
+    service_no_show_refund: "Refusion ved udeblivelse",
+    service_other_refund: "Alle andre betalinger refunderes fuldt ud.",
+    service_deposit_separate: "Bestil tjenester med forudbetaling separat.",
     vendor_service_contact_notice: "De sælgere, der håndterer denne ordre, kan se din e-mailadresse og det navn eller telefonnummer, du angiver.",
     order_summary: "Ordreoversigt",
     bill_unavailable: "Vi kunne ikke beregne din total.",

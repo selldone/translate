@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Ο πελάτης δεν εμφανίστηκε",
+      your_timezone: "Η ζώνη ώρας σας",
+      provider_time: "Ώρα παρόχου",
+      add_to_calendar: "Προσθήκη στο ημερολόγιο",
+      appointment_reminder: "Στείλτε μου email μία ώρα πριν από το ραντεβού",
       title: "Πρόοδος υπηρεσίας",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Προκαταβολή κράτησης",
+    service_balance: "Υπόλοιπο μετά την επιβεβαίωση του πωλητή",
+    service_cancel_refund: "Επιστροφή σε περίπτωση ακύρωσης",
+    service_no_show_refund: "Επιστροφή σε περίπτωση μη προσέλευσης",
+    service_other_refund: "Οι υπόλοιπες πληρωμές επιστρέφονται πλήρως.",
+    service_deposit_separate: "Παραγγείλτε ξεχωριστά τις υπηρεσίες που απαιτούν προκαταβολή.",
     vendor_service_contact_notice: "Οι πωλητές που διεκπεραιώνουν αυτή την παραγγελία βλέπουν το email σας και τυχόν όνομα ή αριθμό τηλεφώνου που θα συμπληρώσετε.",
     order_summary: "Σύνοψη παραγγελίας",
     bill_unavailable: "Δεν μπορέσαμε να υπολογίσουμε το σύνολο.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Macmiilku ma iman",
+      your_timezone: "Aagga wakhtigaaga",
+      provider_time: "Wakhtiga bixiyaha adeegga",
+      add_to_calendar: "Ku dar jadwalka",
+      appointment_reminder: "Iimayl ii soo dir saacad ka hor ballanta",
       title: "Horumarka adeegga",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Hormariska boos qabsashada",
+    service_balance: "Haraaga marka iibiyuhu xaqiijiyo",
+    service_cancel_refund: "Lacagta laguu celiyo haddii aad baajiso",
+    service_no_show_refund: "Lacagta laguu celiyo haddii aadan iman",
+    service_other_refund: "Dhammaan lacagaha kale waa laguu soo celinayaa si buuxda.",
+    service_deposit_separate: "Si gooni ah u dalbo adeegyada u baahan hormaris.",
     vendor_service_contact_notice: "Iibiyeyaasha qaabilsan dalabkan waxay arki karaan cinwaanka iimaylkaaga iyo magaca ama lambarka taleefanka ee aad geliso.",
     order_summary: "Soo koobidda dalabka",
     bill_unavailable: "Ma xisaabin karin wadartaada.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Il-klijent ma ġiex",
+      your_timezone: "Iż-żona tal-ħin tiegħek",
+      provider_time: "Ħin tal-fornitur",
+      add_to_calendar: "Żid mal-kalendarju",
+      appointment_reminder: "Ibgħatli email siegħa qabel l-appuntament",
       title: "Progress tas-servizz",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Depożitu tar-riżervazzjoni",
+    service_balance: "Bilanċ wara l-konferma tal-bejjiegħ",
+    service_cancel_refund: "Rifużjoni jekk tikkanċella",
+    service_no_show_refund: "Rifużjoni jekk ma tattendix",
+    service_other_refund: "Il-ħlasijiet l-oħra kollha jingħataw lura kollha kemm huma.",
+    service_deposit_separate: "Ordna separatament is-servizzi li jeħtieġu depożitu.",
     vendor_service_contact_notice: "Il-bejjiegħa li jieħdu ħsieb din l-ordni jistgħu jaraw l-indirizz tal-email tiegħek u kwalunkwe isem jew numru tat-telefown li ddaħħal.",
     order_summary: "Sommarju tal-ordni",
     bill_unavailable: "Ma stajniex nikkalkulaw it-total tiegħek.",

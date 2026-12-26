@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "お客様のご来場なし",
+      your_timezone: "あなたのタイムゾーン",
+      provider_time: "サービス提供者の現地時間",
+      add_to_calendar: "カレンダーに追加",
+      appointment_reminder: "予約の1時間前にメールで通知する",
       title: "サービスの進捗",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "予約時の前払い金",
+    service_balance: "販売者の確認後に支払う残額",
+    service_cancel_refund: "キャンセル時の返金額",
+    service_no_show_refund: "無断不参加時の返金額",
+    service_other_refund: "その他のお支払いは全額返金されます。",
+    service_deposit_separate: "前払いが必要なサービスは別にご注文ください。",
     vendor_service_contact_notice: "この注文を担当する販売者は、メールアドレスのほか、入力されたお名前や電話番号を確認できます。",
     order_summary: "注文内容",
     bill_unavailable: "合計金額を計算できませんでした。",

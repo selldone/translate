@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Müşteri gelmedi",
+      your_timezone: "Saat diliminiz",
+      provider_time: "Hizmet sağlayıcının saati",
+      add_to_calendar: "Takvime ekle",
+      appointment_reminder: "Randevudan bir saat önce bana e-posta gönder",
       title: "Hizmet ilerlemesi",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Rezervasyon ön ödemesi",
+    service_balance: "Satıcı onayından sonra ödenecek tutar",
+    service_cancel_refund: "İptal durumunda iade",
+    service_no_show_refund: "Gelmemeniz durumunda iade",
+    service_other_refund: "Diğer tüm ödemeler eksiksiz iade edilir.",
+    service_deposit_separate: "Ön ödeme gerektiren hizmetler için ayrı bir sipariş verin.",
     vendor_service_contact_notice: "Bu siparişle ilgilenen satıcılar e-posta adresinizi ve girdiğiniz adı veya telefon numarasını görebilir.",
     order_summary: "Sipariş özeti",
     bill_unavailable: "Toplam tutarınızı hesaplayamadık.",

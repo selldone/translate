@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "U cliente ùn s’hè presentatu",
+      your_timezone: "U vostru fusu orariu",
+      provider_time: "Ora di u prestatore",
+      add_to_calendar: "Aghjunghje à u calendariu",
+      appointment_reminder: "Mandatemi un’email un’ora prima di l’appuntamentu",
       title: "Avanzamentu di u serviziu",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Accontu di riservazione",
+    service_balance: "Restu dopu à a cunferma di u venditore",
+    service_cancel_refund: "Rimborsu in casu d’annullamentu",
+    service_no_show_refund: "Rimborsu in casu d’assenza",
+    service_other_refund: "L’altri pagamenti sò rimbursati in tuttu.",
+    service_deposit_separate: "Cumandate à parte i servizii chì richiedenu un accontu.",
     vendor_service_contact_notice: "I venditori chì trattanu st’ordine ponu vede u vostru indirizzu email è u nome o u numeru di telefunu chì inserite.",
     order_summary: "Riassuntu di l'ordine",
     bill_unavailable: "Ùn avemu micca pussutu calculà u vostru tutale.",

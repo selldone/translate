@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Клиент килмәде",
+      your_timezone: "Сезнең сәгать поясы",
+      provider_time: "Хезмәт күрсәтүченең вакыты",
+      add_to_calendar: "Календарьга өстәргә",
+      appointment_reminder: "Очрашуга бер сәгать кала миңа электрон хат җибәрегез",
       title: "Хезмәт барышы",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Бронь өчен алдан түләү",
+    service_balance: "Сатучы раслаганнан соң калган сумма",
+    service_cancel_refund: "Баш тартканда кире кайтарыла торган сумма",
+    service_no_show_refund: "Килмәгәндә кире кайтарыла торган сумма",
+    service_other_refund: "Башка барлык түләүләр тулысынча кире кайтарыла.",
+    service_deposit_separate: "Алдан түләү таләп ителгән хезмәтләргә аерым заказ бирегез.",
     vendor_service_contact_notice: "Бу заказны үтәүче сатучылар электрон почта адресыгызны һәм сез керткән исемне яки телефон номерын күрә ала.",
     order_summary: "Заказ йомгагы",
     bill_unavailable: "Гомуми сумманы исәпләп булмады.",

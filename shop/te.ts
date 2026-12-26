@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "కస్టమర్ హాజరు కాలేదు",
+      your_timezone: "మీ సమయ మండలం",
+      provider_time: "సేవా ప్రదాత సమయం",
+      add_to_calendar: "క్యాలెండర్‌కు జోడించండి",
+      appointment_reminder: "అపాయింట్‌మెంట్‌కు గంట ముందు నాకు ఇమెయిల్ పంపండి",
       title: "సేవ పురోగతి",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "బుకింగ్ ముందస్తు చెల్లింపు",
+    service_balance: "విక్రేత నిర్ధారించిన తర్వాత మిగిలిన మొత్తం",
+    service_cancel_refund: "రద్దు చేస్తే తిరిగి వచ్చే మొత్తం",
+    service_no_show_refund: "హాజరు కాకపోతే తిరిగి వచ్చే మొత్తం",
+    service_other_refund: "ఇతర చెల్లింపులన్నీ పూర్తిగా తిరిగి చెల్లించబడతాయి.",
+    service_deposit_separate: "ముందస్తు చెల్లింపు అవసరమైన సేవలను విడిగా ఆర్డర్ చేయండి.",
     vendor_service_contact_notice: "ఈ ఆర్డర్‌ను నిర్వహించే విక్రేతలు మీ ఈమెయిల్ చిరునామాతో పాటు మీరు నమోదు చేసే పేరు లేదా ఫోన్ నంబర్‌ను చూడగలరు.",
     order_summary: "ఆర్డర్ సారాంశం",
     bill_unavailable: "మీ మొత్తాన్ని లెక్కించలేకపోయాము.",

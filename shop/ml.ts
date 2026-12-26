@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ഉപഭോക്താവ് ഹാജരായില്ല",
+      your_timezone: "നിങ്ങളുടെ സമയ മേഖല",
+      provider_time: "സേവനദാതാവിന്റെ സമയം",
+      add_to_calendar: "കലണ്ടറിലേക്ക് ചേർക്കുക",
+      appointment_reminder: "അപ്പോയിന്റ്‌മെന്റിന് ഒരു മണിക്കൂർ മുമ്പ് എനിക്ക് ഇമെയിൽ അയയ്ക്കുക",
       title: "സേവന പുരോഗതി",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ബുക്കിംഗ് മുൻകൂർ തുക",
+    service_balance: "വിൽപ്പനക്കാരൻ സ്ഥിരീകരിച്ച ശേഷം ബാക്കി തുക",
+    service_cancel_refund: "റദ്ദാക്കിയാൽ തിരികെ ലഭിക്കുന്ന തുക",
+    service_no_show_refund: "ഹാജരായില്ലെങ്കിൽ തിരികെ ലഭിക്കുന്ന തുക",
+    service_other_refund: "മറ്റ് എല്ലാ പേയ്‌മെന്റുകളും പൂർണമായും തിരികെ നൽകും.",
+    service_deposit_separate: "മുൻകൂർ തുക ആവശ്യമായ സേവനങ്ങൾ പ്രത്യേകം ഓർഡർ ചെയ്യുക.",
     vendor_service_contact_notice: "ഈ ഓർഡർ കൈകാര്യം ചെയ്യുന്ന വിൽപ്പനക്കാർക്ക് നിങ്ങളുടെ ഇമെയിൽ വിലാസവും നിങ്ങൾ നൽകുന്ന പേരോ ഫോൺ നമ്പറോ കാണാനാകും.",
     order_summary: "ഓർഡർ സംഗ്രഹം",
     bill_unavailable: "നിങ്ങളുടെ ആകെ തുക കണക്കാക്കാനായില്ല.",

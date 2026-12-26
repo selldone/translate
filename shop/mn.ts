@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Үйлчлүүлэгч ирээгүй",
+      your_timezone: "Таны цагийн бүс",
+      provider_time: "Үйлчилгээ үзүүлэгчийн цаг",
+      add_to_calendar: "Хуанлид нэмэх",
+      appointment_reminder: "Уулзалтаас нэг цагийн өмнө надад имэйл илгээх",
       title: "Үйлчилгээний явц",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Захиалгын урьдчилгаа",
+    service_balance: "Худалдагч баталгаажуулсны дараа төлөх үлдэгдэл",
+    service_cancel_refund: "Цуцалсан тохиолдолд буцаах дүн",
+    service_no_show_refund: "Ирээгүй тохиолдолд буцаах дүн",
+    service_other_refund: "Бусад бүх төлбөрийг бүрэн буцаана.",
+    service_deposit_separate: "Урьдчилгаа шаарддаг үйлчилгээг тусад нь захиална уу.",
     vendor_service_contact_notice: "Энэ захиалгыг гүйцэтгэх борлуулагчид таны цахим шуудангийн хаяг болон оруулсан нэр эсвэл утасны дугаарыг харах боломжтой.",
     order_summary: "Захиалгын хураангуй",
     bill_unavailable: "Бид таны нийт дүнг тооцоолж чадсангүй.",

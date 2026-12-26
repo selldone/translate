@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kunde nicht erschienen",
+      your_timezone: "Deine Zeitzone",
+      provider_time: "Ortszeit des Anbieters",
+      add_to_calendar: "Zum Kalender hinzufügen",
+      appointment_reminder: "Eine Stunde vor dem Termin per E-Mail erinnern",
       title: "Fortschritt der Dienstleistung",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Anzahlung für die Reservierung",
+    service_balance: "Restbetrag nach Bestätigung durch den Verkäufer",
+    service_cancel_refund: "Erstattung bei Stornierung",
+    service_no_show_refund: "Erstattung bei Nichterscheinen",
+    service_other_refund: "Alle übrigen Zahlungen werden vollständig erstattet.",
+    service_deposit_separate: "Bestellen Sie Leistungen mit Anzahlung separat.",
     vendor_service_contact_notice: "Die Anbieter, die diese Bestellung bearbeiten, sehen deine E-Mail-Adresse und, falls angegeben, deinen Namen und deine Telefonnummer.",
     order_summary: "Bestellübersicht",
     bill_unavailable: "Wir konnten Ihre Gesamtsumme nicht berechnen.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Bezeroa ez da agertu",
+      your_timezone: "Zure ordu-eremua",
+      provider_time: "Hornitzailearen ordua",
+      add_to_calendar: "Gehitu egutegian",
+      appointment_reminder: "Bidali mezu elektroniko bat hitzordua baino ordubete lehenago",
       title: "Zerbitzuaren aurrerapena",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Erreserbaren aurrerakina",
+    service_balance: "Saltzaileak baieztatu ondoren ordaintzeko geratzen dena",
+    service_cancel_refund: "Bertan behera uztean itzultzen dena",
+    service_no_show_refund: "Agertzen ez bazara itzultzen dena",
+    service_other_refund: "Gainerako ordainketak osorik itzultzen dira.",
+    service_deposit_separate: "Eskatu aurrerakina behar duten zerbitzuak bereizita.",
     vendor_service_contact_notice: "Eskaera hau kudeatzen duten saltzaileek zure helbide elektronikoa eta sartzen duzun izena edo telefono-zenbakia ikus ditzakete.",
     order_summary: "Eskaeraren laburpena",
     bill_unavailable: "Ezin izan dugu guztizkoa kalkulatu.",

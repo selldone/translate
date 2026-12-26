@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "پېرودونکی حاضر نه شو",
+      your_timezone: "ستاسو وخت سیمه",
+      provider_time: "د خدمت وړاندې کوونکي وخت",
+      add_to_calendar: "کلیز ته ورزیات کړئ",
+      appointment_reminder: "له ټاکلي وخت څخه یو ساعت مخکې راته برېښنالیک واستوئ",
       title: "د خدمت پرمختګ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "د ریزرف لپاره مخکېنۍ تادیه",
+    service_balance: "د پلورونکي له تایید وروسته پاتې پیسې",
+    service_cancel_refund: "د لغوه کولو په صورت کې بېرته ستنېدونکې پیسې",
+    service_no_show_refund: "د نه حاضرېدو په صورت کې بېرته ستنېدونکې پیسې",
+    service_other_refund: "نورې ټولې پیسې په بشپړ ډول بېرته درکول کېږي.",
+    service_deposit_separate: "هغه خدمتونه چې مخکېنۍ تادیه غواړي په جلا توګه فرمایش کړئ.",
     vendor_service_contact_notice: "هغه پلورونکي چې دا فرمایش پوره کوي، ستاسو د برېښنالیک پته او هغه نوم یا د ټیلیفون شمېره لیدلی شي چې تاسو یې لیکئ.",
     order_summary: "د امر لنډیز",
     bill_unavailable: "موږ ستاسو ټولټال محاسبه نه کړای شو.",

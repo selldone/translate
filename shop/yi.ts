@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "דער קונה איז נישט געקומען",
+      your_timezone: "אײַער צײַטזאָנע",
+      provider_time: "די צײַט פֿונעם דינסט־געבער",
+      add_to_calendar: "צולייגן צום קאַלענדאַר",
+      appointment_reminder: "שיקט מיר אַן אימעיל אַ שעה פֿאַרן טערמין",
       title: "סערוויס־פֿאָרשריט",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "פֿאָרויסצאָלונג פֿאַר דער רעזערוואַציע",
+    service_balance: "רעשט נאָך דער באַשטעטיקונג פֿונעם פֿאַרקויפֿער",
+    service_cancel_refund: "צוריקצאָלונג בײַם אָפּזאָגן",
+    service_no_show_refund: "צוריקצאָלונג אויב איר קומט נישט",
+    service_other_refund: "אַלע אַנדערע באַצאָלונגען ווערן גאָר צוריקגעצאָלט.",
+    service_deposit_separate: "באַשטעלט באַזונדער די סערוויסן וואָס פֿאָדערן אַ פֿאָרויסצאָלונג.",
     vendor_service_contact_notice: "די פֿאַרקויפֿער וואָס באַהאַנדלען די באַשטעלונג קענען זען אײַער אימעיל־אַדרעס און דעם נאָמען אָדער טעלעפֿאָן־נומער וואָס איר גיט אַרײַן.",
     order_summary: "אָרדער־איבערבליק",
     bill_unavailable: "מיר האָבן נישט געקענט אויסרעכענען אײַער סך־הכּל.",

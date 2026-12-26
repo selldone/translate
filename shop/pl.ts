@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klient się nie pojawił",
+      your_timezone: "Twoja strefa czasowa",
+      provider_time: "Czas usługodawcy",
+      add_to_calendar: "Dodaj do kalendarza",
+      appointment_reminder: "Wyślij mi e-mail godzinę przed wizytą",
       title: "Postęp realizacji usługi",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Zaliczka na rezerwację",
+    service_balance: "Reszta po potwierdzeniu przez sprzedawcę",
+    service_cancel_refund: "Zwrot w razie anulowania",
+    service_no_show_refund: "Zwrot w razie nieobecności",
+    service_other_refund: "Pozostałe płatności są zwracane w całości.",
+    service_deposit_separate: "Usługi wymagające zaliczki zamów osobno.",
     vendor_service_contact_notice: "Sprzedawcy realizujący to zamówienie widzą Twój adres e-mail, a także imię lub numer telefonu, jeśli je podasz.",
     order_summary: "Podsumowanie zamówienia",
     bill_unavailable: "Nie udało się obliczyć sumy.",

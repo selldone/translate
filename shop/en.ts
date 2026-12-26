@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Customer did not attend",
+      your_timezone: "Your time zone",
+      provider_time: "Provider time",
+      add_to_calendar: "Add to calendar",
+      appointment_reminder: "Email me one hour before the appointment",
       title: "Service progress",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Reservation deposit",
+    service_balance: "Balance after seller confirmation",
+    service_cancel_refund: "Refund if you cancel",
+    service_no_show_refund: "Refund if you don’t show up",
+    service_other_refund: "All other payments are refunded in full.",
+    service_deposit_separate: "Place a separate order for services that require a deposit.",
     vendor_service_contact_notice: "Vendors handling this order can see your email and any name or phone number you enter.",
     order_summary: "Order summary",
     bill_unavailable: "We couldn’t calculate your total.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "පාරිභෝගිකයා පැමිණියේ නැත",
+      your_timezone: "ඔබේ වේලා කලාපය",
+      provider_time: "සේවා සපයන්නාගේ වේලාව",
+      add_to_calendar: "දින දර්ශනයට එක් කරන්න",
+      appointment_reminder: "හමුවට පැයකට පෙර මට ඊමේල් පණිවිඩයක් එවන්න",
       title: "සේවා ප්‍රගතිය",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "වෙන් කිරීමේ අත්තිකාරම",
+    service_balance: "විකුණුම්කරු තහවුරු කළ පසු ඉතිරි මුදල",
+    service_cancel_refund: "අවලංගු කළහොත් ආපසු ලැබෙන මුදල",
+    service_no_show_refund: "නොපැමිණියහොත් ආපසු ලැබෙන මුදල",
+    service_other_refund: "අනෙකුත් සියලු ගෙවීම් සම්පූර්ණයෙන්ම ආපසු ගෙවනු ලැබේ.",
+    service_deposit_separate: "අත්තිකාරමක් අවශ්‍ය සේවා වෙනම ඇණවුම් කරන්න.",
     vendor_service_contact_notice: "මෙම ඇණවුම භාර වෙළෙන්දන්ට ඔබේ ඊමේල් ලිපිනය සහ ඔබ ඇතුළත් කරන නම හෝ දුරකථන අංකය දැකිය හැකිය.",
     order_summary: "ඇණවුම් සාරාංශය",
     bill_unavailable: "ඔබේ එකතුව ගණනය කිරීමට අපට නොහැකි විය.",

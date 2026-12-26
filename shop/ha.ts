@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Abokin ciniki bai halarta ba",
+      your_timezone: "Yankin lokacinka",
+      provider_time: "Lokacin mai ba da sabis",
+      add_to_calendar: "Ƙara zuwa kalanda",
+      appointment_reminder: "Aiko min da imel awa ɗaya kafin lokacin alƙawari",
       title: "Ci gaban sabis",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Kuɗin kama wuri",
+    service_balance: "Ragowar kuɗi bayan mai sayarwa ya tabbatar",
+    service_cancel_refund: "Kuɗin da za a mayar idan ka soke",
+    service_no_show_refund: "Kuɗin da za a mayar idan ba ka zo ba",
+    service_other_refund: "Za a mayar da sauran kuɗin da aka biya gaba ɗaya.",
+    service_deposit_separate: "Yi odar ayyukan da ke buƙatar biyan kuɗi a gaba dabam.",
     vendor_service_contact_notice: "Masu sayar da ke kula da wannan oda za su iya ganin adireshin imel ɗinka da duk suna ko lambar waya da ka shigar.",
     order_summary: "Taƙaitaccen oda",
     bill_unavailable: "Ba mu iya lissafa jimillarku ba.",

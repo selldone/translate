@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ಗ್ರಾಹಕರು ಹಾಜರಾಗಲಿಲ್ಲ",
+      your_timezone: "ನಿಮ್ಮ ಸಮಯ ವಲಯ",
+      provider_time: "ಸೇವಾ ಪೂರೈಕೆದಾರರ ಸಮಯ",
+      add_to_calendar: "ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ",
+      appointment_reminder: "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗೆ ಒಂದು ಗಂಟೆ ಮೊದಲು ನನಗೆ ಇಮೇಲ್ ಕಳುಹಿಸಿ",
       title: "ಸೇವೆಯ ಪ್ರಗತಿ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ಬುಕಿಂಗ್ ಮುಂಗಡ",
+    service_balance: "ಮಾರಾಟಗಾರರು ದೃಢಪಡಿಸಿದ ನಂತರ ಬಾಕಿ ಮೊತ್ತ",
+    service_cancel_refund: "ರದ್ದುಗೊಳಿಸಿದರೆ ಮರುಪಾವತಿ",
+    service_no_show_refund: "ಹಾಜರಾಗದಿದ್ದರೆ ಮರುಪಾವತಿ",
+    service_other_refund: "ಇತರ ಎಲ್ಲ ಪಾವತಿಗಳನ್ನೂ ಸಂಪೂರ್ಣವಾಗಿ ಹಿಂದಿರುಗಿಸಲಾಗುತ್ತದೆ.",
+    service_deposit_separate: "ಮುಂಗಡ ಪಾವತಿ ಅಗತ್ಯವಿರುವ ಸೇವೆಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಆರ್ಡರ್ ಮಾಡಿ.",
     vendor_service_contact_notice: "ಈ ಆರ್ಡರ್ ನಿರ್ವಹಿಸುವ ಮಾರಾಟಗಾರರು ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು ನೀವು ನಮೂದಿಸುವ ಹೆಸರು ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನೋಡಬಹುದು.",
     order_summary: "ಆರ್ಡರ್ ಸಾರಾಂಶ",
     bill_unavailable: "ನಿಮ್ಮ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ಲೆಕ್ಕಹಾಕಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",

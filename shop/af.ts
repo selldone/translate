@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Nie opgedaag nie",
+      your_timezone: "Jou tydsone",
+      provider_time: "Diensverskaffer se tyd",
+      add_to_calendar: "Voeg by kalender",
+      appointment_reminder: "Stuur vir my ’n e-pos een uur voor die afspraak",
       title: "Diensvordering",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Besprekingsdeposito",
+    service_balance: "Saldo ná bevestiging deur die verkoper",
+    service_cancel_refund: "Terugbetaling by kansellasie",
+    service_no_show_refund: "Terugbetaling as jy nie opdaag nie",
+    service_other_refund: "Alle ander betalings word ten volle terugbetaal.",
+    service_deposit_separate: "Bestel dienste wat ’n deposito vereis, afsonderlik.",
     vendor_service_contact_notice: "Verkopers wat hierdie bestelling hanteer, kan jou e-posadres sien, asook enige naam of telefoonnommer wat jy invul.",
     order_summary: "Bestellingsopsomming",
     bill_unavailable: "Ons kon nie jou totaal bereken nie.",

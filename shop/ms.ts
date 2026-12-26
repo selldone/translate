@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Pelanggan tidak hadir",
+      your_timezone: "Zon waktu anda",
+      provider_time: "Waktu penyedia perkhidmatan",
+      add_to_calendar: "Tambah pada kalendar",
+      appointment_reminder: "Hantar e-mel kepada saya sejam sebelum janji temu",
       title: "Kemajuan perkhidmatan",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Bayaran pendahuluan tempahan",
+    service_balance: "Baki selepas pengesahan penjual",
+    service_cancel_refund: "Bayaran balik jika anda membatalkan tempahan",
+    service_no_show_refund: "Bayaran balik jika anda tidak hadir",
+    service_other_refund: "Semua bayaran lain dipulangkan sepenuhnya.",
+    service_deposit_separate: "Buat pesanan berasingan untuk perkhidmatan yang memerlukan bayaran pendahuluan.",
     vendor_service_contact_notice: "Penjual yang mengurus pesanan ini boleh melihat alamat e-mel anda serta nama atau nombor telefon yang anda masukkan.",
     order_summary: "Ringkasan pesanan",
     bill_unavailable: "Kami tidak dapat mengira jumlah anda.",

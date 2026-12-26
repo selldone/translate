@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Palanggan teu sumping",
+      your_timezone: "Zona waktos anjeun",
+      provider_time: "Waktos panyadia jasa",
+      add_to_calendar: "Tambahkeun kana kalénder",
+      appointment_reminder: "Kirim surélék ka abdi sajam sateuacan pasini",
       title: "Kamajuan layanan",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Panjar pesenan",
+    service_balance: "Sésa pamayaran sanggeus dikonfirmasi ku nu ngajual",
+    service_cancel_refund: "Pangmayaran balik lamun ngabatalkeun",
+    service_no_show_refund: "Pangmayaran balik lamun teu datang",
+    service_other_refund: "Sakabéh pangmayaran séjén dibalikeun sapinuhna.",
+    service_deposit_separate: "Pesen jasa nu merlukeun panjar sacara misah.",
     vendor_service_contact_notice: "Nu ngajual anu ngurus pesenan ieu tiasa ningali alamat surélék anjeun sareng nami atanapi nomer telepon anu anjeun lebetkeun.",
     order_summary: "Ringkesan pesenan",
     bill_unavailable: "Kami teu tiasa ngitung jumlah anjeun.",

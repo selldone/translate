@@ -361,6 +361,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "عدم حضور مشتری",
+      your_timezone: "منطقهٔ زمانی شما",
+      provider_time: "به وقت ارائه‌دهندهٔ خدمت",
+      add_to_calendar: "افزودن به تقویم",
+      appointment_reminder: "یک ساعت پیش از نوبت، با ایمیل یادآوری کن",
       title: "روند انجام خدمت",
     },
     /** {@see SOrderReturnRequests} **/
@@ -574,6 +578,12 @@ export default {
 
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "پیش‌پرداخت رزرو",
+    service_balance: "مانده پس از تأیید فروشنده",
+    service_cancel_refund: "بازپرداخت در صورت لغو از طرف شما",
+    service_no_show_refund: "بازپرداخت در صورت عدم حضور",
+    service_other_refund: "سایر پرداخت‌ها به‌طور کامل بازگردانده می‌شوند.",
+    service_deposit_separate: "خدماتی را که پیش‌پرداخت دارند در سفارشی جداگانه ثبت کنید.",
     vendor_service_contact_notice: "فروشندگانی که این سفارش را انجام می‌دهند ایمیل شما را می‌بینند. اگر نام یا شماره تلفن وارد کنید، آن را هم می‌بینند.",
     browse_products: "ادامهٔ خرید",
     order_summary: "خلاصه سفارش",

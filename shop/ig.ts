@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Onye ahịa abịaghị",
+      your_timezone: "Mpaghara oge gị",
+      provider_time: "Oge onye na-enye ọrụ",
+      add_to_calendar: "Tinye na kalenda",
+      appointment_reminder: "Zitere m ozi email otu awa tupu oge nhọpụta",
       title: "Ọganihu ọrụ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Ụgwọ mbido ndoputa",
+    service_balance: "Ego fọdụrụ mgbe onye na-ere ahịa kwadoro",
+    service_cancel_refund: "Nkwụghachi ego ma ị kagbuo",
+    service_no_show_refund: "Nkwụghachi ego ma ị bịaghị",
+    service_other_refund: "A ga-akwụghachi ego ndị ọzọ niile n’uju.",
+    service_deposit_separate: "Tinye oda dị iche maka ọrụ chọrọ ụgwọ mbido.",
     vendor_service_contact_notice: "Ndị na-ere ahịa na-ahụ maka ọ̀dà a nwere ike ịhụ adreesị ozi ịntanetị gị na aha ma ọ bụ nọmba ekwentị ị tinyere.",
     order_summary: "Nchịkọta iwu",
     bill_unavailable: "Anyị enweghị ike ịgbakọ mkpokọta gị.",

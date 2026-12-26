@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kāore te kiritaki i tae mai",
+      your_timezone: "Tō rohe wā",
+      provider_time: "Te wā o te kaiwhakarato",
+      add_to_calendar: "Tāpiri ki te maramataka",
+      appointment_reminder: "Tukuna he īmēra ki ahau kotahi haora i mua i te wā whakarite",
       title: "Te ahu whakamua o te ratonga",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Moni tāpui mō te rāhui",
+    service_balance: "Te toenga i muri i te whakaū a te kaihoko",
+    service_cancel_refund: "Whakahokinga moni ina whakakore koe",
+    service_no_show_refund: "Whakahokinga moni ki te kore koe e tae mai",
+    service_other_refund: "Ka whakahokia katoatia ngā utu kē atu.",
+    service_deposit_separate: "Me tono motuhake ngā ratonga me utu moni tāpui.",
     vendor_service_contact_notice: "Ka kite ngā kaihoko e whakahaere ana i tēnei ota i tō wāhitau īmēra me te ingoa, te nama waea rānei ka tāuru koe.",
     order_summary: "Whakarāpopototanga ota",
     bill_unavailable: "Kāore i taea e mātou te tātai i tō tapeke.",

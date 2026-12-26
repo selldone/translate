@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Az ügyfél nem jelent meg",
+      your_timezone: "Az Ön időzónája",
+      provider_time: "A szolgáltató helyi ideje",
+      add_to_calendar: "Hozzáadás a naptárhoz",
+      appointment_reminder: "Kérek e-mailt egy órával az időpont előtt",
       title: "A szolgáltatás állapota",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Foglalási előleg",
+    service_balance: "Fennmaradó összeg az eladó visszaigazolása után",
+    service_cancel_refund: "Visszatérítés lemondáskor",
+    service_no_show_refund: "Visszatérítés távolmaradáskor",
+    service_other_refund: "Minden más befizetés teljes egészében visszajár.",
+    service_deposit_separate: "Az előleget igénylő szolgáltatásokat külön rendelje meg.",
     vendor_service_contact_notice: "A rendelést teljesítő eladók láthatják az e-mail-címedet, valamint a nevedet és a telefonszámodat, ha megadod őket.",
     order_summary: "Rendelés összesítése",
     bill_unavailable: "Nem sikerült kiszámítani a végösszeget.",

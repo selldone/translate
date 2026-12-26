@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Pelanggan ora rawuh",
+      your_timezone: "Zona wektu sampeyan",
+      provider_time: "Wektu panyedhiya layanan",
+      add_to_calendar: "Tambah menyang tanggalan",
+      appointment_reminder: "Kirimi aku email sakjam sadurunge janjian",
       title: "Kemajuan layanan",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Dhuwit panjer pesenan",
+    service_balance: "Sisa bayaran sawise bakul ngonfirmasi",
+    service_cancel_refund: "Dhuwit bali yen dibatalake",
+    service_no_show_refund: "Dhuwit bali yen ora teka",
+    service_other_refund: "Kabeh pembayaran liyane dibalekake kanthi wutuh.",
+    service_deposit_separate: "Pesen layanan sing mbutuhake panjer kanthi kapisah.",
     vendor_service_contact_notice: "Bakul sing ngurusi pesenan iki bisa ndeleng alamat email lan jeneng utawa nomer telpon sing sampeyan lebokake.",
     order_summary: "Ringkesan pesenan",
     bill_unavailable: "Kita ora bisa ngetung gunggung sampeyan.",

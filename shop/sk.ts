@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Zákazník sa nedostavil",
+      your_timezone: "Vaše časové pásmo",
+      provider_time: "Čas poskytovateľa",
+      add_to_calendar: "Pridať do kalendára",
+      appointment_reminder: "Poslať mi e-mail hodinu pred stretnutím",
       title: "Priebeh služby",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Záloha za rezerváciu",
+    service_balance: "Doplatok po potvrdení predajcom",
+    service_cancel_refund: "Vrátenie platby pri zrušení",
+    service_no_show_refund: "Vrátenie platby pri nedostavení sa",
+    service_other_refund: "Ostatné platby sa vracajú v plnej výške.",
+    service_deposit_separate: "Služby vyžadujúce zálohu objednajte samostatne.",
     vendor_service_contact_notice: "Predajcovia, ktorí vybavujú túto objednávku, vidia váš e-mail a prípadne aj meno alebo telefónne číslo, ktoré zadáte.",
     order_summary: "Súhrn objednávky",
     bill_unavailable: "Celkovú sumu sa nepodarilo vypočítať.",

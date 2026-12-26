@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "لم يحضر العميل",
+      your_timezone: "منطقتك الزمنية",
+      provider_time: "توقيت مقدّم الخدمة",
+      add_to_calendar: "إضافة إلى التقويم",
+      appointment_reminder: "أرسل لي تذكيرًا بالبريد الإلكتروني قبل الموعد بساعة",
       title: "تقدّم الخدمة",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "دفعة الحجز المقدّمة",
+    service_balance: "المبلغ المتبقي بعد تأكيد البائع",
+    service_cancel_refund: "المبلغ المسترد عند الإلغاء",
+    service_no_show_refund: "المبلغ المسترد عند عدم الحضور",
+    service_other_refund: "تُردّ جميع المبالغ الأخرى بالكامل.",
+    service_deposit_separate: "اطلب الخدمات التي تتطلب دفعة مقدّمة في طلب منفصل.",
     vendor_service_contact_notice: "يمكن للبائعين الذين ينفذون هذا الطلب الاطلاع على بريدك الإلكتروني وأي اسم أو رقم هاتف تدخله.",
     order_summary: "ملخص الطلب",
     bill_unavailable: "تعذّر علينا حساب الإجمالي.",

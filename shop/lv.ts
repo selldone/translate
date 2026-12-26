@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klients neieradās",
+      your_timezone: "Jūsu laika josla",
+      provider_time: "Pakalpojuma sniedzēja laiks",
+      add_to_calendar: "Pievienot kalendāram",
+      appointment_reminder: "Atsūtīt e-pastu stundu pirms vizītes",
       title: "Pakalpojuma gaita",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Rezervācijas avanss",
+    service_balance: "Atlikums pēc pārdevēja apstiprinājuma",
+    service_cancel_refund: "Atmaksa atcelšanas gadījumā",
+    service_no_show_refund: "Atmaksa neierašanās gadījumā",
+    service_other_refund: "Visi pārējie maksājumi tiek atmaksāti pilnā apmērā.",
+    service_deposit_separate: "Pakalpojumus, kam nepieciešams avanss, pasūtiet atsevišķi.",
     vendor_service_contact_notice: "Pārdevēji, kas apstrādā šo pasūtījumu, redz jūsu e-pasta adresi un jūsu ievadīto vārdu vai tālruņa numuru.",
     order_summary: "Pasūtījuma kopsavilkums",
     bill_unavailable: "Neizdevās aprēķināt kopsummu.",

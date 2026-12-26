@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klant niet verschenen",
+      your_timezone: "Je tijdzone",
+      provider_time: "Tijd van de dienstverlener",
+      add_to_calendar: "Toevoegen aan agenda",
+      appointment_reminder: "Stuur me een uur voor de afspraak een e-mail",
       title: "Voortgang van de dienst",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Aanbetaling voor de reservering",
+    service_balance: "Restbedrag na bevestiging door de verkoper",
+    service_cancel_refund: "Terugbetaling bij annulering",
+    service_no_show_refund: "Terugbetaling als je niet komt",
+    service_other_refund: "Alle andere betalingen worden volledig terugbetaald.",
+    service_deposit_separate: "Bestel diensten waarvoor een aanbetaling nodig is apart.",
     vendor_service_contact_notice: "De verkopers die deze bestelling verwerken, zien je e-mailadres en de naam of het telefoonnummer dat je invult.",
     order_summary: "Besteloverzicht",
     bill_unavailable: "We konden uw totaal niet berekenen.",

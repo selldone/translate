@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ग्राहक उपस्थित राहिले नाहीत",
+      your_timezone: "तुमचा वेळ विभाग",
+      provider_time: "सेवा प्रदात्याची वेळ",
+      add_to_calendar: "कॅलेंडरमध्ये जोडा",
+      appointment_reminder: "अपॉइंटमेंटच्या एक तास आधी मला ईमेल पाठवा",
       title: "सेवेची प्रगती",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "बुकिंगसाठी आगाऊ रक्कम",
+    service_balance: "विक्रेत्याच्या पुष्टीनंतर उर्वरित रक्कम",
+    service_cancel_refund: "रद्द केल्यास परतावा",
+    service_no_show_refund: "उपस्थित न राहिल्यास परतावा",
+    service_other_refund: "इतर सर्व देयकांची संपूर्ण रक्कम परत केली जाते.",
+    service_deposit_separate: "आगाऊ रक्कम आवश्यक असलेल्या सेवांसाठी वेगळी ऑर्डर द्या.",
     vendor_service_contact_notice: "ही ऑर्डर हाताळणारे विक्रेते तुमचा ईमेल पत्ता आणि तुम्ही दिलेले नाव किंवा फोन नंबर पाहू शकतात.",
     order_summary: "ऑर्डर सारांश",
     bill_unavailable: "आम्ही तुमची एकूण रक्कम मोजू शकलो नाही.",

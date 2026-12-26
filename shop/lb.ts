@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "De Client ass net komm",
+      your_timezone: "Är Zäitzon",
+      provider_time: "Zäit vum Ubidder",
+      add_to_calendar: "An de Kalenner bäifügen",
+      appointment_reminder: "Schéckt mir eng Stonn virum Rendez-vous eng E-Mail",
       title: "Fortschrëtt vum Service",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Acompte fir d’Reservatioun",
+    service_balance: "Reschtbetrag no der Bestätegung vum Verkeefer",
+    service_cancel_refund: "Remboursement bei Annulatioun",
+    service_no_show_refund: "Remboursement wann Dir net kommt",
+    service_other_refund: "All aner Bezuelunge gi komplett rembourséiert.",
+    service_deposit_separate: "Bestellt Servicer, déi en Acompte erfuerderen, separat.",
     vendor_service_contact_notice: "D’Verkeefer, déi dës Bestellung verschaffen, kënnen Är E-Mail-Adress an den Numm oder d’Telefonsnummer gesinn, déi Dir agitt.",
     order_summary: "Iwwersiicht vun der Bestellung",
     bill_unavailable: "Mir konnten Äre Gesamtbetrag net berechnen.",

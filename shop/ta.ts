@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "வாடிக்கையாளர் வரவில்லை",
+      your_timezone: "உங்கள் நேர மண்டலம்",
+      provider_time: "சேவை வழங்குநரின் நேரம்",
+      add_to_calendar: "நாள்காட்டியில் சேர்",
+      appointment_reminder: "சந்திப்புக்கு ஒரு மணி நேரம் முன் எனக்கு மின்னஞ்சல் அனுப்பவும்",
       title: "சேவை முன்னேற்றம்",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "முன்பதிவு முன்பணம்",
+    service_balance: "விற்பனையாளர் உறுதிப்படுத்திய பிறகு செலுத்த வேண்டிய மீதித் தொகை",
+    service_cancel_refund: "ரத்து செய்தால் திரும்பக் கிடைக்கும் தொகை",
+    service_no_show_refund: "வராவிட்டால் திரும்பக் கிடைக்கும் தொகை",
+    service_other_refund: "மற்ற அனைத்து கட்டணங்களும் முழுமையாகத் திருப்பித் தரப்படும்.",
+    service_deposit_separate: "முன்பணம் தேவைப்படும் சேவைகளைத் தனியாக ஆர்டர் செய்யவும்.",
     vendor_service_contact_notice: "இந்த ஆர்டரைக் கையாளும் விற்பனையாளர்கள் உங்கள் மின்னஞ்சல் முகவரியையும் நீங்கள் உள்ளிடும் பெயர் அல்லது தொலைபேசி எண்ணையும் பார்க்க முடியும்.",
     order_summary: "ஆர்டர் சுருக்கம்",
     bill_unavailable: "உங்கள் மொத்தத் தொகையைக் கணக்கிட முடியவில்லை.",

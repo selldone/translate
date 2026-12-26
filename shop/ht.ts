@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kliyan an pa t vini",
+      your_timezone: "Fizo orè ou",
+      provider_time: "Lè founisè sèvis la",
+      add_to_calendar: "Ajoute nan kalandriye",
+      appointment_reminder: "Voye yon imèl ban mwen inèdtan anvan randevou a",
       title: "Pwogrè sèvis la",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Avans pou rezèvasyon an",
+    service_balance: "Rès la apre vandè a fin konfime",
+    service_cancel_refund: "Ranbousman si w anile",
+    service_no_show_refund: "Ranbousman si w pa vini",
+    service_other_refund: "Yo ranbouse tout lòt peman yo nèt.",
+    service_deposit_separate: "Fè yon kòmann apa pou sèvis ki mande yon avans.",
     vendor_service_contact_notice: "Vandè k ap jere kòmand sa a ka wè adrès imèl ou ak nenpòt non oswa nimewo telefòn ou antre.",
     order_summary: "Rezime lòd la",
     bill_unavailable: "Nou pa t kapab kalkile total ou.",

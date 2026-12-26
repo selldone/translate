@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "گاہک حاضر نہیں ہوا",
+      your_timezone: "آپ کا ٹائم زون",
+      provider_time: "خدمت فراہم کنندہ کا وقت",
+      add_to_calendar: "کیلنڈر میں شامل کریں",
+      appointment_reminder: "ملاقات سے ایک گھنٹہ پہلے مجھے ای میل بھیجیں",
       title: "سروس کی پیش رفت",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "بکنگ کی پیشگی ادائیگی",
+    service_balance: "فروخت کنندہ کی تصدیق کے بعد باقی رقم",
+    service_cancel_refund: "منسوخی پر واپس ملنے والی رقم",
+    service_no_show_refund: "غیر حاضری پر واپس ملنے والی رقم",
+    service_other_refund: "باقی تمام ادائیگیاں مکمل طور پر واپس کی جاتی ہیں۔",
+    service_deposit_separate: "جن خدمات کے لیے پیشگی ادائیگی درکار ہے ان کا الگ آرڈر دیں۔",
     vendor_service_contact_notice: "یہ آرڈر مکمل کرنے والے فروخت کنندگان آپ کا ای میل پتا اور آپ کا درج کردہ نام یا فون نمبر دیکھ سکتے ہیں۔",
     order_summary: "آرڈر کا خلاصہ",
     bill_unavailable: "ہم آپ کی کل رقم کا حساب نہیں لگا سکے۔",

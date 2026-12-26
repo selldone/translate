@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ဖောက်သည် မလာပါ",
+      your_timezone: "သင့်အချိန်ဇုန်",
+      provider_time: "ဝန်ဆောင်မှုပေးသူ၏ အချိန်",
+      add_to_calendar: "ပြက္ခဒိန်သို့ ထည့်ရန်",
+      appointment_reminder: "ချိန်းဆိုချိန်မတိုင်မီ တစ်နာရီအလိုတွင် အီးမေးလ်ပို့ပါ",
       title: "ဝန်ဆောင်မှု တိုးတက်မှု",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ကြိုတင်မှာယူရန် စရံငွေ",
+    service_balance: "ရောင်းချသူ အတည်ပြုပြီးနောက် ပေးရမည့် လက်ကျန်ငွေ",
+    service_cancel_refund: "ပယ်ဖျက်လျှင် ပြန်ရမည့်ငွေ",
+    service_no_show_refund: "မလာရောက်လျှင် ပြန်ရမည့်ငွေ",
+    service_other_refund: "အခြားပေးချေငွေများအားလုံးကို အပြည့်အဝ ပြန်အမ်းပါမည်။",
+    service_deposit_separate: "စရံငွေလိုအပ်သော ဝန်ဆောင်မှုများကို သီးခြားမှာယူပါ။",
     vendor_service_contact_notice: "ဤအော်ဒါကို ဆောင်ရွက်ပေးသည့် ရောင်းချသူများသည် သင့်အီးမေးလ်လိပ်စာနှင့် သင်ထည့်သွင်းသည့် အမည် သို့မဟုတ် ဖုန်းနံပါတ်ကို မြင်နိုင်ပါသည်။",
     order_summary: "အော်ဒါ အနှစ်ချုပ်",
     bill_unavailable: "သင့်စုစုပေါင်းငွေကို တွက်ချက်၍ မရပါ။",

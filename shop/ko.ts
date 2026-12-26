@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "고객 미방문",
+      your_timezone: "내 시간대",
+      provider_time: "서비스 제공자 현지 시간",
+      add_to_calendar: "캘린더에 추가",
+      appointment_reminder: "예약 한 시간 전에 이메일로 알림 받기",
       title: "서비스 진행 상황",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "예약 선금",
+    service_balance: "판매자 확인 후 결제할 잔액",
+    service_cancel_refund: "예약 취소 시 환불액",
+    service_no_show_refund: "미방문 시 환불액",
+    service_other_refund: "그 외 결제 금액은 전액 환불됩니다.",
+    service_deposit_separate: "선금이 필요한 서비스는 별도로 주문해 주세요.",
     vendor_service_contact_notice: "이 주문을 처리하는 판매자는 이메일 주소와 입력하신 이름 또는 전화번호를 볼 수 있습니다.",
     order_summary: "주문 요약",
     bill_unavailable: "합계 금액을 계산하지 못했습니다.",

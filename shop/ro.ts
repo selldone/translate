@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Clientul nu s-a prezentat",
+      your_timezone: "Fusul tău orar",
+      provider_time: "Ora furnizorului",
+      add_to_calendar: "Adaugă în calendar",
+      appointment_reminder: "Trimite-mi un e-mail cu o oră înainte de programare",
       title: "Progresul serviciului",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Avans pentru rezervare",
+    service_balance: "Rest de plată după confirmarea vânzătorului",
+    service_cancel_refund: "Rambursare în caz de anulare",
+    service_no_show_refund: "Rambursare în caz de neprezentare",
+    service_other_refund: "Celelalte plăți se rambursează integral.",
+    service_deposit_separate: "Comandă separat serviciile care necesită avans.",
     vendor_service_contact_notice: "Vânzătorii care se ocupă de această comandă vă pot vedea adresa de e-mail și numele sau numărul de telefon pe care îl introduceți.",
     order_summary: "Sumarul comenzii",
     bill_unavailable: "Nu am putut calcula totalul.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Umukiriya ntiyaje",
+      your_timezone: "Akarere k’igihe kawe",
+      provider_time: "Isaha y’utanga serivisi",
+      add_to_calendar: "Ongera kuri kalendari",
+      appointment_reminder: "Nyoherereza imeri isaha imwe mbere y’igihe cyagenwe",
       title: "Aho serivisi igeze",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Amafaranga y’ibanze yo kubika umwanya",
+    service_balance: "Asigaye nyuma y’uko umucuruzi abyemeje",
+    service_cancel_refund: "Amafaranga usubizwa iyo uhagaritse",
+    service_no_show_refund: "Amafaranga usubizwa iyo utaje",
+    service_other_refund: "Andi mafaranga yose wishyuye arasubizwa uko yakabaye.",
+    service_deposit_separate: "Saba serivisi zisaba kwishyura mbere mu cyiciro cyazo.",
     vendor_service_contact_notice: "Abacuruzi bashinzwe iri tumiza bashobora kubona aderesi ya imeri yawe n’izina cyangwa nimero ya telefoni wanditse.",
     order_summary: "Incamake y'itumiza",
     bill_unavailable: "Ntitwashoboye kubara igiteranyo cyawe.",

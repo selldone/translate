@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Kunden uteblev",
+      your_timezone: "Din tidszon",
+      provider_time: "Leverantörens tid",
+      add_to_calendar: "Lägg till i kalendern",
+      appointment_reminder: "Skicka ett mejl till mig en timme före besöket",
       title: "Tjänstens förlopp",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Förskottsbetalning vid bokning",
+    service_balance: "Restbelopp efter säljarens bekräftelse",
+    service_cancel_refund: "Återbetalning vid avbokning",
+    service_no_show_refund: "Återbetalning om du inte kommer",
+    service_other_refund: "Alla andra betalningar återbetalas i sin helhet.",
+    service_deposit_separate: "Beställ tjänster som kräver förskottsbetalning separat.",
     vendor_service_contact_notice: "Säljare som hanterar beställningen kan se din e-postadress och det namn eller telefonnummer du anger.",
     order_summary: "Ordersammanfattning",
     bill_unavailable: "Vi kunde inte beräkna din totalsumma.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ลูกค้าไม่มาตามนัด",
+      your_timezone: "เขตเวลาของคุณ",
+      provider_time: "เวลาของผู้ให้บริการ",
+      add_to_calendar: "เพิ่มลงในปฏิทิน",
+      appointment_reminder: "ส่งอีเมลถึงฉันหนึ่งชั่วโมงก่อนเวลานัดหมาย",
       title: "ความคืบหน้าของบริการ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "เงินมัดจำการจอง",
+    service_balance: "ยอดคงเหลือหลังผู้ขายยืนยัน",
+    service_cancel_refund: "เงินคืนเมื่อยกเลิก",
+    service_no_show_refund: "เงินคืนเมื่อไม่มาตามนัด",
+    service_other_refund: "ยอดชำระอื่นทั้งหมดจะได้รับคืนเต็มจำนวน",
+    service_deposit_separate: "โปรดแยกสั่งบริการที่ต้องวางเงินมัดจำ",
     vendor_service_contact_notice: "ผู้ขายที่ดูแลคำสั่งซื้อนี้จะเห็นอีเมลของคุณ รวมถึงชื่อหรือหมายเลขโทรศัพท์หากคุณกรอกไว้",
     order_summary: "สรุปคำสั่งซื้อ",
     bill_unavailable: "ไม่สามารถคำนวณยอดรวมได้",

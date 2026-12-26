@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Mteja hakufika",
+      your_timezone: "Saa za eneo lako",
+      provider_time: "Saa za mtoa huduma",
+      add_to_calendar: "Ongeza kwenye kalenda",
+      appointment_reminder: "Nitumie barua pepe saa moja kabla ya miadi",
       title: "Maendeleo ya huduma",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Malipo ya awali ya kuhifadhi nafasi",
+    service_balance: "Salio baada ya muuzaji kuthibitisha",
+    service_cancel_refund: "Rejesho ukighairi",
+    service_no_show_refund: "Rejesho usipofika",
+    service_other_refund: "Malipo mengine yote yanarejeshwa kikamilifu.",
+    service_deposit_separate: "Agiza huduma zinazohitaji malipo ya awali kando.",
     vendor_service_contact_notice: "Wauzaji wanaoshughulikia agizo hili wanaweza kuona anwani yako ya barua pepe na jina au nambari ya simu utakayoweka.",
     order_summary: "Muhtasari wa agizo",
     bill_unavailable: "Hatukuweza kukokotoa jumla yako.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Mişterî nehat",
+      your_timezone: "Qada dema we",
+      provider_time: "Dema pêşkêşkerê xizmetê",
+      add_to_calendar: "Li salnameyê zêde bike",
+      appointment_reminder: "Saetek berî hevdîtinê e-nameyekê ji min re bişîne",
       title: "Pêşketina xizmetê",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Pêşdana rezervasyonê",
+    service_balance: "Mayî piştî pejirandina firoşkar",
+    service_cancel_refund: "Vegerandina pereyan di dema betalkirinê de",
+    service_no_show_refund: "Vegerandina pereyan heke hûn neyên",
+    service_other_refund: "Hemû pereyên din bi tevahî tên vegerandin.",
+    service_deposit_separate: "Xizmetên ku pêşdan dixwazin cuda siparîş bikin.",
     vendor_service_contact_notice: "Firoşkarên ku vê siparişê pêk tînin dikarin navnîşana e-nameya we û her nav an jimareya telefonê ya ku hûn têdixin bibînin.",
     order_summary: "Kurteya siparîşê",
     bill_unavailable: "Me nikarî giştiya we hesab bike.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Klient ei ilmunud kohale",
+      your_timezone: "Sinu ajavöönd",
+      provider_time: "Teenusepakkuja aeg",
+      add_to_calendar: "Lisa kalendrisse",
+      appointment_reminder: "Saatke mulle e-kiri tund enne kohtumist",
       title: "Teenuse edenemine",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Broneeringu ettemaks",
+    service_balance: "Jääk pärast müüja kinnitust",
+    service_cancel_refund: "Tagasimakse tühistamisel",
+    service_no_show_refund: "Tagasimakse ilmumata jätmisel",
+    service_other_refund: "Kõik muud maksed tagastatakse täies ulatuses.",
+    service_deposit_separate: "Telli ettemaksu nõudvad teenused eraldi.",
     vendor_service_contact_notice: "Seda tellimust täitvad müüjad näevad sinu e-posti aadressi ja sinu sisestatud nime või telefoninumbrit.",
     order_summary: "Tellimuse kokkuvõte",
     bill_unavailable: "Me ei saanud teie kogusummat arvutada.",

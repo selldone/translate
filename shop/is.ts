@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Viðskiptavinur mætti ekki",
+      your_timezone: "Tímabeltið þitt",
+      provider_time: "Tími þjónustuaðila",
+      add_to_calendar: "Bæta við dagatal",
+      appointment_reminder: "Sendu mér tölvupóst klukkustund fyrir tímann",
       title: "Framvinda þjónustu",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Fyrirframgreiðsla við bókun",
+    service_balance: "Eftirstöðvar eftir staðfestingu seljanda",
+    service_cancel_refund: "Endurgreiðsla við afbókun",
+    service_no_show_refund: "Endurgreiðsla ef þú mætir ekki",
+    service_other_refund: "Allar aðrar greiðslur eru endurgreiddar að fullu.",
+    service_deposit_separate: "Pantaðu þjónustu sem krefst fyrirframgreiðslu sérstaklega.",
     vendor_service_contact_notice: "Seljendur sem sjá um þessa pöntun geta séð netfangið þitt og nafn eða símanúmer sem þú slærð inn.",
     order_summary: "Yfirlit pöntunar",
     bill_unavailable: "Ekki tókst að reikna út heildarupphæðina.",

@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Купац се није појавио",
+      your_timezone: "Ваша временска зона",
+      provider_time: "Време пружаоца услуге",
+      add_to_calendar: "Додај у календар",
+      appointment_reminder: "Пошаљите ми имејл сат времена пре термина",
       title: "Напредак услуге",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Аванс за резервацију",
+    service_balance: "Остатак након потврде продавца",
+    service_cancel_refund: "Повраћај при отказивању",
+    service_no_show_refund: "Повраћај у случају недоласка",
+    service_other_refund: "Све остале уплате се враћају у целости.",
+    service_deposit_separate: "Услуге за које је потребан аванс наручите засебно.",
     vendor_service_contact_notice: "Продавци који обрађују ову поруџбину могу да виде вашу имејл адресу и име или број телефона ако их унесете.",
     order_summary: "Преглед поруџбине",
     bill_unavailable: "Нисмо могли да израчунамо укупан износ.",

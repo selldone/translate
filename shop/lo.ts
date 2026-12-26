@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ລູກຄ້າບໍ່ໄດ້ມາ",
+      your_timezone: "ເຂດເວລາຂອງທ່ານ",
+      provider_time: "ເວລາຂອງຜູ້ໃຫ້ບໍລິການ",
+      add_to_calendar: "ເພີ່ມໃສ່ປະຕິທິນ",
+      appointment_reminder: "ສົ່ງອີເມວຫາຂ້ອຍໜຶ່ງຊົ່ວໂມງກ່ອນເວລານັດໝາຍ",
       title: "ຄວາມຄືບໜ້າຂອງບໍລິການ",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ເງິນມັດຈຳການຈອງ",
+    service_balance: "ຍອດຄົງເຫຼືອຫຼັງຈາກຜູ້ຂາຍຢືນຢັນ",
+    service_cancel_refund: "ເງິນຄືນຫາກທ່ານຍົກເລີກ",
+    service_no_show_refund: "ເງິນຄືນຫາກທ່ານບໍ່ມາ",
+    service_other_refund: "ການຊຳລະອື່ນໆ ທັງໝົດຈະໄດ້ຮັບເງິນຄືນເຕັມຈຳນວນ.",
+    service_deposit_separate: "ກະລຸນາສັ່ງບໍລິການທີ່ຕ້ອງວາງມັດຈຳແຍກຕ່າງຫາກ.",
     vendor_service_contact_notice: "ຜູ້ຂາຍທີ່ດູແລຄຳສັ່ງຊື້ນີ້ສາມາດເຫັນອີເມວຂອງທ່ານ ແລະ ຊື່ ຫຼື ເບີໂທທີ່ທ່ານປ້ອນ.",
     order_summary: "ສະຫຼຸບຄຳສັ່ງຊື້",
     bill_unavailable: "ພວກເຮົາບໍ່ສາມາດຄຳນວນຍອດລວມຂອງທ່ານໄດ້.",

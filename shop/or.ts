@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "ଗ୍ରାହକ ଉପସ୍ଥିତ ହୋଇନାହାନ୍ତି",
+      your_timezone: "ଆପଣଙ୍କ ସମୟ ମଣ୍ଡଳ",
+      provider_time: "ସେବା ପ୍ରଦାନକାରୀଙ୍କ ସମୟ",
+      add_to_calendar: "କ୍ୟାଲେଣ୍ଡରରେ ଯୋଡ଼ନ୍ତୁ",
+      appointment_reminder: "ଆପଏଣ୍ଟମେଣ୍ଟର ଏକ ଘଣ୍ଟା ପୂର୍ବରୁ ମୋତେ ଇମେଲ୍ କରନ୍ତୁ",
       title: "ସେବା ପ୍ରଗତି",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "ବୁକିଂ ପାଇଁ ଅଗ୍ରିମ ଦେୟ",
+    service_balance: "ବିକ୍ରେତାଙ୍କ ନିଶ୍ଚିତକରଣ ପରେ ବାକି ରାଶି",
+    service_cancel_refund: "ବାତିଲ କଲେ ଫେରସ୍ତ ରାଶି",
+    service_no_show_refund: "ଉପସ୍ଥିତ ନ ହେଲେ ଫେରସ୍ତ ରାଶି",
+    service_other_refund: "ଅନ୍ୟ ସମସ୍ତ ଦେୟ ସମ୍ପୂର୍ଣ୍ଣ ଫେରସ୍ତ କରାଯାଏ।",
+    service_deposit_separate: "ଅଗ୍ରିମ ଦେୟ ଆବଶ୍ୟକ କରୁଥିବା ସେବାଗୁଡ଼ିକ ପାଇଁ ଅଲଗା ଅର୍ଡର ଦିଅନ୍ତୁ।",
     vendor_service_contact_notice: "ଏହି ଅର୍ଡର ସମ୍ଭାଳୁଥିବା ବିକ୍ରେତାମାନେ ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣା ଏବଂ ଆପଣ ଦେଇଥିବା ନାମ କିମ୍ବା ଫୋନ୍ ନମ୍ବର ଦେଖିପାରିବେ।",
     order_summary: "ଅର୍ଡର ସାରାଂଶ",
     bill_unavailable: "ଆମେ ଆପଣଙ୍କ ମୋଟ ହିସାବ କରିପାରିଲୁ ନାହିଁ।",

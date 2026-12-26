@@ -359,6 +359,10 @@ export default {
     /** {@see SShopServiceTasks} **/
     service: {
       no_show: "Asiakas ei saapunut",
+      your_timezone: "Aikavyöhykkeesi",
+      provider_time: "Palveluntarjoajan aika",
+      add_to_calendar: "Lisää kalenteriin",
+      appointment_reminder: "Lähetä minulle sähköposti tunti ennen tapaamista",
       title: "Palvelun eteneminen",
     },
     /** {@see SOrderReturnRequests} **/
@@ -569,6 +573,12 @@ export default {
   },
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
+    service_deposit: "Varauksen ennakkomaksu",
+    service_balance: "Loppumaksu myyjän vahvistuksen jälkeen",
+    service_cancel_refund: "Palautus peruutuksesta",
+    service_no_show_refund: "Palautus, jos et saavu paikalle",
+    service_other_refund: "Kaikki muut maksut palautetaan kokonaan.",
+    service_deposit_separate: "Tilaa ennakkomaksua edellyttävät palvelut erikseen.",
     vendor_service_contact_notice: "Tätä tilausta käsittelevät myyjät näkevät sähköpostiosoitteesi sekä mahdollisesti antamasi nimen ja puhelinnumeron.",
     order_summary: "Tilauksen yhteenveto",
     bill_unavailable: "Kokonaissummaa ei voitu laskea.",
