@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Malipo ya awali ya kuhifadhi nafasi",
+    deposit_preview: {
+      now: "Lipa awali sasa",
+      confirms: "Muuzaji anathibitisha",
+      manual: "Hakuna makato ya kiotomatiki",
+      later: "Lipa baada ya uthibitisho",
+      note: "Malipo ya awali yanakatwa kwenye jumla. Lipa salio kwenye ukurasa wa agizo lako.",
+      refunds: "Marejesho ya malipo ya awali",
+      rate: "{percent}% ya malipo yako ya awali",
+      kept: "Muuzaji anabaki na",
+    },
     service_balance: "Salio baada ya muuzaji kuthibitisha",
     service_cancel_refund: "Rejesho ukighairi",
     service_no_show_refund: "Rejesho usipofika",

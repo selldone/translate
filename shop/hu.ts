@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Foglalási előleg",
+    deposit_preview: {
+      now: "Előleg most",
+      confirms: "Az eladó visszaigazol",
+      manual: "Nincs automatikus terhelés",
+      later: "Fizetés visszaigazolás után",
+      note: "Az előleget levonjuk a végösszegből. A fennmaradó összeget a rendelés oldalán fizetheti ki.",
+      refunds: "Előleg visszatérítése",
+      rate: "Az előleg {percent}%-a",
+      kept: "Az eladónál marad",
+    },
     service_balance: "Fennmaradó összeg az eladó visszaigazolása után",
     service_cancel_refund: "Visszatérítés lemondáskor",
     service_no_show_refund: "Visszatérítés távolmaradáskor",

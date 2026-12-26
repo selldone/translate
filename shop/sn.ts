@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Mari yechibatiso pakubhuka",
+    deposit_preview: {
+      now: "Bhadhara chibatiso izvozvi",
+      confirms: "Mutengesi anosimbisa",
+      manual: "Mari haizobviswi yega",
+      later: "Bhadhara mushure mekusimbiswa",
+      note: "Chibatiso chinobviswa pamari yose. Bhadhara yasara papeji yeodha yako.",
+      refunds: "Kudzorerwa kwechibatiso",
+      rate: "{percent}% yechibatiso chako",
+      kept: "Mutengesi anosara ne",
+    },
     service_balance: "Mari yasara kana mutengesi asimbisa",
     service_cancel_refund: "Mari inodzoserwa kana ukakanzura",
     service_no_show_refund: "Mari inodzoserwa kana ukasauya",

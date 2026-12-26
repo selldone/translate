@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Adiantamento da reserva",
+    deposit_preview: {
+      now: "Adiantamento agora",
+      confirms: "O vendedor confirma",
+      manual: "Sem cobrança automática",
+      later: "Pague após a confirmação",
+      note: "O adiantamento é descontado do total. Pague o restante na página do seu pedido.",
+      refunds: "Reembolso do adiantamento",
+      rate: "{percent}% do seu adiantamento",
+      kept: "O vendedor fica com",
+    },
     service_balance: "Saldo após a confirmação do vendedor",
     service_cancel_refund: "Reembolso em caso de cancelamento",
     service_no_show_refund: "Reembolso em caso de não comparecimento",

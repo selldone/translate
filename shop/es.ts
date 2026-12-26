@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Anticipo de la reserva",
+    deposit_preview: {
+      now: "Anticipo ahora",
+      confirms: "El vendedor confirma",
+      manual: "Sin cobro automático",
+      later: "Paga tras la confirmación",
+      note: "El anticipo se descuenta del total. Paga el resto desde la página de tu pedido.",
+      refunds: "Reembolso del anticipo",
+      rate: "{percent} % de tu anticipo",
+      kept: "El vendedor conserva",
+    },
     service_balance: "Saldo tras la confirmación del vendedor",
     service_cancel_refund: "Reembolso si cancelas",
     service_no_show_refund: "Reembolso si no te presentas",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Hormariska boos qabsashada",
+    deposit_preview: {
+      now: "Hormaris hadda",
+      confirms: "Iibiyaha ayaa xaqiijinaya",
+      manual: "Lacag si toos ah loogama jarayo",
+      later: "Bixi xaqiijinta ka dib",
+      note: "Hormariska waxaa laga jarayaa wadarta. Inta kuu hadhay ka bixi bogga dalabkaaga.",
+      refunds: "Soo celinta hormariska",
+      rate: "{percent}% hormariskaaga",
+      kept: "Iibiyaha ayaa haysanaya",
+    },
     service_balance: "Haraaga marka iibiyuhu xaqiijiyo",
     service_cancel_refund: "Lacagta laguu celiyo haddii aad baajiso",
     service_no_show_refund: "Lacagta laguu celiyo haddii aadan iman",

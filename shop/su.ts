@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Panjar pesenan",
+    deposit_preview: {
+      now: "Panjar ayeuna",
+      confirms: "Nu ngajual mastikeun",
+      manual: "Teu aya tagihan otomatis",
+      later: "Bayar sanggeus dikonfirmasi",
+      note: "Panjar dikurangan tina jumlah tagihan. Bayar sésana dina kaca pesenan anjeun.",
+      refunds: "Pangbalikan panjar",
+      rate: "{percent}% tina panjar anjeun",
+      kept: "Ditahan ku nu ngajual",
+    },
     service_balance: "Sésa pamayaran sanggeus dikonfirmasi ku nu ngajual",
     service_cancel_refund: "Pangmayaran balik lamun ngabatalkeun",
     service_no_show_refund: "Pangmayaran balik lamun teu datang",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Avans za rezervaciju",
+    deposit_preview: {
+      now: "Avans sada",
+      confirms: "Prodavač potvrđuje",
+      manual: "Bez automatske naplate",
+      later: "Platite nakon potvrde",
+      note: "Avans se odbija od ukupnog iznosa. Ostatak platite na stranici narudžbe.",
+      refunds: "Povrat avansa",
+      rate: "{percent}% vašeg avansa",
+      kept: "Prodavač zadržava",
+    },
     service_balance: "Ostatak nakon potvrde prodavača",
     service_cancel_refund: "Povrat pri otkazivanju",
     service_no_show_refund: "Povrat u slučaju nedolaska",

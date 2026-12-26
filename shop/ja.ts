@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "予約時の前払い金",
+    deposit_preview: {
+      now: "今支払う前払い金",
+      confirms: "販売者が確定",
+      manual: "自動決済はありません",
+      later: "確定後にお支払い",
+      note: "前払い金は合計金額から差し引かれます。残額は注文ページからお支払いください。",
+      refunds: "前払い金の返金",
+      rate: "前払い金の{percent}%",
+      kept: "販売者が受け取る金額",
+    },
     service_balance: "販売者の確認後に支払う残額",
     service_cancel_refund: "キャンセル時の返金額",
     service_no_show_refund: "無断不参加時の返金額",

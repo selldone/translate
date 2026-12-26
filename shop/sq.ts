@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Parapagimi për rezervimin",
+    deposit_preview: {
+      now: "Parapagimi tani",
+      confirms: "Shitësi konfirmon",
+      manual: "Pa debitim automatik",
+      later: "Paguani pas konfirmimit",
+      note: "Parapagimi zbritet nga shuma totale. Paguani pjesën e mbetur në faqen e porosisë.",
+      refunds: "Rimbursimi i parapagimit",
+      rate: "{percent}% e parapagimit tuaj",
+      kept: "Shitësi mban",
+    },
     service_balance: "Shuma e mbetur pas konfirmimit nga shitësi",
     service_cancel_refund: "Rimbursimi në rast anulimi",
     service_no_show_refund: "Rimbursimi nëse nuk paraqiteni",

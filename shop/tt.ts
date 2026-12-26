@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Бронь өчен алдан түләү",
+    deposit_preview: {
+      now: "Хәзер алдан түләү",
+      confirms: "Сатучы раслый",
+      manual: "Акча автомат рәвештә алынмый",
+      later: "Раслаганнан соң түләгез",
+      note: "Алдан түләү гомуми суммадан алына. Калганын заказ битендә түләгез.",
+      refunds: "Алдан түләүне кайтару",
+      rate: "Алдан түләгән суммагызның {percent}%ы",
+      kept: "Сатучыда кала",
+    },
     service_balance: "Сатучы раслаганнан соң калган сумма",
     service_cancel_refund: "Баш тартканда кире кайтарыла торган сумма",
     service_no_show_refund: "Килмәгәндә кире кайтарыла торган сумма",

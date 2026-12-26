@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Oanbetelling foar de reservearring",
+    deposit_preview: {
+      now: "No oanbetelje",
+      confirms: "Ferkeaper befêstiget",
+      manual: "Gjin automatyske ôfskriuwing",
+      later: "Betelje nei befêstiging",
+      note: "De oanbetelling giet fan it totaal ôf. Betelje de rest op de side fan jo bestelling.",
+      refunds: "Werombetelling fan de oanbetelling",
+      rate: "{percent}% fan jo oanbetelling",
+      kept: "Ferkeaper hâldt",
+    },
     service_balance: "Restbedrach nei befêstiging troch de ferkeaper",
     service_cancel_refund: "Werombetelling by annulearring",
     service_no_show_refund: "Werombetelling as jo net komme",

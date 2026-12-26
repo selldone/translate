@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Varauksen ennakkomaksu",
+    deposit_preview: {
+      now: "Ennakkomaksu nyt",
+      confirms: "Myyjä vahvistaa",
+      manual: "Ei automaattista veloitusta",
+      later: "Maksa vahvistuksen jälkeen",
+      note: "Ennakkomaksu vähennetään kokonaissummasta. Maksa loppusumma tilaussivulla.",
+      refunds: "Ennakkomaksun palautus",
+      rate: "{percent} % ennakkomaksustasi",
+      kept: "Myyjälle jää",
+    },
     service_balance: "Loppumaksu myyjän vahvistuksen jälkeen",
     service_cancel_refund: "Palautus peruutuksesta",
     service_no_show_refund: "Palautus, jos et saavu paikalle",

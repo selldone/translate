@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Ụgwọ mbido ndoputa",
+    deposit_preview: {
+      now: "Ụgwọ mbido ugbu a",
+      confirms: "Onye na-ere ahịa kwadoro",
+      manual: "A gaghị ewepụ ego na-akpaghị aka",
+      later: "Kwụọ mgbe a kwadoro",
+      note: "A ga-ewepụ ụgwọ mbido n’ego niile. Kwụọ ego fọdụrụ na peeji nke iwu ahịa gị.",
+      refunds: "Nkwụghachi ụgwọ mbido",
+      rate: "{percent}% nke ụgwọ mbido gị",
+      kept: "Onye na-ere ahịa ga-edobe",
+    },
     service_balance: "Ego fọdụrụ mgbe onye na-ere ahịa kwadoro",
     service_cancel_refund: "Nkwụghachi ego ma ị kagbuo",
     service_no_show_refund: "Nkwụghachi ego ma ị bịaghị",

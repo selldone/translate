@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "ಬುಕಿಂಗ್ ಮುಂಗಡ",
+    deposit_preview: {
+      now: "ಈಗ ಮುಂಗಡ",
+      confirms: "ಮಾರಾಟಗಾರರು ದೃಢೀಕರಿಸುತ್ತಾರೆ",
+      manual: "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹಣ ಕಡಿತವಾಗುವುದಿಲ್ಲ",
+      later: "ದೃಢೀಕರಣದ ನಂತರ ಪಾವತಿಸಿ",
+      note: "ಒಟ್ಟು ಮೊತ್ತದಿಂದ ಮುಂಗಡವನ್ನು ಕಳೆಯಲಾಗುತ್ತದೆ. ಉಳಿದ ಮೊತ್ತವನ್ನು ನಿಮ್ಮ ಆರ್ಡರ್ ಪುಟದಲ್ಲಿ ಪಾವತಿಸಿ.",
+      refunds: "ಮುಂಗಡ ಮರುಪಾವತಿ",
+      rate: "ನಿಮ್ಮ ಮುಂಗಡದ {percent}%",
+      kept: "ಮಾರಾಟಗಾರರು ಉಳಿಸಿಕೊಳ್ಳುವ ಮೊತ್ತ",
+    },
     service_balance: "ಮಾರಾಟಗಾರರು ದೃಢಪಡಿಸಿದ ನಂತರ ಬಾಕಿ ಮೊತ್ತ",
     service_cancel_refund: "ರದ್ದುಗೊಳಿಸಿದರೆ ಮರುಪಾವತಿ",
     service_no_show_refund: "ಹಾಜರಾಗದಿದ್ದರೆ ಮರುಪಾವತಿ",

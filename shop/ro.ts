@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Avans pentru rezervare",
+    deposit_preview: {
+      now: "Avans acum",
+      confirms: "Vânzătorul confirmă",
+      manual: "Fără debitare automată",
+      later: "Plătește după confirmare",
+      note: "Avansul se scade din total. Plătește diferența din pagina comenzii.",
+      refunds: "Restituirea avansului",
+      rate: "{percent}% din avansul tău",
+      kept: "Vânzătorul reține",
+    },
     service_balance: "Rest de plată după confirmarea vânzătorului",
     service_cancel_refund: "Rambursare în caz de anulare",
     service_no_show_refund: "Rambursare în caz de neprezentare",

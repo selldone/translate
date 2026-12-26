@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Rezervasiya üçün ilkin ödəniş",
+    deposit_preview: {
+      now: "İndi ilkin ödəniş",
+      confirms: "Satıcı təsdiqləyir",
+      manual: "Avtomatik tutulma yoxdur",
+      later: "Təsdiqdən sonra ödəyin",
+      note: "İlkin ödəniş ümumi məbləğdən çıxılır. Qalan məbləği sifariş səhifənizdə ödəyin.",
+      refunds: "İlkin ödənişin qaytarılması",
+      rate: "İlkin ödənişinizin {percent}%-i",
+      kept: "Satıcıda qalır",
+    },
     service_balance: "Satıcı təsdiqlədikdən sonra qalan məbləğ",
     service_cancel_refund: "Ləğv zamanı geri ödəniş",
     service_no_show_refund: "Gəlmədikdə geri ödəniş",

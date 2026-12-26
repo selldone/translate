@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Owó ìdógò fún ìfipamọ́ àyè",
+    deposit_preview: {
+      now: "San owó ìdógò báyìí",
+      confirms: "Olùtajà yóò fìdí rẹ̀ múlẹ̀",
+      manual: "A kì yóò yọ owó láìfọwọ́sí",
+      later: "Sanwó lẹ́yìn ìmúdájú",
+      note: "A ó yọ owó ìdógò kúrò nínú àpapọ̀ owó. San ìyókù lórí ojú ìwé àṣẹ rẹ.",
+      refunds: "Ìdápadà owó ìdógò",
+      rate: "{percent}% owó ìdógò rẹ",
+      kept: "Olùtajà yóò dá dúró",
+    },
     service_balance: "Owó tó kù lẹ́yìn ìmúdájú olùtajà",
     service_cancel_refund: "Ìdápadà owó tí o bá fagilé",
     service_no_show_refund: "Ìdápadà owó tí o kò bá wá",

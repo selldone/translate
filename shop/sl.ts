@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Predplačilo za rezervacijo",
+    deposit_preview: {
+      now: "Predplačilo zdaj",
+      confirms: "Prodajalec potrdi",
+      manual: "Brez samodejne bremenitve",
+      later: "Plačajte po potrditvi",
+      note: "Predplačilo se odšteje od skupnega zneska. Preostanek plačajte na strani naročila.",
+      refunds: "Vračilo predplačila",
+      rate: "{percent} % vašega predplačila",
+      kept: "Prodajalec obdrži",
+    },
     service_balance: "Preostanek po potrditvi prodajalca",
     service_cancel_refund: "Vračilo ob odpovedi",
     service_no_show_refund: "Vračilo ob neprihodu",

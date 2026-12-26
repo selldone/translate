@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Anzahlung für die Reservierung",
+    deposit_preview: {
+      now: "Jetzt anzahlen",
+      confirms: "Verkäufer bestätigt",
+      manual: "Keine automatische Abbuchung",
+      later: "Nach Bestätigung zahlen",
+      note: "Die Anzahlung wird vom Gesamtbetrag abgezogen. Zahlen Sie den Rest auf Ihrer Bestellseite.",
+      refunds: "Erstattung der Anzahlung",
+      rate: "{percent} % Ihrer Anzahlung",
+      kept: "Verkäufer behält",
+    },
     service_balance: "Restbetrag nach Bestätigung durch den Verkäufer",
     service_cancel_refund: "Erstattung bei Stornierung",
     service_no_show_refund: "Erstattung bei Nichterscheinen",

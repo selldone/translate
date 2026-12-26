@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Pêşdana rezervasyonê",
+    deposit_preview: {
+      now: "Pêşdan niha",
+      confirms: "Firoşkar piştrast dike",
+      manual: "Pere bixweber nayên kişandin",
+      later: "Piştî piştrastkirinê bidin",
+      note: "Pêşdan ji tevahiyê tê kêmkirin. Mayî li ser rûpela fermana xwe bidin.",
+      refunds: "Vegera pêşdanê",
+      rate: "{percent}% ji pêşdana we",
+      kept: "Firoşkar digire",
+    },
     service_balance: "Mayî piştî pejirandina firoşkar",
     service_cancel_refund: "Vegerandina pereyan di dema betalkirinê de",
     service_no_show_refund: "Vegerandina pereyan heke hûn neyên",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "બુકિંગ માટે આગોતરી ચુકવણી",
+    deposit_preview: {
+      now: "હમણાં આગોતરી ચુકવણી",
+      confirms: "વિક્રેતા પુષ્ટિ કરશે",
+      manual: "આપમેળે પૈસા કપાશે નહીં",
+      later: "પુષ્ટિ પછી ચૂકવો",
+      note: "કુલ રકમમાંથી આગોતરી ચુકવણી બાદ થશે. તમારા ઑર્ડરના પેજ પરથી બાકીની રકમ ચૂકવો.",
+      refunds: "આગોતરી ચુકવણીનું રિફંડ",
+      rate: "તમારી આગોતરી ચુકવણીના {percent}%",
+      kept: "વિક્રેતા રાખશે",
+    },
     service_balance: "વિક્રેતાની પુષ્ટિ પછી બાકીની રકમ",
     service_cancel_refund: "રદ કરો તો રિફંડ",
     service_no_show_refund: "હાજર ન રહો તો રિફંડ",

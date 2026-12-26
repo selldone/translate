@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Bayaran pendahuluan tempahan",
+    deposit_preview: {
+      now: "Pendahuluan sekarang",
+      confirms: "Penjual mengesahkan",
+      manual: "Tiada caj automatik",
+      later: "Bayar selepas pengesahan",
+      note: "Bayaran pendahuluan ditolak daripada jumlah keseluruhan. Bayar baki di halaman pesanan anda.",
+      refunds: "Bayaran balik pendahuluan",
+      rate: "{percent}% daripada bayaran pendahuluan anda",
+      kept: "Penjual menyimpan",
+    },
     service_balance: "Baki selepas pengesahan penjual",
     service_cancel_refund: "Bayaran balik jika anda membatalkan tempahan",
     service_no_show_refund: "Bayaran balik jika anda tidak hadir",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "ਬੁਕਿੰਗ ਲਈ ਪੇਸ਼ਗੀ ਰਕਮ",
+    deposit_preview: {
+      now: "ਹੁਣ ਪੇਸ਼ਗੀ ਦਿਓ",
+      confirms: "ਵਿਕਰੇਤਾ ਪੁਸ਼ਟੀ ਕਰੇਗਾ",
+      manual: "ਪੈਸੇ ਆਪਣੇ ਆਪ ਨਹੀਂ ਕੱਟੇ ਜਾਣਗੇ",
+      later: "ਪੁਸ਼ਟੀ ਮਗਰੋਂ ਭੁਗਤਾਨ ਕਰੋ",
+      note: "ਕੁੱਲ ਰਕਮ ਵਿੱਚੋਂ ਪੇਸ਼ਗੀ ਘਟਾ ਦਿੱਤੀ ਜਾਵੇਗੀ। ਬਾਕੀ ਰਕਮ ਆਪਣੇ ਆਰਡਰ ਪੰਨੇ ਤੋਂ ਭਰੋ।",
+      refunds: "ਪੇਸ਼ਗੀ ਦੀ ਵਾਪਸੀ",
+      rate: "ਤੁਹਾਡੀ ਪੇਸ਼ਗੀ ਦਾ {percent}%",
+      kept: "ਵਿਕਰੇਤਾ ਰੱਖੇਗਾ",
+    },
     service_balance: "ਵਿਕਰੇਤਾ ਦੀ ਪੁਸ਼ਟੀ ਤੋਂ ਬਾਅਦ ਬਾਕੀ ਰਕਮ",
     service_cancel_refund: "ਰੱਦ ਕਰਨ ’ਤੇ ਰਿਫੰਡ",
     service_no_show_refund: "ਹਾਜ਼ਰ ਨਾ ਹੋਣ ’ਤੇ ਰਿਫੰਡ",

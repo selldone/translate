@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Broneeringu ettemaks",
+    deposit_preview: {
+      now: "Ettemaks kohe",
+      confirms: "Müüja kinnitab",
+      manual: "Automaatset debiteerimist ei toimu",
+      later: "Maksa pärast kinnitamist",
+      note: "Ettemaks arvestatakse kogusummast maha. Maksa ülejäänud summa tellimuse lehel.",
+      refunds: "Ettemaksu tagastus",
+      rate: "{percent}% sinu ettemaksust",
+      kept: "Müüjale jääb",
+    },
     service_balance: "Jääk pärast müüja kinnitust",
     service_cancel_refund: "Tagasimakse tühistamisel",
     service_no_show_refund: "Tagasimakse ilmumata jätmisel",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "বুকিংয়ের অগ্রিম",
+    deposit_preview: {
+      now: "এখন অগ্রিম দিন",
+      confirms: "বিক্রেতা নিশ্চিত করবেন",
+      manual: "স্বয়ংক্রিয়ভাবে টাকা কাটা হবে না",
+      later: "নিশ্চিত হলে পরিশোধ করুন",
+      note: "মোট টাকা থেকে অগ্রিম বাদ যাবে। আপনার অর্ডার পেজ থেকে বাকি টাকা পরিশোধ করুন।",
+      refunds: "অগ্রিম ফেরত",
+      rate: "আপনার অগ্রিমের {percent}%",
+      kept: "বিক্রেতা রাখবেন",
+    },
     service_balance: "বিক্রেতার নিশ্চিতকরণের পর বাকি টাকা",
     service_cancel_refund: "বাতিল করলে ফেরত",
     service_no_show_refund: "উপস্থিত না হলে ফেরত",

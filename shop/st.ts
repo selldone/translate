@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Tefo ea pele ea peheletso",
+    deposit_preview: {
+      now: "Tefo ea pele hona joale",
+      confirms: "Morekisi oa netefatsa",
+      manual: "Chelete e ke ke ea huloa ka bo eona",
+      later: "Lefa ka mor’a netefatso",
+      note: "Tefo ea pele e tlosoa palong eohle. Lefa e setseng leqepheng la odara ea hao.",
+      refunds: "Puseletso ea tefo ea pele",
+      rate: "{percent}% ea tefo ea hao ea pele",
+      kept: "Morekisi o boloka",
+    },
     service_balance: "Chelete e setseng ka mor’a tiiso ea morekisi",
     service_cancel_refund: "Puseletso ha o hlakola",
     service_no_show_refund: "Puseletso ha o sa fihle",

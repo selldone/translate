@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "ବୁକିଂ ପାଇଁ ଅଗ୍ରିମ ଦେୟ",
+    deposit_preview: {
+      now: "ଏବେ ଅଗ୍ରିମ ଦିଅନ୍ତୁ",
+      confirms: "ବିକ୍ରେତା ନିଶ୍ଚିତ କରିବେ",
+      manual: "ଆପେଆପେ ଟଙ୍କା କଟିବ ନାହିଁ",
+      later: "ନିଶ୍ଚିତ ହେବା ପରେ ପୈଠ କରନ୍ତୁ",
+      note: "ମୋଟ ରାଶିରୁ ଅଗ୍ରିମ ରାଶି କଟାଯିବ। ଆପଣଙ୍କ ଅର୍ଡର ପୃଷ୍ଠାରୁ ବାକି ରାଶି ପୈଠ କରନ୍ତୁ।",
+      refunds: "ଅଗ୍ରିମ ରାଶି ଫେରସ୍ତ",
+      rate: "ଆପଣଙ୍କ ଅଗ୍ରିମ ରାଶିର {percent}%",
+      kept: "ବିକ୍ରେତା ରଖିବେ",
+    },
     service_balance: "ବିକ୍ରେତାଙ୍କ ନିଶ୍ଚିତକରଣ ପରେ ବାକି ରାଶି",
     service_cancel_refund: "ବାତିଲ କଲେ ଫେରସ୍ତ ରାଶି",
     service_no_show_refund: "ଉପସ୍ଥିତ ନ ହେଲେ ଫେରସ୍ତ ରାଶି",

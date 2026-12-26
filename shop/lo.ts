@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "ເງິນມັດຈຳການຈອງ",
+    deposit_preview: {
+      now: "ຈ່າຍມັດຈຳຕອນນີ້",
+      confirms: "ຜູ້ຂາຍຢືນຢັນ",
+      manual: "ບໍ່ຫັກເງິນອັດຕະໂນມັດ",
+      later: "ຈ່າຍຫຼັງຈາກຢືນຢັນ",
+      note: "ເງິນມັດຈຳຈະຖືກຫັກອອກຈາກຍອດລວມ. ຈ່າຍຍອດທີ່ເຫຼືອຢູ່ໜ້າຄຳສັ່ງຊື້ຂອງທ່ານ.",
+      refunds: "ການຄືນເງິນມັດຈຳ",
+      rate: "{percent}% ຂອງເງິນມັດຈຳຂອງທ່ານ",
+      kept: "ຜູ້ຂາຍເກັບໄວ້",
+    },
     service_balance: "ຍອດຄົງເຫຼືອຫຼັງຈາກຜູ້ຂາຍຢືນຢັນ",
     service_cancel_refund: "ເງິນຄືນຫາກທ່ານຍົກເລີກ",
     service_no_show_refund: "ເງິນຄືນຫາກທ່ານບໍ່ມາ",

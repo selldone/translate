@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Rezervācijas avanss",
+    deposit_preview: {
+      now: "Avanss tagad",
+      confirms: "Pārdevējs apstiprina",
+      manual: "Bez automātiskas naudas ieturēšanas",
+      later: "Maksājiet pēc apstiprināšanas",
+      note: "Avansu atskaita no kopsummas. Atlikumu samaksājiet pasūtījuma lapā.",
+      refunds: "Avansa atmaksa",
+      rate: "{percent} % no jūsu avansa",
+      kept: "Pārdevējs patur",
+    },
     service_balance: "Atlikums pēc pārdevēja apstiprinājuma",
     service_cancel_refund: "Atmaksa atcelšanas gadījumā",
     service_no_show_refund: "Atmaksa neierašanās gadījumā",

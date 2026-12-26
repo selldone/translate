@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Rezervacijos avansas",
+    deposit_preview: {
+      now: "Avansas dabar",
+      confirms: "Pardavėjas patvirtina",
+      manual: "Pinigai automatiškai nenuskaitomi",
+      later: "Mokėkite po patvirtinimo",
+      note: "Avansas išskaičiuojamas iš bendros sumos. Likutį sumokėkite užsakymo puslapyje.",
+      refunds: "Avanso grąžinimas",
+      rate: "{percent} % jūsų avanso",
+      kept: "Pardavėjui lieka",
+    },
     service_balance: "Likutis pardavėjui patvirtinus",
     service_cancel_refund: "Grąžinama atšaukus",
     service_no_show_refund: "Grąžinama neatvykus",

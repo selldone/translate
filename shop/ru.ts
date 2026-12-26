@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Предоплата за бронирование",
+    deposit_preview: {
+      now: "Предоплата сейчас",
+      confirms: "Продавец подтверждает",
+      manual: "Без автоматического списания",
+      later: "Оплата после подтверждения",
+      note: "Предоплата входит в общую сумму. Оплатите остаток на странице заказа.",
+      refunds: "Возврат предоплаты",
+      rate: "{percent}% от вашей предоплаты",
+      kept: "Продавец удержит",
+    },
     service_balance: "Остаток после подтверждения продавцом",
     service_cancel_refund: "Возврат при отмене",
     service_no_show_refund: "Возврат при неявке",

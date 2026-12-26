@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "เงินมัดจำการจอง",
+    deposit_preview: {
+      now: "มัดจำตอนนี้",
+      confirms: "ผู้ขายยืนยัน",
+      manual: "ไม่มีการหักเงินอัตโนมัติ",
+      later: "จ่ายหลังยืนยัน",
+      note: "เงินมัดจำจะหักออกจากยอดรวม ชำระส่วนที่เหลือได้ที่หน้าคำสั่งซื้อของคุณ",
+      refunds: "การคืนเงินมัดจำ",
+      rate: "{percent}% ของเงินมัดจำ",
+      kept: "ผู้ขายเก็บไว้",
+    },
     service_balance: "ยอดคงเหลือหลังผู้ขายยืนยัน",
     service_cancel_refund: "เงินคืนเมื่อยกเลิก",
     service_no_show_refund: "เงินคืนเมื่อไม่มาตามนัด",

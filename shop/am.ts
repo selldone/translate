@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "የቦታ ማስያዣ ቅድመ ክፍያ",
+    deposit_preview: {
+      now: "አሁን የሚከፈል ቅድመ ክፍያ",
+      confirms: "ሻጩ ያረጋግጣል",
+      manual: "ገንዘብ በራሱ አይቀነስም",
+      later: "ከማረጋገጫ በኋላ ይክፈሉ",
+      note: "ቅድመ ክፍያዎ ከጠቅላላው ዋጋ ይቀነሳል። ቀሪውን በትዕዛዝዎ ገጽ ላይ ይክፈሉ።",
+      refunds: "የቅድመ ክፍያ ተመላሽ",
+      rate: "ከቅድመ ክፍያዎ {percent}%",
+      kept: "ለሻጩ የሚቀር",
+    },
     service_balance: "ሻጩ ካረጋገጠ በኋላ የሚከፈል ቀሪ ሂሳብ",
     service_cancel_refund: "ሲሰርዙ የሚመለስ ገንዘብ",
     service_no_show_refund: "ካልተገኙ የሚመለስ ገንዘብ",

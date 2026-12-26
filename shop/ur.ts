@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "بکنگ کی پیشگی ادائیگی",
+    deposit_preview: {
+      now: "ابھی پیشگی ادائیگی",
+      confirms: "فروخت کنندہ تصدیق کرے گا",
+      manual: "رقم خودبخود نہیں کٹے گی",
+      later: "تصدیق کے بعد ادائیگی کریں",
+      note: "پیشگی ادائیگی کل رقم سے منہا ہو جائے گی۔ باقی رقم اپنے آرڈر کے صفحے سے ادا کریں۔",
+      refunds: "پیشگی رقم کی واپسی",
+      rate: "آپ کی پیشگی رقم کا {percent}٪",
+      kept: "فروخت کنندہ کے پاس رہے گا",
+    },
     service_balance: "فروخت کنندہ کی تصدیق کے بعد باقی رقم",
     service_cancel_refund: "منسوخی پر واپس ملنے والی رقم",
     service_no_show_refund: "غیر حاضری پر واپس ملنے والی رقم",

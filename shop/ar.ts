@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "دفعة الحجز المقدّمة",
+    deposit_preview: {
+      now: "الدفعة المقدّمة الآن",
+      confirms: "تأكيد البائع",
+      manual: "لن يُخصم أي مبلغ تلقائيًا",
+      later: "ادفع بعد التأكيد",
+      note: "تُحتسب الدفعة المقدّمة ضمن الإجمالي. ادفع المبلغ المتبقي من صفحة طلبك.",
+      refunds: "استرداد الدفعة المقدّمة",
+      rate: "{percent}٪ من دفعتك المقدّمة",
+      kept: "يحتفظ البائع بمبلغ",
+    },
     service_balance: "المبلغ المتبقي بعد تأكيد البائع",
     service_cancel_refund: "المبلغ المسترد عند الإلغاء",
     service_no_show_refund: "المبلغ المسترد عند عدم الحضور",

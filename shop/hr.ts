@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Predujam za rezervaciju",
+    deposit_preview: {
+      now: "Predujam sada",
+      confirms: "Prodavač potvrđuje",
+      manual: "Bez automatske naplate",
+      later: "Platite nakon potvrde",
+      note: "Predujam se odbija od ukupnog iznosa. Ostatak platite na stranici narudžbe.",
+      refunds: "Povrat predujma",
+      rate: "{percent} % vašeg predujma",
+      kept: "Prodavač zadržava",
+    },
     service_balance: "Ostatak nakon potvrde prodavatelja",
     service_cancel_refund: "Povrat pri otkazivanju",
     service_no_show_refund: "Povrat u slučaju nedolaska",

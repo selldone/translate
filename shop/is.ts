@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Fyrirframgreiðsla við bókun",
+    deposit_preview: {
+      now: "Fyrirframgreiðsla núna",
+      confirms: "Seljandi staðfestir",
+      manual: "Engin sjálfvirk skuldfærsla",
+      later: "Greiddu eftir staðfestingu",
+      note: "Fyrirframgreiðslan dregst frá heildarupphæðinni. Greiddu eftirstöðvarnar á pöntunarsíðunni.",
+      refunds: "Endurgreiðsla fyrirframgreiðslu",
+      rate: "{percent}% af fyrirframgreiðslunni",
+      kept: "Seljandi heldur eftir",
+    },
     service_balance: "Eftirstöðvar eftir staðfestingu seljanda",
     service_cancel_refund: "Endurgreiðsla við afbókun",
     service_no_show_refund: "Endurgreiðsla ef þú mætir ekki",

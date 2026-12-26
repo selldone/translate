@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Forskuddsbetaling ved reservasjon",
+    deposit_preview: {
+      now: "Forskudd nå",
+      confirms: "Selger bekrefter",
+      manual: "Ingen automatisk belastning",
+      later: "Betal etter bekreftelse",
+      note: "Forskuddet trekkes fra totalbeløpet. Betal resten på bestillingssiden.",
+      refunds: "Tilbakebetaling av forskudd",
+      rate: "{percent} % av forskuddet ditt",
+      kept: "Selger beholder",
+    },
     service_balance: "Restbeløp etter selgerens bekreftelse",
     service_cancel_refund: "Refusjon ved avbestilling",
     service_no_show_refund: "Refusjon hvis du ikke møter opp",

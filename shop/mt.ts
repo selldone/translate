@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Depożitu tar-riżervazzjoni",
+    deposit_preview: {
+      now: "Depożitu issa",
+      confirms: "Il-bejjiegħ jikkonferma",
+      manual: "Ebda ħlas awtomatiku",
+      later: "Ħallas wara l-konferma",
+      note: "Id-depożitu jitnaqqas mit-total. Ħallas il-bilanċ mill-paġna tal-ordni tiegħek.",
+      refunds: "Rifużjoni tad-depożitu",
+      rate: "{percent}% tad-depożitu tiegħek",
+      kept: "Il-bejjiegħ iżomm",
+    },
     service_balance: "Bilanċ wara l-konferma tal-bejjiegħ",
     service_cancel_refund: "Rifużjoni jekk tikkanċella",
     service_no_show_refund: "Rifużjoni jekk ma tattendix",

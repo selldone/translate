@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Éarlais áirithinte",
+    deposit_preview: {
+      now: "Éarlais anois",
+      confirms: "Deimhníonn an díoltóir",
+      manual: "Gan táille uathoibríoch",
+      later: "Íoc tar éis deimhniú",
+      note: "Baintear an éarlais den iomlán. Íoc an fuílleach ar leathanach d’ordaithe.",
+      refunds: "Aisíocaíocht na héarlaise",
+      rate: "{percent}% de d’éarlais",
+      kept: "Coinníonn an díoltóir",
+    },
     service_balance: "Iarmhéid tar éis don díoltóir deimhniú",
     service_cancel_refund: "Aisíocaíocht má chuireann tú ar ceal",
     service_no_show_refund: "Aisíocaíocht mura dtagann tú",

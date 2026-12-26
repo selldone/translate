@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Rezervasyon ön ödemesi",
+    deposit_preview: {
+      now: "Şimdi ön ödeme",
+      confirms: "Satıcı onaylar",
+      manual: "Otomatik tahsilat yok",
+      later: "Onaydan sonra ödeyin",
+      note: "Ön ödeme toplam tutardan düşülür. Kalan tutarı sipariş sayfanızdan ödeyin.",
+      refunds: "Ön ödeme iadesi",
+      rate: "Ön ödemenin %{percent} kadarı",
+      kept: "Satıcıda kalan",
+    },
     service_balance: "Satıcı onayından sonra ödenecek tutar",
     service_cancel_refund: "İptal durumunda iade",
     service_no_show_refund: "Gelmemeniz durumunda iade",

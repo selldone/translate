@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Avans pou rezèvasyon an",
+    deposit_preview: {
+      now: "Avans kounye a",
+      confirms: "Vandè a konfime",
+      manual: "Pa gen peman otomatik",
+      later: "Peye apre konfimasyon",
+      note: "Y ap retire avans lan nan montan total la. Peye rès la sou paj kòmann ou an.",
+      refunds: "Ranbousman avans lan",
+      rate: "{percent}% nan avans ou a",
+      kept: "Vandè a kenbe",
+    },
     service_balance: "Rès la apre vandè a fin konfime",
     service_cancel_refund: "Ranbousman si w anile",
     service_no_show_refund: "Ranbousman si w pa vini",

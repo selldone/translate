@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Bestreta de la reserva",
+    deposit_preview: {
+      now: "Bestreta ara",
+      confirms: "El venedor confirma",
+      manual: "Sense càrrec automàtic",
+      later: "Paga després de la confirmació",
+      note: "La bestreta es descompta del total. Paga la resta des de la pàgina de la comanda.",
+      refunds: "Devolució de la bestreta",
+      rate: "{percent}% de la bestreta",
+      kept: "El venedor es queda",
+    },
     service_balance: "Import pendent després de la confirmació del venedor",
     service_cancel_refund: "Reemborsament per cancel·lació",
     service_no_show_refund: "Reemborsament si no t’hi presentes",

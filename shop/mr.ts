@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "बुकिंगसाठी आगाऊ रक्कम",
+    deposit_preview: {
+      now: "आता आगाऊ रक्कम भरा",
+      confirms: "विक्रेता पुष्टी करेल",
+      manual: "आपोआप पैसे कापले जाणार नाहीत",
+      later: "पुष्टीनंतर पैसे भरा",
+      note: "एकूण रकमेतून आगाऊ रक्कम वजा केली जाईल. उर्वरित रक्कम तुमच्या ऑर्डर पेजवरून भरा.",
+      refunds: "आगाऊ रकमेचा परतावा",
+      rate: "तुमच्या आगाऊ रकमेपैकी {percent}%",
+      kept: "विक्रेता ठेवेल",
+    },
     service_balance: "विक्रेत्याच्या पुष्टीनंतर उर्वरित रक्कम",
     service_cancel_refund: "रद्द केल्यास परतावा",
     service_no_show_refund: "उपस्थित न राहिल्यास परतावा",

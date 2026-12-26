@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Záloha na rezervaci",
+    deposit_preview: {
+      now: "Záloha nyní",
+      confirms: "Prodejce potvrdí",
+      manual: "Bez automatického stržení peněz",
+      later: "Platba po potvrzení",
+      note: "Záloha se odečte od celkové částky. Zbytek zaplaťte na stránce objednávky.",
+      refunds: "Vrácení zálohy",
+      rate: "{percent} % ze zálohy",
+      kept: "Prodejce si ponechá",
+    },
     service_balance: "Doplatek po potvrzení prodejcem",
     service_cancel_refund: "Vrácení při zrušení",
     service_no_show_refund: "Vrácení při nedostavení se",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Band qilish uchun oldindan toʻlov",
+    deposit_preview: {
+      now: "Hozir oldindan toʻlov",
+      confirms: "Sotuvchi tasdiqlaydi",
+      manual: "Pul avtomatik yechilmaydi",
+      later: "Tasdiqdan soʻng toʻlang",
+      note: "Oldindan toʻlov umumiy summadan ayriladi. Qolgan summani buyurtma sahifangizda toʻlang.",
+      refunds: "Oldindan toʻlovni qaytarish",
+      rate: "Oldindan toʻlovingizning {percent}% qismi",
+      kept: "Sotuvchida qoladi",
+    },
     service_balance: "Sotuvchi tasdiqlagandan keyingi qoldiq",
     service_cancel_refund: "Bekor qilsangiz qaytariladigan summa",
     service_no_show_refund: "Kelmasangiz qaytariladigan summa",

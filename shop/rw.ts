@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Amafaranga y’ibanze yo kubika umwanya",
+    deposit_preview: {
+      now: "Ishyura mbere ubu",
+      confirms: "Umugurisha aremeza",
+      manual: "Amafaranga ntakurwaho ku buryo bwikora",
+      later: "Ishyura bimaze kwemezwa",
+      note: "Amafaranga wishyuye mbere avanwa ku giciro cyose. Ishyura asigaye ku rupapuro rw’ibyo watumije.",
+      refunds: "Gusubizwa amafaranga wishyuye mbere",
+      rate: "{percent}% by’amafaranga wishyuye mbere",
+      kept: "Umugurisha asigarana",
+    },
     service_balance: "Asigaye nyuma y’uko umucuruzi abyemeje",
     service_cancel_refund: "Amafaranga usubizwa iyo uhagaritse",
     service_no_show_refund: "Amafaranga usubizwa iyo utaje",

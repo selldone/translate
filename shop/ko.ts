@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "예약 선금",
+    deposit_preview: {
+      now: "지금 낼 선금",
+      confirms: "판매자 확인",
+      manual: "자동으로 결제되지 않습니다",
+      later: "확인 후 결제",
+      note: "선금은 총액에서 차감됩니다. 주문 페이지에서 잔액을 결제하세요.",
+      refunds: "선금 환불",
+      rate: "선금의 {percent}%",
+      kept: "판매자 귀속 금액",
+    },
     service_balance: "판매자 확인 후 결제할 잔액",
     service_cancel_refund: "예약 취소 시 환불액",
     service_no_show_refund: "미방문 시 환불액",

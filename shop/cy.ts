@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Blaendal archebu",
+    deposit_preview: {
+      now: "Blaendal nawr",
+      confirms: "Y gwerthwr yn cadarnhau",
+      manual: "Dim tâl awtomatig",
+      later: "Talwch ar ôl cadarnhad",
+      note: "Mae’r blaendal yn rhan o’r cyfanswm. Talwch y gweddill ar dudalen eich archeb.",
+      refunds: "Ad-dalu’r blaendal",
+      rate: "{percent}% o’ch blaendal",
+      kept: "Y gwerthwr yn cadw",
+    },
     service_balance: "Y gweddill ar ôl i’r gwerthwr gadarnhau",
     service_cancel_refund: "Ad-daliad os byddwch yn canslo",
     service_no_show_refund: "Ad-daliad os na ddewch chi",

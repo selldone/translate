@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Erreserbaren aurrerakina",
+    deposit_preview: {
+      now: "Aurrerakina orain",
+      confirms: "Saltzaileak berresten du",
+      manual: "Ez da automatikoki kobratuko",
+      later: "Ordaindu berretsi ondoren",
+      note: "Aurrerakina guztizkotik kenduko da. Ordaindu gainerakoa eskaeraren orrian.",
+      refunds: "Aurrerakina itzultzea",
+      rate: "Aurrerakinaren %{percent}",
+      kept: "Saltzaileak gordetzen du",
+    },
     service_balance: "Saltzaileak baieztatu ondoren ordaintzeko geratzen dena",
     service_cancel_refund: "Bertan behera uztean itzultzen dena",
     service_no_show_refund: "Agertzen ez bazara itzultzen dena",

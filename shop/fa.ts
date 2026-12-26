@@ -579,6 +579,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "پیش‌پرداخت رزرو",
+    deposit_preview: {
+      now: "بیعانه هنگام سفارش",
+      confirms: "تأیید فروشنده",
+      manual: "مبلغی خودکار کسر نمی‌شود",
+      later: "پرداخت پس از تأیید",
+      note: "بیعانه از مبلغ کل کم می‌شود. مانده را در صفحهٔ سفارش پرداخت کنید.",
+      refunds: "بازپرداخت بیعانه",
+      rate: "{percent}٪ از بیعانه",
+      kept: "نزد فروشنده می‌ماند",
+    },
     service_balance: "مانده پس از تأیید فروشنده",
     service_cancel_refund: "بازپرداخت در صورت لغو از طرف شما",
     service_no_show_refund: "بازپرداخت در صورت عدم حضور",

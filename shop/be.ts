@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Перадаплата за браніраванне",
+    deposit_preview: {
+      now: "Перадаплата цяпер",
+      confirms: "Прадавец пацвярджае",
+      manual: "Без аўтаматычнага спісання",
+      later: "Аплата пасля пацвярджэння",
+      note: "Перадаплата ўваходзіць у агульную суму. Аплаціце рэшту на старонцы замовы.",
+      refunds: "Вяртанне перадаплаты",
+      rate: "{percent}% вашай перадаплаты",
+      kept: "Застаецца ў прадаўца",
+    },
     service_balance: "Рэшта пасля пацвярджэння прадаўцом",
     service_cancel_refund: "Вяртанне пры скасаванні",
     service_no_show_refund: "Вяртанне пры няяўцы",

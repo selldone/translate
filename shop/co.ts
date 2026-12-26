@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Accontu di riservazione",
+    deposit_preview: {
+      now: "Accontu avà",
+      confirms: "U venditore cunfirma",
+      manual: "Nisun addebitu automaticu",
+      later: "Pagate dopu à a cunferma",
+      note: "L’accontu hè deduttu da u tutale. Pagate u restu nant’à a pagina di u vostru ordine.",
+      refunds: "Rimborsu di l’accontu",
+      rate: "{percent}% di u vostru accontu",
+      kept: "U venditore tene",
+    },
     service_balance: "Restu dopu à a cunferma di u venditore",
     service_cancel_refund: "Rimborsu in casu d’annullamentu",
     service_no_show_refund: "Rimborsu in casu d’assenza",

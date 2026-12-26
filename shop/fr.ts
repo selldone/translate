@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Acompte de réservation",
+    deposit_preview: {
+      now: "Acompte à verser",
+      confirms: "Le vendeur confirme",
+      manual: "Aucun débit automatique",
+      later: "Payez après confirmation",
+      note: "L’acompte est déduit du total. Réglez le solde sur la page de votre commande.",
+      refunds: "Remboursement de l’acompte",
+      rate: "{percent} % de votre acompte",
+      kept: "Le vendeur conserve",
+    },
     service_balance: "Solde après confirmation du vendeur",
     service_cancel_refund: "Remboursement en cas d’annulation",
     service_no_show_refund: "Remboursement en cas d’absence",

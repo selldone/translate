@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Besprekingsdeposito",
+    deposit_preview: {
+      now: "Deposito nou",
+      confirms: "Verkoper bevestig",
+      manual: "Geen outomatiese debiet nie",
+      later: "Betaal ná bevestiging",
+      note: "Jou deposito tel by die totaal in. Betaal die res op jou bestelblad.",
+      refunds: "Terugbetaling van deposito",
+      rate: "{percent}% van jou deposito",
+      kept: "Verkoper hou",
+    },
     service_balance: "Saldo ná bevestiging deur die verkoper",
     service_cancel_refund: "Terugbetaling by kansellasie",
     service_no_show_refund: "Terugbetaling as jy nie opdaag nie",

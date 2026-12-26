@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Aanbetaling voor de reservering",
+    deposit_preview: {
+      now: "Nu aanbetalen",
+      confirms: "Verkoper bevestigt",
+      manual: "Geen automatische afschrijving",
+      later: "Betaal na bevestiging",
+      note: "Je aanbetaling gaat van het totaalbedrag af. Betaal de rest op je bestelpagina.",
+      refunds: "Terugbetaling van de aanbetaling",
+      rate: "{percent}% van je aanbetaling",
+      kept: "Verkoper houdt",
+    },
     service_balance: "Restbedrag na bevestiging door de verkoper",
     service_cancel_refund: "Terugbetaling bij annulering",
     service_no_show_refund: "Terugbetaling als je niet komt",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Sargyt üçin öňünden töleg",
+    deposit_preview: {
+      now: "Häzir öňünden töleg",
+      confirms: "Satyjy tassyklaýar",
+      manual: "Pul awtomatik alynmaýar",
+      later: "Tassyklanandan soň töläň",
+      note: "Öňünden töleg umumy bahadan aýrylýar. Galan puluny sargyt sahypaňyzda töläň.",
+      refunds: "Öňünden tölegiň gaýtarylmagy",
+      rate: "Öňünden tölegiňiziň {percent}%-i",
+      kept: "Satyjyda galýar",
+    },
     service_balance: "Satyjy tassyklandan soň galan töleg",
     service_cancel_refund: "Ýatyrsaňyz gaýtarylýan pul",
     service_no_show_refund: "Gelmedik ýagdaýyňyzda gaýtarylýan pul",

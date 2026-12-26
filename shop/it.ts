@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Acconto per la prenotazione",
+    deposit_preview: {
+      now: "Acconto ora",
+      confirms: "Il venditore conferma",
+      manual: "Nessun addebito automatico",
+      later: "Paga dopo la conferma",
+      note: "L’acconto viene detratto dal totale. Paga il saldo dalla pagina dell’ordine.",
+      refunds: "Rimborso dell’acconto",
+      rate: "{percent}% dell’acconto",
+      kept: "Il venditore trattiene",
+    },
     service_balance: "Saldo dopo la conferma del venditore",
     service_cancel_refund: "Rimborso in caso di cancellazione",
     service_no_show_refund: "Rimborso in caso di mancata presentazione",

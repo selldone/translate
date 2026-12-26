@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Tiền đặt cọc giữ chỗ",
+    deposit_preview: {
+      now: "Đặt cọc ngay",
+      confirms: "Người bán xác nhận",
+      manual: "Không tự động trừ tiền",
+      later: "Thanh toán sau khi xác nhận",
+      note: "Tiền cọc được trừ vào tổng tiền. Bạn thanh toán phần còn lại trên trang đơn hàng.",
+      refunds: "Hoàn tiền cọc",
+      rate: "{percent}% tiền cọc của bạn",
+      kept: "Người bán giữ lại",
+    },
     service_balance: "Số tiền còn lại sau khi người bán xác nhận",
     service_cancel_refund: "Hoàn tiền nếu bạn hủy",
     service_no_show_refund: "Hoàn tiền nếu bạn không đến",

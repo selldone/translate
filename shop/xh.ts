@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Idiphozithi yokubhukisha",
+    deposit_preview: {
+      now: "Idiphozithi ngoku",
+      confirms: "Umthengisi uyaqinisekisa",
+      manual: "Imali ayizukutsalwa ngokuzenzekelayo",
+      later: "Hlawula emva kokuqinisekiswa",
+      note: "Idiphozithi itsalwa kwisixa esipheleleyo. Hlawula eseleyo kwiphepha leodolo yakho.",
+      refunds: "Ukubuyiselwa kwediphozithi",
+      rate: "{percent}% yediphozithi yakho",
+      kept: "Umthengisi ugcina",
+    },
     service_balance: "Imali eseleyo emva kokuqinisekiswa ngumthengisi",
     service_cancel_refund: "Imbuyiselo xa urhoxisa",
     service_no_show_refund: "Imbuyiselo xa ungafikanga",

@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Dhuwit panjer pesenan",
+    deposit_preview: {
+      now: "Panjer saiki",
+      confirms: "Bakul ngonfirmasi",
+      manual: "Ora ana tagihan otomatis",
+      later: "Bayar sawise dikonfirmasi",
+      note: "Panjer dikurangi saka gunggung tagihan. Bayar sisane ing kaca pesenan sampeyan.",
+      refunds: "Baline dhuwit panjer",
+      rate: "{percent}% saka panjer sampeyan",
+      kept: "Sing ditahan bakul",
+    },
     service_balance: "Sisa bayaran sawise bakul ngonfirmasi",
     service_cancel_refund: "Dhuwit bali yen dibatalake",
     service_no_show_refund: "Dhuwit bali yen ora teka",

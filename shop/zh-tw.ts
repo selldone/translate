@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "預約訂金",
+    deposit_preview: {
+      now: "現在付訂金",
+      confirms: "賣家確認",
+      manual: "不會自動扣款",
+      later: "確認後付款",
+      note: "訂金會從總額中扣除。請到訂單頁面支付尾款。",
+      refunds: "訂金退款",
+      rate: "訂金的 {percent}%",
+      kept: "賣家保留",
+    },
     service_balance: "賣家確認後應付尾款",
     service_cancel_refund: "取消預約時的退款",
     service_no_show_refund: "未到場時的退款",

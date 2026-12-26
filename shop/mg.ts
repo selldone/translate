@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Vola aloa mialoha amin’ny famandrihana",
+    deposit_preview: {
+      now: "Vola aloa mialoha izao",
+      confirms: "Manamafy ny mpivarotra",
+      manual: "Tsy misy fanalana vola mandeha ho azy",
+      later: "Aloavy aorian’ny fanamafisana",
+      note: "Esorina amin’ny fitambaran’ny vidiny ny vola aloa mialoha. Aloavy eo amin’ny pejin’ny kaomandinao ny ambiny.",
+      refunds: "Famerenana ny vola aloa mialoha",
+      rate: "{percent}% amin’ny vola naloanao mialoha",
+      kept: "Tazonin’ny mpivarotra",
+    },
     service_balance: "Ambiny aorian’ny fanamafisan’ny mpivarotra",
     service_cancel_refund: "Vola averina raha manafoana ianao",
     service_no_show_refund: "Vola averina raha tsy tonga ianao",

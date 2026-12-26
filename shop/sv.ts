@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Förskottsbetalning vid bokning",
+    deposit_preview: {
+      now: "Förskott nu",
+      confirms: "Säljaren bekräftar",
+      manual: "Ingen automatisk debitering",
+      later: "Betala efter bekräftelse",
+      note: "Förskottet dras av från totalbeloppet. Betala resten på din ordersida.",
+      refunds: "Återbetalning av förskott",
+      rate: "{percent} % av ditt förskott",
+      kept: "Säljaren behåller",
+    },
     service_balance: "Restbelopp efter säljarens bekräftelse",
     service_cancel_refund: "Återbetalning vid avbokning",
     service_no_show_refund: "Återbetalning om du inte kommer",

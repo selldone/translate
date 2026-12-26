@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Брондау үшін алдын ала төлем",
+    deposit_preview: {
+      now: "Қазір алдын ала төлеу",
+      confirms: "Сатушы растайды",
+      manual: "Ақша автоматты түрде алынбайды",
+      later: "Расталғаннан кейін төлеңіз",
+      note: "Алдын ала төлем жалпы сомадан шегеріледі. Қалған соманы тапсырыс бетінен төлеңіз.",
+      refunds: "Алдын ала төлемді қайтару",
+      rate: "Алдын ала төлемнің {percent}%-ы",
+      kept: "Сатушыда қалады",
+    },
     service_balance: "Сатушы растағаннан кейінгі қалдық",
     service_cancel_refund: "Бас тартқандағы қайтарым",
     service_no_show_refund: "Келмегендегі қайтарым",

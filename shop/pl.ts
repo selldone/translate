@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Zaliczka na rezerwację",
+    deposit_preview: {
+      now: "Zaliczka teraz",
+      confirms: "Sprzedawca potwierdza",
+      manual: "Bez automatycznego obciążenia",
+      later: "Zapłać po potwierdzeniu",
+      note: "Zaliczka pomniejsza kwotę do zapłaty. Resztę zapłać na stronie zamówienia.",
+      refunds: "Zwrot zaliczki",
+      rate: "{percent}% Twojej zaliczki",
+      kept: "Sprzedawca zatrzymuje",
+    },
     service_balance: "Reszta po potwierdzeniu przez sprzedawcę",
     service_cancel_refund: "Zwrot w razie anulowania",
     service_no_show_refund: "Zwrot w razie nieobecności",

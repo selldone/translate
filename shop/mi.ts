@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Moni tāpui mō te rāhui",
+    deposit_preview: {
+      now: "Moni tāpui ināianei",
+      confirms: "Ka whakaū te kaihoko atu",
+      manual: "Kāore he tango moni aunoa",
+      later: "Utua i muri i te whakaū",
+      note: "Ka tangohia te moni tāpui i te utu katoa. Utua te toenga i te whārangi o tō tono.",
+      refunds: "Whakahoki moni tāpui",
+      rate: "{percent}% o tō moni tāpui",
+      kept: "Ka puritia e te kaihoko atu",
+    },
     service_balance: "Te toenga i muri i te whakaū a te kaihoko",
     service_cancel_refund: "Whakahokinga moni ina whakakore koe",
     service_no_show_refund: "Whakahokinga moni ki te kore koe e tae mai",

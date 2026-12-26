@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "වෙන් කිරීමේ අත්තිකාරම",
+    deposit_preview: {
+      now: "දැන් අත්තිකාරම ගෙවන්න",
+      confirms: "විකුණුම්කරු තහවුරු කරයි",
+      manual: "ස්වයංක්‍රීයව මුදල් අය නොකෙරේ",
+      later: "තහවුරු කළ පසු ගෙවන්න",
+      note: "අත්තිකාරම මුළු මුදලෙන් අඩු කෙරේ. ඉතිරිය ඔබේ ඇණවුම් පිටුවෙන් ගෙවන්න.",
+      refunds: "අත්තිකාරම් ආපසු ගෙවීම",
+      rate: "ඔබේ අත්තිකාරමෙන් {percent}%",
+      kept: "විකුණුම්කරු ළඟ ඉතිරි වන මුදල",
+    },
     service_balance: "විකුණුම්කරු තහවුරු කළ පසු ඉතිරි මුදල",
     service_cancel_refund: "අවලංගු කළහොත් ආපසු ලැබෙන මුදල",
     service_no_show_refund: "නොපැමිණියහොත් ආපසු ලැබෙන මුදල",

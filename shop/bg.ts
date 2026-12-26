@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Аванс за резервация",
+    deposit_preview: {
+      now: "Аванс сега",
+      confirms: "Продавачът потвърждава",
+      manual: "Без автоматично таксуване",
+      later: "Платете след потвърждение",
+      note: "Авансът се приспада от общата сума. Платете остатъка от страницата на поръчката.",
+      refunds: "Възстановяване на аванса",
+      rate: "{percent}% от аванса ви",
+      kept: "Остава за продавача",
+    },
     service_balance: "Остатък след потвърждение от продавача",
     service_cancel_refund: "Възстановяване при отказ",
     service_no_show_refund: "Възстановяване при неявяване",

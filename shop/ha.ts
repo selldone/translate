@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Kuɗin kama wuri",
+    deposit_preview: {
+      now: "Kuɗin kama wuri yanzu",
+      confirms: "Mai sayarwa ya tabbatar",
+      manual: "Ba za a cire kuɗi da kansu ba",
+      later: "Biya bayan tabbatarwa",
+      note: "Ana cire kuɗin kama wuri daga jimillar kuɗin. Biya sauran a shafin odarka.",
+      refunds: "Mayar da kuɗin kama wuri",
+      rate: "{percent}% na kuɗin kama wurinka",
+      kept: "Mai sayarwa zai riƙe",
+    },
     service_balance: "Ragowar kuɗi bayan mai sayarwa ya tabbatar",
     service_cancel_refund: "Kuɗin da za a mayar idan ka soke",
     service_no_show_refund: "Kuɗin da za a mayar idan ba ka zo ba",

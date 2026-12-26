@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "מקדמה להזמנה",
+    deposit_preview: {
+      now: "מקדמה עכשיו",
+      confirms: "אישור המוכר",
+      manual: "ללא חיוב אוטומטי",
+      later: "תשלום לאחר האישור",
+      note: "המקדמה תקוזז מהסכום הכולל. את היתרה יש לשלם בעמוד ההזמנה.",
+      refunds: "החזר המקדמה",
+      rate: "{percent}% מהמקדמה שלך",
+      kept: "נשאר אצל המוכר",
+    },
     service_balance: "יתרה לאחר אישור המוכר",
     service_cancel_refund: "החזר במקרה של ביטול",
     service_no_show_refund: "החזר במקרה של אי־הגעה",

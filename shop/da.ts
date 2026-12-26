@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Forudbetaling ved reservation",
+    deposit_preview: {
+      now: "Forudbetaling nu",
+      confirms: "Sælger bekræfter",
+      manual: "Ingen automatisk hævning",
+      later: "Betal efter bekræftelse",
+      note: "Forudbetalingen trækkes fra det samlede beløb. Betal resten på din ordreside.",
+      refunds: "Tilbagebetaling af forskud",
+      rate: "{percent} % af din forudbetaling",
+      kept: "Sælger beholder",
+    },
     service_balance: "Restbeløb efter sælgerens bekræftelse",
     service_cancel_refund: "Refusion ved afbestilling",
     service_no_show_refund: "Refusion ved udeblivelse",

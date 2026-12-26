@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Uang muka reservasi",
+    deposit_preview: {
+      now: "Uang muka sekarang",
+      confirms: "Penjual mengonfirmasi",
+      manual: "Tanpa penagihan otomatis",
+      later: "Bayar setelah konfirmasi",
+      note: "Uang muka mengurangi total tagihan. Bayar sisanya di halaman pesanan Anda.",
+      refunds: "Pengembalian uang muka",
+      rate: "{percent}% dari uang muka Anda",
+      kept: "Bagian penjual",
+    },
     service_balance: "Sisa pembayaran setelah penjual mengonfirmasi",
     service_cancel_refund: "Pengembalian dana jika Anda membatalkan",
     service_no_show_refund: "Pengembalian dana jika Anda tidak hadir",

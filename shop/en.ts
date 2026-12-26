@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Reservation deposit",
+    deposit_preview: {
+      now: "Deposit now",
+      confirms: "Seller confirms",
+      manual: "No automatic charge",
+      later: "Pay after confirmation",
+      note: "Your deposit counts toward the total. Pay the balance from your order page.",
+      refunds: "Deposit refunds",
+      rate: "{percent}% of your deposit",
+      kept: "Seller keeps",
+    },
     service_balance: "Balance after seller confirmation",
     service_cancel_refund: "Refund if you cancel",
     service_no_show_refund: "Refund if you don’t show up",

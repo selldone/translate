@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Ndalama zosungitsira malo",
+    deposit_preview: {
+      now: "Sungitsani malo tsopano",
+      confirms: "Wogulitsa atsimikiza",
+      manual: "Ndalama sizichotsedwa zokha",
+      later: "Lipirani akatsimikiza",
+      note: "Ndalama zosungitsira malo zimachotsedwa pa mtengo wonse. Lipirani zotsala patsamba la oda yanu.",
+      refunds: "Kubwezeredwa kwa ndalama zosungitsira malo",
+      rate: "{percent}% ya ndalama zanu zosungitsira malo",
+      kept: "Wogulitsa amasunga",
+    },
     service_balance: "Ndalama zotsala wogulitsa akatsimikizira",
     service_cancel_refund: "Ndalama zobwezedwa mukaletsa",
     service_no_show_refund: "Ndalama zobwezedwa mukapanda kubwera",

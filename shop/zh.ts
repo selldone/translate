@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "预约定金",
+    deposit_preview: {
+      now: "现在付定金",
+      confirms: "卖家确认",
+      manual: "不会自动扣款",
+      later: "确认后付款",
+      note: "定金将从总额中扣除。请前往订单页面支付尾款。",
+      refunds: "定金退款",
+      rate: "定金的 {percent}%",
+      kept: "卖家保留",
+    },
     service_balance: "卖家确认后应付尾款",
     service_cancel_refund: "取消预约时的退款",
     service_no_show_refund: "未到场时的退款",

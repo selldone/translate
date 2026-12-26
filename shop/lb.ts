@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Acompte fir d’Reservatioun",
+    deposit_preview: {
+      now: "Acompte elo",
+      confirms: "De Verkeefer bestätegt",
+      manual: "Keng automatesch Ofbuchung",
+      later: "No der Bestätegung bezuelen",
+      note: "Den Acompte gëtt vum Gesamtbetrag ofgezunn. Bezuelt de Rescht op der Säit vun Ärer Bestellung.",
+      refunds: "Remboursement vum Acompte",
+      rate: "{percent} % vun Ärem Acompte",
+      kept: "De Verkeefer behält",
+    },
     service_balance: "Reschtbetrag no der Bestätegung vum Verkeefer",
     service_cancel_refund: "Remboursement bei Annulatioun",
     service_no_show_refund: "Remboursement wann Dir net kommt",

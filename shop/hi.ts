@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "बुकिंग के लिए अग्रिम भुगतान",
+    deposit_preview: {
+      now: "अभी अग्रिम भुगतान",
+      confirms: "विक्रेता पुष्टि करेगा",
+      manual: "अपने आप पैसे नहीं कटेंगे",
+      later: "पुष्टि के बाद भुगतान करें",
+      note: "कुल रकम में से अग्रिम राशि घटा दी जाएगी। बाकी रकम अपने ऑर्डर पेज से चुकाएँ।",
+      refunds: "अग्रिम राशि की वापसी",
+      rate: "आपकी अग्रिम राशि का {percent}%",
+      kept: "विक्रेता रखेगा",
+    },
     service_balance: "विक्रेता की पुष्टि के बाद शेष राशि",
     service_cancel_refund: "रद्द करने पर रिफ़ंड",
     service_no_show_refund: "न आने पर रिफ़ंड",

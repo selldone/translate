@@ -574,6 +574,16 @@ export default {
   /** {@see StorefrontPageBasketCart} **/
   basket_page: {
     service_deposit: "Ամրագրման կանխավճար",
+    deposit_preview: {
+      now: "Կանխավճար հիմա",
+      confirms: "Վաճառողը հաստատում է",
+      manual: "Ավտոմատ գանձում չկա",
+      later: "Վճարեք հաստատումից հետո",
+      note: "Կանխավճարը հանվում է ընդհանուր գումարից։ Մնացորդը վճարեք ձեր պատվերի էջում։",
+      refunds: "Կանխավճարի վերադարձ",
+      rate: "Ձեր կանխավճարի {percent}%-ը",
+      kept: "Վաճառողը պահում է",
+    },
     service_balance: "Մնացորդը վաճառողի հաստատումից հետո",
     service_cancel_refund: "Վերադարձ՝ չեղարկելու դեպքում",
     service_no_show_refund: "Վերադարձ՝ չներկայանալու դեպքում",
