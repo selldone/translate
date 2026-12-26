@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonements aktīvs",
       unsubscribed: "Abonements atcelts",
       not_paid_yet: "Vēl nav apmaksāts",
+      cash_review_pending: "Maksājums skaidrā naudā tiek pārbaudīts",
       by_subscription: "Ar abonementu",
       portal: "Pārvaldīt abonementu",
       portal_note: "Norēķinu vēsture, pašreizējie plāni un saglabātās maksājumu metodes.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klients neieradās",
       title: "Pakalpojuma gaita",
     },
     /** {@see SOrderReturnRequests} **/

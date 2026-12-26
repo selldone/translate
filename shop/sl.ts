@@ -343,6 +343,7 @@ export default {
       subscribed: "Naročnina je aktivna",
       unsubscribed: "Naročnina preklicana",
       not_paid_yet: "Še ni plačano",
+      cash_review_pending: "Plačilo z gotovino se preverja",
       by_subscription: "Z naročnino",
       portal: "Upravljaj naročnino",
       portal_note: "Zgodovina obračunov, trenutni paketi in shranjeni načini plačila.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Stranka ni prišla",
       title: "Potek storitve",
     },
     /** {@see SOrderReturnRequests} **/

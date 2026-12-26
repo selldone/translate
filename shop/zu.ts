@@ -343,6 +343,7 @@ export default {
       subscribed: "Okubhaliselwe kuyasebenza",
       unsubscribed: "Okubhaliselwe kukhanseliwe",
       not_paid_yet: "Akukakhokhwa",
+      cash_review_pending: "Inkokhelo yemali engukheshi iyahlolwa",
       by_subscription: "Ngokubhalisa",
       portal: "Phatha okubhaliselwe",
       portal_note: "Umlando wezinkokhelo, izinhlelo zamanje, nezindlela zokukhokha ezilondoloziwe.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Ikhasimende alifikanga",
       title: "Inqubekelaphambili yesevisi",
     },
     /** {@see SOrderReturnRequests} **/

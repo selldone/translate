@@ -343,6 +343,7 @@ export default {
       subscribed: "Usajili unatumika",
       unsubscribed: "Usajili umeghairiwa",
       not_paid_yet: "Bado haijalipwa",
+      cash_review_pending: "Malipo ya pesa taslimu yanakaguliwa",
       by_subscription: "Kwa usajili",
       portal: "Dhibiti usajili",
       portal_note: "Historia ya malipo, mipango ya sasa na njia za malipo zilizohifadhiwa.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Mteja hakufika",
       title: "Maendeleo ya huduma",
     },
     /** {@see SOrderReturnRequests} **/

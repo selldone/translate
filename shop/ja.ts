@@ -343,6 +343,7 @@ export default {
       subscribed: "サブスクリプション有効",
       unsubscribed: "サブスクリプション解約済み",
       not_paid_yet: "未払い",
+      cash_review_pending: "現金でのお支払いを確認中です",
       by_subscription: "サブスクリプションで支払い",
       portal: "サブスクリプションを管理",
       portal_note: "請求履歴、現在のプラン、保存済みの支払い方法。",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "お客様のご来場なし",
       title: "サービスの進捗",
     },
     /** {@see SOrderReturnRequests} **/

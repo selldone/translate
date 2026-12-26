@@ -343,6 +343,7 @@ export default {
       subscribed: "Ndebanye aha na-arụ ọrụ",
       unsubscribed: "Akagbuola ndebanye aha",
       not_paid_yet: "Akwụbeghị ụgwọ",
+      cash_review_pending: "A na-enyocha ụgwọ a kwụrụ n’ego nkịtị",
       by_subscription: "Site na ndebanye aha",
       portal: "Jikwaa ndebanye aha",
       portal_note: "Akụkọ ịkwụ ụgwọ, atụmatụ ndị dị ugbu a na ụzọ ịkwụ ụgwọ echekwara.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Onye ahịa abịaghị",
       title: "Ọganihu ọrụ",
     },
     /** {@see SOrderReturnRequests} **/

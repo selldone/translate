@@ -343,6 +343,7 @@ export default {
       subscribed: "การสมัครสมาชิกใช้งานอยู่",
       unsubscribed: "ยกเลิกการสมัครสมาชิกแล้ว",
       not_paid_yet: "ยังไม่ได้ชำระเงิน",
+      cash_review_pending: "กำลังตรวจสอบการชำระเงินสด",
       by_subscription: "ชำระผ่านการสมัครสมาชิก",
       portal: "จัดการการสมัครสมาชิก",
       portal_note: "ประวัติการเรียกเก็บเงิน แพ็กเกจปัจจุบัน และวิธีการชำระเงินที่บันทึกไว้",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ลูกค้าไม่มาตามนัด",
       title: "ความคืบหน้าของบริการ",
     },
     /** {@see SOrderReturnRequests} **/

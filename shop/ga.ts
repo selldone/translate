@@ -343,6 +343,7 @@ export default {
       subscribed: "Síntiús gníomhach",
       unsubscribed: "Síntiús curtha ar ceal",
       not_paid_yet: "Gan íoc fós",
+      cash_review_pending: "Tá an íocaíocht in airgead tirim á seiceáil",
       by_subscription: "Trí shíntiús",
       portal: "Bainistigh an síntiús",
       portal_note: "Stair bhilleála, pleananna reatha agus modhanna íocaíochta sábháilte.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Níor tháinig an custaiméir",
       title: "Dul chun cinn na seirbhíse",
     },
     /** {@see SOrderReturnRequests} **/

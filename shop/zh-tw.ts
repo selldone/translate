@@ -343,6 +343,7 @@ export default {
       subscribed: "訂閱中",
       unsubscribed: "訂閱已取消",
       not_paid_yet: "尚未付款",
+      cash_review_pending: "現金付款確認中",
       by_subscription: "透過訂閱付款",
       portal: "管理訂閱",
       portal_note: "帳單紀錄、目前方案和已儲存的付款方式。",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "顧客未到場",
       title: "服務進度",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonnement actief",
       unsubscribed: "Abonnement opgezegd",
       not_paid_yet: "Nog niet betaald",
+      cash_review_pending: "Contante betaling wordt gecontroleerd",
       by_subscription: "Via abonnement",
       portal: "Abonnement beheren",
       portal_note: "Factuurgeschiedenis, huidige abonnementen en opgeslagen betaalmethoden.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klant niet verschenen",
       title: "Voortgang van de dienst",
     },
     /** {@see SOrderReturnRequests} **/

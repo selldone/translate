@@ -343,6 +343,7 @@ export default {
       subscribed: "سبسکرپشن فعال ہے",
       unsubscribed: "سبسکرپشن منسوخ ہو گئی",
       not_paid_yet: "ابھی ادائیگی نہیں ہوئی",
+      cash_review_pending: "نقد ادائیگی کا جائزہ لیا جا رہا ہے",
       by_subscription: "سبسکرپشن کے ذریعے",
       portal: "سبسکرپشن کا انتظام کریں",
       portal_note: "بلنگ کی تاریخ، موجودہ پلانز اور محفوظ کردہ ادائیگی کے طریقے۔",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "گاہک حاضر نہیں ہوا",
       title: "سروس کی پیش رفت",
     },
     /** {@see SOrderReturnRequests} **/

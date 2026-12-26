@@ -343,6 +343,7 @@ export default {
       subscribed: "സബ്‌സ്ക്രിപ്ഷൻ സജീവമാണ്",
       unsubscribed: "സബ്‌സ്ക്രിപ്ഷൻ റദ്ദാക്കി",
       not_paid_yet: "ഇതുവരെ പണമടച്ചിട്ടില്ല",
+      cash_review_pending: "പണമായുള്ള പേയ്‌മെന്റ് പരിശോധിക്കുന്നു",
       by_subscription: "സബ്‌സ്ക്രിപ്ഷൻ വഴി",
       portal: "സബ്‌സ്ക്രിപ്ഷൻ നിയന്ത്രിക്കുക",
       portal_note: "ബില്ലിംഗ് ചരിത്രം, നിലവിലെ പ്ലാനുകൾ, സേവ് ചെയ്ത പേയ്‌മെന്റ് രീതികൾ.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ഉപഭോക്താവ് ഹാജരായില്ല",
       title: "സേവന പുരോഗതി",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "సబ్‌స్క్రిప్షన్ యాక్టివ్‌గా ఉంది",
       unsubscribed: "సబ్‌స్క్రిప్షన్ రద్దు చేయబడింది",
       not_paid_yet: "ఇంకా చెల్లించలేదు",
+      cash_review_pending: "నగదు చెల్లింపును తనిఖీ చేస్తున్నారు",
       by_subscription: "సబ్‌స్క్రిప్షన్ ద్వారా",
       portal: "సబ్‌స్క్రిప్షన్‌ను నిర్వహించండి",
       portal_note: "బిల్లింగ్ చరిత్ర, ప్రస్తుత ప్లాన్‌లు మరియు సేవ్ చేసిన చెల్లింపు పద్ధతులు.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "కస్టమర్ హాజరు కాలేదు",
       title: "సేవ పురోగతి",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonnement aktiv",
       unsubscribed: "Abonnement gekënnegt",
       not_paid_yet: "Nach net bezuelt",
+      cash_review_pending: "D’Bezuelung a Boergeld gëtt iwwerpréift",
       by_subscription: "Per Abonnement",
       portal: "Abonnement verwalten",
       portal_note: "Rechnungshistorique, aktuell Pläng a gespäichert Bezuelmethoden.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "De Client ass net komm",
       title: "Fortschrëtt vum Service",
     },
     /** {@see SOrderReturnRequests} **/

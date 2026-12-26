@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonnement aktiv",
       unsubscribed: "Abonnement gekündigt",
       not_paid_yet: "Noch nicht bezahlt",
+      cash_review_pending: "Barzahlung wird geprüft",
       by_subscription: "Per Abonnement",
       portal: "Abonnement verwalten",
       portal_note: "Rechnungsverlauf, aktuelle Tarife und gespeicherte Zahlungsmethoden.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kunde nicht erschienen",
       title: "Fortschritt der Dienstleistung",
     },
     /** {@see SOrderReturnRequests} **/

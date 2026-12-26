@@ -343,6 +343,7 @@ export default {
       subscribed: "Prenumeration aktiv",
       unsubscribed: "Prenumeration avslutad",
       not_paid_yet: "Inte betald än",
+      cash_review_pending: "Kontantbetalningen granskas",
       by_subscription: "Via prenumeration",
       portal: "Hantera prenumeration",
       portal_note: "Betalningshistorik, aktuella planer och sparade betalningsmetoder.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kunden uteblev",
       title: "Tjänstens förlopp",
     },
     /** {@see SOrderReturnRequests} **/

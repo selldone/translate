@@ -343,6 +343,7 @@ export default {
       subscribed: "Obuna faol",
       unsubscribed: "Obuna bekor qilindi",
       not_paid_yet: "Hali to'lanmagan",
+      cash_review_pending: "Naqd to‘lov tekshirilmoqda",
       by_subscription: "Obuna orqali",
       portal: "Obunani boshqarish",
       portal_note: "To'lovlar tarixi, joriy tariflar va saqlangan to'lov usullari.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Mijoz kelmadi",
       title: "Xizmat jarayoni",
     },
     /** {@see SOrderReturnRequests} **/

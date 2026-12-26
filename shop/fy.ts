@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonnemint aktyf",
       unsubscribed: "Abonnemint opsein",
       not_paid_yet: "Noch net betelle",
+      cash_review_pending: "De kontante betelling wurdt kontrolearre",
       by_subscription: "Mei abonnemint",
       portal: "Abonnemint beheare",
       portal_note: "Faktuerskiednis, hjoeddeiske plannen en bewarre betelmetoaden.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "De klant is net kommen",
       title: "Fuortgong fan de tsjinst",
     },
     /** {@see SOrderReturnRequests} **/

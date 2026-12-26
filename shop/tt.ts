@@ -343,6 +343,7 @@ export default {
       subscribed: "Язылу актив",
       unsubscribed: "Язылу юкка чыгарылды",
       not_paid_yet: "Әле түләнмәгән",
+      cash_review_pending: "Кулга акча белән түләү тикшерелә",
       by_subscription: "Язылу буенча",
       portal: "Язылу белән идарә итү",
       portal_note: "Түләүләр тарихы, хәзерге тарифлар һәм сакланган түләү ысуллары.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клиент килмәде",
       title: "Хезмәт барышы",
     },
     /** {@see SOrderReturnRequests} **/

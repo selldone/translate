@@ -343,6 +343,7 @@ export default {
       subscribed: "Підписка активна",
       unsubscribed: "Підписку скасовано",
       not_paid_yet: "Ще не оплачено",
+      cash_review_pending: "Оплата готівкою перевіряється",
       by_subscription: "За підпискою",
       portal: "Керувати підпискою",
       portal_note: "Історія платежів, поточні плани та збережені способи оплати.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клієнт не з’явився",
       title: "Хід виконання послуги",
     },
     /** {@see SOrderReturnRequests} **/

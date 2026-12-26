@@ -343,6 +343,7 @@ export default {
       subscribed: "Abuna işjeň",
       unsubscribed: "Abuna ýatyryldy",
       not_paid_yet: "Entek tölenmedi",
+      cash_review_pending: "Nagt töleg barlanýar",
       by_subscription: "Abuna arkaly",
       portal: "Abunany dolandyrmak",
       portal_note: "Töleg taryhy, häzirki meýilnamalar we saklanan töleg usullary.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Müşderi gelmedi",
       title: "Hyzmatyň ýagdaýy",
     },
     /** {@see SOrderReturnRequests} **/

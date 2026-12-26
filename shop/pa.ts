@@ -343,6 +343,7 @@ export default {
       subscribed: "ਗਾਹਕੀ ਸਰਗਰਮ",
       unsubscribed: "ਗਾਹਕੀ ਰੱਦ",
       not_paid_yet: "ਅਜੇ ਭੁਗਤਾਨ ਨਹੀਂ ਹੋਇਆ",
+      cash_review_pending: "ਨਕਦ ਭੁਗਤਾਨ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ",
       by_subscription: "ਗਾਹਕੀ ਰਾਹੀਂ",
       portal: "ਗਾਹਕੀ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
       portal_note: "ਬਿਲਿੰਗ ਇਤਿਹਾਸ, ਮੌਜੂਦਾ ਪਲਾਨ ਅਤੇ ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਭੁਗਤਾਨ ਤਰੀਕੇ।",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ਗਾਹਕ ਹਾਜ਼ਰ ਨਹੀਂ ਹੋਇਆ",
       title: "ਸੇਵਾ ਦੀ ਪ੍ਰਗਤੀ",
     },
     /** {@see SOrderReturnRequests} **/

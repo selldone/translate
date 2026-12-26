@@ -343,6 +343,7 @@ export default {
       subscribed: "စာရင်းသွင်းမှု အသက်ဝင်နေပါသည်",
       unsubscribed: "စာရင်းသွင်းမှု ပယ်ဖျက်ပြီးပါပြီ",
       not_paid_yet: "မပေးချေရသေးပါ",
+      cash_review_pending: "ငွေသားဖြင့် ပေးချေမှုကို စစ်ဆေးနေသည်",
       by_subscription: "စာရင်းသွင်းမှုဖြင့်",
       portal: "စာရင်းသွင်းမှုကို စီမံရန်",
       portal_note: "ငွေပေးချေမှုမှတ်တမ်း၊ လက်ရှိအစီအစဉ်များနှင့် သိမ်းထားသော ငွေပေးချေနည်းလမ်းများ။",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ဖောက်သည် မလာပါ",
       title: "ဝန်ဆောင်မှု တိုးတက်မှု",
     },
     /** {@see SOrderReturnRequests} **/

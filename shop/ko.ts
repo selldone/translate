@@ -343,6 +343,7 @@ export default {
       subscribed: "구독 중",
       unsubscribed: "구독 취소됨",
       not_paid_yet: "미결제",
+      cash_review_pending: "현금 결제 확인 중",
       by_subscription: "구독 결제",
       portal: "구독 관리",
       portal_note: "결제 내역, 현재 요금제, 저장된 결제 수단.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "고객 미방문",
       title: "서비스 진행 상황",
     },
     /** {@see SOrderReturnRequests} **/

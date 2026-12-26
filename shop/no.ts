@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonnement aktivt",
       unsubscribed: "Abonnement avsluttet",
       not_paid_yet: "Ikke betalt ennå",
+      cash_review_pending: "Kontantbetalingen kontrolleres",
       by_subscription: "Via abonnement",
       portal: "Administrer abonnement",
       portal_note: "Betalingshistorikk, nåværende planer og lagrede betalingsmåter.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kunden møtte ikke opp",
       title: "Tjenestefremdrift",
     },
     /** {@see SOrderReturnRequests} **/

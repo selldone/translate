@@ -343,6 +343,7 @@ export default {
       subscribed: "Жазылым белсенді",
       unsubscribed: "Жазылымның күші жойылды",
       not_paid_yet: "Әлі төленбеген",
+      cash_review_pending: "Қолма-қол төлем тексеріліп жатыр",
       by_subscription: "Жазылым арқылы",
       portal: "Жазылымды басқару",
       portal_note: "Төлем тарихы, ағымдағы жоспарлар және сақталған төлем әдістері.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клиент келмеді",
       title: "Қызмет барысы",
     },
     /** {@see SOrderReturnRequests} **/

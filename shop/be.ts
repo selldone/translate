@@ -343,6 +343,7 @@ export default {
       subscribed: "Падпіска актыўная",
       unsubscribed: "Падпіска скасавана",
       not_paid_yet: "Яшчэ не аплачана",
+      cash_review_pending: "Аплата наяўнымі правяраецца",
       by_subscription: "Па падпісцы",
       portal: "Кіраваць падпіскай",
       portal_note: "Гісторыя плацяжоў, бягучыя планы і захаваныя спосабы аплаты.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Кліент не з’явіўся",
       title: "Ход выканання паслугі",
     },
     /** {@see SOrderReturnRequests} **/

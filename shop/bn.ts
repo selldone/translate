@@ -343,6 +343,7 @@ export default {
       subscribed: "সাবস্ক্রিপশন সক্রিয়",
       unsubscribed: "সাবস্ক্রিপশন বাতিল",
       not_paid_yet: "এখনও পেমেন্ট হয়নি",
+      cash_review_pending: "নগদ অর্থপ্রদান যাচাই করা হচ্ছে",
       by_subscription: "সাবস্ক্রিপশনের মাধ্যমে",
       portal: "সাবস্ক্রিপশন পরিচালনা করুন",
       portal_note: "বিলিং ইতিহাস, বর্তমান প্ল্যান এবং সংরক্ষিত পেমেন্ট পদ্ধতি।",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "গ্রাহক উপস্থিত হননি",
       title: "সেবার অগ্রগতি",
     },
     /** {@see SOrderReturnRequests} **/

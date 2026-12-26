@@ -343,6 +343,7 @@ export default {
       subscribed: "Abunəlik aktivdir",
       unsubscribed: "Abunəlik ləğv edildi",
       not_paid_yet: "Hələ ödənilməyib",
+      cash_review_pending: "Nağd ödəniş yoxlanılır",
       by_subscription: "Abunəlik ilə",
       portal: "Abunəliyi idarə et",
       portal_note: "Ödəniş tarixçəsi, cari planlar və yadda saxlanmış ödəniş üsulları.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Müştəri gəlmədi",
       title: "Xidmətin gedişatı",
     },
     /** {@see SOrderReturnRequests} **/

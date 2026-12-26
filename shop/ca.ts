@@ -343,6 +343,7 @@ export default {
       subscribed: "Subscripció activa",
       unsubscribed: "Subscripció cancel·lada",
       not_paid_yet: "Encara no s'ha pagat",
+      cash_review_pending: "Pagament en efectiu en revisió",
       by_subscription: "Per subscripció",
       portal: "Gestiona la subscripció",
       portal_note: "Historial de facturació, plans actuals i mètodes de pagament desats.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "El client no s’ha presentat",
       title: "Progrés del servei",
     },
     /** {@see SOrderReturnRequests} **/

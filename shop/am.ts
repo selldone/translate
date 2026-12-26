@@ -343,6 +343,7 @@ export default {
       subscribed: "የደንበኝነት ምዝገባ ንቁ ነው",
       unsubscribed: "የደንበኝነት ምዝገባ ተሰርዟል",
       not_paid_yet: "ገና አልተከፈለም",
+      cash_review_pending: "የጥሬ ገንዘብ ክፍያው በመጣራት ላይ ነው",
       by_subscription: "በደንበኝነት ምዝገባ",
       portal: "የደንበኝነት ምዝገባን ያስተዳድሩ",
       portal_note: "የክፍያ ታሪክ፣ የአሁን ዕቅዶች እና የተቀመጡ የክፍያ ዘዴዎች።",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ደንበኛው አልተገኘም",
       title: "የአገልግሎት ሂደት",
     },
     /** {@see SOrderReturnRequests} **/

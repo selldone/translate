@@ -343,6 +343,7 @@ export default {
       subscribed: "Gói đăng ký đang hoạt động",
       unsubscribed: "Đã hủy gói đăng ký",
       not_paid_yet: "Chưa thanh toán",
+      cash_review_pending: "Đang kiểm tra khoản thanh toán bằng tiền mặt",
       by_subscription: "Thanh toán theo gói đăng ký",
       portal: "Quản lý gói đăng ký",
       portal_note: "Lịch sử thanh toán, gói hiện tại và phương thức thanh toán đã lưu.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Khách hàng không đến",
       title: "Tiến độ dịch vụ",
     },
     /** {@see SOrderReturnRequests} **/

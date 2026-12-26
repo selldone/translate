@@ -343,6 +343,7 @@ export default {
       subscribed: "Абонаментът е активен",
       unsubscribed: "Абонаментът е прекратен",
       not_paid_yet: "Все още не е платено",
+      cash_review_pending: "Плащането в брой се проверява",
       by_subscription: "С абонамент",
       portal: "Управление на абонамента",
       portal_note: "История на плащанията, текущи планове и запазени методи на плащане.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клиентът не се яви",
       title: "Напредък на услугата",
     },
     /** {@see SOrderReturnRequests} **/

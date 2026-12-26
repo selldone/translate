@@ -343,6 +343,7 @@ export default {
       subscribed: "Predplatné je aktívne",
       unsubscribed: "Predplatné zrušené",
       not_paid_yet: "Zatiaľ nezaplatené",
+      cash_review_pending: "Platbu v hotovosti overujeme",
       by_subscription: "Predplatným",
       portal: "Spravovať predplatné",
       portal_note: "História fakturácie, aktuálne tarify a uložené platobné metódy.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Zákazník sa nedostavil",
       title: "Priebeh služby",
     },
     /** {@see SOrderReturnRequests} **/

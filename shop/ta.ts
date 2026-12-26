@@ -343,6 +343,7 @@ export default {
       subscribed: "சந்தா செயலில் உள்ளது",
       unsubscribed: "சந்தா ரத்து செய்யப்பட்டது",
       not_paid_yet: "இன்னும் செலுத்தப்படவில்லை",
+      cash_review_pending: "ரொக்கப் பணம் செலுத்திய விவரம் சரிபார்க்கப்படுகிறது",
       by_subscription: "சந்தா மூலம்",
       portal: "சந்தாவை நிர்வகிக்கவும்",
       portal_note: "பில்லிங் வரலாறு, தற்போதைய திட்டங்கள் மற்றும் சேமித்த கட்டண முறைகள்.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "வாடிக்கையாளர் வரவில்லை",
       title: "சேவை முன்னேற்றம்",
     },
     /** {@see SOrderReturnRequests} **/

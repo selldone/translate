@@ -343,6 +343,7 @@ export default {
       subscribed: "Umrhumo uyasebenza",
       unsubscribed: "Umrhumo urhoxisiwe",
       not_paid_yet: "Akukahlawulwa",
+      cash_review_pending: "Intlawulo yemali eziinkozo iyajongwa",
       by_subscription: "Ngomrhumo",
       portal: "Lawula umrhumo",
       portal_note: "Imbali yeentlawulo, izicwangciso zangoku neendlela zokuhlawula ezigciniweyo.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Umthengi akafikanga",
       title: "Inkqubela yenkonzo",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Η συνδρομή είναι ενεργή",
       unsubscribed: "Η συνδρομή ακυρώθηκε",
       not_paid_yet: "Δεν έχει πληρωθεί ακόμη",
+      cash_review_pending: "Η πληρωμή με μετρητά ελέγχεται",
       by_subscription: "Μέσω συνδρομής",
       portal: "Διαχείριση συνδρομής",
       portal_note: "Ιστορικό χρεώσεων, τρέχοντα προγράμματα και αποθηκευμένοι τρόποι πληρωμής.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Ο πελάτης δεν εμφανίστηκε",
       title: "Πρόοδος υπηρεσίας",
     },
     /** {@see SOrderReturnRequests} **/

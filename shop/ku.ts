@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonetî çalak e",
       unsubscribed: "Abonetî hate betalkirin",
       not_paid_yet: "Hîn nehatiye dayîn",
+      cash_review_pending: "Dayîna bi pereyê naqîd tê kontrolkirin",
       by_subscription: "Bi abonetiyê",
       portal: "Abonetiyê birêve bibin",
       portal_note: "Dîroka fatûreyan, planên niha û rêbazên dayînê yên tomarkirî.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Mişterî nehat",
       title: "Pêşketina xizmetê",
     },
     /** {@see SOrderReturnRequests} **/

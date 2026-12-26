@@ -343,6 +343,7 @@ export default {
       subscribed: "Բաժանորդագրությունն ակտիվ է",
       unsubscribed: "Բաժանորդագրությունը չեղարկված է",
       not_paid_yet: "Դեռ վճարված չէ",
+      cash_review_pending: "Կանխիկ վճարումը ստուգվում է",
       by_subscription: "Բաժանորդագրությամբ",
       portal: "Կառավարել բաժանորդագրությունը",
       portal_note: "Վճարումների պատմություն, ընթացիկ պլաններ և պահպանված վճարման եղանակներ։",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Հաճախորդը չի ներկայացել",
       title: "Ծառայության ընթացքը",
     },
     /** {@see SOrderReturnRequests} **/

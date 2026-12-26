@@ -343,6 +343,7 @@ export default {
       subscribed: "સબ્સ્ક્રિપ્શન સક્રિય",
       unsubscribed: "સબ્સ્ક્રિપ્શન રદ",
       not_paid_yet: "હજુ ચુકવણી થઈ નથી",
+      cash_review_pending: "રોકડ ચુકવણીની ચકાસણી થઈ રહી છે",
       by_subscription: "સબ્સ્ક્રિપ્શન દ્વારા",
       portal: "સબ્સ્ક્રિપ્શન મેનેજ કરો",
       portal_note: "બિલિંગ ઇતિહાસ, વર્તમાન પ્લાન અને સાચવેલી ચુકવણી પદ્ધતિઓ.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ગ્રાહક હાજર રહ્યા નથી",
       title: "સેવાની પ્રગતિ",
     },
     /** {@see SOrderReturnRequests} **/

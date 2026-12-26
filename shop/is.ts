@@ -343,6 +343,7 @@ export default {
       subscribed: "Áskrift virk",
       unsubscribed: "Áskrift felld niður",
       not_paid_yet: "Ekki greitt enn",
+      cash_review_pending: "Verið er að yfirfara greiðslu í reiðufé",
       by_subscription: "Með áskrift",
       portal: "Stjórna áskrift",
       portal_note: "Greiðslusaga, núverandi áskriftarleiðir og vistaðir greiðslumátar.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Viðskiptavinur mætti ekki",
       title: "Framvinda þjónustu",
     },
     /** {@see SOrderReturnRequests} **/

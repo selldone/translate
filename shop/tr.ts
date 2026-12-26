@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonelik etkin",
       unsubscribed: "Abonelik iptal edildi",
       not_paid_yet: "Henüz ödenmedi",
+      cash_review_pending: "Nakit ödeme inceleniyor",
       by_subscription: "Abonelikle",
       portal: "Aboneliği yönet",
       portal_note: "Fatura geçmişi, mevcut planlar ve kayıtlı ödeme yöntemleri.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Müşteri gelmedi",
       title: "Hizmet ilerlemesi",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Tanysgrifiad yn weithredol",
       unsubscribed: "Tanysgrifiad wedi'i ganslo",
       not_paid_yet: "Heb ei dalu eto",
+      cash_review_pending: "Mae’r taliad arian parod yn cael ei wirio",
       by_subscription: "Drwy danysgrifiad",
       portal: "Rheoli tanysgrifiad",
       portal_note: "Hanes bilio, cynlluniau cyfredol a dulliau talu wedi'u cadw.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Ni ddaeth y cwsmer",
       title: "Cynnydd y gwasanaeth",
     },
     /** {@see SOrderReturnRequests} **/

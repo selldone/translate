@@ -343,6 +343,7 @@ export default {
       subscribed: "Langganan aktip",
       unsubscribed: "Langganan dibatalkeun",
       not_paid_yet: "Teu acan dibayar",
+      cash_review_pending: "Pangmayaran tunai keur dipariksa",
       by_subscription: "Ngaliwatan langganan",
       portal: "Atur langganan",
       portal_note: "Riwayat tagihan, paket ayeuna, sareng metode pamayaran anu disimpen.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Palanggan teu sumping",
       title: "Kamajuan layanan",
     },
     /** {@see SOrderReturnRequests} **/

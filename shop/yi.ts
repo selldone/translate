@@ -343,6 +343,7 @@ export default {
       subscribed: "אַבאָנעמענט אַקטיוו",
       unsubscribed: "אַבאָנעמענט אַנולירט",
       not_paid_yet: "נאָך נישט באַצאָלט",
+      cash_review_pending: "די צאָלונג אין מזומן ווערט איבערגעקוקט",
       by_subscription: "דורך אַבאָנעמענט",
       portal: "פֿאַרוואַלטן דעם אַבאָנעמענט",
       portal_note: "רעכענונג־געשיכטע, איצטיקע פּלענער און געראַטעוועטע צאָלונג־מעטאָדן.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "דער קונה איז נישט געקומען",
       title: "סערוויס־פֿאָרשריט",
     },
     /** {@see SOrderReturnRequests} **/

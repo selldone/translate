@@ -343,6 +343,7 @@ export default {
       subscribed: "Abbonamento attivo",
       unsubscribed: "Abbonamento annullato",
       not_paid_yet: "Non ancora pagato",
+      cash_review_pending: "Pagamento in contanti in fase di verifica",
       by_subscription: "Con abbonamento",
       portal: "Gestisci abbonamento",
       portal_note: "Cronologia di fatturazione, piani attuali e metodi di pagamento salvati.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Il cliente non si è presentato",
       title: "Avanzamento del servizio",
     },
     /** {@see SOrderReturnRequests} **/

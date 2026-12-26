@@ -343,6 +343,7 @@ export default {
       subscribed: "الاشتراك نشط",
       unsubscribed: "تم إلغاء الاشتراك",
       not_paid_yet: "لم يتم الدفع بعد",
+      cash_review_pending: "الدفع النقدي قيد المراجعة",
       by_subscription: "عبر الاشتراك",
       portal: "إدارة الاشتراك",
       portal_note: "سجل الفواتير والخطط الحالية وطرق الدفع المحفوظة.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "لم يحضر العميل",
       title: "تقدّم الخدمة",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Alabapin n ṣiṣẹ",
       unsubscribed: "A ti fagile alabapin",
       not_paid_yet: "A ko tii sanwo",
+      cash_review_pending: "À ń ṣàyẹ̀wò ìsanwó pẹ̀lú owó lọ́wọ́",
       by_subscription: "Nipasẹ alabapin",
       portal: "Ṣakoso alabapin",
       portal_note: "Itan isanwo, awọn eto lọwọlọwọ ati awọn ọna isanwo ti a fi pamọ.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Oníbàárà kò dé",
       title: "Ilọsiwaju iṣẹ",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Mavitrika ny fisoratana anarana",
       unsubscribed: "Nofoanana ny fisoratana anarana",
       not_paid_yet: "Mbola tsy voaloa",
+      cash_review_pending: "Eo am-panamarinana ny fandoavana vola mivantana",
       by_subscription: "Amin'ny alalan'ny fisoratana anarana",
       portal: "Tantano ny fisoratana anarana",
       portal_note: "Tantaran'ny faktiora, drafitra ankehitriny ary fomba fandoavana voatahiry.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Tsy tonga ny mpanjifa",
       title: "Fandrosoan'ny serivisy",
     },
     /** {@see SOrderReturnRequests} **/

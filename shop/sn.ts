@@ -343,6 +343,7 @@ export default {
       subscribed: "Kunyoresa kuri kushanda",
       unsubscribed: "Kunyoresa kwadzimwa",
       not_paid_yet: "Hazvisati zvabhadharwa",
+      cash_review_pending: "Mubhadharo wemari iri mumaoko uri kuongororwa",
       by_subscription: "Nekunyoresa",
       portal: "Tarisira kunyoresa",
       portal_note: "Nhoroondo yemabhiri, zvirongwa zvazvino nenzira dzekubhadhara dzakachengetwa.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Mutengi haana kuuya",
       title: "Kufambira mberi kwebasa",
     },
     /** {@see SOrderReturnRequests} **/

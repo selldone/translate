@@ -343,6 +343,7 @@ export default {
       subscribed: "Kei te hohe te ohaurunga",
       unsubscribed: "Kua whakakorea te ohaurunga",
       not_paid_yet: "Kāore anō kia utua",
+      cash_review_pending: "Kei te arotakengia te utu ā-moni ukauka",
       by_subscription: "Mā te ohaurunga",
       portal: "Whakahaere ohaurunga",
       portal_note: "Te hītori nama, ngā mahere o nāianei me ngā tikanga utu kua tiakina.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kāore te kiritaki i tae mai",
       title: "Te ahu whakamua o te ratonga",
     },
     /** {@see SOrderReturnRequests} **/

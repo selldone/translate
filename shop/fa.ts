@@ -345,6 +345,7 @@ export default {
       subscribed: "اشتراک فعال",
       unsubscribed: "اشتراک لغو شده",
       not_paid_yet: "هنوز پرداخت نشده",
+      cash_review_pending: "پرداخت نقدی در حال بررسی است",
       by_subscription: "از طریق اشتراک",
       portal: "مدیریت اشتراک",
       portal_note: "سوابق صورتحساب، طرح‌های فعال و روش‌های پرداخت ذخیره‌شده.",
@@ -359,6 +360,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "عدم حضور مشتری",
       title: "روند انجام خدمت",
     },
     /** {@see SOrderReturnRequests} **/

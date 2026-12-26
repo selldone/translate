@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonimi aktiv",
       unsubscribed: "Abonimi u anulua",
       not_paid_yet: "Ende i papaguar",
+      cash_review_pending: "Pagesa me para në dorë po verifikohet",
       by_subscription: "Me abonim",
       portal: "Menaxho abonimin",
       portal_note: "Historiku i faturimit, planet aktuale dhe mënyrat e ruajtura të pagesës.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klienti nuk u paraqit",
       title: "Ecuria e shërbimit",
     },
     /** {@see SOrderReturnRequests} **/

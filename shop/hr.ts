@@ -343,6 +343,7 @@ export default {
       subscribed: "Pretplata aktivna",
       unsubscribed: "Pretplata otkazana",
       not_paid_yet: "Još nije plaćeno",
+      cash_review_pending: "Provjera gotovinskog plaćanja u tijeku",
       by_subscription: "Pretplatom",
       portal: "Upravljaj pretplatom",
       portal_note: "Povijest naplate, trenutačni paketi i spremljeni načini plaćanja.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kupac se nije pojavio",
       title: "Napredak usluge",
     },
     /** {@see SOrderReturnRequests} **/

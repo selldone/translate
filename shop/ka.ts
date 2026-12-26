@@ -343,6 +343,7 @@ export default {
       subscribed: "გამოწერა აქტიურია",
       unsubscribed: "გამოწერა გაუქმებულია",
       not_paid_yet: "ჯერ არ არის გადახდილი",
+      cash_review_pending: "ნაღდი ფულით გადახდა მოწმდება",
       by_subscription: "გამოწერით",
       portal: "გამოწერის მართვა",
       portal_note: "გადახდების ისტორია, მიმდინარე გეგმები და შენახული გადახდის მეთოდები.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "მომხმარებელი არ გამოცხადდა",
       title: "მომსახურების მიმდინარეობა",
     },
     /** {@see SOrderReturnRequests} **/

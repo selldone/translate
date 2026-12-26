@@ -343,6 +343,7 @@ export default {
       subscribed: "Kestotilaus aktiivinen",
       unsubscribed: "Kestotilaus peruttu",
       not_paid_yet: "Ei vielä maksettu",
+      cash_review_pending: "Käteismaksua tarkistetaan",
       by_subscription: "Kestotilauksella",
       portal: "Hallitse kestotilausta",
       portal_note: "Laskutushistoria, nykyiset paketit ja tallennetut maksutavat.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Asiakas ei saapunut",
       title: "Palvelun eteneminen",
     },
     /** {@see SOrderReturnRequests} **/

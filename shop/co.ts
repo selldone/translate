@@ -343,6 +343,7 @@ export default {
       subscribed: "Abbunamentu attivu",
       unsubscribed: "Abbunamentu annullatu",
       not_paid_yet: "Micca ancu pagatu",
+      cash_review_pending: "Pagamentu in cuntanti in corsu di verificazione",
       by_subscription: "Per abbunamentu",
       portal: "Gestisce l'abbunamentu",
       portal_note: "Storia di fatturazione, piani attuali è metodi di pagamentu arregistrati.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "U cliente ùn s’hè presentatu",
       title: "Avanzamentu di u serviziu",
     },
     /** {@see SOrderReturnRequests} **/

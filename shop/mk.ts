@@ -343,6 +343,7 @@ export default {
       subscribed: "Претплатата е активна",
       unsubscribed: "Претплатата е откажана",
       not_paid_yet: "Сè уште не е платено",
+      cash_review_pending: "Плаќањето во готово се проверува",
       by_subscription: "Со претплата",
       portal: "Управувај со претплатата",
       portal_note: "Историја на наплата, тековни планови и зачувани начини на плаќање.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клиентот не се појави",
       title: "Напредок на услугата",
     },
     /** {@see SOrderReturnRequests} **/

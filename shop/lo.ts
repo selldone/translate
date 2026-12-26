@@ -343,6 +343,7 @@ export default {
       subscribed: "ການສະໝັກໃຊ້ເປີດຢູ່",
       unsubscribed: "ຍົກເລີກການສະໝັກໃຊ້ແລ້ວ",
       not_paid_yet: "ຍັງບໍ່ໄດ້ຈ່າຍ",
+      cash_review_pending: "ກຳລັງກວດສອບການຊຳລະດ້ວຍເງິນສົດ",
       by_subscription: "ຜ່ານການສະໝັກໃຊ້",
       portal: "ຈັດການການສະໝັກໃຊ້",
       portal_note: "ປະຫວັດການເກັບເງິນ, ແຜນປັດຈຸບັນ ແລະ ວິທີຈ່າຍເງິນທີ່ບັນທຶກໄວ້.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ລູກຄ້າບໍ່ໄດ້ມາ",
       title: "ຄວາມຄືບໜ້າຂອງບໍລິການ",
     },
     /** {@see SOrderReturnRequests} **/

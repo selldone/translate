@@ -343,6 +343,7 @@ export default {
       subscribed: "सदस्यता सक्रिय",
       unsubscribed: "सदस्यता रद्द",
       not_paid_yet: "अझै भुक्तानी भएको छैन",
+      cash_review_pending: "नगद भुक्तानी जाँच भइरहेको छ",
       by_subscription: "सदस्यतामार्फत",
       portal: "सदस्यता व्यवस्थापन गर्नुहोस्",
       portal_note: "बिलिङ इतिहास, हालका योजनाहरू र सुरक्षित भुक्तानी विधिहरू।",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ग्राहक उपस्थित हुनुभएन",
       title: "सेवाको प्रगति",
     },
     /** {@see SOrderReturnRequests} **/

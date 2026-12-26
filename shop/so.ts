@@ -343,6 +343,7 @@ export default {
       subscribed: "Is-diiwaangelintu way shaqaynaysaa",
       unsubscribed: "Is-diiwaangelinta waa la baajiyay",
       not_paid_yet: "Weli lama bixin",
+      cash_review_pending: "Lacagta caddaanka ah ee la bixiyay waa la hubinayaa",
       by_subscription: "Is-diiwaangelin ahaan",
       portal: "Maamul is-diiwaangelinta",
       portal_note: "Taariikhda biilasha, qorshayaasha hadda iyo hababka lacag-bixinta ee la kaydiyay.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Macmiilku ma iman",
       title: "Horumarka adeegga",
     },
     /** {@see SOrderReturnRequests} **/

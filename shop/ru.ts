@@ -343,6 +343,7 @@ export default {
       subscribed: "Подписка активна",
       unsubscribed: "Подписка отменена",
       not_paid_yet: "Еще не оплачено",
+      cash_review_pending: "Оплата наличными проверяется",
       by_subscription: "По подписке",
       portal: "Управление подпиской",
       portal_note: "История платежей, текущие тарифы и сохраненные способы оплаты.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Клиент не явился",
       title: "Ход выполнения услуги",
     },
     /** {@see SOrderReturnRequests} **/

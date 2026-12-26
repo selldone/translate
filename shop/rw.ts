@@ -343,6 +343,7 @@ export default {
       subscribed: "Ifatabuguzi rirakora",
       unsubscribed: "Ifatabuguzi ryahagaritswe",
       not_paid_yet: "Ntibirishyurwa",
+      cash_review_pending: "Ubwishyu bw’amafaranga mu ntoki burimo kugenzurwa",
       by_subscription: "Binyuze mu ifatabuguzi",
       portal: "Cunga ifatabuguzi",
       portal_note: "Amateka y'ubwishyu, amafatabuguzi ariho n'uburyo bwo kwishyura bwabitswe.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Umukiriya ntiyaje",
       title: "Aho serivisi igeze",
     },
     /** {@see SOrderReturnRequests} **/

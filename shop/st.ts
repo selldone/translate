@@ -343,6 +343,7 @@ export default {
       subscribed: "Peeletso e sebetsa",
       unsubscribed: "Peeletso e hlakotsoe",
       not_paid_yet: "Ha e so lefshoe",
+      cash_review_pending: "Tefo ea chelete e letsohong e ntse e hlahlojoa",
       by_subscription: "Ka peeletso",
       portal: "Laola peeletso",
       portal_note: "Histori ea litefiso, merero ea hajoale le mekhoa ea tefo e bolokiloeng.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Moreki ha a ka a tla",
       title: "Tsoelo-pele ea tšebeletso",
     },
     /** {@see SOrderReturnRequests} **/

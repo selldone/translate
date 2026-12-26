@@ -343,6 +343,7 @@ export default {
       subscribed: "Abonament activ",
       unsubscribed: "Abonament anulat",
       not_paid_yet: "Neplătit încă",
+      cash_review_pending: "Plata în numerar este în curs de verificare",
       by_subscription: "Prin abonament",
       portal: "Gestionează abonamentul",
       portal_note: "Istoricul facturilor, planurile actuale și metodele de plată salvate.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Clientul nu s-a prezentat",
       title: "Progresul serviciului",
     },
     /** {@see SOrderReturnRequests} **/

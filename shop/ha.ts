@@ -343,6 +343,7 @@ export default {
       subscribed: "Rajista tana aiki",
       unsubscribed: "An soke rajista",
       not_paid_yet: "Ba a biya ba tukuna",
+      cash_review_pending: "Ana duba biyan kuɗi da tsabar kuɗi",
       by_subscription: "Ta hanyar rajista",
       portal: "Sarrafa rajista",
       portal_note: "Tarihin biya, tsare-tsaren yanzu, da hanyoyin biya da aka adana.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Abokin ciniki bai halarta ba",
       title: "Ci gaban sabis",
     },
     /** {@see SOrderReturnRequests} **/

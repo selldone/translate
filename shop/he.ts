@@ -343,6 +343,7 @@ export default {
       subscribed: "המנוי פעיל",
       unsubscribed: "המנוי בוטל",
       not_paid_yet: "טרם שולם",
+      cash_review_pending: "התשלום במזומן בבדיקה",
       by_subscription: "באמצעות מנוי",
       portal: "ניהול המנוי",
       portal_note: "היסטוריית חיובים, תוכניות נוכחיות ואמצעי תשלום שמורים.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "הלקוח לא הגיע",
       title: "התקדמות השירות",
     },
     /** {@see SOrderReturnRequests} **/

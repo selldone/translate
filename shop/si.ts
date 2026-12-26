@@ -343,6 +343,7 @@ export default {
       subscribed: "දායකත්වය සක්‍රියයි",
       unsubscribed: "දායකත්වය අවලංගු කරන ලදී",
       not_paid_yet: "තවමත් ගෙවා නැත",
+      cash_review_pending: "මුදලින් කළ ගෙවීම පරීක්ෂා කෙරෙමින් පවතී",
       by_subscription: "දායකත්වය මගින්",
       portal: "දායකත්වය කළමනාකරණය කරන්න",
       portal_note: "බිල්පත් ඉතිහාසය, වත්මන් සැලසුම් සහ සුරැකි ගෙවීම් ක්‍රම.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "පාරිභෝගිකයා පැමිණියේ නැත",
       title: "සේවා ප්‍රගතිය",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Жазылуу активдүү",
       unsubscribed: "Жазылуу жокко чыгарылды",
       not_paid_yet: "Азырынча төлөнгөн жок",
+      cash_review_pending: "Накталай төлөм текшерилүүдө",
       by_subscription: "Жазылуу аркылуу",
       portal: "Жазылууну башкаруу",
       portal_note: "Төлөм тарыхы, учурдагы пландар жана сакталган төлөм ыкмалары.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Кардар келген жок",
       title: "Кызматтын жүрүшү",
     },
     /** {@see SOrderReturnRequests} **/

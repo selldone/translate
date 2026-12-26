@@ -343,6 +343,7 @@ export default {
       subscribed: "Intekening aktief",
       unsubscribed: "Intekening gekanselleer",
       not_paid_yet: "Nog nie betaal nie",
+      cash_review_pending: "Kontantbetaling word nagegaan",
       by_subscription: "Deur intekening",
       portal: "Bestuur intekening",
       portal_note: "Faktuurgeskiedenis, huidige planne en gestoorde betaalmetodes.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Nie opgedaag nie",
       title: "Diensvordering",
     },
     /** {@see SOrderReturnRequests} **/

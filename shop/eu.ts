@@ -343,6 +343,7 @@ export default {
       subscribed: "Harpidetza aktibo",
       unsubscribed: "Harpidetza bertan behera utzita",
       not_paid_yet: "Oraindik ordaindu gabe",
+      cash_review_pending: "Eskudiruzko ordainketa egiaztatzen ari gara",
       by_subscription: "Harpidetza bidez",
       portal: "Kudeatu harpidetza",
       portal_note: "Fakturazio-historia, uneko planak eta gordetako ordainketa-metodoak.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Bezeroa ez da agertu",
       title: "Zerbitzuaren aurrerapena",
     },
     /** {@see SOrderReturnRequests} **/

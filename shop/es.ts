@@ -343,6 +343,7 @@ export default {
       subscribed: "Suscripción activa",
       unsubscribed: "Suscripción cancelada",
       not_paid_yet: "Aún no pagado",
+      cash_review_pending: "Pago en efectivo en revisión",
       by_subscription: "Por suscripción",
       portal: "Gestionar suscripción",
       portal_note: "Historial de facturación, planes actuales y métodos de pago guardados.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "El cliente no se presentó",
       title: "Progreso del servicio",
     },
     /** {@see SOrderReturnRequests} **/

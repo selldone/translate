@@ -343,6 +343,7 @@ export default {
       subscribed: "ସବସ୍କ୍ରିପସନ୍ ସକ୍ରିୟ",
       unsubscribed: "ସବସ୍କ୍ରିପସନ୍ ବାତିଲ ହୋଇଛି",
       not_paid_yet: "ଏପର୍ଯ୍ୟନ୍ତ ଦେୟ ଦିଆଯାଇନାହିଁ",
+      cash_review_pending: "ନଗଦ ଦେୟ ଯାଞ୍ଚ କରାଯାଉଛି",
       by_subscription: "ସବସ୍କ୍ରିପସନ୍ ମାଧ୍ୟମରେ",
       portal: "ସବସ୍କ୍ରିପସନ୍ ପରିଚାଳନା କରନ୍ତୁ",
       portal_note: "ବିଲିଂ ଇତିହାସ, ବର୍ତ୍ତମାନର ପ୍ଲାନ୍ ଏବଂ ସେଭ୍ ହୋଇଥିବା ଦେୟ ପଦ୍ଧତି।",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ଗ୍ରାହକ ଉପସ୍ଥିତ ହୋଇନାହାନ୍ତି",
       title: "ସେବା ପ୍ରଗତି",
     },
     /** {@see SOrderReturnRequests} **/

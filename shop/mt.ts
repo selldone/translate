@@ -343,6 +343,7 @@ export default {
       subscribed: "Abbonament attiv",
       unsubscribed: "Abbonament ikkanċellat",
       not_paid_yet: "Għadu mhux imħallas",
+      cash_review_pending: "Il-ħlas fi flus kontanti qed jiġi vverifikat",
       by_subscription: "B'abbonament",
       portal: "Immaniġġja l-abbonament",
       portal_note: "Storja tal-kontijiet, pjanijiet attwali u metodi ta' ħlas salvati.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Il-klijent ma ġiex",
       title: "Progress tas-servizz",
     },
     /** {@see SOrderReturnRequests} **/

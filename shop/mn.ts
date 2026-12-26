@@ -343,6 +343,7 @@ export default {
       subscribed: "Тогтмол захиалга идэвхтэй",
       unsubscribed: "Тогтмол захиалга цуцлагдсан",
       not_paid_yet: "Хараахан төлөгдөөгүй",
+      cash_review_pending: "Бэлэн мөнгөөр хийсэн төлбөрийг шалгаж байна",
       by_subscription: "Тогтмол захиалгаар",
       portal: "Тогтмол захиалгаа удирдах",
       portal_note: "Төлбөрийн түүх, одоогийн багцууд болон хадгалсан төлбөрийн аргууд.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Үйлчлүүлэгч ирээгүй",
       title: "Үйлчилгээний явц",
     },
     /** {@see SOrderReturnRequests} **/

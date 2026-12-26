@@ -343,6 +343,7 @@ export default {
       subscribed: "Subskrypcja aktywna",
       unsubscribed: "Subskrypcja anulowana",
       not_paid_yet: "Jeszcze nieopłacone",
+      cash_review_pending: "Trwa weryfikacja płatności gotówką",
       by_subscription: "W ramach subskrypcji",
       portal: "Zarządzaj subskrypcją",
       portal_note: "Historia płatności, aktualne plany i zapisane metody płatności.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klient się nie pojawił",
       title: "Postęp realizacji usługi",
     },
     /** {@see SOrderReturnRequests} **/

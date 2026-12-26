@@ -343,6 +343,7 @@ export default {
       subscribed: "مۇشتەرىلىك ئاكتىپ",
       unsubscribed: "مۇشتەرىلىك ئەمەلدىن قالدۇرۇلدى",
       not_paid_yet: "تېخى تۆلەنمىدى",
+      cash_review_pending: "نەق پۇل تۆلىمى تەكشۈرۈلۈۋاتىدۇ",
       by_subscription: "مۇشتەرىلىك ئارقىلىق",
       portal: "مۇشتەرىلىكنى باشقۇرۇش",
       portal_note: "ھېسابات تارىخى، نۆۋەتتىكى پىلانلار ۋە ساقلانغان پۇل تۆلەش ئۇسۇللىرى.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "خېرىدار كەلمىدى",
       title: "مۇلازىمەت ئىلگىرىلىشى",
     },
     /** {@see SOrderReturnRequests} **/

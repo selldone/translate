@@ -343,6 +343,7 @@ export default {
       subscribed: "ګډون فعال دی",
       unsubscribed: "ګډون لغوه شو",
       not_paid_yet: "لا تادیه شوی نه دی",
+      cash_review_pending: "نغدي تادیه تر کتنې لاندې ده",
       by_subscription: "د ګډون له لارې",
       portal: "ګډون اداره کړئ",
       portal_note: "د بلونو تاریخچه، اوسني پلانونه او خوندي شوې د تادیې طریقې.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "پېرودونکی حاضر نه شو",
       title: "د خدمت پرمختګ",
     },
     /** {@see SOrderReturnRequests} **/

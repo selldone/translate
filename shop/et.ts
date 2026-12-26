@@ -343,6 +343,7 @@ export default {
       subscribed: "Püsitellimus aktiivne",
       unsubscribed: "Püsitellimus tühistatud",
       not_paid_yet: "Pole veel makstud",
+      cash_review_pending: "Sularahamakset kontrollitakse",
       by_subscription: "Püsitellimusega",
       portal: "Halda püsitellimust",
       portal_note: "Arvelduste ajalugu, kehtivad paketid ja salvestatud makseviisid.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klient ei ilmunud kohale",
       title: "Teenuse edenemine",
     },
     /** {@see SOrderReturnRequests} **/

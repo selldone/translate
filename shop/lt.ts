@@ -343,6 +343,7 @@ export default {
       subscribed: "Prenumerata aktyvi",
       unsubscribed: "Prenumerata atšaukta",
       not_paid_yet: "Dar neapmokėta",
+      cash_review_pending: "Mokėjimas grynaisiais tikrinamas",
       by_subscription: "Pagal prenumeratą",
       portal: "Tvarkyti prenumeratą",
       portal_note: "Mokėjimų istorija, dabartiniai planai ir išsaugoti mokėjimo būdai.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Klientas neatvyko",
       title: "Paslaugos eiga",
     },
     /** {@see SOrderReturnRequests} **/

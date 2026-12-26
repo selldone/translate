@@ -343,6 +343,7 @@ export default {
       subscribed: "Abònman aktif",
       unsubscribed: "Abònman anile",
       not_paid_yet: "Poko peye",
+      cash_review_pending: "N ap verifye peman an kach la",
       by_subscription: "Pa abònman",
       portal: "Jere abònman",
       portal_note: "Istorik faktirasyon, plan aktyèl ak metòd peman ki anrejistre.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kliyan an pa t vini",
       title: "Pwogrè sèvis la",
     },
     /** {@see SOrderReturnRequests} **/

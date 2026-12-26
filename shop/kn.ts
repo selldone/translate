@@ -343,6 +343,7 @@ export default {
       subscribed: "ಚಂದಾದಾರಿಕೆ ಸಕ್ರಿಯವಾಗಿದೆ",
       unsubscribed: "ಚಂದಾದಾರಿಕೆ ರದ್ದಾಗಿದೆ",
       not_paid_yet: "ಇನ್ನೂ ಪಾವತಿಸಿಲ್ಲ",
+      cash_review_pending: "ನಗದು ಪಾವತಿಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ",
       by_subscription: "ಚಂದಾದಾರಿಕೆಯ ಮೂಲಕ",
       portal: "ಚಂದಾದಾರಿಕೆಯನ್ನು ನಿರ್ವಹಿಸಿ",
       portal_note: "ಬಿಲ್ಲಿಂಗ್ ಇತಿಹಾಸ, ಪ್ರಸ್ತುತ ಪ್ಲಾನ್‌ಗಳು ಮತ್ತು ಉಳಿಸಿದ ಪಾವತಿ ವಿಧಾನಗಳು.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "ಗ್ರಾಹಕರು ಹಾಜರಾಗಲಿಲ್ಲ",
       title: "ಸೇವೆಯ ಪ್ರಗತಿ",
     },
     /** {@see SOrderReturnRequests} **/

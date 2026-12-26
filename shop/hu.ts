@@ -343,6 +343,7 @@ export default {
       subscribed: "Előfizetés aktív",
       unsubscribed: "Előfizetés lemondva",
       not_paid_yet: "Még nincs kifizetve",
+      cash_review_pending: "A készpénzes fizetés ellenőrzés alatt áll",
       by_subscription: "Előfizetéssel",
       portal: "Előfizetés kezelése",
       portal_note: "Számlázási előzmények, aktuális csomagok és mentett fizetési módok.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Az ügyfél nem jelent meg",
       title: "A szolgáltatás állapota",
     },
     /** {@see SOrderReturnRequests} **/

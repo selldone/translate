@@ -343,6 +343,7 @@ export default {
       subscribed: "Kulembetsa kukugwira ntchito",
       unsubscribed: "Kulembetsa kwathetsedwa",
       not_paid_yet: "Sizinalipidwebe",
+      cash_review_pending: "Malipiro a ndalama za m’manja akufufuzidwa",
       by_subscription: "Kudzera mu kulembetsa",
       portal: "Yang'anirani kulembetsa",
       portal_note: "Mbiri ya malipiro, mapulani apano ndi njira zolipirira zosungidwa.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Kasitomala sanabwere",
       title: "Momwe ntchito ikuyendera",
     },
     /** {@see SOrderReturnRequests} **/

@@ -343,6 +343,7 @@ export default {
       subscribed: "Обуна фаъол аст",
       unsubscribed: "Обуна бекор шуд",
       not_paid_yet: "Ҳоло пардохт нашудааст",
+      cash_review_pending: "Пардохти нақдӣ тафтиш мешавад",
       by_subscription: "Тавассути обуна",
       portal: "Идоракунии обуна",
       portal_note: "Таърихи пардохтҳо, нақшаҳои ҷорӣ ва усулҳои пардохти захирашуда.",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "Муштарӣ ҳозир нашуд",
       title: "Раванди хизматрасонӣ",
     },
     /** {@see SOrderReturnRequests} **/

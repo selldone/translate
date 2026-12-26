@@ -343,6 +343,7 @@ export default {
       subscribed: "ការជាវកំពុងដំណើរការ",
       unsubscribed: "ការជាវត្រូវបានលុបចោល",
       not_paid_yet: "មិនទាន់បង់ប្រាក់",
+      cash_review_pending: "កំពុងផ្ទៀងផ្ទាត់ការទូទាត់ជាសាច់ប្រាក់",
       by_subscription: "តាមរយៈការជាវ",
       portal: "គ្រប់គ្រងការជាវ",
       portal_note: "ប្រវត្តិវិក្កយបត្រ គម្រោងបច្ចុប្បន្ន និងវិធីទូទាត់ដែលបានរក្សាទុក។",
@@ -357,6 +358,7 @@ export default {
     },
     /** {@see SShopServiceTasks} **/
     service: {
+      no_show: "អតិថិជនមិនបានមក",
       title: "វឌ្ឍនភាពសេវាកម្ម",
     },
     /** {@see SOrderReturnRequests} **/
