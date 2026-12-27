@@ -2588,6 +2588,19 @@ export default {
     close: "Close",
   },
   partner_guide: {
+    picker: {
+      brand: "Partners",
+      title: "Choose your agency",
+      signed_in: "Signed in as {account}",
+      empty: "No agencies yet",
+      empty_text: "No agency is linked to {account}. To buy a Partner Deal, first apply for the Partner Program through Selldone support.",
+      buy: "Buy a Partner Deal",
+      missing: "Missing an agency?",
+      switch_account: "Switch account",
+      open: "Open panel",
+      loading: "Loading your agencies…",
+      failed: "Couldn’t load your agencies",
+    },
     shell: {
       switch: "Switch agency",
       switch_help: "Agencies your account owns. Opening one goes to its dashboard.",

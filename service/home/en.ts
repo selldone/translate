@@ -1809,9 +1809,13 @@ export default {
       "For consistent client volume, specialist markets, or unique delivery needs, talk with us about plans, support, and tailored terms. Custom terms are reviewed and confirmed in writing.",
     bookCall: "Book a partner call",
     processEyebrow: "How it starts",
-    processTitle: "From introduction to an active workspace.",
+    processTitle: "Join the Selldone Partner Program",
     processLead:
-      "A short path to understand your model, align the program, and start delivering for clients.",
+      "To buy a Partner Deal, contact our support team to apply for the program.",
+    contactSupport: "Contact support",
+    applicationSubject: "Partner Program application",
+    applicationMessage:
+      "Hello, I’d like to apply for the Selldone Partner Program. Could you share the partnership terms and how to purchase a Partner Deal?",
     faqEyebrow: "Questions",
     faqTitle: "Know the mechanics before you start.",
     faqLead:
