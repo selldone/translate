@@ -1474,88 +1474,6 @@ export default {
           "Ka whakamahia enei taviri ki te hanga i te Tohu Whakauru e to kaimau. Kia maumahara he matatapu nga ki, kei runga noa i te tūmau i runga i te huarahi kaore e kitea e etahi atu.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Taupānga Tukutuku",
-        sub_title: "Tirohia to taupānga paetukutuku toa i konei",
-        message:
-          "Tuhipoka: Ka taea e koe te whakatika i to wharangi powhiri paetukutuku i runga i to iPhone me te iPad i roto i te taupānga iOS",
-        ios_app: "iOS taupānga",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS taupānga",
-        sub_title: "Kaore e roa ka taea e koe te hanga i tetahi taupānga iOS mo to toa.",
-        message:
-          "Te rahi o te konae: 512 KB, ka taea e koe te tuku ake i nga konae ki te 1MB te rahi, mena ka taea e to maatau punaha te whakaheke te rahi ki te 512KB. Ko te atahanga kua tuku ake ka ata whakarereketia te rahi.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Taupānga Android",
-        sub_title: "Hangaia taau ake taupānga Android",
-        message:
-          "Whakakiia tenei puka ka pehi i te matua hanga. Kare he hiahia mo tetahi atu mea. Ko nga kaupae katoa o te tukanga Hanga me te Waitohu o to taupānga ka mahia ki runga i nga tuumau kapua. Ko te taupānga whakamutunga ka tukuna ki nga AppStores katoa.",
-        server_un_available:
-          "I roto i nga whakamatautau, kaore i te hono te tūmau tono i tenei wa.",
-        app_building_progress: "Kei te hangaia to taupānga.",
-        app_build_success: "Kua reri to taupānga.",
-        download_app_action: "Tikina te taupānga",
-        firmware_version: "Putanga Firmware",
-        main_info: "Mōkī Tono",
-        package_name_input_message: "Me mohio he ahurei te ingoa o te kete.",
-        package_name_input_alert:
-          "Mena ka huri koe i tenei ingoa, kaore e taea e koe te whakahou i o taupānga o mua ki te AppStore me te whakauru i tetahi mea hou. Kia mahara ka kore e taea e nga kaiwhakamahi taupānga putanga tawhito te takiuru ki o raatau putea.",
-        version_input: "Putanga",
-        version_input_message:
-          "Me nui ake tenei tau i tona uara o mua.",
-        version_name_input: "ingoa putanga",
-        version_name_input_message:
-          "Whakauruhia he ingoa ahurei mo tenei putanga o te taupānga.",
-        use_selldone_key: "Selldone mau taviri taunoa",
-        use_last_key: "Kī kua tiakina",
-        use_new_key: "Kī hou",
-        appearance: "Te ahua",
-        app_name_input: "Ingoa taupānga",
-        app_name_input_message: "Koinei te ingoa matua o to taupānga.",
-        app_title_input: "taitara taupānga",
-        app_title_input_message: "Ka puta tenei taitara ki runga o te taupānga.",
-        app_title_input_placeholder: "Whakauruhia he taitara",
-        app_icon_input: "Ata Taupānga",
-        app_icon_input_placeholder: "Tīpakohia te kōnae kōtui o ngā ata taupānga.",
-        generate_icon_pack_action: "Hanga Icon Pack",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Moko Mata Splash",
-        splash_logo_input_placeholder: "Tīpakohia he whakaahua mo te Mata Splash.",
-        splash_title_input: "Taitara Mata Splash",
-        splash_title_input_placeholder: "Whakauruhia he taitara mo Splash Screen",
-        splash_title_input_message:
-          "Ka whakaatuhia tenei taitara ki te rahi momotuhi.",
-        splash_message_input: "Karere Mata Splash",
-        splash_message_input_placeholder: "Karere...",
-        splash_message_input_message:
-          "Ka whakaatuhia tenei karere hei karakōnui i raro nei.",
-
-        dark_theme: "Kaupapa pouri",
-        light_theme: "kaupapa marama",
-        build: "Hanga",
-        building_info:
-          "Ko te hanga tono ki runga i te tūmau kapua e 10 hēkona ki te maha meneti. Kia manawanui. Ka puta mai te hononga o te konae tikiake ki konei ina rite ana te tono.",
-        update_mode_action: "Whakahou",
-        build_mode_action: "Hanga taupānga",
-        notifications: {
-          icon_pack_not_valid_error: "Kaore i te tika te konae.",
-          start_building_title: "Whare...",
-          start_building_message:
-            "Ko te tono mo te hanga tono Android kua tukuna.",
-          build_success_title: "Tena koe",
-          build_success:
-            "Kua reri to taupānga Android, ka taea e koe te tango inaianei.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Whakauruhia te tau mōrahi o ngā kāwai. Tautuhia te kore mo te kore tepe.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Whakahohehia te tautoko pakūake",
-    popup_message:
-      "Ma te whakahohe i tenei whiringa, ka kitea te kii tautoko i te taha matau o raro o to toa.",
   },
 
   /** @see BPagePopup **/

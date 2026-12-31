@@ -1476,88 +1476,6 @@ export default {
           "Kunci ini digunakan untuk membuat Token Akses oleh server Anda. Perhatikan bahwa kunci bersifat rahasia dan hanya di server dengan cara yang tidak terlihat oleh orang lain.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "aplikasi website",
-        sub_title: "Lihat aplikasi web toko Anda di sini",
-        message:
-          "Catatan: Anda dapat mengedit halaman selamat datang situs web Anda di iPhone dan iPad di aplikasi iOS",
-        ios_app: "aplikasi iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplikasi iOS",
-        sub_title: "Anda akan segera dapat membuat aplikasi iOS untuk toko Anda.",
-        message:
-          "Ukuran file maksimum: 512 KB, Anda dapat mengunggah file hingga ukuran 1MB, asalkan sistem kompresi kami dapat mengurangi ukurannya menjadi 512KB. Gambar yang diunggah akan diubah ukurannya dengan cerdas.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikasi Android",
-        sub_title: "Bangun aplikasi Android Anda sendiri",
-        message:
-          "Isi formulir ini dan tekan tombol build. Tidak akan ada kebutuhan untuk hal lain. Semua langkah proses Build and Sign aplikasi Anda dilakukan di server cloud. Aplikasi terakhir akan diunggah ke semua AppStore.",
-        server_un_available:
-          "Secara eksperimental, server aplikasi tidak terhubung saat ini.",
-        app_building_progress: "Aplikasi Anda sedang dibangun.",
-        app_build_success: "Aplikasi Anda sudah siap.",
-        download_app_action: "Dapatkan aplikasinya",
-        firmware_version: "Versi Firmware",
-        main_info: "Paket Aplikasi",
-        package_name_input_message: "Pastikan nama paketnya unik.",
-        package_name_input_alert:
-          "Jika Anda mengubah nama ini, Anda tidak akan dapat lagi memperbarui aplikasi Anda sebelumnya di AppStore dan menginstal yang baru. Perhatikan bahwa pengguna aplikasi versi lama juga tidak dapat masuk ke akun mereka.",
-        version_input: "Versi: kapan",
-        version_input_message:
-          "Angka ini harus selalu lebih besar dari nilai sebelumnya.",
-        version_name_input: "nama versi",
-        version_name_input_message:
-          "Masukkan nama unik untuk versi aplikasi ini.",
-        use_selldone_key: "Selldone — Jual kunci default",
-        use_last_key: "Kunci tersimpan",
-        use_new_key: "Kunci baru",
-        appearance: "Penampilan",
-        app_name_input: "Nama aplikasi",
-        app_name_input_message: "Ini akan menjadi nama utama aplikasi Anda.",
-        app_title_input: "judul aplikasi",
-        app_title_input_message: "Judul ini muncul di bagian atas aplikasi.",
-        app_title_input_placeholder: "Masukkan judul",
-        app_icon_input: "Ikon Aplikasi",
-        app_icon_input_placeholder: "Pilih file zip ikon aplikasi.",
-        generate_icon_pack_action: "Bangun Paket Ikon",
-        splash_design: "Desain Layar Splash",
-        splash_logo_input: "Logo Layar Percikan",
-        splash_logo_input_placeholder: "Pilih gambar untuk Layar Pembuka.",
-        splash_title_input: "Judul Layar Percikan",
-        splash_title_input_placeholder: "Masukkan judul untuk Layar Percikan",
-        splash_title_input_message:
-          "Judul ini akan ditampilkan dalam ukuran font yang besar.",
-        splash_message_input: "Pesan Layar Percikan",
-        splash_message_input_placeholder: "Pesan ...",
-        splash_message_input_message:
-          "Pesan ini akan ditampilkan sebagai thumbnail di bawah ini.",
-
-        dark_theme: "Tema gelap",
-        light_theme: "tema ringan",
-        build: "Membangun",
-        building_info:
-          "Membangun aplikasi di server cloud membutuhkan waktu 10 detik hingga beberapa menit. Harap bersabar. Tautan file unduhan akan muncul di sini setelah aplikasi siap.",
-        update_mode_action: "Memperbarui",
-        build_mode_action: "Bangun aplikasi",
-        notifications: {
-          icon_pack_not_valid_error: "Berkas tidak benar.",
-          start_building_title: "Bangunan ...",
-          start_building_message:
-            "Permintaan untuk membangun aplikasi Android diajukan.",
-          build_success_title: "Selamat",
-          build_success:
-            "Aplikasi Android Anda sudah siap, dan Anda dapat mengunduhnya sekarang.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8709,13 +8627,6 @@ export default {
       categories_limit_msg:
         "Masukkan jumlah maksimum kategori. Tetapkan nol tanpa batas.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktifkan dukungan popup",
-    popup_message:
-      "Dengan mengaktifkan opsi ini, kunci dukungan akan terlihat di kanan bawah toko Anda.",
   },
 
   /** @see BPagePopup **/

@@ -61,22 +61,41 @@ export default {
     community: "Civaka taybet",
     pos: "POS-a serhêl",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Dikana te bê kod li ser înternetê",
+      automation: "Herikîna kar bê kod",
+      ai: "Dikanê bi sohbetê bi rê ve bibe",
+      app_builder: "Sepanên te, bi AI çêkirî",
+      seo: "Bila Google dikana te bibîne",
+      marketing: "E-name, pêşniyar û hevkar",
+      report: "Raporên dîtbarî yên firotanê",
+      domain: "Li ser Google Cloud",
+      accounting: "Dayînên herêmî û cîhanî",
+      logistics: "Stok, kargo û gihandin",
+      page_builder: "Rûpelan bi çav sêwirîne",
+      incentives: "Xelatên ku kiryaran vedigerînin",
+      orders: "Ji dayînê heta ber derî",
+      staff: "Profîl, rol û destûr",
+      community: "Cihekî civakî ji bo marqeya te",
+      pos: "Li dikanê û serhêl bifiroşe",
+    },
+
     group_build: {
       header: "Avakirin",
-      subheader: "Em pergalek li dora we ava dikin da ku çîroka serkeftina we biafirînin.",
+      subheader: "Dikana te, sêwirandî û amade.",
     },
     group_manage: {
       header: "Rêvebirin",
-      subheader: "Rêvebirina karsaziya we dê ji berê xweştir be.",
+      subheader: "Pere, tîm û stok birêkûpêk.",
     },
     group_sell: {
       header: "Firotin",
-      subheader: "Her dem firotanê bi dawî bikin, drav qezenc bikin û jê kêf bikin.",
+      subheader: "Ji siparîşa yekem heta mişteriyê dilsoz.",
     },
     group_grow: {
       header: "Mezinbûn",
-      subheader:
-        "Taybetmendî û amûrên asta pargîdanî di destê we de ne; ezman dê sînorê we be.",
+      subheader: "Bi kêmtir kar bigihîje bêtir mirovan.",
     },
   },
 };

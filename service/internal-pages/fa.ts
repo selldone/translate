@@ -485,6 +485,12 @@ export default {
       show_all: "نمایش فهرست کامل",
       show_less: "نمایش فهرست کوتاه‌تر",
     },
+    globe: {
+      label: "کره کشورهایی که فروشگاه‌های سلدان می‌توانند در آن‌ها بفروشند",
+      scale: "درگاه‌های آنلاین:",
+      hint: "برای چرخاندن بکشید یا روی کشور کلیک کنید تا صفحه آن باز شود.",
+      gateways: "{count} درگاه آنلاین | {count} درگاه آنلاین",
+    },
     community_translate: {
       eyebrow: "ترجمه متن‌باز",
       title: "کمک کنید سلدان به زبان شما",
@@ -2803,4 +2809,26 @@ export default {
     },
   },
 
+  // Sections of the official landing pages (custom-landingpages/sections)
+  official_sections: {
+    next: "بعدی",
+    previous: "قبلی",
+    yes: "بله",
+    no: "خیر",
+    open_3d: "باز کردن مدل سه‌بعدی",
+    preview: {
+      name: "نام فروشگاه",
+      color: "رنگ",
+      custom_color: "رنگ دلخواه شما",
+      look: "ظاهر",
+      calm: "آرام",
+      bold: "پررنگ",
+      night: "تیره",
+      shop: "فروشگاه",
+      new_in: "تازه‌ها",
+      about: "دربارهٔ ما",
+      shop_now: "خرید کنید",
+      add: "افزودن {name} به سبد خرید",
+    },
+  },
 };

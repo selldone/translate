@@ -1475,88 +1475,6 @@ export default {
           "คีย์เหล่านี้ใช้เพื่อสร้างโทเค็นการเข้าถึงโดยเซิร์ฟเวอร์ของคุณ โปรดทราบว่าคีย์เป็นความลับและเฉพาะบนเซิร์ฟเวอร์ในลักษณะที่ผู้อื่นมองไม่เห็น",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "เว็บแอป",
-        sub_title: "ดูเว็บแอปร้านค้าของคุณที่นี่",
-        message:
-          "ยอู คาน แก้ไข ยอูร เว็บไซต์ วเลคอมเ พากเ อน ยอูร iPhone านด iPad ิน ทฮเ iOS แอป.",
-        ios_app: "iOS แอป",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS แอป",
-        sub_title: "ยอู วิลล สออน บเ าบลเ ถึง สร้าง าน iOS แอป ฟอร ยอูร เก็บ.",
-        message:
-          "ขนาดไฟล์สูงสุด: 512 KB คุณสามารถอัปโหลดไฟล์ที่มีขนาดสูงสุด 1MB โดยที่ระบบบีบอัดของเราจะลดขนาดลงเหลือ 512KB รูปภาพที่อัปโหลดจะถูกปรับขนาดอย่างชาญฉลาด",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android แอปพลิเคชัน",
-        sub_title: "สร้าง ยอูร อวน Android แอป",
-        message:
-          "ฟิลล อูท ทฮิส ฟอรม านด พรเสส ทฮเ สร้าง กเย. ทฮเรเ วิลล บเ ไม่ นเเด ฟอร านยทฮินก เลสเ. ทั้งหมด สทเพส อฟ ยอูร าพพ'ส สร้าง านด สิกน พรอคเสส ารเ พเรฟอรมเด อน ทฮเ คลอูด สเรวเรส. ทฮเ ฟินาล แอป วิลล บเ ูพลอาดเด ถึง ทั้งหมด าพพสทอรเส.",
-        server_un_available:
-          "ระหว่างการทดลอง แอปพลิเคชันเซิร์ฟเวอร์ไม่ได้เชื่อมต่อในขณะนี้",
-        app_building_progress: "กำลังสร้างแอปของคุณ",
-        app_build_success: "แอปของคุณพร้อมแล้ว",
-        download_app_action: "รับแอป",
-        firmware_version: "เวอร์ชั่นเฟิร์มแวร์",
-        main_info: "แพ็คเกจการสมัคร",
-        package_name_input_message: "ตรวจสอบให้แน่ใจว่าชื่อแพ็คเกจไม่ซ้ำกัน",
-        package_name_input_alert:
-          "ิฟ ยอู เปลี่ยน ทฮิส ชื่อ, ยอู วิลล ไม่ ลอนกเร บเ าบลเ ถึง อัปเดต ยอูร พรเวิอูส แอพ ิน าพพสทอรเ านด ติดตั้ง า ใหม่ อนเ. บันทึก ทฮาท อลดเร รุ่น แอป ผู้ใช้ วิลล าลสอ นอท บเ าบลเ ถึง ลอก ิน ถึง ทฮเิร บัญชี.",
-        version_input: "เวอร์ชั่น",
-        version_input_message:
-          "ตัวเลขนี้ต้องมากกว่าค่าก่อนหน้าเสมอ",
-        version_name_input: "ชื่อรุ่น",
-        version_name_input_message:
-          "ป้อนชื่อที่ไม่ซ้ำสำหรับแอปเวอร์ชันนี้",
-        use_selldone_key: "Selldone ค่าเริ่มต้น กเยส",
-        use_last_key: "คีย์ที่บันทึกไว้",
-        use_new_key: "กุญแจใหม่",
-        appearance: "รูปร่าง",
-        app_name_input: "ชื่อแอป",
-        app_name_input_message: "นี่จะเป็นชื่อหลักของแอปของคุณ",
-        app_title_input: "ชื่อแอพ",
-        app_title_input_message: "ชื่อนี้ปรากฏที่ด้านบนของแอป",
-        app_title_input_placeholder: "ใส่ชื่อเรื่อง",
-        app_icon_input: "ไอคอนแอพ",
-        app_icon_input_placeholder: "สเลเคท ทฮเ ซิพ ฟิลเ อฟ แอป ิคอนส.",
-        generate_icon_pack_action: "สร้างไอคอนแพ็ค",
-        splash_design: "การออกแบบหน้าจอสแปลช",
-        splash_logo_input: "โลโก้หน้าจอสแปลช",
-        splash_logo_input_placeholder: "สเลเคท าน ภาพ ฟอร ทฮเ สพลาสฮ สครเเน.",
-        splash_title_input: "ชื่อหน้าจอสแปลช",
-        splash_title_input_placeholder: "เนทเร า ชื่อ ฟอร สพลาสฮ สครเเน",
-        splash_title_input_message:
-          "ชื่อนี้จะแสดงด้วยขนาดตัวอักษรขนาดใหญ่",
-        splash_message_input: "ข้อความหน้าจอเริ่มต้น",
-        splash_message_input_placeholder: "ข้อความ ...",
-        splash_message_input_message:
-          "ข้อความนี้จะแสดงเป็นภาพขนาดย่อด้านล่าง",
-
-        dark_theme: "ธีมมืด",
-        light_theme: "ธีมแสง",
-        build: "สร้าง",
-        building_info:
-          "การสร้างแอปพลิเคชันบนเซิร์ฟเวอร์คลาวด์ใช้เวลา 10 วินาทีถึงหลายนาที โปรดอดทนรอ ลิงก์ดาวน์โหลดไฟล์จะปรากฏที่นี่เมื่อแอปพลิเคชันพร้อม",
-        update_mode_action: "อัปเดต",
-        build_mode_action: "สร้างแอป",
-        notifications: {
-          icon_pack_not_valid_error: "ไฟล์ไม่ถูกต้อง",
-          start_building_title: "อาคาร ...",
-          start_building_message:
-            "รเคูเสท ฟอร บูิลดินก Android แอปพลิเคชัน สูบมิททเด.",
-          build_success_title: "ยินดีด้วย",
-          build_success:
-            "ยอูร Android แอป ิส รเาดย, านด ยอู คาน ดอวนลอาด ิท นอว.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "ป้อนจำนวนหมวดหมู่สูงสุด ตั้งค่าศูนย์สำหรับไม่จำกัด",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "เปิดใช้งานการสนับสนุนป๊อปอัป",
-    popup_message:
-      "เมื่อเปิดใช้งานตัวเลือกนี้ รหัสสนับสนุนจะปรากฏที่ด้านล่างขวาของร้านค้าของคุณ",
   },
 
   /** @see BPagePopup **/

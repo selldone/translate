@@ -61,25 +61,41 @@ export default {
     community: "Kohandatud kogukond",
     pos: "Veebipõhine POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Sinu pood veebis, ilma koodita",
+      automation: "Töövood ilma koodita",
+      ai: "Juhi oma poodi vestluse kaudu",
+      app_builder: "Sinu enda rakendused, loodud AI-ga",
+      seo: "Aita Google’il su pood leida",
+      marketing: "E-post, pakkumised ja partnerid",
+      report: "Visuaalsed müügiaruanded",
+      domain: "Majutatud Google Cloudis",
+      accounting: "Kohalikud ja ülemaailmsed maksed",
+      logistics: "Laoseis, vedajad ja kohaletoimetus",
+      page_builder: "Kujunda lehti visuaalselt",
+      incentives: "Preemiad, mis toovad ostjad tagasi",
+      orders: "Maksest koduukseni",
+      staff: "Profiilid, rollid ja õigused",
+      community: "Sotsiaalne ruum sinu brändile",
+      pos: "Müü kohapeal ja veebis",
+    },
+
     group_build: {
       header: "Loo",
-      subheader:
-        "Loome sinu ümber süsteemi, et sinu edulugu teoks teha.",
+      subheader: "Sinu pood, kujundatud ja majutatud.",
     },
     group_manage: {
       header: "Halda",
-      subheader:
-        "Sinu ettevõtte juhtimine on nauditavam kui kunagi varem.",
+      subheader: "Raha, inimesed ja laoseis korras.",
     },
     group_sell: {
       header: "Müü",
-      subheader:
-        "Sõlmi tehinguid, teeni raha ja naudi seda.",
+      subheader: "Esimesest tellimusest püsikliendini.",
     },
     group_grow: {
       header: "Kasva",
-      subheader:
-        "Ettevõtte tasemel funktsioonid ja tööriistad on sinu käeulatuses — piiriks on vaid taevas.",
+      subheader: "Jõua rohkemateni väiksema vaevaga.",
     },
   },
 };

@@ -1473,88 +1473,6 @@ export default {
           "Ці ключі використовуються для створення маркера доступу вашим сервером. Зауважте, що ключі є конфіденційними і лише на сервері таким чином, що вони невидимі для інших.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Веб-додаток",
-        sub_title: "Перегляньте веб-програму свого магазину тут",
-        message:
-          "йоу кан Редагувати йоур веб-сайт велкоме паге он йоур iPhone анд iPad ін тге iOS додаток.",
-        ios_app: "iOS додаток",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS додаток",
-        sub_title: "йоу вілл соон бе абле До Будувати ан iOS додаток фор йоур магазин.",
-        message:
-          "Максимальний розмір файлу: 512 КБ, ви можете завантажувати файли розміром до 1 МБ, якщо наша система стиснення здатна зменшити розмір до 512 КБ. Розмір завантаженого зображення буде розумно змінено.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Застосування",
-        sub_title: "Будувати йоур овн Android додаток",
-        message:
-          "філл оут тгіс форм анд пресс тге Будувати кей. тгере вілл бе ні неед фор анйтгінг елсе. всі степс оф йоур апп'с Будувати анд сігн прокесс аре перформед он тге клоуд серверс. тге фінал додаток вілл бе уплоадед До всі аппсторес.",
-        server_un_available:
-          "Експериментально сервер додатків наразі не підключений.",
-        app_building_progress: "Ваш додаток створюється.",
-        app_build_success: "Ваша програма готова.",
-        download_app_action: "Завантажте програму",
-        firmware_version: "Версія прошивки",
-        main_info: "Пакет додатків",
-        package_name_input_message: "Переконайтеся, що назва пакета унікальна.",
-        package_name_input_alert:
-          "іф йоу Змінити тгіс Ім'я, йоу вілл ні лонгер бе абле До Оновлення йоур превіоус Програми ін аппсторе анд Встановити а Новий оне. Примітка тгат олдер Версії додаток Користувачі вілл алсо нот бе абле До лог ін До тгеір Рахунки. ",
-        version_input: "Версія",
-        version_input_message:
-          "Це число завжди повинно бути більшим за попереднє значення.",
-        version_name_input: "назва версії",
-        version_name_input_message:
-          "Введіть унікальну назву для цієї версії програми.",
-        use_selldone_key: "Selldone За замовчуванням кейс",
-        use_last_key: "Збережений ключ",
-        use_new_key: "Новий ключ",
-        appearance: "Зовнішній вигляд",
-        app_name_input: "Назва програми",
-        app_name_input_message: "Це буде основна назва вашого додатка.",
-        app_title_input: "назва програми",
-        app_title_input_message: "Ця назва з’являється у верхній частині програми.",
-        app_title_input_placeholder: "Введіть назву",
-        app_icon_input: "Значок програми",
-        app_icon_input_placeholder: "селект тге зіп філе оф додаток іконс.",
-        generate_icon_pack_action: "Створити пакет значків",
-        splash_design: "Дизайн заставки",
-        splash_logo_input: "Логотип заставки",
-        splash_logo_input_placeholder: "Виберіть зображення для заставки.",
-        splash_title_input: "Заголовок екрана",
-        splash_title_input_placeholder: "Введіть назву для заставки",
-        splash_title_input_message:
-          "Ця назва буде відображатися великим розміром шрифту.",
-        splash_message_input: "Повідомлення на екрані-заставка",
-        splash_message_input_placeholder: "Повідомлення ...",
-        splash_message_input_message:
-          "Це повідомлення буде відображатися у вигляді ескізу нижче.",
-
-        dark_theme: "Темна тема",
-        light_theme: "світла тема",
-        build: "Будувати",
-        building_info:
-          "Створення програми на хмарному сервері займає від 10 секунд до кількох хвилин. Будь ласка, будьте терплячі. Посилання на файл для завантаження з’явиться тут, коли програма буде готова.",
-        update_mode_action: "Оновлення",
-        build_mode_action: "Створити додаток",
-        notifications: {
-          icon_pack_not_valid_error: "Файл неправильний.",
-          start_building_title: "Будівля...",
-          start_building_message:
-            "рекуест фор буілдінг Android Застосування субміттед.",
-          build_success_title: "Вітаю",
-          build_success:
-            "йоур Android додаток іс реадй, анд йоу кан довнлоад іт нов.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Введіть максимальну кількість категорій. Встановіть нуль для відсутності обмежень.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Увімкнути підтримку спливаючих вікон",
-    popup_message:
-      "Якщо активувати цю опцію, ключ підтримки відображатиметься в нижньому правому куті вашого магазину.",
   },
 
   /** @see BPagePopup **/

@@ -1472,88 +1472,6 @@ export default {
           "Van bişkokan ji bo afirandina Access Token ji hêla servera we ve têne bikar anîn. Bala xwe bidinê ku bişkok nehênî ne û tenê li ser serverê bi rengekî ku ji yên din re xuya nakin.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "API-ê iOS",
-        sub_title: "Li vir sepana weba dikana xwe bibînin",
-        message:
-          "Nîşe: Hûn dikarin di sepana iOS-ê de rûpela xêrhatina malpera xwe li ser iPhone û iPad-a xwe biguherînin",
-        ios_app: "sepana iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "sepana iOS",
-        sub_title: "Hûn ê di demek nêzîk de karibin ji bo dikana xwe serîlêdanek iOS-ê ava bikin.",
-        message:
-          "Mezinahiya pelê ya herî zêde: 512 KB, hûn dikarin pelan bi mezinahiya 1 MB bar bikin, bi şertê ku pergala meya berhevkirinê bikaribe mezinahiyê bigihîne 512 KB. Mezinahiya wêneya hatî barkirin dê bi aqilmendî were guheztin.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Serlêdana Android",
-        sub_title: "Serlêdana xweya Android-ê ava bikin",
-        message:
-          "Vê formê dagirin û bişkojka avakirinê bikirtînin. Dê hewceyî tiştekî din nebe. Hemî gavên pêvajoya Avakirin û Îmzekirina sepana we li ser serverên ewr têne kirin. Serlêdana dawîn dê li hemî AppStores were barkirin.",
-        server_un_available:
-          "Bi ceribandinê, servera serîlêdanê di vê demê de ne girêdayî ye.",
-        app_building_progress: "Serlêdana we tê çêkirin.",
-        app_build_success: "Serlêdana we amade ye.",
-        download_app_action: "Serlêdanê bistînin",
-        firmware_version: "Guhertoya Firmware",
-        main_info: "Pakêta Serlêdanê",
-        package_name_input_message: "Bawer bikin ku navê pakêtê yekta ye.",
-        package_name_input_alert:
-          "Ger hûn vî navî biguherînin, êdî hûn ê nikaribin sepanên xwe yên berê li AppStore-ê nûve bikin û yekî nû saz bikin. Têbînî ku bikarhênerên sepanê yên guhertoyên kevnar jî dê nikaribin têkevin hesabên xwe.",
-        version_input: "Awa",
-        version_input_message:
-          "Divê ev hejmar her gav ji nirxa xweya berê mezintir be.",
-        version_name_input: "navê versiyonê",
-        version_name_input_message:
-          "Ji bo vê guhertoya sepanê navek yekta binivîse.",
-        use_selldone_key: "Bişkojkên xwerû têne firotin Selldone",
-        use_last_key: "Mifteya Saved",
-        use_new_key: "Mifteya nû",
-        appearance: "Xuyabûnî",
-        app_name_input: "Navê app",
-        app_name_input_message: "Ev ê navê sereke yê sepana we be.",
-        app_title_input: "sernavê app",
-        app_title_input_message: "Ev sernav li serê sepanê xuya dike.",
-        app_title_input_placeholder: "Sernavek binivîse",
-        app_icon_input: "App Icon",
-        app_icon_input_placeholder: "Pelê zip a îkonên sepanê hilbijêrin.",
-        generate_icon_pack_action: "Pakêta îkonê ava bikin",
-        splash_design: "Logoya Screen hêman",
-        splash_logo_input: "Logoya Screen Splash",
-        splash_logo_input_placeholder: "Ji bo Splash Screen wêneyek hilbijêrin.",
-        splash_title_input: "Sernavê Screen Splash",
-        splash_title_input_placeholder: "Sernavek ji bo Splash Screen binivîse",
-        splash_title_input_message:
-          "Ev sernav dê di mezinahiya tîpên mezin de were xuyang kirin.",
-        splash_message_input: "Peyama Splash Screen",
-        splash_message_input_placeholder: "Peyam...",
-        splash_message_input_message:
-          "Ev peyam dê li jêr wekî piçûkek were xuyang kirin.",
-
-        dark_theme: "Mijara tarî",
-        light_theme: "mijara ronahî",
-        build: "Avakirin",
-        building_info:
-          "Avakirina serîlêdanek li ser serverek ewr ji 10 çirkeyan heya çend hûrdeman digire. Ji kerema xwe sebir bikin. Dema ku serîlêdan amade bû zencîra pelê dakêşanê dê li vir xuya bibe.",
-        update_mode_action: "Nûvekirin",
-        build_mode_action: "Sepanê ava bikin",
-        notifications: {
-          icon_pack_not_valid_error: "Dosya ne rast e.",
-          start_building_title: "Avahî ...",
-          start_building_message:
-            "Daxwaza avakirina serîlêdana Android-ê hatî şandin.",
-          build_success_title: "Pîrozbahî",
-          build_success:
-            "Serlêdana Android-ya we amade ye, û hûn dikarin wê nuha dakêşin.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Hejmara herî zêde ya kategoriyan binivîse. Set sifir bê sînor.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Piştgiriya popupê çalak bike",
-    popup_message:
-      "Bi çalakkirina vê vebijarkê, mifteya piştgirîyê dê li binê rastê dikana we were dîtin.",
   },
 
   /** @see BPagePopup **/

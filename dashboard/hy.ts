@@ -1475,88 +1475,6 @@ export default {
           "Այս ստեղները օգտագործվում են ձեր սերվերի կողմից Access Token ստեղծելու համար: Նկատի ունեցեք, որ բանալիները գաղտնի են և միայն սերվերի վրա այնպես, որ տեսանելի չեն ուրիշների համար:",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Վեբ հավելված",
-        sub_title: "Դիտեք ձեր խանութի վեբ հավելվածն այստեղ",
-        message:
-          "Նշում. iOS հավելվածում կարող եք խմբագրել ձեր կայքի ողջույնի էջը iPhone-ի և iPad-ի վրա",
-        ios_app: "iOS հավելված",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS հավելված",
-        sub_title: "Շուտով դուք կկարողանաք ստեղծել iOS հավելված ձեր խանութի համար:",
-        message:
-          "Ֆայլի առավելագույն չափը՝ 512 ԿԲ, կարող եք վերբեռնել մինչև 1 ՄԲ չափի ֆայլեր, պայմանով, որ մեր սեղմման համակարգը ի վիճակի է նվազեցնել չափը մինչև 512 ԿԲ: Վերբեռնված պատկերի չափը խելամտորեն կփոխվի:",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android հավելված",
-        sub_title: "Ստեղծեք ձեր սեփական Android հավելվածը",
-        message:
-          "Լրացրեք այս ձևը և սեղմեք build ստեղնը: Այլ բանի կարիք չի լինի։ Ձեր հավելվածի կառուցման և ստորագրման գործընթացի բոլոր քայլերն իրականացվում են ամպային սերվերների վրա: Վերջնական հավելվածը կվերբեռնվի բոլոր AppStore-ներում:",
-        server_un_available:
-          "Փորձնականորեն, հավելվածի սերվերն այս պահին միացված չէ:",
-        app_building_progress: "Ձեր հավելվածը ստեղծվում է:",
-        app_build_success: "Ձեր հավելվածը պատրաստ է:",
-        download_app_action: "Ստացեք հավելվածը",
-        firmware_version: "Որոնվածը տարբերակ",
-        main_info: "Դիմումի փաթեթ",
-        package_name_input_message: "Համոզվեք, որ փաթեթի անունը եզակի է:",
-        package_name_input_alert:
-          "Եթե փոխեք այս անունը, դուք այլևս չեք կարողանա թարմացնել ձեր նախորդ հավելվածները AppStore-ում և տեղադրել նորը: Նկատի ունեցեք, որ ավելի հին տարբերակների հավելվածի օգտատերերը նույնպես չեն կարողանա մուտք գործել իրենց հաշիվներ:",
-        version_input: "Տարբերակ",
-        version_input_message:
-          "Այս թիվը միշտ պետք է մեծ լինի իր նախկին արժեքից:",
-        version_name_input: "տարբերակի անվանումը",
-        version_name_input_message:
-          "Մուտքագրեք եզակի անուն հավելվածի այս տարբերակի համար:",
-        use_selldone_key: "Selldone — Վաճառվում են լռելյայն բանալիներ",
-        use_last_key: "Պահված բանալին",
-        use_new_key: "Նոր բանալի",
-        appearance: "Արտաքին տեսք",
-        app_name_input: "Հավելվածի անունը",
-        app_name_input_message: "Սա կլինի ձեր հավելվածի հիմնական անունը:",
-        app_title_input: "հավելվածի վերնագիր",
-        app_title_input_message: "Այս վերնագիրը հայտնվում է հավելվածի վերևում:",
-        app_title_input_placeholder: "Մուտքագրեք վերնագիր",
-        app_icon_input: "Հավելվածի պատկերակ",
-        app_icon_input_placeholder: "Ընտրեք հավելվածի պատկերակների zip ֆայլը:",
-        generate_icon_pack_action: "Կառուցեք պատկերակների փաթեթ",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Ընտրեք պատկեր Splash Screen-ի համար:",
-        splash_title_input: "Splash Screen Title",
-        splash_title_input_placeholder: "Մուտքագրեք վերնագիր Splash Screen-ի համար",
-        splash_title_input_message:
-          "Այս վերնագիրը կցուցադրվի մեծ տառաչափով:",
-        splash_message_input: "Splash Screen հաղորդագրություն",
-        splash_message_input_placeholder: "Հաղորդագրություն...",
-        splash_message_input_message:
-          "Այս հաղորդագրությունը կցուցադրվի ստորև ներկայացված մանրապատկերի տեսքով:",
-
-        dark_theme: "Մութ թեմա",
-        light_theme: "թեթև թեմա",
-        build: "Կառուցել",
-        building_info:
-          "Ամպային սերվերի վրա հավելված կառուցելը տևում է 10 վայրկյանից մինչև մի քանի րոպե: Խնդրում ենք լինել համբերատար. Ներբեռնման ֆայլի հղումը կհայտնվի այստեղ, երբ հավելվածը պատրաստ լինի:",
-        update_mode_action: "Թարմացնել",
-        build_mode_action: "Կառուցեք հավելված",
-        notifications: {
-          icon_pack_not_valid_error: "Ֆայլը ճիշտ չէ:",
-          start_building_title: "Շինություն ...",
-          start_building_message:
-            "Անդրոիդ հավելված ստեղծելու հայտ է ներկայացվել։",
-          build_success_title: "Շնորհավորում եմ",
-          build_success:
-            "Ձեր Android հավելվածը պատրաստ է, և դուք կարող եք ներբեռնել այն հիմա:",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Մուտքագրեք կատեգորիաների առավելագույն քանակը: Սահմանեք զրո առանց սահմանափակումների:",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Միացնել ելնող պատուհանների աջակցությունը",
-    popup_message:
-      "Ակտիվացնելով այս տարբերակը՝ աջակցության բանալին կհայտնվի ձեր խանութի ներքևի աջ մասում:",
   },
 
   /** @see BPagePopup **/

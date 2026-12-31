@@ -61,22 +61,41 @@ export default {
     community: "맞춤형 커뮤니티",
     pos: "온라인 POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "코드 없이 여는 온라인 스토어",
+      automation: "코드 없는 업무 자동화",
+      ai: "채팅으로 스토어 운영",
+      app_builder: "AI로 만드는 나만의 앱",
+      seo: "Google에서 찾기 쉬운 스토어",
+      marketing: "이메일, 혜택, 제휴 마케팅",
+      report: "한눈에 보는 매출 리포트",
+      domain: "Google Cloud에서 호스팅",
+      accounting: "국내 및 해외 결제",
+      logistics: "재고, 택배사, 배송 관리",
+      page_builder: "보면서 바로 페이지 디자인",
+      incentives: "고객이 다시 찾는 리워드",
+      orders: "결제부터 문 앞 배송까지",
+      staff: "프로필, 역할, 권한",
+      community: "브랜드를 위한 소셜 공간",
+      pos: "매장과 온라인에서 판매",
+    },
+
     group_build: {
       header: "구축",
-      subheader: "성공 스토리를 만들 수 있도록 당신을 중심으로 시스템을 구축합니다.",
+      subheader: "디자인부터 호스팅까지, 내 스토어.",
     },
     group_manage: {
       header: "관리",
-      subheader: "비즈니스 관리가 그 어느 때보다 즐거워집니다.",
+      subheader: "돈, 팀, 재고를 가지런히.",
     },
     group_sell: {
       header: "판매",
-      subheader: "항상 판매를 성사시키고, 수익을 올리며, 그 과정을 즐기세요.",
+      subheader: "첫 주문에서 단골 고객까지.",
     },
     group_grow: {
       header: "성장",
-      subheader:
-        "엔터프라이즈급 기능과 도구가 손안에 있으며, 한계는 하늘뿐입니다.",
+      subheader: "적은 노력으로 더 많은 고객에게.",
     },
   },
 };

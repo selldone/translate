@@ -1475,88 +1475,6 @@ export default {
           "Awọn bọtini wọnyi ni a lo lati ṣẹda Tokini Wiwọle nipasẹ olupin rẹ. Ṣe akiyesi pe awọn bọtini jẹ aṣiri ati pe lori olupin nikan ni ọna ti ko han si awọn miiran.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Ohun elo wẹẹbu",
-        sub_title: "Wo ohun elo wẹẹbu itaja rẹ Nibi",
-        message:
-          "Akiyesi: O le ṣatunkọ oju-iwe itẹwọgba oju opo wẹẹbu rẹ lori iPhone ati iPad rẹ ninu ohun elo iOS",
-        ios_app: "iOS áƥƥ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS áƥƥ",
-        sub_title: "Iwọ yoo ni anfani laipẹ lati kọ ohun elo iOS kan fun ile itaja rẹ.",
-        message:
-          "Iwọn faili ti o pọju: 512 KB, o le gbe awọn faili soke si 1MB ni iwọn, ti o ba jẹ pe eto funmorawon wa ni anfani lati dinku iwọn si 512KB. Aworan ti a ti gbejade yoo jẹ iwọn ti oye.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Ohun elo Android",
-        sub_title: "Kọ ara rẹ Android app",
-        message:
-          "Fọwọsi fọọmu yii ki o tẹ bọtini Kọ. Ko si iwulo fun ohunkohun miiran. Gbogbo awọn igbesẹ ti ilana Kọ ati Ami app rẹ ni a ṣe lori awọn olupin awọsanma. Ohun elo ikẹhin yoo gbe si gbogbo AppStores.",
-        server_un_available:
-          "Ni idanwo, olupin ohun elo ko ni asopọ ni akoko yii.",
-        app_building_progress: "Ohun elo rẹ ti wa ni kikọ.",
-        app_build_success: "Ohun elo rẹ ti šetan.",
-        download_app_action: "Gba app naa",
-        firmware_version: "Ẹya famuwia",
-        main_info: "Package elo",
-        package_name_input_message: "Rii daju pe orukọ package jẹ alailẹgbẹ.",
-        package_name_input_alert:
-          "Ti o ba yi orukọ yii pada, iwọ kii yoo ni anfani lati ṣe imudojuiwọn awọn ohun elo iṣaaju rẹ ni AppStore ki o fi ọkan tuntun sii. Ṣe akiyesi pe awọn olumulo app ẹya agbalagba yoo tun ko ni anfani lati wọle si awọn akọọlẹ wọn.",
-        version_input: "Ẹya",
-        version_input_message:
-          "Nọmba yii gbọdọ nigbagbogbo tobi ju iye ti tẹlẹ lọ.",
-        version_name_input: "version orukọ",
-        version_name_input_message:
-          "Tẹ orukọ alailẹgbẹ sii fun ẹya app yii.",
-        use_selldone_key: "Selldone Aiyipada ķéýş",
-        use_last_key: "Bọtini ti a fipamọ",
-        use_new_key: "Bọtini tuntun",
-        appearance: "Ifarahan",
-        app_name_input: "Orukọ app",
-        app_name_input_message: "Eyi yoo jẹ orukọ akọkọ ti app rẹ.",
-        app_title_input: "app akọle",
-        app_title_input_message: "Akọle yii han ni oke app naa.",
-        app_title_input_placeholder: "Tẹ akọle sii",
-        app_icon_input: "Aami App",
-        app_icon_input_placeholder: "Yan faili zip ti awọn aami app.",
-        generate_icon_pack_action: "Kọ Aami Pack",
-        splash_design: "Asesejade iboju Desgin",
-        splash_logo_input: "Asesejade iboju Logo",
-        splash_logo_input_placeholder: "Yan aworan kan fun Iboju Asesejade.",
-        splash_title_input: "Asesejade iboju Title",
-        splash_title_input_placeholder: "Tẹ akọle sii fun Iboju Asesejade",
-        splash_title_input_message:
-          "Akọle yii yoo ṣe afihan ni iwọn fonti nla.",
-        splash_message_input: "Asesejade iboju Ifiranṣẹ",
-        splash_message_input_placeholder: "Ifiranṣẹ...",
-        splash_message_input_message:
-          "Ifiranṣẹ yii yoo ṣe afihan bi eekanna atanpako ni isalẹ.",
-
-        dark_theme: "Akori dudu",
-        light_theme: "imọlẹ akori",
-        build: "Kọ",
-        building_info:
-          "Ṣiṣe ohun elo kan lori olupin awọsanma gba iṣẹju-aaya 10 si awọn iṣẹju pupọ. Jọwọ ṣe suuru. Ọna asopọ faili igbasilẹ yoo han nibi ni kete ti ohun elo ba ti ṣetan.",
-        update_mode_action: "Imudojuiwọn",
-        build_mode_action: "Kọ app",
-        notifications: {
-          icon_pack_not_valid_error: "Faili ko pe.",
-          start_building_title: "Ile ...",
-          start_building_message:
-            "Ibere fun kikọ ohun elo Android silẹ.",
-          build_success_title: "Oriire",
-          build_success:
-            "Ohun elo Android rẹ ti ṣetan, ati pe o le ṣe igbasilẹ ni bayi.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Tẹ nọmba ti o pọju ti awọn ẹka sii. Ṣeto odo fun ko si iye to.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Mu atilẹyin agbejade ṣiṣẹ",
-    popup_message:
-      "Nipa ṣiṣiṣẹ aṣayan yii ṣiṣẹ, bọtini atilẹyin yoo rii ni apa ọtun ti ile itaja rẹ.",
   },
 
   /** @see BPagePopup **/

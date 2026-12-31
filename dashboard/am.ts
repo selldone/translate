@@ -1475,88 +1475,6 @@ export default {
           "እነዚህ ቁልፎች በአገልጋይዎ የመዳረሻ ቶከን ለመፍጠር ያገለግላሉ። ቁልፎቹ ሚስጥራዊ መሆናቸውን እና ለሌሎች በማይታይ መልኩ በአገልጋዩ ላይ ብቻ መሆኑን ልብ ይበሉ።",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "የድር መተግበሪያ",
-        sub_title: "የሱቅ ድር መተግበሪያዎን እዚህ ይመልከቱ",
-        message:
-          "ማሳሰቢያ፡ በiOS መተግበሪያ ውስጥ የእርስዎን የድረ-ገጽ አቀባበል ገጽ በእርስዎ አይፎን እና አይፓድ ላይ ማስተካከል ይችላሉ።",
-        ios_app: "የ iOS መተግበሪያ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "የ iOS መተግበሪያ",
-        sub_title: "በቅርቡ ለመደብርዎ የiOS መተግበሪያ መገንባት ይችላሉ።",
-        message:
-          "ከፍተኛው የፋይል መጠን፡ 512 ኪባ፣የእኛ መጭመቂያ ስርዓታችን መጠኑን ወደ 512KB መቀነስ እስከቻለ ድረስ እስከ 1MB የሚደርሱ ፋይሎችን መስቀል ትችላለህ። የተሰቀለው ምስል በጥበብ ይቀየራል።",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "አንድሮይድ መተግበሪያ",
-        sub_title: "የራስዎን አንድሮይድ መተግበሪያ ይገንቡ",
-        message:
-          "ይህንን ቅጽ ይሙሉ እና የግንባታ ቁልፉን ይጫኑ። ሌላ ምንም ነገር አያስፈልግም. ሁሉም የመተግበሪያዎ ግንባታ እና መፈረም ሂደት የሚከናወነው በደመና አገልጋዮች ላይ ነው። የመጨረሻው መተግበሪያ ወደ ሁሉም AppStores ይሰቀላል።",
-        server_un_available:
-          "በሙከራ፣ የመተግበሪያው አገልጋይ በዚህ ጊዜ አልተገናኘም።",
-        app_building_progress: "የእርስዎ መተግበሪያ እየተገነባ ነው።",
-        app_build_success: "መተግበሪያዎ ዝግጁ ነው።",
-        download_app_action: "መተግበሪያውን ያግኙ",
-        firmware_version: "የጽኑ ትዕዛዝ ስሪት",
-        main_info: "የመተግበሪያ ጥቅል",
-        package_name_input_message: "የጥቅል ስም ልዩ መሆኑን ያረጋግጡ።",
-        package_name_input_alert:
-          "ይህን ስም ከቀየሩ፣ ከዚህ በኋላ የቀደሙት መተግበሪያዎችዎን በAppStore ውስጥ ማዘመን እና አዲስ መጫን አይችሉም። የቆዩ ስሪቶች መተግበሪያ ተጠቃሚዎች እንዲሁ ወደ መለያቸው መግባት እንደማይችሉ ልብ ይበሉ።",
-        version_input: "ሥሪት",
-        version_input_message:
-          "ይህ ቁጥር ሁልጊዜ ከቀዳሚው ዋጋ የበለጠ መሆን አለበት።",
-        version_name_input: "የስሪት ስም",
-        version_name_input_message:
-          "ለዚህ የመተግበሪያው ስሪት ልዩ ስም ያስገቡ።",
-        use_selldone_key: "የተሸጡ ነባሪ ቁልፎች",
-        use_last_key: "የተቀመጠ ቁልፍ",
-        use_new_key: "አዲስ ቁልፍ",
-        appearance: "መልክ",
-        app_name_input: "የመተግበሪያ ስም",
-        app_name_input_message: "ይህ የመተግበሪያዎ ዋና ስም ይሆናል።",
-        app_title_input: "የመተግበሪያ ርዕስ",
-        app_title_input_message: "ይህ ርዕስ በመተግበሪያው አናት ላይ ይታያል።",
-        app_title_input_placeholder: "ርዕስ አስገባ",
-        app_icon_input: "የመተግበሪያ አዶ",
-        app_icon_input_placeholder: "የመተግበሪያ አዶዎችን ዚፕ ፋይል ይምረጡ።",
-        generate_icon_pack_action: "የግንባታ አዶ ጥቅል",
-        splash_design: "ስፕልአስህ ስክርእእን ድእስግኢን",
-        splash_logo_input: "ስፕላሽ ስክሪን አርማ",
-        splash_logo_input_placeholder: "ለስፕላሽ ስክሪን ምስል ይምረጡ።",
-        splash_title_input: "የስፕላሽ ስክሪን ርዕስ",
-        splash_title_input_placeholder: "ለ Splash Screen ርዕስ ያስገቡ",
-        splash_title_input_message:
-          "ይህ ርዕስ በትልቁ የቅርጸ-ቁምፊ መጠን ይታያል።",
-        splash_message_input: "የስፕላሽ ስክሪን መልእክት",
-        splash_message_input_placeholder: "መልእክት...",
-        splash_message_input_message:
-          "ይህ መልእክት ከታች እንደ ድንክዬ ይታያል።",
-
-        dark_theme: "ጨለማ ጭብጥ",
-        light_theme: "የብርሃን ጭብጥ",
-        build: "ይገንቡ",
-        building_info:
-          "መተግበሪያን በደመና አገልጋይ ላይ መገንባት ከ10 ሰከንድ እስከ ብዙ ደቂቃዎች ይወስዳል። እባካችሁ ታገሱ። የማውረጃ ፋይል አገናኙ አንዴ ማመልከቻው ዝግጁ ከሆነ እዚህ ይታያል።",
-        update_mode_action: "አዘምን",
-        build_mode_action: "መተግበሪያን ይገንቡ",
-        notifications: {
-          icon_pack_not_valid_error: "ፋይል ትክክል አይደለም።",
-          start_building_title: "ግንባታ...",
-          start_building_message:
-            "የአንድሮይድ መተግበሪያ ግንባታ ጥያቄ ገብቷል።",
-          build_success_title: "እንኳን ደስ አላችሁ",
-          build_success:
-            "አንድሮይድ መተግበሪያዎ ዝግጁ ነው፣ እና አሁን ማውረድ ይችላሉ።",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "ከፍተኛውን የምድቦች ብዛት አስገባ። ዜሮን ያለ ገደብ አዘጋጅ።",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ብቅ ባይ ድጋፍን አንቃ",
-    popup_message:
-      "ይህን አማራጭ በማግበር የድጋፍ ቁልፉ በሱቅዎ ታችኛው ክፍል በስተቀኝ በኩል ይታያል።",
   },
 
   /** @see BPagePopup **/

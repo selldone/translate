@@ -1475,88 +1475,6 @@ export default {
           "මෙම යතුරු ඔබගේ සේවාදායකය විසින් ප්‍රවේශ ටෝකනය සෑදීමට භාවිතා කරයි. යතුරු රහසිගත බවත් අන් අයට නොපෙනෙන ආකාරයෙන් සේවාදායකයේ පමණක් බවත් සලකන්න.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "වෙබ් යෙදුම",
-        sub_title: "ඔබේ ගබඩා වෙබ් යෙදුම මෙතැනින් බලන්න",
-        message:
-          "සටහන: ඔබට iOS යෙදුම තුළ ඔබගේ iPhone සහ iPad මත ඔබගේ වෙබ් අඩවිය පිළිගැනීමේ පිටුව සංස්කරණය කළ හැක",
-        ios_app: "iOS යෙදුම",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS යෙදුම",
-        sub_title: "ඔබට ඉක්මනින් ඔබේ ගබඩාව සඳහා iOS යෙදුමක් තැනීමට හැකි වනු ඇත.",
-        message:
-          "උපරිම ගොනු ප්‍රමාණය: 512 KB, අපගේ සම්පීඩන පද්ධතියට ප්‍රමාණය 512KB දක්වා අඩු කිරීමට හැකි නම්, ඔබට 1MB දක්වා ප්‍රමාණයේ ගොනු උඩුගත කළ හැක. උඩුගත කළ රූපය බුද්ධිමත් ලෙස ප්‍රතිප්‍රමාණ කරනු ලැබේ.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android යෙදුම",
-        sub_title: "ඔබේම Android යෙදුමක් සාදන්න",
-        message:
-          "මෙම පෝරමය පුරවා ගොඩනැගීමේ යතුර ඔබන්න. වෙන කිසිම දෙයක් අවශ්‍ය වෙන්නේ නැහැ. ඔබගේ යෙදුම ගොඩනැගීමේ සහ අත්සන් කිරීමේ ක්‍රියාවලියේ සියලුම පියවර ක්ලවුඩ් සර්වර් මත සිදු කෙරේ. අවසාන යෙදුම සියලුම AppStores වෙත උඩුගත කෙරේ.",
-        server_un_available:
-          "පර්යේෂණාත්මකව, මෙම අවස්ථාවේදී යෙදුම් සේවාදායකය සම්බන්ධ වී නොමැත.",
-        app_building_progress: "ඔබගේ යෙදුම ගොඩනගමින් පවතී.",
-        app_build_success: "ඔබගේ යෙදුම සූදානම්.",
-        download_app_action: "යෙදුම ලබා ගන්න",
-        firmware_version: "ස්ථිරාංග අනුවාදය",
-        main_info: "යෙදුම් පැකේජය",
-        package_name_input_message: "පැකේජයේ නම අද්විතීය බවට වග බලා ගන්න.",
-        package_name_input_alert:
-          "ඔබ මෙම නම වෙනස් කළහොත්, ඔබට තවදුරටත් AppStore හි ඔබගේ පෙර යෙදුම් යාවත්කාලීන කිරීමට සහ නව එකක් ස්ථාපනය කිරීමට නොහැකි වනු ඇත. පැරණි අනුවාද යෙදුම් භාවිතා කරන්නන්ට ඔවුන්ගේ ගිණුම් වෙත පුරනය වීමට නොහැකි වනු ඇති බව සලකන්න.",
-        version_input: "පිටපත",
-        version_input_message:
-          "මෙම අංකය සෑම විටම එහි පෙර අගයට වඩා වැඩි විය යුතුය.",
-        version_name_input: "අනුවාදයේ නම",
-        version_name_input_message:
-          "යෙදුමේ මෙම අනුවාදය සඳහා අද්විතීය නමක් ඇතුළත් කරන්න.",
-        use_selldone_key: "Selldone පෙරනිමි යතුරු විකුණා ඇත",
-        use_last_key: "සුරකින ලද යතුර",
-        use_new_key: "නව යතුර",
-        appearance: "පෙනුම",
-        app_name_input: "යෙදුමේ නම",
-        app_name_input_message: "මෙය ඔබගේ යෙදුමේ ප්‍රධාන නම වනු ඇත.",
-        app_title_input: "යෙදුම් මාතෘකාව",
-        app_title_input_message: "මෙම මාතෘකාව යෙදුමේ ඉහලින් දිස්වේ.",
-        app_title_input_placeholder: "මාතෘකාවක් ඇතුළත් කරන්න",
-        app_icon_input: "යෙදුම් නිරූපකය",
-        app_icon_input_placeholder: "යෙදුම් අයිකන වල zip ගොනුව තෝරන්න.",
-        generate_icon_pack_action: "අයිකන ඇසුරුම සාදන්න",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Splash Screen සඳහා රූපයක් තෝරන්න.",
-        splash_title_input: "Splash තිර මාතෘකාව",
-        splash_title_input_placeholder: "Splash Screen සඳහා මාතෘකාවක් ඇතුළත් කරන්න",
-        splash_title_input_message:
-          "මෙම මාතෘකාව විශාල අකුරු ප්‍රමාණයෙන් පෙන්වනු ඇත.",
-        splash_message_input: "Splash Screen Message",
-        splash_message_input_placeholder: "පණිවුඩය ...",
-        splash_message_input_message:
-          "මෙම පණිවිඩය සිඟිති රූපයක් ලෙස පහතින් පෙන්වනු ඇත.",
-
-        dark_theme: "අඳුරු තේමාව",
-        light_theme: "සැහැල්ලු තේමාව",
-        build: "ගොඩනඟන්න",
-        building_info:
-          "වලාකුළු සේවාදායකයක් මත යෙදුමක් ගොඩනැගීමට තත්පර 10 සිට මිනිත්තු කිහිපයක් ගතවේ. කරුණාකර ඉවසන්න. යෙදුම සූදානම් වූ පසු බාගත කිරීමේ ගොනු සබැඳිය මෙහි දිස්වනු ඇත.",
-        update_mode_action: "යාවත්කාලීන කරන්න",
-        build_mode_action: "යෙදුම සාදන්න",
-        notifications: {
-          icon_pack_not_valid_error: "ගොනුව නිවැරදි නොවේ.",
-          start_building_title: "ගොඩනැගිල්ල ...",
-          start_building_message:
-            "ඇන්ඩ්‍රොයිඩ් යෙදුම ගොඩනැගීම සඳහා ඉල්ලීම ඉදිරිපත් කරන ලදී.",
-          build_success_title: "සුභ පැතුම්",
-          build_success:
-            "ඔබගේ Android යෙදුම සූදානම්, ඔබට එය දැන් බාගත හැක.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "උපරිම කාණ්ඩ ගණන ඇතුළත් කරන්න. සීමාවක් නොමැතිව බිංදුව සකසන්න.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "උත්පතන සහය සබල කරන්න",
-    popup_message:
-      "මෙම විකල්පය සක්‍රිය කිරීමෙන්, ආධාරක යතුර ඔබේ වෙළඳසැලේ පහළ දකුණේ පෙනෙනු ඇත.",
   },
 
   /** @see BPagePopup **/

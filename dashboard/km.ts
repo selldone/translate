@@ -1473,88 +1473,6 @@ export default {
           "សោទាំងនេះត្រូវបានប្រើដើម្បីបង្កើត Access Token ដោយម៉ាស៊ីនមេរបស់អ្នក។ ចំណាំថាសោគឺសម្ងាត់ ហើយមានតែនៅលើម៉ាស៊ីនមេ តាមរបៀបដែលអ្នកដទៃមើលមិនឃើញ។",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "កម្មវិធីបណ្តាញ",
-        sub_title: "មើលកម្មវិធីគេហទំព័រហាងរបស់អ្នកនៅទីនេះ",
-        message:
-          "អ្នកអាចកែសម្រួលទំព័រស្វាគមន៍គេហទំព័ររបស់អ្នកនៅលើ iPhone និង iPad របស់អ្នកនៅក្នុងកម្មវិធី iOS ។",
-        ios_app: "កម្មវិធី iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "កម្មវិធី iOS",
-        sub_title: "ឆាប់ៗនេះអ្នកនឹងអាចបង្កើតកម្មវិធី iOS សម្រាប់ហាងរបស់អ្នក។",
-        message:
-          "ទំហំឯកសារអតិបរមា៖ 512 KB អ្នកអាចផ្ទុកឯកសារឡើងដល់ទំហំ 1MB បានផ្តល់ថាប្រព័ន្ធបង្ហាប់របស់យើងអាចកាត់បន្ថយទំហំដល់ 512KB ។ រូបភាពដែលបានបង្ហោះនឹងត្រូវផ្លាស់ប្តូរទំហំដោយឆ្លាតវៃ។",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "កម្មវិធី Android",
-        sub_title: "បង្កើតកម្មវិធី Android ផ្ទាល់ខ្លួនរបស់អ្នក។",
-        message:
-          "បំពេញទម្រង់នេះ ហើយចុចគ្រាប់ចុចស្ថាបនា។ វានឹងមិនត្រូវការអ្វីផ្សេងទៀតទេ។ ជំហានទាំងអស់នៃដំណើរការ Build និង Sign របស់កម្មវិធីរបស់អ្នកត្រូវបានអនុវត្តនៅលើ cloud servers ។ កម្មវិធីចុងក្រោយនឹងត្រូវបានអាប់ឡូតទៅកាន់ AppStores ទាំងអស់។",
-        server_un_available:
-          "តាមការពិសោធន៍ ម៉ាស៊ីនមេកម្មវិធីមិនត្រូវបានភ្ជាប់នៅពេលនេះទេ។",
-        app_building_progress: "កម្មវិធីរបស់អ្នកកំពុងត្រូវបានបង្កើតឡើង។",
-        app_build_success: "កម្មវិធីរបស់អ្នករួចរាល់ហើយ។",
-        download_app_action: "ទទួលបានកម្មវិធី",
-        firmware_version: "កំណែកម្មវិធីបង្កប់",
-        main_info: "កញ្ចប់កម្មវិធី",
-        package_name_input_message: "ត្រូវប្រាកដថាឈ្មោះកញ្ចប់មានតែមួយ។",
-        package_name_input_alert:
-          "ប្រសិនបើអ្នកប្តូរឈ្មោះនេះ អ្នកនឹងមិនអាចអាប់ដេតកម្មវិធីពីមុនរបស់អ្នកនៅក្នុង AppStore និងដំឡើងកម្មវិធីថ្មីបានទេ។ សូមចំណាំថា អ្នកប្រើប្រាស់កម្មវិធីកំណែចាស់ក៏នឹងមិនអាចចូលទៅគណនីរបស់ពួកគេបានដែរ។",
-        version_input: "កំណែ",
-        version_input_message:
-          "លេខនេះត្រូវតែធំជាងតម្លៃពីមុនរបស់វាជានិច្ច។",
-        version_name_input: "ឈ្មោះកំណែ",
-        version_name_input_message:
-          "បញ្ចូលឈ្មោះតែមួយគត់សម្រាប់កំណែនៃកម្មវិធីនេះ។",
-        use_selldone_key: "បានលក់កូនសោលំនាំដើម Selldone",
-        use_last_key: "កូនសោដែលបានរក្សាទុក",
-        use_new_key: "សោថ្មី។",
-        appearance: "រូបរាង",
-        app_name_input: "ឈ្មោះកម្មវិធី",
-        app_name_input_message: "វានឹងក្លាយជាឈ្មោះសំខាន់នៃកម្មវិធីរបស់អ្នក។",
-        app_title_input: "ចំណងជើងកម្មវិធី",
-        app_title_input_message: "ចំណងជើងនេះបង្ហាញនៅផ្នែកខាងលើនៃកម្មវិធី។",
-        app_title_input_placeholder: "បញ្ចូលចំណងជើង",
-        app_icon_input: "រូបតំណាងកម្មវិធី",
-        app_icon_input_placeholder: "ជ្រើសរើសឯកសារ zip នៃរូបតំណាងកម្មវិធី។",
-        generate_icon_pack_action: "បង្កើតកញ្ចប់រូបតំណាង",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "រូបសញ្ញា Splash Screen",
-        splash_logo_input_placeholder: "ជ្រើសរើសរូបភាពសម្រាប់អេក្រង់ Splash ។",
-        splash_title_input: "ចំណងជើងអេក្រង់ Splash",
-        splash_title_input_placeholder: "បញ្ចូលចំណងជើងសម្រាប់ Splash Screen",
-        splash_title_input_message:
-          "ចំណងជើងនេះនឹងត្រូវបានបង្ហាញក្នុងទំហំពុម្ពអក្សរធំ។",
-        splash_message_input: "Splash Screen សារ",
-        splash_message_input_placeholder: "សារ...",
-        splash_message_input_message:
-          "សារនេះនឹងត្រូវបានបង្ហាញជារូបភាពតូចខាងក្រោម។",
-
-        dark_theme: "ប្រធានបទងងឹត",
-        light_theme: "ប្រធានបទពន្លឺ",
-        build: "សាងសង់",
-        building_info:
-          "ការបង្កើតកម្មវិធីនៅលើ cloud server ចំណាយពេលពី 10 វិនាទីទៅច្រើននាទី។ សូមអត់ធ្មត់។ តំណឯកសារទាញយកនឹងបង្ហាញនៅទីនេះ នៅពេលដែលកម្មវិធីរួចរាល់។",
-        update_mode_action: "ធ្វើបច្ចុប្បន្នភាព",
-        build_mode_action: "បង្កើតកម្មវិធី",
-        notifications: {
-          icon_pack_not_valid_error: "ឯកសារមិនត្រឹមត្រូវទេ។",
-          start_building_title: "អគារ...",
-          start_building_message:
-            "សំណើសម្រាប់បង្កើតកម្មវិធី Android ត្រូវបានបញ្ជូន។",
-          build_success_title: "សូមអបអរសាទរ",
-          build_success:
-            "កម្មវិធី Android របស់អ្នករួចរាល់ហើយ អ្នកអាចទាញយកវាឥឡូវនេះ។",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "បញ្ចូលចំនួនអតិបរមានៃប្រភេទ។ កំណត់សូន្យដោយគ្មានដែនកំណត់។",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "បើកការគាំទ្រការលេចឡើង",
-    popup_message:
-      "តាមរយៈការបើកដំណើរការជម្រើសនេះ សោជំនួយនឹងឃើញនៅខាងក្រោមផ្នែកខាងស្តាំនៃហាងរបស់អ្នក។",
   },
 
   /** @see BPagePopup **/

@@ -485,6 +485,12 @@ export default {
       show_all: "Show the full list",
       show_less: "Show a shorter list",
     },
+    globe: {
+      label: "Globe of the countries that Selldone stores can sell in",
+      scale: "Online gateways:",
+      hint: "Drag to turn it, or click a country to open its page.",
+      gateways: "{count} online gateway | {count} online gateways",
+    },
     community_translate: {
       eyebrow: "Open-source translations",
       title: "Make Selldone sound",
@@ -2805,4 +2811,26 @@ export default {
     },
   },
 
+  // Sections of the official landing pages (custom-landingpages/sections)
+  official_sections: {
+    next: "Next",
+    previous: "Previous",
+    yes: "Yes",
+    no: "No",
+    open_3d: "Open the 3D model",
+    preview: {
+      name: "Store name",
+      color: "Colour",
+      custom_color: "Your own colour",
+      look: "Look",
+      calm: "Calm",
+      bold: "Bold",
+      night: "Night",
+      shop: "Shop",
+      new_in: "New in",
+      about: "About",
+      shop_now: "Shop now",
+      add: "Add {name} to the cart",
+    },
+  },
 };

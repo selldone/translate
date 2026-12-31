@@ -61,22 +61,41 @@ export default {
     community: "Jumuiya maalum",
     pos: "POS ya mtandaoni",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Duka lako mtandaoni bila msimbo",
+      automation: "Mitiririko ya kazi bila msimbo",
+      ai: "Endesha duka kwa mazungumzo",
+      app_builder: "Programu zako, zilizojengwa kwa AI",
+      seo: "Saidia Google kupata duka lako",
+      marketing: "Barua pepe, ofa na washirika",
+      report: "Ripoti za picha za mauzo yako",
+      domain: "Imepangishwa kwenye Google Cloud",
+      accounting: "Malipo ya ndani na ya kimataifa",
+      logistics: "Bidhaa, wasafirishaji na uwasilishaji",
+      page_builder: "Buni kurasa zako kwa kuona",
+      incentives: "Zawadi zinazorudisha wanunuzi",
+      orders: "Kutoka malipo hadi mlangoni",
+      staff: "Wasifu, majukumu na ruhusa",
+      community: "Nafasi ya kijamii ya chapa yako",
+      pos: "Uza dukani na mtandaoni",
+    },
+
     group_build: {
       header: "Jenga",
-      subheader: "Tunaunda mfumo karibu nawe ili kuunda hadithi yako ya mafanikio.",
+      subheader: "Duka lako, limebuniwa na kupangishwa.",
     },
     group_manage: {
       header: "Dhibiti",
-      subheader: "Kusimamia biashara yako kutafurahisha zaidi kuliko hapo awali.",
+      subheader: "Pesa, timu na bidhaa kwa mpangilio.",
     },
     group_sell: {
       header: "Uza",
-      subheader: "Funga mauzo kila wakati, pata pesa na ufurahie.",
+      subheader: "Kutoka agizo la kwanza hadi mteja mwaminifu.",
     },
     group_grow: {
       header: "Kukua",
-      subheader:
-        "Vipengele na zana za kiwango cha biashara ziko mikononi mwako; anga ndiyo kikomo chako.",
+      subheader: "Fikia watu wengi kwa kazi kidogo.",
     },
   },
 };

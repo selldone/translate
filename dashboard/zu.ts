@@ -1466,88 +1466,6 @@ export default {
           "Lezi zihluthulelo zisetshenziselwa ukwakha Ithokheni Yokufinyelela ngeseva yakho. Qaphela ukuthi okhiye bayimfihlo futhi bakuseva kuphela ngendlela engabonakali kwabanye.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "I-Web App",
-        sub_title: "Buka uhlelo lwakho lokusebenza lewebhu yesitolo lapha",
-        message:
-          "Qaphela: Ungahlela ikhasi lakho lokwamukela iwebhusayithi ku-iPhone ne-iPad yakho ohlelweni lokusebenza lwe-iOS",
-        ios_app: "Uhlelo lokusebenza lwe-iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Uhlelo lokusebenza lwe-iOS",
-        sub_title: "Maduze uzokwazi ukwakhela isitolo sakho uhlelo lokusebenza lwe-iOS.",
-        message:
-          "Umkhawulo kasayizi wefayela: 512 KB, ungalayisha amafayela afike ku-1MB ngosayizi, inqobo nje uma isistimu yethu yokuminyanisa ikwazi ukwehlisa usayizi ube ngu-512KB. Isithombe esilayishiwe sizoshintshwa ngobuhlakani.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Uhlelo lokusebenza lwe-Android",
-        sub_title: "Yakha uhlelo lwakho lokusebenza lwe-Android",
-        message:
-          "Gcwalisa leli fomu bese ucindezela inkinobho yokwakha. Ngeke kube nesidingo sanoma yini enye. Zonke izinyathelo zenqubo yohlelo lwakho lokusebenza Yakha futhi Usayine zenziwa eziphakelini zamafu. Uhlelo lokusebenza lokugcina luzolayishwa kuwo wonke ama-AppStores.",
-        server_un_available:
-          "Ngokokuhlola, iseva yohlelo lokusebenza ayixhunyiwe ngalesi sikhathi.",
-        app_building_progress: "Uhlelo lwakho lokusebenza luyakhiwa.",
-        app_build_success: "Uhlelo lwakho lokusebenza selulungile.",
-        download_app_action: "Thola uhlelo lokusebenza",
-        firmware_version: "Inguqulo ye-Firmware",
-        main_info: "Iphakheji Yohlelo Lokusebenza",
-        package_name_input_message: "Qiniseka ukuthi igama lephakheji lihlukile.",
-        package_name_input_alert:
-          "Uma ushintsha leli gama, ngeke usakwazi ukubuyekeza izinhlelo zakho zokusebenza zangaphambilini ku-AppStore futhi ufake entsha. Qaphela ukuthi izinguqulo ezindala abasebenzisi bohlelo lokusebenza ngeke bakwazi ukungena kuma-akhawunti abo.",
-        version_input: "Inguqulo",
-        version_input_message:
-          "Le nombolo kufanele njalo ibe nkulu kunenani layo langaphambilini.",
-        version_name_input: "igama lenguqulo",
-        version_name_input_message:
-          "Faka igama elihlukile lale nguqulo yohlelo lokusebenza.",
-        use_selldone_key: "Selldone Okuzenzakalelayo ķéýş",
-        use_last_key: "Ukhiye olondoloziwe",
-        use_new_key: "Ukhiye omusha",
-        appearance: "Ukubukeka",
-        app_name_input: "Igama lohlelo lokusebenza",
-        app_name_input_message: "Leli kuzoba igama eliyinhloko lohlelo lwakho lokusebenza.",
-        app_title_input: "isihloko sohlelo lokusebenza",
-        app_title_input_message: "Lesi sihloko sivela phezulu kohlelo lokusebenza.",
-        app_title_input_placeholder: "Faka isihloko",
-        app_icon_input: "Isithonjana sohlelo lokusebenza",
-        app_icon_input_placeholder: "Khetha ifayela le-zip lezithonjana zohlelo lokusebenza.",
-        generate_icon_pack_action: "Yakha I-Icon Pack",
-        splash_design: "I-Splash Screen Desgin",
-        splash_logo_input: "Ilogo yesikrini se-Splash",
-        splash_logo_input_placeholder: "Khetha isithombe se-Splash Screen.",
-        splash_title_input: "Isihloko sesikrini se-Splash",
-        splash_title_input_placeholder: "Faka isihloko se-Splash Screen",
-        splash_title_input_message:
-          "Lesi sihloko sizovezwa ngosayizi wefonti omkhulu.",
-        splash_message_input: "Umlayezo wesikrini se-Splash",
-        splash_message_input_placeholder: "Umlayezo...",
-        splash_message_input_message:
-          "Lo mlayezo uzovezwa njengesithonjana ngezansi.",
-
-        dark_theme: "Itimu emnyama",
-        light_theme: "indaba ephathwayo",
-        build: "Yakha",
-        building_info:
-          "Ukwakha uhlelo lokusebenza kuseva yefu kuthatha imizuzwana eyi-10 ukuya emaminithini ambalwa. Ngicela ubekezele. Isixhumanisi sefayela lokulanda sizovela lapha uma isicelo sesilungile.",
-        update_mode_action: "Buyekeza",
-        build_mode_action: "Yakha uhlelo lokusebenza",
-        notifications: {
-          icon_pack_not_valid_error: "Ifayela alilungile.",
-          start_building_title: "Isakhiwo ...",
-          start_building_message:
-            "Isicelo sokwakha isicelo se-Android sithunyelwe.",
-          build_success_title: "Siyakuhalalisela",
-          build_success:
-            "Uhlelo lwakho lokusebenza lwe-Android selulungile, futhi ungalulanda manje.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8699,13 +8617,6 @@ export default {
       categories_limit_msg:
         "Faka inombolo enkulu yezigaba. Setha uziro ngaphandle komkhawulo.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Nika amandla usekelo lwe-popup",
-    popup_message:
-      "Ngokuvula le nketho, ukhiye wokusekela uzobonwa ngezansi kwesokudla sesitolo sakho.",
   },
 
   /** @see BPagePopup **/

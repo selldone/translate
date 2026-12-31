@@ -61,22 +61,41 @@ export default {
     community: "Comunitat personalitzada",
     pos: "TPV en línia",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "La teva botiga en línia, sense codi",
+      automation: "Fluxos de treball sense codi",
+      ai: "Gestiona la botiga xatejant",
+      app_builder: "Les teves apps, creades amb IA",
+      seo: "Ajuda Google a trobar la botiga",
+      marketing: "Correu, ofertes i afiliats",
+      report: "Informes visuals de les vendes",
+      domain: "Allotjament a Google Cloud",
+      accounting: "Pagaments locals i globals",
+      logistics: "Estoc, transportistes i lliurament",
+      page_builder: "Dissenya les pàgines visualment",
+      incentives: "Recompenses que fan tornar clients",
+      orders: "Del pagament a la porta de casa",
+      staff: "Perfils, rols i permisos",
+      community: "Un espai social per a la teva marca",
+      pos: "Ven en persona i en línia",
+    },
+
     group_build: {
       header: "Crea",
-      subheader: "Construïm un sistema al teu voltant per crear la teva història d'èxit.",
+      subheader: "La teva botiga, dissenyada i allotjada.",
     },
     group_manage: {
       header: "Gestiona",
-      subheader: "Gestionar el teu negoci serà més agradable que mai.",
+      subheader: "Diners, persones i estoc en ordre.",
     },
     group_sell: {
       header: "Ven",
-      subheader: "Tanca vendes constantment, guanya diners i gaudeix-ne.",
+      subheader: "De la primera comanda al client fidel.",
     },
     group_grow: {
       header: "Creix",
-      subheader:
-        "Funcions i eines de nivell empresarial al teu abast; el cel serà el teu límit.",
+      subheader: "Arriba a més gent amb menys feina.",
     },
   },
 };

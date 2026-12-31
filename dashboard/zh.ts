@@ -1475,88 +1475,6 @@ export default {
           "这些密钥用于由您的服务器创建访问令牌。请注意，密钥是保密的，只能在服务器上以其他人不可见的方式使用。",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "网页应用",
-        sub_title: "这是您商店网页应用的预览",
-        message:
-          "您可以在 iPhone 和 iPad 上的 iOS 应用程序中编辑网站欢迎页面。",
-        ios_app: "iOS 应用程序",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS 应用程序",
-        sub_title: "您很快就可以为您的商店构建 iOS 应用程序。",
-        message:
-          "最大文件大小：512KB，您可以上传最大 1MB 的文件，前提是我们的压缩系统能够将文件大小压缩到 512KB。上传的图片将被智能调整大小。",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "安卓应用",
-        sub_title: "构建您自己的安卓应用",
-        message:
-          "填写此表格并按构建键。无需其他操作。应用的构建和签名过程全部在云服务器上完成。最终的应用将上传到所有应用商店。",
-        server_un_available:
-          "实验中，此时应用服务器未连接。",
-        app_building_progress: "您的应用正在创建中。",
-        app_build_success: "您的应用程序已准备就绪。",
-        download_app_action: "获取应用",
-        firmware_version: "固件版本",
-        main_info: "应用程序包",
-        package_name_input_message: "确保包名是唯一的。",
-        package_name_input_alert:
-          "如果您更改此名称，将无法更新之前在应用商店发布的应用，也无法安装新版本。请注意，旧版本的用户也无法登录账户。",
-        version_input: "版本号",
-        version_input_message:
-          "此数字必须始终大于之前的版本号。",
-        version_name_input: "版本名称",
-        version_name_input_message:
-          "输入此版本的应用程序的唯一名称。",
-        use_selldone_key: "Selldone 默认 项目",
-        use_last_key: "已保存的密钥",
-        use_new_key: "新密钥",
-        appearance: "外观",
-        app_name_input: "应用名称",
-        app_name_input_message: "这将是您的应用程序主名称。",
-        app_title_input: "应用标题",
-        app_title_input_message: "此标题将显示在应用程序的顶部。",
-        app_title_input_placeholder: "输入标题",
-        app_icon_input: "应用程序图标",
-        app_icon_input_placeholder: "选择应用程序图标的 zip 文件。",
-        generate_icon_pack_action: "生成图标包",
-        splash_design: "启动画面设计",
-        splash_logo_input: "启动画面标志",
-        splash_logo_input_placeholder: "选择启动画面的图片。",
-        splash_title_input: "启动画面标题",
-        splash_title_input_placeholder: "输入启动画面的标题",
-        splash_title_input_message:
-          "此标题将以大字体显示。",
-        splash_message_input: "启动画面信息",
-        splash_message_input_placeholder: "信息 ...",
-        splash_message_input_message:
-          "此消息将在下方显示为缩略图。",
-
-        dark_theme: "深色主题",
-        light_theme: "亮色主题",
-        build: "构建",
-        building_info:
-          "在云服务器上构建应用需要10秒到几分钟，请耐心等待。应用准备好后，下载链接将显示在这里。",
-        update_mode_action: "更新",
-        build_mode_action: "构建应用",
-        notifications: {
-          icon_pack_not_valid_error: "文件不正确。",
-          start_building_title: "构建中 ...",
-          start_building_message:
-            "已提交构建 Android 应用程序的请求。",
-          build_success_title: "恭喜",
-          build_success:
-            "您的 Android 应用程序已准备就绪，您可以立即下载。",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "输入分类的最大数量。设置为零则无限制。",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "启用弹出支持",
-    popup_message:
-      "启用此选项后，支持按钮将显示在您的店铺右下角。",
   },
 
   /** @see BPagePopup **/

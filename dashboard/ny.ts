@@ -1473,88 +1473,6 @@ export default {
           "Makiyi awa amagwiritsidwa ntchito kupanga chizindikiro cha mwayi ndi seva yanu. Dziwani kuti makiyi ndi achinsinsi komanso pa seva m'njira yosawoneka kwa ena.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "chinthu Pulogalamu",
-        sub_title: "Onani pulogalamu yanu yapaintaneti ya sitolo apa",
-        message:
-          "Dziwani izi: Mukhoza kusintha tsamba lanu olandiridwa tsamba pa iPhone ndi iPad wanu mu iOS app",
-        ios_app: "Pulogalamu ya iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Pulogalamu ya iOS",
-        sub_title: "Posachedwa mudzatha kupanga pulogalamu ya iOS ya sitolo yanu.",
-        message:
-          "Kukula kwakukulu kwa fayilo: 512 KB, mutha kukweza mafayilo mpaka 1MB kukula kwake, malinga ngati makina athu ophatikizira amatha kuchepetsa kukula kwake mpaka 512KB. Chithunzi chomwe chakwezedwa chidzasinthidwa mwanzeru.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Pulogalamu ya Android",
-        sub_title: "Pangani pulogalamu yanu ya Android",
-        message:
-          "Lembani fomu iyi ndikusindikiza batani la build. Sipadzafunikanso china chilichonse. Masitepe onse a pulogalamu yanu ya Kumanga ndi Kusayina amachitidwa pa maseva amtambo. Pulogalamu yomaliza idzakwezedwa ku AppStores zonse.",
-        server_un_available:
-          "Mwakuyesa, seva yogwiritsira ntchito sinalumikizidwe pakadali pano.",
-        app_building_progress: "Pulogalamu yanu ikupangidwa.",
-        app_build_success: "Pulogalamu yanu ndiyokonzeka.",
-        download_app_action: "Pezani pulogalamuyi",
-        firmware_version: "chinthu Baibulo",
-        main_info: "Phukusi la Ntchito",
-        package_name_input_message: "Onetsetsani kuti dzina la phukusili ndi lapadera.",
-        package_name_input_alert:
-          "Mukasintha dzinali, simungathenso kusintha mapulogalamu anu am'mbuyomu mu AppStore ndikuyika ina. Dziwani kuti ogwiritsa ntchito mapulogalamu akale sangathenso kulowa muakaunti yawo.",
-        version_input: "Baibulo",
-        version_input_message:
-          "Nambala iyi iyenera kukhala yayikulu nthawi zonse kuposa mtengo wake wakale.",
-        version_name_input: "dzina la mtundu",
-        version_name_input_message:
-          "Lowetsani dzina lapadera la mtundu wa pulogalamuyi.",
-        use_selldone_key: "Makiyi osasintha a Selldone",
-        use_last_key: "Kiyi yosungidwa",
-        use_new_key: "Kiyi yatsopano",
-        appearance: "Maonekedwe",
-        app_name_input: "Dzina la pulogalamu",
-        app_name_input_message: "Ili likhala dzina lalikulu la pulogalamu yanu.",
-        app_title_input: "mutu wa app",
-        app_title_input_message: "Mutuwu umapezeka pamwamba pa pulogalamuyi.",
-        app_title_input_placeholder: "Lowetsani mutu",
-        app_icon_input: "Chizindikiro cha App",
-        app_icon_input_placeholder: "Sankhani fayilo ya zip ya zithunzi za pulogalamu.",
-        generate_icon_pack_action: "Pangani Icon Pack",
-        splash_design: "Splash Screen Design",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Sankhani chithunzi cha Splash Screen.",
-        splash_title_input: "Mutu wa Splash Screen",
-        splash_title_input_placeholder: "Lowetsani mutu wa Splash Screen",
-        splash_title_input_message:
-          "Mutuwu udzawonetsedwa mu kukula kwa zilembo zazikulu.",
-        splash_message_input: "Splash Screen Message",
-        splash_message_input_placeholder: "Uthenga...",
-        splash_message_input_message:
-          "Uthenga uwu uwonetsedwa ngati chithunzi pansipa.",
-
-        dark_theme: "Mutu wakuda",
-        light_theme: "kuwala mutu",
-        build: "Mangani",
-        building_info:
-          "Kupanga pulogalamu pa seva yamtambo kumatenga masekondi 10 mpaka mphindi zingapo. Chonde pirirani. Ulalo wamafayilo otsitsa udzawonekera apa pulogalamuyo ikakonzeka.",
-        update_mode_action: "Kusintha",
-        build_mode_action: "Pangani pulogalamu",
-        notifications: {
-          icon_pack_not_valid_error: "Fayilo si yolondola.",
-          start_building_title: "Kumanga ...",
-          start_building_message:
-            "Pempho lomanga pulogalamu ya Android yatumizidwa.",
-          build_success_title: "Zabwino zonse",
-          build_success:
-            "Pulogalamu yanu ya Android yakonzeka, ndipo mutha kuyitsitsa tsopano.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Lowetsani kuchuluka kwa magulu. Khazikitsani ziro popanda malire.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Yambitsani chithandizo chowonekera",
-    popup_message:
-      "Mwa kuyambitsa njirayi, kiyi yothandizira iwoneka pansi kumanja kwa sitolo yanu.",
   },
 
   /** @see BPagePopup **/

@@ -61,22 +61,41 @@ export default {
     community: "Hapori ritenga",
     pos: "POS ipurangi",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Tō toa ki te ipurangi, kāore he waehere",
+      automation: "Rerenga mahi kore waehere",
+      ai: "Whakahaere toa mā te kōrero",
+      app_builder: "Āu ake taupānga, hanga ki te AI",
+      seo: "Āwhina i a Google kia kite i tō toa",
+      marketing: "Īmēra, whakahere me ngā hoa",
+      report: "Pūrongo ā-whakaahua mō ō hoko",
+      domain: "Kei runga i a Google Cloud",
+      accounting: "Utu ā-rohe, ā-ao hoki",
+      logistics: "Putunga, kaikawe me te tuku",
+      page_builder: "Hoahoa ā-kanohi i ō whārangi",
+      incentives: "Utu whakahoki mai i ngā kaihoko",
+      orders: "Mai i te utu ki te kuaha",
+      staff: "Kōtaha, tūranga me ngā whakaaetanga",
+      community: "He wāhi pāpori mō tō waitohu",
+      pos: "Hoko ā-tinana, ā-ipurangi hoki",
+    },
+
     group_build: {
       header: "Hanga",
-      subheader: "Ka hanga mātou i tētahi pūnaha huri noa i a koe hei waihanga i tō kōrero angitū.",
+      subheader: "Tō toa, kua hoahoatia, kua manaakitia.",
     },
     group_manage: {
       header: "Whakahaere",
-      subheader: "Ka pai ake te whakahaere i tō pakihi i ngā wā katoa.",
+      subheader: "Moni, tāngata me te putunga kua raupapa.",
     },
     group_sell: {
       header: "Hoko",
-      subheader: "Whakaotia ngā hoko i ngā wā katoa, whiwhi moni, ā, pārekareka ki te tukanga.",
+      subheader: "Mai i te ota tuatahi ki te kiritaki pūmau.",
     },
     group_grow: {
       header: "Whakatipu",
-      subheader:
-        "Kei ō ringaringa ngā āhuatanga me ngā taputapu taumata hinonga; ko te rangi tō rohe.",
+      subheader: "Kia tae ki te tini, he iti ake te mahi.",
     },
   },
 };

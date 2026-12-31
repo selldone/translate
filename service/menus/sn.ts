@@ -61,22 +61,41 @@ export default {
     community: "Nharaunda yakagadzirirwa",
     pos: "POS yepamhepo",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Chitoro chako paindaneti pasina kodhi",
+      automation: "Mafambiro ebasa pasina kodhi",
+      ai: "Tonga chitoro nekutaura muchati",
+      app_builder: "Maapp ako, akavakwa neAI",
+      seo: "Batsira Google kuwana chitoro",
+      marketing: "Email, zvipo nevabatsiri",
+      report: "Mishumo ine mifananidzo yekutengesa",
+      domain: "Inochengetwa paGoogle Cloud",
+      accounting: "Kubhadhara kwemuno nekunze",
+      logistics: "Sitoko, vatakuri nekuendesa",
+      page_builder: "Gadzira mapeji uchiona",
+      incentives: "Mibairo inodzosa vatengi",
+      orders: "Kubva pakubhadhara kusvika pamusuo",
+      staff: "Maprofile, mabasa nemvumo",
+      community: "Nzvimbo yekusangana yebrand yako",
+      pos: "Tengesa muchitoro nepaindaneti",
+    },
+
     group_build: {
       header: "Vaka",
-      subheader: "Tinovaka hurongwa hwakakupoteredza kuti ugadzire nyaya yako yekubudirira.",
+      subheader: "Chitoro chako, chakagadzirwa nekuchengetwa.",
     },
     group_manage: {
       header: "Tonga",
-      subheader: "Kutonga bhizinesi rako kuchava kunonakidza kupfuura kare.",
+      subheader: "Mari, chikwata nesitoko zvakarongeka.",
     },
     group_sell: {
       header: "Tengesa",
-      subheader: "Gara uchivhara zvibvumirano, ita mari uye unakirwe nazvo.",
+      subheader: "Kubva paodha yekutanga kusvika pamutengi akavimbika.",
     },
     group_grow: {
       header: "Kura",
-      subheader:
-        "Zvimiro nematurusi emabhizinesi makuru zviri muruoko rwako; denga richava muganhu wako.",
+      subheader: "Svika kuvanhu vakawanda nebasa shoma.",
     },
   },
 };

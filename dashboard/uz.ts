@@ -1474,88 +1474,6 @@ export default {
           "Ushbu kalitlar serveringiz tomonidan Access tokenini yaratish uchun ishlatiladi. E'tibor bering, kalitlar maxfiy va faqat serverda boshqalarga ko'rinmaydigan tarzda.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Veb ilova",
-        sub_title: "Doʻkon veb-ilovangizni shu yerda koʻring",
-        message:
-          "Eslatma: IOS ilovasida iPhone va iPad-da veb-saytingizning xush kelibsiz sahifasini tahrirlashingiz mumkin",
-        ios_app: "iOS ilovasi",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS ilovasi",
-        sub_title: "Tez orada doʻkoningiz uchun iOS ilovasini yaratishingiz mumkin boʻladi.",
-        message:
-          "Faylning maksimal hajmi: 512 KB, siqish tizimimiz hajmini 512 KBgacha qisqartirishi sharti bilan siz 1 MB gacha bo'lgan fayllarni yuklashingiz mumkin. Yuklangan rasm aqlli ravishda o'zgartiriladi.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android ilovasi",
-        sub_title: "O'zingizning Android ilovangizni yarating",
-        message:
-          "Ushbu shaklni to'ldiring va qurish tugmasini bosing. Boshqa hech narsa kerak bo'lmaydi. Ilovangizni yaratish va imzolash jarayonining barcha bosqichlari bulutli serverlarda amalga oshiriladi. Yakuniy ilova barcha AppStores-ga yuklanadi.",
-        server_un_available:
-          "Eksperimental tarzda, ilova serveri hozirda ulanmagan.",
-        app_building_progress: "Ilovangiz yaratilmoqda.",
-        app_build_success: "Ilovangiz tayyor.",
-        download_app_action: "Ilovani yuklab oling",
-        firmware_version: "Mikrodastur versiyasi",
-        main_info: "Ilova paketi",
-        package_name_input_message: "Paket nomi noyob ekanligiga ishonch hosil qiling.",
-        package_name_input_alert:
-          "Agar bu nomni oʻzgartirsangiz, AppStore’dagi avvalgi ilovalaringizni endi yangilay olmaysiz va yangisini oʻrnatolmaysiz. Ilovaning eski versiyalari foydalanuvchilari ham o'z hisoblariga kira olmasligini unutmang.",
-        version_input: "Versiya",
-        version_input_message:
-          "Bu raqam har doim oldingi qiymatidan katta bo'lishi kerak.",
-        version_name_input: "versiya nomi",
-        version_name_input_message:
-          "Ilovaning ushbu versiyasi uchun noyob nom kiriting.",
-        use_selldone_key: "Selldone standart kalitlari",
-        use_last_key: "Saqlangan kalit",
-        use_new_key: "Yangi kalit",
-        appearance: "Tashqi ko'rinish",
-        app_name_input: "Ilova nomi",
-        app_name_input_message: "Bu ilovangizning asosiy nomi bo'ladi.",
-        app_title_input: "ilova sarlavhasi",
-        app_title_input_message: "Ushbu sarlavha ilovaning yuqori qismida ko'rinadi.",
-        app_title_input_placeholder: "Sarlavha kiriting",
-        app_icon_input: "Ilova belgisi",
-        app_icon_input_placeholder: "Ilova piktogrammalarining zip faylini tanlang.",
-        generate_icon_pack_action: "Belgilar to'plamini yaratish",
-        splash_design: "Şƥľáşħ Şçřééñ Ďéşğíñ",
-        splash_logo_input: "Splash Screen logotipi",
-        splash_logo_input_placeholder: "Splash Screen uchun rasmni tanlang.",
-        splash_title_input: "Ekran sarlavhasi",
-        splash_title_input_placeholder: "Splash Screen uchun sarlavha kiriting",
-        splash_title_input_message:
-          "Ushbu sarlavha katta shrift o'lchamida ko'rsatiladi.",
-        splash_message_input: "Ekrandagi xabar",
-        splash_message_input_placeholder: "Xabar ...",
-        splash_message_input_message:
-          "Bu xabar quyida eskiz sifatida ko'rsatiladi.",
-
-        dark_theme: "Qorong'i mavzu",
-        light_theme: "engil mavzu",
-        build: "Qurmoq",
-        building_info:
-          "Bulut serverida ilova yaratish 10 soniyadan bir necha daqiqagacha davom etadi. Iltimos, sabr qiling. Ilova tayyor bo'lgach, yuklab olish fayli havolasi bu erda paydo bo'ladi.",
-        update_mode_action: "Yangilash",
-        build_mode_action: "Ilova yaratish",
-        notifications: {
-          icon_pack_not_valid_error: "Fayl noto'g'ri.",
-          start_building_title: "Bino ...",
-          start_building_message:
-            "Android ilovasini yaratish boʻyicha soʻrov yuborildi.",
-          build_success_title: "Tabriklaymiz",
-          build_success:
-            "Android ilovangiz tayyor va uni hozir yuklab olishingiz mumkin.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Kategoriyalarning maksimal sonini kiriting. Cheklovsiz nolni belgilang.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Qalqib chiquvchi oynani qo'llab-quvvatlashni yoqing",
-    popup_message:
-      "Ushbu parametrni faollashtirish orqali qo'llab-quvvatlash kaliti do'koningizning pastki o'ng tomonida ko'rinadi.",
   },
 
   /** @see BPagePopup **/

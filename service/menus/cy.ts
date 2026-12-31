@@ -61,22 +61,41 @@ export default {
     community: "Cymuned wedi'i haddasu",
     pos: "POS ar-lein",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Eich siop ar-lein, heb god",
+      automation: "Llifoedd gwaith heb god",
+      ai: "Rhedwch eich siop drwy sgwrsio",
+      app_builder: "Eich apiau eich hun, wedi’u creu ag AI",
+      seo: "Helpwch Google i ganfod eich siop",
+      marketing: "E-bost, cynigion a phartneriaid",
+      report: "Adroddiadau gweledol ar werthiant",
+      domain: "Wedi’i letya ar Google Cloud",
+      accounting: "Taliadau lleol a byd-eang",
+      logistics: "Stoc, cludwyr a danfon",
+      page_builder: "Dyluniwch eich tudalennau’n weledol",
+      incentives: "Gwobrau sy’n denu prynwyr yn ôl",
+      orders: "O’r taliad i garreg y drws",
+      staff: "Proffiliau, rolau a chaniatadau",
+      community: "Gofod cymdeithasol i’ch brand",
+      pos: "Gwerthwch wyneb yn wyneb ac ar-lein",
+    },
+
     group_build: {
       header: "Adeiladu",
-      subheader: "Rydym yn adeiladu system o'ch cwmpas i greu eich stori lwyddiant.",
+      subheader: "Eich siop, wedi’i dylunio a’i lletya.",
     },
     group_manage: {
       header: "Rheoli",
-      subheader: "Bydd rheoli eich busnes yn fwy pleserus nag erioed.",
+      subheader: "Arian, pobl a stoc mewn trefn.",
     },
     group_sell: {
       header: "Gwerthu",
-      subheader: "Caewch werthiannau’n barhaus, gwnewch arian a mwynhewch.",
+      subheader: "O’r archeb gyntaf i gwsmer ffyddlon.",
     },
     group_grow: {
       header: "Tyfu",
-      subheader:
-        "Mae nodweddion ac offer lefel menter wrth eich llaw; yr awyr fydd eich terfyn.",
+      subheader: "Cyrhaeddwch fwy o bobl gyda llai o waith.",
     },
   },
 };

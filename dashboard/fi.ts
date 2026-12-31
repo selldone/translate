@@ -1475,88 +1475,6 @@ export default {
           "Palvelimesi käyttää näitä avaimia käyttöoikeus Tokenin luomiseen. Huomaa, että avaimet ovat luottamuksellisia ja vain palvelimella tavalla, joka ei ole muiden nähtävissä.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Verkkosovellus",
-        sub_title: "Katso verkkokaupan verkkosovellus täältä",
-        message:
-          "Huomautus: Voit muokata verkkosivustosi tervetulosivua iPhonessa ja iPadissa iOS-sovelluksessa",
-        ios_app: "iOS-sovellus",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-sovellus",
-        sub_title: "Pian voit rakentaa iOS-sovelluksen kauppaasi.",
-        message:
-          "Tiedoston enimmäiskoko: 512 kt, voit lähettää enintään 1 megatavun kokoisia tiedostoja edellyttäen, että pakkausjärjestelmämme pystyy pienentämään koon 512 kt. Ladatun kuvan kokoa muutetaan älykkäästi.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android-sovellus",
-        sub_title: "Rakenna oma Android-sovellus",
-        message:
-          "Täytä tämä lomake ja paina koontipainiketta. Muuta ei tarvita. Kaikki sovelluksen koonti- ja allekirjoitusvaiheet tehdään pilvipalvelimilla. Lopullinen sovellus voidaan julkaista kaikissa AppStoreissa.",
-        server_un_available:
-          "Kokeellisesti sovelluspalvelin ei ole yhteydessä tällä hetkellä.",
-        app_building_progress: "Sovellustasi rakennetaan.",
-        app_build_success: "Sovelluksesi on valmis.",
-        download_app_action: "Hanki sovellus",
-        firmware_version: "Laiteversio",
-        main_info: "Sovelluspaketti",
-        package_name_input_message: "Varmista, että paketin nimi on yksilöllinen.",
-        package_name_input_alert:
-          "Jos muutat tätä nimeä, et voi enää päivittää aiempia sovelluksiasi AppStoressa ja sinun on asennettava uusi sovellus. Huomaa, että vanhempien sovellusversioiden käyttäjät eivät myöskään voi kirjautua tileilleen.",
-        version_input: "Versio",
-        version_input_message:
-          "Tämän luvun on aina oltava suurempi kuin sen edellinen arvo.",
-        version_name_input: "version nimi",
-        version_name_input_message:
-          "Anna tälle sovelluksen versiolle yksilöllinen nimi.",
-        use_selldone_key: "Myydyt oletusavaimet",
-        use_last_key: "Avain tallennettu",
-        use_new_key: "Uusi avain",
-        appearance: "Ulkomuoto",
-        app_name_input: "Sovelluksen nimi",
-        app_name_input_message: "Tämä on sovelluksesi päänimi.",
-        app_title_input: "sovelluksen otsikko",
-        app_title_input_message: "Tämä otsikko näkyy sovelluksen yläosassa.",
-        app_title_input_placeholder: "Kirjoita otsikko",
-        app_icon_input: "Sovelluskuvake",
-        app_icon_input_placeholder: "Valitse sovelluskuvakkeiden zip-tiedosto.",
-        generate_icon_pack_action: "Rakenna kuvakepaketti",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen -logo",
-        splash_logo_input_placeholder: "Valitse kuva aloitusnäytölle.",
-        splash_title_input: "Aloitusnäytön otsikko",
-        splash_title_input_placeholder: "Kirjoita aloitusnäytölle otsikko",
-        splash_title_input_message:
-          "Tämä otsikko näytetään suurella kirjasinkoolla.",
-        splash_message_input: "Aloitusnäytön viesti",
-        splash_message_input_placeholder: "Viesti...",
-        splash_message_input_message:
-          "Tämä viesti näytetään pikkukuvana alla.",
-
-        dark_theme: "Tumma teema",
-        light_theme: "kevyt teema",
-        build: "Rakentaa",
-        building_info:
-          "Sovelluksen rakentaminen pilvipalvelimelle kestää 10 sekunnista useisiin minuutteihin. Olkaa kärsivällisiä. Lataustiedoston linkki ilmestyy tänne, kun sovellus on valmis.",
-        update_mode_action: "Päivittää",
-        build_mode_action: "Rakenna sovellus",
-        notifications: {
-          icon_pack_not_valid_error: "Tiedosto ei ole oikea.",
-          start_building_title: "Rakennus...",
-          start_building_message:
-            "Android-sovelluksen rakentamispyyntö lähetetty.",
-          build_success_title: "Onnittelut",
-          build_success:
-            "Android-sovelluksesi on valmis, ja voit ladata sen nyt.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Anna luokkien enimmäismäärä. Aseta nolla ilman rajoitusta.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Ota ponnahdusikkunoiden tuki käyttöön",
-    popup_message:
-      "Kun aktivoit tämän vaihtoehdon, tukiavain näkyy myymäläsi oikeassa alakulmassa.",
   },
 
   /** @see BPagePopup **/

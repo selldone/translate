@@ -1473,88 +1473,6 @@ export default {
           "Ин калидҳо барои эҷод кардани Токен аз ҷониби сервери шумо истифода мешаванд. Дар хотир доред, ки калидҳо махфӣ мебошанд ва танҳо дар сервер ба тарзе, ки ба дигарон намоён нестанд.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Барномаи веб",
-        sub_title: "Барномаи веби мағозаи худро дар ин ҷо бубинед",
-        message:
-          "Эзоҳ: Шумо метавонед саҳифаи истиқболи вебсайти худро дар iPhone ва iPad дар барномаи iOS таҳрир кунед",
-        ios_app: "Барномаи iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Барномаи iOS",
-        sub_title: "Ба наздикӣ шумо метавонед барои мағозаи худ як барномаи iOS созед.",
-        message:
-          "Андозаи максималии файл: 512 КБ, шумо метавонед файлҳои андозаи то 1 МБ-ро бор кунед, ба шарте ки системаи фишурдани мо метавонад андозаи онро то 512 КБ кам кунад. Тасвири боршуда ба таври оқилона андозааш тағир дода мешавад.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Барномаи Android",
-        sub_title: "Барномаи Android-и худро созед",
-        message:
-          "Ин варақаро пур кунед ва калиди сохтмонро пахш кунед. Дигар чизе лозим нахоҳад буд. Ҳама қадамҳои раванди Сохтан ва имзои барномаи шумо дар серверҳои абрӣ иҷро карда мешаванд. Барномаи ниҳоӣ ба ҳама AppStores бор карда мешавад.",
-        server_un_available:
-          "Дар айни замон сервери барномавӣ ба таври таҷрибавӣ пайваст нашудааст.",
-        app_building_progress: "Барномаи шумо сохта шуда истодааст.",
-        app_build_success: "Барномаи шумо омода аст.",
-        download_app_action: "Барномаро гиред",
-        firmware_version: "Версияи нармафзор",
-        main_info: "Бастаи барнома",
-        package_name_input_message: "Боварӣ ҳосил кунед, ки номи баста ягона аст.",
-        package_name_input_alert:
-          "Агар шумо ин номро иваз кунед, шумо дигар наметавонед барномаҳои қаблии худро дар AppStore навсозӣ кунед ва барномаи навро насб кунед. Дар хотир доред, ки корбарони версияҳои кӯҳнаи барнома низ наметавонанд ба ҳисобҳои худ ворид шаванд.",
-        version_input: "Версия",
-        version_input_message:
-          "Ин рақам бояд ҳамеша аз арзиши қаблии худ зиёдтар бошад.",
-        version_name_input: "номи версия",
-        version_name_input_message:
-          "Барои ин версияи барнома номи беназир ворид кунед.",
-        use_selldone_key: "Selldone Калидҳои пешфарз унсур",
-        use_last_key: "Калиди захирашуда",
-        use_new_key: "Калиди нав",
-        appearance: "Намуди зоҳирӣ",
-        app_name_input: "Номи барнома",
-        app_name_input_message: "Ин номи асосии барномаи шумо хоҳад буд.",
-        app_title_input: "унвони барнома",
-        app_title_input_message: "Ин унвон дар болои барнома пайдо мешавад.",
-        app_title_input_placeholder: "Сарлавҳа ворид кунед",
-        app_icon_input: "Нишонаи барнома",
-        app_icon_input_placeholder: "Файли zip-и нишонаҳои барномаро интихоб кунед.",
-        generate_icon_pack_action: "Сохт Нишона унсур",
-        splash_design: "Тарҳрезии экрани лаппиш",
-        splash_logo_input: "Логотипи экран",
-        splash_logo_input_placeholder: "Тасвирро барои экрани лаппиш интихоб кунед.",
-        splash_title_input: "Сарлавҳаи экран",
-        splash_title_input_placeholder: "Барои Splash Screen сарлавҳа ворид кунед",
-        splash_title_input_message:
-          "Ин унвон бо андозаи ҳарфи калон намоиш дода мешавад.",
-        splash_message_input: "Паёми экрани лаппиш",
-        splash_message_input_placeholder: "Паём...",
-        splash_message_input_message:
-          "Ин паём ҳамчун эскиз дар зер нишон дода мешавад.",
-
-        dark_theme: "Мавзӯи торик",
-        light_theme: "мавзӯи сабук",
-        build: "Сохт",
-        building_info:
-          "Сохтани барнома дар сервери абрӣ аз 10 сония то чанд дақиқа вақтро мегирад. Лутфан сабр кунед. Истиноди файли зеркашӣ дар ин ҷо пас аз омода шудани барнома пайдо мешавад.",
-        update_mode_action: "Навсозӣ",
-        build_mode_action: "Сохтани барнома",
-        notifications: {
-          icon_pack_not_valid_error: "Файл дуруст нест.",
-          start_building_title: "Бино ...",
-          start_building_message:
-            "Дархост барои сохтани замимаи Android ирсол шуд.",
-          build_success_title: "Табрик мекунем",
-          build_success:
-            "Барномаи Android-и шумо омода аст ва шумо метавонед онро ҳозир зеркашӣ кунед.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Шумораи максималии категорияҳоро ворид кунед. Барои бидуни маҳдудият сифр муқаррар кунед.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Дастгирии поп-апро фаъол созед",
-    popup_message:
-      "Бо фаъол кардани ин хосият, калиди дастгирӣ дар тарафи рости поёни мағозаи шумо дида мешавад.",
   },
 
   /** @see BPagePopup **/

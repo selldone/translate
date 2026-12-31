@@ -61,22 +61,41 @@ export default {
     community: "Sechaba se ikhethileng",
     pos: "POS ea inthaneteng",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Lebenkele inthaneteng ntle le khoutu",
+      automation: "Mekhoa ea mosebetsi ntle le khoutu",
+      ai: "Tsamaisa lebenkele ka puisano",
+      app_builder: "Li-app tsa hao, li hahiloe ka AI",
+      seo: "Thusa Google ho fumana lebenkele",
+      marketing: "Imeile, litlhahiso le balekane",
+      report: "Litlaleho tse bonahalang tsa thekiso",
+      domain: "E behiloe ho Google Cloud",
+      accounting: "Litefo tsa lehae le tsa machaba",
+      logistics: "Setoko, baromelli le phepelo",
+      page_builder: "Rala maqephe a hao u ntse u bona",
+      incentives: "Meputso e khutlisang bareki",
+      orders: "Ho tloha tefong ho ea monyako",
+      staff: "Liprofaele, likarolo le litumello",
+      community: "Sebaka sa sechaba sa letšoao la hao",
+      pos: "Rekisa lebenkeleng le inthaneteng",
+    },
+
     group_build: {
       header: "Haha",
-      subheader: "Re haha tsamaiso e o potolohileng ho theha pale ea katleho ea hau.",
+      subheader: "Lebenkele la hao, le raliloe le ho behoa.",
     },
     group_manage: {
       header: "Laola",
-      subheader: "Ho tsamaisa khoebo ea hau ho tla ba monate ho feta leha e le neng pele.",
+      subheader: "Chelete, sehlopha le setoko ka taolo.",
     },
     group_sell: {
       header: "Rekisa",
-      subheader: "Kamehla koala litumellano, fumana chelete, mme o e natefeloe.",
+      subheader: "Ho tloha oteng ea pele ho moreki ea tšepahalang.",
     },
     group_grow: {
       header: "Hola",
-      subheader:
-        "Likarolo le lisebelisoa tsa maemo a khoebo li matsohong a hau; leholimo e tla ba moeli oa hau.",
+      subheader: "Fihlela batho ba bangata ka mosebetsi o fokolang.",
     },
   },
 };

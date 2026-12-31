@@ -61,22 +61,41 @@ export default {
     community: "Comunitate personalizată",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Magazinul tău online, fără cod",
+      automation: "Fluxuri de lucru fără cod",
+      ai: "Gestionezi magazinul prin chat",
+      app_builder: "Propriile aplicații, create cu AI",
+      seo: "Google îți găsește magazinul",
+      marketing: "E-mail, oferte și afiliați",
+      report: "Rapoarte vizuale despre vânzări",
+      domain: "Găzduit pe Google Cloud",
+      accounting: "Plăți locale și globale",
+      logistics: "Stoc, curieri și livrare",
+      page_builder: "Creează paginile vizual",
+      incentives: "Recompense pentru clienți fideli",
+      orders: "De la plată până la ușă",
+      staff: "Profiluri, roluri și permisiuni",
+      community: "Spațiu social pentru brandul tău",
+      pos: "Vinde în magazin și online",
+    },
+
     group_build: {
       header: "Construiește",
-      subheader: "Construim un sistem în jurul tău pentru a crea povestea ta de succes.",
+      subheader: "Magazinul tău, creat și găzduit.",
     },
     group_manage: {
       header: "Gestionează",
-      subheader: "Gestionarea afacerii tale va fi mai plăcută ca niciodată.",
+      subheader: "Bani, oameni și stoc în ordine.",
     },
     group_sell: {
       header: "Vinde",
-      subheader: "Închide vânzările constant, câștigă bani și bucură-te de proces.",
+      subheader: "De la prima comandă la client fidel.",
     },
     group_grow: {
       header: "Crește",
-      subheader:
-        "Funcții și instrumente de nivel corporativ sunt la îndemâna ta; cerul va fi limita ta.",
+      subheader: "Mai mulți oameni, mai puțină muncă.",
     },
   },
 };

@@ -61,22 +61,41 @@ export default {
     community: "Ýörite jemgyýet",
     pos: "Onlaýn POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Dükanyňyz kodsuz onlaýn",
+      automation: "Kodsuz iş akymlary",
+      ai: "Dükany çat bilen dolandyryň",
+      app_builder: "AI bilen öz programmalaryňyz",
+      seo: "Google dükanyňyzy tapsyn",
+      marketing: "E-poçta, teklipler, hyzmatdaşlar",
+      report: "Satuwyň görnüşli hasabatlary",
+      domain: "Google Cloud-da ýerleşýär",
+      accounting: "Ýerli we halkara tölegler",
+      logistics: "Ammar, daşaýjylar, eltip bermek",
+      page_builder: "Sahypalary görüp dizaýn ediň",
+      incentives: "Alyjyny yzyna getirýän sylaglar",
+      orders: "Tölegden gapyňyza çenli",
+      staff: "Profiller, wezipeler, rugsatlar",
+      community: "Brendiňiz üçin sosial giňişlik",
+      pos: "Dükanda we onlaýn satyň",
+    },
+
     group_build: {
       header: "Gur",
-      subheader: "Üstünlik hekaýaňyzy döretmek üçin töweregiňizde ulgam gurýarys.",
+      subheader: "Dükanyňyz: dizaýny we hostingi.",
     },
     group_manage: {
       header: "Dolandyr",
-      subheader: "Işiňizi dolandyrmak öňküsinden has lezzetli bolar.",
+      subheader: "Pul, topar we ammar tertipde.",
     },
     group_sell: {
       header: "Sat",
-      subheader: "Satuwlary hemişe tamamlaň, pul gazanyň we lezzet alyň.",
+      subheader: "Ilkinji sargytdan wepaly müşderä.",
     },
     group_grow: {
       header: "Ös",
-      subheader:
-        "Kärhana derejesindäki mümkinçilikler we gurallar eliňizde — mümkinçilikleriňiziň çägi bolmaz.",
+      subheader: "Az iş bilen köp adama ýetiň.",
     },
   },
 };

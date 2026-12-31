@@ -61,22 +61,41 @@ export default {
     community: "Cộng đồng tùy chỉnh",
     pos: "POS trực tuyến",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Cửa hàng online không cần mã",
+      automation: "Quy trình không cần mã",
+      ai: "Quản lý cửa hàng bằng chat",
+      app_builder: "Ứng dụng của bạn, tạo bằng AI",
+      seo: "Giúp Google tìm thấy cửa hàng",
+      marketing: "Email, ưu đãi và tiếp thị liên kết",
+      report: "Báo cáo trực quan về doanh số",
+      domain: "Lưu trữ trên Google Cloud",
+      accounting: "Thanh toán nội địa và quốc tế",
+      logistics: "Tồn kho, vận chuyển, giao hàng",
+      page_builder: "Thiết kế trang trực quan",
+      incentives: "Phần thưởng để khách quay lại",
+      orders: "Từ thanh toán đến tận cửa",
+      staff: "Hồ sơ, vai trò và quyền hạn",
+      community: "Cộng đồng cho thương hiệu",
+      pos: "Bán tại quầy và trực tuyến",
+    },
+
     group_build: {
       header: "Xây dựng",
-      subheader: "Chúng tôi xây dựng một hệ thống xoay quanh bạn để tạo nên câu chuyện thành công của bạn.",
+      subheader: "Cửa hàng của bạn, từ thiết kế đến lưu trữ.",
     },
     group_manage: {
       header: "Quản lý",
-      subheader: "Việc quản lý doanh nghiệp của bạn sẽ trở nên thú vị hơn bao giờ hết.",
+      subheader: "Tiền, đội ngũ và kho hàng gọn gàng.",
     },
     group_sell: {
       header: "Bán hàng",
-      subheader: "Luôn chốt đơn, kiếm tiền và tận hưởng điều đó.",
+      subheader: "Từ đơn đầu tiên đến khách trung thành.",
     },
     group_grow: {
       header: "Phát triển",
-      subheader:
-        "Tính năng và công cụ cấp doanh nghiệp luôn trong tay bạn; bầu trời là giới hạn của bạn.",
+      subheader: "Tiếp cận nhiều người hơn, ít việc hơn.",
     },
   },
 };

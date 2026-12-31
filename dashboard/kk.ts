@@ -1475,88 +1475,6 @@ export default {
           "Бұл кілттер сервер арқылы Access Token жасау үшін пайдаланылады. Кілттер құпия және басқаларға көрінбейтін түрде серверде ғана екенін ескеріңіз.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Веб қолданбасы",
-        sub_title: "Дүкен веб-бағдарламасын осы жерден қараңыз",
-        message:
-          "Ескертпе: iOS қолданбасында iPhone және iPad құрылғыларында веб-сайттың сәлемдесу бетін өңдеуге болады",
-        ios_app: "iOS қолданбасы",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS қолданбасы",
-        sub_title: "Жақында дүкеніңіз үшін iOS қолданбасын жасай аласыз.",
-        message:
-          "Файлдың максималды өлшемі: 512 КБ, сығу жүйеміз өлшемді 512 КБ дейін азайта алатын болса, өлшемі 1 МБ дейінгі файлдарды жүктеп салуға болады. Жүктеп салынған суреттің өлшемі ақылды түрде өзгертіледі.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android қолданбасы",
-        sub_title: "Өзіңіздің Android қолданбаңызды жасаңыз",
-        message:
-          "Осы пішінді толтырып, құрастыру пернесін басыңыз. Басқа ештеңенің қажеті болмайды. Қолданбаңызды құру және қол қою процесінің барлық қадамдары бұлттық серверлерде орындалады. Соңғы қолданба барлық AppStores дүкендеріне жүктеп салынады.",
-        server_un_available:
-          "Эксперименттік түрде қолданба сервері қазір қосылмаған.",
-        app_building_progress: "Қолданбаңыз құрастырылуда.",
-        app_build_success: "Қолданбаңыз дайын.",
-        download_app_action: "Қолданбаны алыңыз",
-        firmware_version: "Микробағдарлама нұсқасы",
-        main_info: "Қолданба пакеті",
-        package_name_input_message: "Бума атауы бірегей екеніне көз жеткізіңіз.",
-        package_name_input_alert:
-          "Бұл атауды өзгертсеңіз, енді AppStore дүкеніндегі бұрынғы қолданбаларды жаңартып, жаңасын орната алмайсыз. Қолданбаның ескі нұсқаларының пайдаланушылары да тіркелгілеріне кіре алмайтынын ескеріңіз.",
-        version_input: "Нұсқа",
-        version_input_message:
-          "Бұл сан әрқашан алдыңғы мәннен үлкен болуы керек.",
-        version_name_input: "нұсқа аты",
-        version_name_input_message:
-          "Қолданбаның осы нұсқасы үшін бірегей атау енгізіңіз.",
-        use_selldone_key: "Selldone — Сатылған әдепкі кілттер",
-        use_last_key: "Сақталған кілт",
-        use_new_key: "Жаңа кілт",
-        appearance: "Сыртқы түрі",
-        app_name_input: "Қолданба атауы",
-        app_name_input_message: "Бұл қолданбаңыздың негізгі атауы болады.",
-        app_title_input: "қолданба тақырыбы",
-        app_title_input_message: "Бұл тақырып қолданбаның жоғарғы жағында пайда болады.",
-        app_title_input_placeholder: "Тақырып енгізіңіз",
-        app_icon_input: "Қолданба белгішесі",
-        app_icon_input_placeholder: "Қолданба белгішелерінің zip файлын таңдаңыз.",
-        generate_icon_pack_action: "Белгіше бумасын құрастыру",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen логотипі",
-        splash_logo_input_placeholder: "Splash Screen үшін суретті таңдаңыз.",
-        splash_title_input: "Экранның атауы",
-        splash_title_input_placeholder: "Splash Screen үшін тақырып енгізіңіз",
-        splash_title_input_message:
-          "Бұл тақырып үлкен қаріп өлшемімен көрсетіледі.",
-        splash_message_input: "Экрандағы хабарлама",
-        splash_message_input_placeholder: "Хабар ...",
-        splash_message_input_message:
-          "Бұл хабар төменде нобай ретінде көрсетіледі.",
-
-        dark_theme: "Қараңғы тақырып",
-        light_theme: "жеңіл тақырып",
-        build: "Құру",
-        building_info:
-          "Бұлттық серверде қолданбаны құру 10 секундтан бірнеше минутқа дейін созылады. Сабырлы болыңыз. Қолданба дайын болғаннан кейін жүктеп алу файлының сілтемесі осы жерде пайда болады.",
-        update_mode_action: "Жаңарту",
-        build_mode_action: "Қолданбаны құрастыру",
-        notifications: {
-          icon_pack_not_valid_error: "Файл дұрыс емес.",
-          start_building_title: "Ғимарат...",
-          start_building_message:
-            "Android қолданбасын құруға сұраныс жіберілді.",
-          build_success_title: "Құттықтаймыз",
-          build_success:
-            "Android қолданбасы дайын, оны қазір жүктеп алуға болады.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Санаттардың максималды санын енгізіңіз. Шектеусіз нөлді орнатыңыз.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Қалқымалы терезені қолдауды қосыңыз",
-    popup_message:
-      "Бұл опцияны белсендіру арқылы қолдау кілті дүкеннің төменгі оң жағында көрінеді.",
   },
 
   /** @see BPagePopup **/

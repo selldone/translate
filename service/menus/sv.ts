@@ -61,22 +61,41 @@ export default {
     community: "Anpassad gemenskap",
     pos: "Internetbaserad POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Din butik på nätet, utan kod",
+      automation: "Arbetsflöden utan kod",
+      ai: "Sköt butiken via chatt",
+      app_builder: "Egna appar, byggda med AI",
+      seo: "Hjälp Google att hitta din butik",
+      marketing: "E-post, erbjudanden, affiliates",
+      report: "Visuella försäljningsrapporter",
+      domain: "Driftas på Google Cloud",
+      accounting: "Lokala och globala betalningar",
+      logistics: "Lager, fraktbolag och leverans",
+      page_builder: "Designa dina sidor visuellt",
+      incentives: "Belöningar för trogna kunder",
+      orders: "Från kassan till ytterdörren",
+      staff: "Profiler, roller och behörigheter",
+      community: "En social plats för varumärket",
+      pos: "Sälj i butik och på nätet",
+    },
+
     group_build: {
       header: "Bygg",
-      subheader: "Vi bygger ett system runt dig för att skapa din framgångssaga.",
+      subheader: "Din butik, designad och driftad.",
     },
     group_manage: {
       header: "Hantera",
-      subheader: "Det blir roligare än någonsin att hantera ditt företag.",
+      subheader: "Ordning på pengar, folk och lager.",
     },
     group_sell: {
       header: "Sälj",
-      subheader: "Avsluta affärer kontinuerligt, tjäna pengar och njut av det.",
+      subheader: "Från första order till trogen kund.",
     },
     group_grow: {
       header: "Väx",
-      subheader:
-        "Funktioner och verktyg i företagsklass finns i din hand; himlen är din gräns.",
+      subheader: "Nå fler människor med mindre arbete.",
     },
   },
 };

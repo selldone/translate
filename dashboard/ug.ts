@@ -1475,88 +1475,6 @@ export default {
           "تھېسې كېيس ارې ئىشلىتىلگەن تو قۇرۇش زىيارەت توكېن بي يوۇر سېرۋېر. دىققەت تھات تھې كېيس ارې كونفىدېنتىال اند ونلي ون تھې سېرۋېر ىن ا ۋاي تھات ىس نوت ۋىسىبلې تو وتھېرس. ",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ۋېب اپپ",
-        sub_title: "دۇكىنىڭىزدىكى تور دېتالىنى بۇ يەردىن كۆرۈڭ",
-        message:
-          "يوۇ كان ېدىت يوۇر تور بېكەت ۋېلكومې پاگې ون يوۇر iPhone اند iPad ىن تھې iOS اپپ.",
-        ios_app: "iOS اپپ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS اپپ",
-        sub_title: "يوۇ ۋىلل سوون بې ابلې تو قۇرۇش ان iOS اپپ فور يوۇر دۇكان.",
-        message:
-          "ئەڭ چوڭ ھۆججەت چوڭلۇقى: 512 KB ، پىرىسلاش سىستېمىمىزنىڭ چوڭ-كىچىكلىكىنى 512KB غا چۈشۈرەلەيدىغان شارائىتتا ، 1MB چوڭلۇقتىكى ھۆججەتلەرنى يۈكلىيەلەيسىز. يۈكلەنگەن رەسىم ئەقلىي ئىقتىدارلىق چوڭلۇقتا بولىدۇ.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android ئىلتىماس",
-        sub_title: "ئۆزىڭىزنىڭ ئاندىرويىد دېتالىنى ياساڭ",
-        message:
-          "فىلل وۇت تھىس فورم اند پرېسس تھې قۇرۇش كېي. تھېرې ۋىلل بې ياق نېېد فور انيتھىنگ ېلسې. ھەممىسى ستېپس وف يوۇر اپپ'س قۇرۇش اند سىگن پروكېسس ارې پېرفورمېد ون تھې كلوۇد سېرۋېرس. تھې فىنال اپپ ۋىلل بې ۇپلوادېد تو ھەممىسى اپپستورېس.",
-        server_un_available:
-          "سىناق تەرىقىسىدە ، پروگرامما مۇلازىمېتىرى بۇ ۋاقىتتا ئۇلانمىدى.",
-        app_building_progress: "ئەپىڭىز قۇرۇلۇۋاتىدۇ.",
-        app_build_success: "ئەپىڭىز تەييار.",
-        download_app_action: "ئەپكە ئېرىشىش",
-        firmware_version: "فىرمۋارې نەشرى",
-        main_info: "قوللىنىشچان پروگرامما بولىقى",
-        package_name_input_message: "بوغچا نامىنىڭ ئۆزگىچە ئىكەنلىكىنى جەزملەشتۈرۈڭ.",
-        package_name_input_alert:
-          "ىف يوۇ ئۆزگەرتىش تھىس ئىسمى, يوۇ ۋىلل ياق لونگېر بې ابلې تو يېڭىلاش يوۇر پرېۋىوۇس ئەپلەر ىن اپپستورې اند قاچىلاش ا يېڭى ونې. دىققەت تھات ولدېر ۋېرسىونس اپپ ئىشلەتكۈچى ۋىلل السو نوت بې ابلې تو لوگ ىن تو تھېىر ھېسابات. ",
-        version_input: "نەشرى",
-        version_input_message:
-          "بۇ سان چوقۇم ئىلگىرىكى قىممىتىدىن چوڭ بولۇشى كېرەك.",
-        version_name_input: "نەشرىنىڭ ئىسمى",
-        version_name_input_message:
-          "ئەپنىڭ بۇ نەشرىگە ئۆزگىچە ئىسىم كىرگۈزۈڭ.",
-        use_selldone_key: "Selldone سۈكۈتتىكى كېيس",
-        use_last_key: "ساقلانغان ئاچقۇچ",
-        use_new_key: "يېڭى ئاچقۇچ",
-        appearance: "كۆرۈنۈش",
-        app_name_input: "ئەپ ئىسمى",
-        app_name_input_message: "بۇ سىزنىڭ ئەپىڭىزنىڭ ئاساسلىق ئىسمى بولىدۇ.",
-        app_title_input: "ئەپنىڭ ئىسمى",
-        app_title_input_message: "بۇ ماۋزۇ ئەپنىڭ ئۈستىدە كۆرۈنىدۇ.",
-        app_title_input_placeholder: "ماۋزۇ كىرگۈزۈڭ",
-        app_icon_input: "ئەپ سىنبەلگىسى",
-        app_icon_input_placeholder: "سېلېكت تھې زىپ فىلې وف اپپ ىكونس.",
-        generate_icon_pack_action: "سىنبەلگە بولىقى ياساڭ",
-        splash_design: "ئېكراننى قوزغىتىش",
-        splash_logo_input: "ئېكران ئېكرانى",
-        splash_logo_input_placeholder: "سېلېكت ان سۈرەت فور تھې سپلاسھ سكرېېن.",
-        splash_title_input: "ئېكراننىڭ ئىسمى",
-        splash_title_input_placeholder: "ېنتېر ا تىتلې فور سپلاسھ سكرېېن",
-        splash_title_input_message:
-          "بۇ ماۋزۇ چوڭ خەت شەكلىدە كۆرسىتىلىدۇ.",
-        splash_message_input: "ئېكران ئۇچۇرى",
-        splash_message_input_placeholder: "ئۇچۇر ...",
-        splash_message_input_message:
-          "بۇ ئۇچۇر تۆۋەندىكى كىچىك كۆرۈنۈشتە كۆرسىتىلىدۇ.",
-
-        dark_theme: "قاراڭغۇ تېما",
-        light_theme: "يېنىك تېما",
-        build: "قۇرۇش",
-        building_info:
-          "بۇلۇت مۇلازىمېتىرىدا پروگرامما ياساشقا 10 سېكۇنتتىن بىر نەچچە مىنۇت ۋاقىت كېتىدۇ. سەۋر قىلىڭ. پروگرامما تەييارلانغاندىن كېيىن چۈشۈرۈش ھۆججىتى ئۇلىنىشى بۇ يەردە كۆرۈنىدۇ.",
-        update_mode_action: "يېڭىلاش",
-        build_mode_action: "ئەپ ياساش",
-        notifications: {
-          icon_pack_not_valid_error: "ھۆججەت توغرا ئەمەس.",
-          start_building_title: "بىنا ...",
-          start_building_message:
-            "يوللانغان ئاندىرويىد ئىلتىماسىنى قۇرۇش تەلىپى.",
-          build_success_title: "مۇبارەك بولسۇن",
-          build_success:
-            "ئاندىرويىد دېتالىڭىز تەييار ، ئۇنى ھازىر چۈشۈرەلەيسىز.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "ئەڭ كۆپ تۈرلەرنى كىرگۈزۈڭ. نۆلگە چەك قويماڭ.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "سەكرىمە قوللاشنى قوزغىتىڭ",
-    popup_message:
-      "بۇ تاللاشنى قوزغىتىش ئارقىلىق قوللاش كۇنۇپكىسى دۇكىنىڭىزنىڭ ئوڭ تەرىپىدە كۆرۈنىدۇ.",
   },
 
   /** @see BPagePopup **/

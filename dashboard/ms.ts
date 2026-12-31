@@ -1470,88 +1470,6 @@ export default {
           "Kekunci ini digunakan untuk mencipta Token Akses oleh pelayan anda. Ambil perhatian bahawa kunci adalah sulit dan hanya pada pelayan dengan cara yang tidak dapat dilihat oleh orang lain.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Apl Web",
-        sub_title: "Lihat apl web kedai anda di sini",
-        message:
-          "Nota: Anda boleh mengedit halaman alu-aluan tapak web anda pada iPhone dan iPad anda dalam apl iOS",
-        ios_app: "apl iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "apl iOS",
-        sub_title: "Anda akan dapat membina apl iOS untuk kedai anda tidak lama lagi.",
-        message:
-          "Saiz fail maksimum: 512 KB, anda boleh memuat naik fail sehingga saiz 1MB, dengan syarat sistem pemampatan kami dapat mengurangkan saiz kepada 512KB. Imej yang dimuat naik akan diubah saiznya dengan bijak.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikasi Android",
-        sub_title: "Bina apl Android anda sendiri",
-        message:
-          "Isi borang ini dan tekan kekunci bina. Tidak akan ada keperluan untuk apa-apa lagi. Semua langkah proses Bina dan Tandatangan apl anda dilakukan pada pelayan awan. Apl terakhir akan dimuat naik ke semua AppStore.",
-        server_un_available:
-          "Secara eksperimen, pelayan aplikasi tidak disambungkan pada masa ini.",
-        app_building_progress: "Apl anda sedang dibina.",
-        app_build_success: "Apl anda sudah sedia.",
-        download_app_action: "Dapatkan aplikasi",
-        firmware_version: "Versi Perisian Tegar",
-        main_info: "Pakej Permohonan",
-        package_name_input_message: "Pastikan nama pakej adalah unik.",
-        package_name_input_alert:
-          "Jika anda menukar nama ini, anda tidak lagi dapat mengemas kini apl anda yang terdahulu dalam AppStore dan memasang yang baharu. Ambil perhatian bahawa pengguna apl versi lama juga tidak akan dapat log masuk ke akaun mereka.",
-        version_input: "Versi",
-        version_input_message:
-          "Nombor ini mesti sentiasa lebih besar daripada nilai sebelumnya.",
-        version_name_input: "nama versi",
-        version_name_input_message:
-          "Masukkan nama unik untuk versi apl ini.",
-        use_selldone_key: "Kunci lalai Seldone",
-        use_last_key: "Kunci disimpan",
-        use_new_key: "Kunci baru",
-        appearance: "Penampilan",
-        app_name_input: "Nama apl",
-        app_name_input_message: "Ini akan menjadi nama utama apl anda.",
-        app_title_input: "tajuk aplikasi",
-        app_title_input_message: "Tajuk ini muncul di bahagian atas apl.",
-        app_title_input_placeholder: "Masukkan tajuk",
-        app_icon_input: "Ikon Apl",
-        app_icon_input_placeholder: "Pilih fail zip ikon apl.",
-        generate_icon_pack_action: "Bina Pek Ikon",
-        splash_design: "Skrin Percikan Desgin",
-        splash_logo_input: "Logo Skrin Percikan",
-        splash_logo_input_placeholder: "Pilih imej untuk Skrin Percikan.",
-        splash_title_input: "Tajuk Skrin Percikan",
-        splash_title_input_placeholder: "Masukkan tajuk untuk Skrin Percikan",
-        splash_title_input_message:
-          "Tajuk ini akan dipaparkan dalam saiz fon yang besar.",
-        splash_message_input: "Mesej Skrin Percikan",
-        splash_message_input_placeholder: "Mesej...",
-        splash_message_input_message:
-          "Mesej ini akan dipaparkan sebagai lakaran kecil di bawah.",
-
-        dark_theme: "Tema gelap",
-        light_theme: "tema ringan",
-        build: "bina",
-        building_info:
-          "Membina aplikasi pada pelayan awan mengambil masa 10 saat hingga beberapa minit. Sila bersabar. Pautan fail muat turun akan dipaparkan di sini setelah aplikasi sedia.",
-        update_mode_action: "Kemas kini",
-        build_mode_action: "Bina apl",
-        notifications: {
-          icon_pack_not_valid_error: "Fail tidak betul.",
-          start_building_title: "bangunan...",
-          start_building_message:
-            "Permintaan untuk membina aplikasi Android diserahkan.",
-          build_success_title: "tahniah",
-          build_success:
-            "Apl Android anda sudah sedia dan anda boleh memuat turunnya sekarang.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8703,13 +8621,6 @@ export default {
       categories_limit_msg:
         "Masukkan bilangan maksimum kategori. Tetapkan sifar tanpa had.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Dayakan sokongan pop timbul",
-    popup_message:
-      "Dengan mengaktifkan pilihan ini, kunci sokongan akan dilihat di bahagian bawah sebelah kanan kedai anda.",
   },
 
   /** @see BPagePopup **/

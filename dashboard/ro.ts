@@ -1474,88 +1474,6 @@ export default {
           "Aceste chei sunt folosite pentru a crea token de acces de către serverul dvs. Rețineți că cheile sunt confidențiale și numai pe server într-un mod care nu este vizibil pentru alții.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplicația web",
-        sub_title: "Vizualizați aplicația web a magazinului dvs. aici",
-        message:
-          "Notă: puteți edita pagina de întâmpinare a site-ului dvs. pe iPhone și iPad în aplicația iOS",
-        ios_app: "aplicația iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplicația iOS",
-        sub_title: "În curând veți putea crea o aplicație iOS pentru magazinul dvs.",
-        message:
-          "Dimensiunea maximă a fișierului: 512 KB, puteți încărca fișiere de până la 1 MB, cu condiția ca sistemul nostru de compresie să poată reduce dimensiunea la 512 KB. Imaginea încărcată va fi redimensionată inteligent.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplicație Android",
-        sub_title: "Creați-vă propria aplicație Android",
-        message:
-          "Completați acest formular și apăsați tasta de compilare. Nu va fi nevoie de nimic altceva. Toți pașii procesului de creare și semnare a aplicației sunt efectuate pe serverele cloud. Aplicația finală va fi încărcată în toate AppStore-urile.",
-        server_un_available:
-          "Experimental, serverul de aplicații nu este conectat în acest moment.",
-        app_building_progress: "Aplicația dvs. este în curs de construcție.",
-        app_build_success: "Aplicația dvs. este gata.",
-        download_app_action: "Ia aplicatia",
-        firmware_version: "Versiunea softului",
-        main_info: "Pachetul de aplicații",
-        package_name_input_message: "Asigurați-vă că numele pachetului este unic.",
-        package_name_input_alert:
-          "Dacă schimbați acest nume, nu veți mai putea să vă actualizați aplicațiile anterioare în AppStore și să instalați una nouă. Rețineți că, de asemenea, utilizatorii aplicației de versiuni mai vechi nu se vor putea conecta la conturile lor.",
-        version_input: "Versiune",
-        version_input_message:
-          "Acest număr trebuie să fie întotdeauna mai mare decât valoarea anterioară.",
-        version_name_input: "numele versiunii",
-        version_name_input_message:
-          "Introduceți un nume unic pentru această versiune a aplicației.",
-        use_selldone_key: "Selldone chei implicite",
-        use_last_key: "Cheie salvată",
-        use_new_key: "Cheie nouă",
-        appearance: "Aspect",
-        app_name_input: "Numele aplicatiei",
-        app_name_input_message: "Acesta va fi numele principal al aplicației dvs.",
-        app_title_input: "titlul aplicației",
-        app_title_input_message: "Acest titlu apare în partea de sus a aplicației.",
-        app_title_input_placeholder: "Introduceți un titlu",
-        app_icon_input: "Pictograma aplicației",
-        app_icon_input_placeholder: "Selectați fișierul zip al pictogramelor aplicației.",
-        generate_icon_pack_action: "Construi Pictogramă element",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Logo Ecran de Splash",
-        splash_logo_input_placeholder: "Selectați o imagine pentru ecranul Splash.",
-        splash_title_input: "Titlul ecranului de deschidere",
-        splash_title_input_placeholder: "Introduceți un titlu pentru Splash Screen",
-        splash_title_input_message:
-          "Acest titlu va fi afișat cu fonturi mari.",
-        splash_message_input: "Mesaj pe ecranul de deschidere",
-        splash_message_input_placeholder: "Mesaj...",
-        splash_message_input_message:
-          "Acest mesaj va fi afișat ca o miniatură mai jos.",
-
-        dark_theme: "Tema întunecată",
-        light_theme: "temă ușoară",
-        build: "Construi",
-        building_info:
-          "Construirea unei aplicații pe un server cloud durează între 10 secunde și câteva minute. Te rog fii rabdator. Linkul de descărcare a fișierului va apărea aici odată ce aplicația este gata.",
-        update_mode_action: "Actualizați",
-        build_mode_action: "Creați aplicația",
-        notifications: {
-          icon_pack_not_valid_error: "Fișierul nu este corect.",
-          start_building_title: "Clădire...",
-          start_building_message:
-            "Solicitarea de construire a aplicației Android a fost trimisă.",
-          build_success_title: "Felicitări",
-          build_success:
-            "Aplicația dvs. pentru Android este gata și o puteți descărca acum.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Introduceți numărul maxim de categorii. Setați zero pentru nicio limită.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Activați suportul pop-up",
-    popup_message:
-      "Prin activarea acestei opțiuni, cheia de asistență va fi văzută în colțul din dreapta jos al magazinului dvs.",
   },
 
   /** @see BPagePopup **/

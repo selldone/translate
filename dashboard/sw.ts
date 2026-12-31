@@ -1475,88 +1475,6 @@ export default {
           "Vifunguo hivi hutumika kuunda Tokeni ya Ufikiaji na seva yako. Kumbuka kwamba funguo ni siri na tu kwenye seva kwa njia ambayo haionekani kwa wengine.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Programu ya Wavuti",
-        sub_title: "Tazama programu yako ya wavuti ya duka hapa",
-        message:
-          "Kumbuka: Unaweza kuhariri ukurasa wako wa kukaribisha tovuti kwenye iPhone na iPad yako katika programu ya iOS",
-        ios_app: "Programu ya iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Programu ya iOS",
-        sub_title: "Hivi karibuni utaweza kuunda programu ya iOS kwa duka lako.",
-        message:
-          "Upeo wa ukubwa wa faili: 512 KB, unaweza kupakia faili hadi 1MB kwa ukubwa, mradi mfumo wetu wa kubana unaweza kupunguza ukubwa hadi 512KB. Picha iliyopakiwa itabadilishwa kwa akili.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Programu ya Android",
-        sub_title: "Unda programu yako ya Android",
-        message:
-          "Jaza fomu hii na ubonyeze kitufe cha kujenga. Hakutakuwa na haja ya kitu kingine chochote. Hatua zote za mchakato wa Kuunda na Kusaini programu yako hutekelezwa kwenye seva za wingu. Programu ya mwisho itapakiwa kwa AppStores zote.",
-        server_un_available:
-          "Kwa majaribio, seva ya programu haijaunganishwa kwa wakati huu.",
-        app_building_progress: "Programu yako inatengenezwa.",
-        app_build_success: "Programu yako iko tayari.",
-        download_app_action: "Pata programu",
-        firmware_version: "Toleo la Firmware",
-        main_info: "Kifurushi cha Maombi",
-        package_name_input_message: "Hakikisha jina la kifurushi ni la kipekee.",
-        package_name_input_alert:
-          "Ukibadilisha jina hili, hutaweza tena kusasisha programu zako za awali katika AppStore na kusakinisha mpya. Kumbuka kuwa watumiaji wa matoleo ya zamani pia hawataweza kuingia katika akaunti zao.",
-        version_input: "Toleo",
-        version_input_message:
-          "Nambari hii lazima iwe kubwa kila wakati kuliko thamani yake ya awali.",
-        version_name_input: "jina la toleo",
-        version_name_input_message:
-          "Weka jina la kipekee la toleo hili la programu.",
-        use_selldone_key: "Vifunguo chaguomsingi vya Selldone",
-        use_last_key: "Ufunguo uliohifadhiwa",
-        use_new_key: "Ufunguo mpya",
-        appearance: "Mwonekano",
-        app_name_input: "Jina la programu",
-        app_name_input_message: "Hili litakuwa jina kuu la programu yako.",
-        app_title_input: "jina la programu",
-        app_title_input_message: "Kichwa hiki kinaonekana juu ya programu.",
-        app_title_input_placeholder: "Weka kichwa",
-        app_icon_input: "Aikoni ya Programu",
-        app_icon_input_placeholder: "Chagua faili ya zip ya ikoni za programu.",
-        generate_icon_pack_action: "Jenga Kifurushi cha Picha",
-        splash_design: "Ubunifu wa skrini ya Splash",
-        splash_logo_input: "Alama ya skrini ya Splash",
-        splash_logo_input_placeholder: "Chagua picha ya Skrini ya Splash.",
-        splash_title_input: "Kichwa cha skrini ya Splash",
-        splash_title_input_placeholder: "Weka kichwa cha Skrini ya Splash",
-        splash_title_input_message:
-          "Kichwa hiki kitaonyeshwa kwa saizi kubwa ya fonti.",
-        splash_message_input: "Ujumbe wa skrini ya Splash",
-        splash_message_input_placeholder: "Ujumbe...",
-        splash_message_input_message:
-          "Ujumbe huu utaonyeshwa kama kijipicha hapa chini.",
-
-        dark_theme: "Mandhari meusi",
-        light_theme: "mandhari nyepesi",
-        build: "Jenga",
-        building_info:
-          "Kuunda programu kwenye seva ya wingu huchukua sekunde 10 hadi dakika kadhaa. Tafadhali kuwa na subira. Kiungo cha faili ya upakuaji kitaonekana hapa mara tu programu itakapokuwa tayari.",
-        update_mode_action: "Sasisha",
-        build_mode_action: "Tengeneza programu",
-        notifications: {
-          icon_pack_not_valid_error: "Faili si sahihi.",
-          start_building_title: "Jengo ...",
-          start_building_message:
-            "Ombi la kuunda programu ya Android limewasilishwa.",
-          build_success_title: "Hongera sana",
-          build_success:
-            "Programu yako ya Android iko tayari, na unaweza kuipakua sasa.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Weka idadi ya juu zaidi ya kategoria. Weka sifuri bila kikomo.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Washa usaidizi wa madirisha ibukizi",
-    popup_message:
-      "Kwa kuwezesha chaguo hili, ufunguo wa usaidizi utaonekana kwenye sehemu ya chini ya kulia ya duka lako.",
   },
 
   /** @see BPagePopup **/

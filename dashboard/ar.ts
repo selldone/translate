@@ -1474,88 +1474,6 @@ export default {
           "تُستخدم هذه المفاتيح لإنشاء رمز وصول بواسطة الخادم الخاص بك. لاحظ أن المفاتيح سرية وعلى الخادم فقط بطريقة غير مرئية للآخرين.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "التطبيق على شبكة الإنترنت",
-        sub_title: "عرض تطبيق الويب الخاص بمتجرك هنا",
-        message:
-          "ملاحظة: يمكنك تعديل صفحة الترحيب الخاصة بموقعك على جهاز iPhone و iPad في تطبيق iOS",
-        ios_app: "تطبيق iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "تطبيق iOS",
-        sub_title: "ستتمكن قريبًا من إنشاء تطبيق iOS لمتجرك.",
-        message:
-          "الحد الأقصى لحجم الملف: 512 كيلو بايت ، يمكنك تحميل ملفات يصل حجمها إلى 1 ميجا بايت ، بشرط أن يكون نظام الضغط لدينا قادرًا على تقليل الحجم إلى 512 كيلو بايت. سيتم تغيير حجم الصورة التي تم تحميلها بذكاء.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "تطبيق أندرويد",
-        sub_title: "أنشئ تطبيق Android الخاص بك",
-        message:
-          "املأ هذا النموذج واضغط على مفتاح البناء. لن تكون هناك حاجة لأي شيء آخر. يتم تنفيذ جميع خطوات عملية الإنشاء والتوقيع لتطبيقك على الخوادم السحابية. سيتم تحميل التطبيق النهائي لجميع AppStores.",
-        server_un_available:
-          "تجريبيًا ، خادم التطبيق غير متصل في الوقت الحالي.",
-        app_building_progress: "تطبيقك قيد الإنشاء.",
-        app_build_success: "تطبيقك جاهز.",
-        download_app_action: "احصل على التطبيق",
-        firmware_version: "نسخة برنامج ثابت",
-        main_info: "حزمة التطبيق",
-        package_name_input_message: "تأكد من أن اسم الحزمة فريد.",
-        package_name_input_alert:
-          "إذا قمت بتغيير هذا الاسم ، فلن تتمكن بعد الآن من تحديث تطبيقاتك السابقة في AppStore وتثبيت تطبيق جديد. لاحظ أن مستخدمي تطبيقات الإصدارات الأقدم لن يتمكنوا أيضًا من تسجيل الدخول إلى حساباتهم.",
-        version_input: "الإصدار",
-        version_input_message:
-          "يجب أن يكون هذا الرقم دائمًا أكبر من قيمته السابقة.",
-        version_name_input: "اسم الإصدار",
-        version_name_input_message:
-          "أدخل اسمًا فريدًا لهذا الإصدار من التطبيق.",
-        use_selldone_key: "مفاتيح Selldone الافتراضية",
-        use_last_key: "المفتاح المحفوظ",
-        use_new_key: "مفتاح جديد",
-        appearance: "مظهر",
-        app_name_input: "اسم التطبيق",
-        app_name_input_message: "سيكون هذا هو الاسم الرئيسي لتطبيقك.",
-        app_title_input: "عنوان التطبيق",
-        app_title_input_message: "يظهر هذا العنوان في الجزء العلوي من التطبيق.",
-        app_title_input_placeholder: "أدخل عنوانًا",
-        app_icon_input: "أيقونة التطبيق",
-        app_icon_input_placeholder: "حدد الملف المضغوط لرموز التطبيق.",
-        generate_icon_pack_action: "بناء حزمة أيقونة",
-        splash_design: "تصميم شاشة البداية",
-        splash_logo_input: "شعار شاشة البداية",
-        splash_logo_input_placeholder: "حدد صورة لشاشة البداية.",
-        splash_title_input: "عنوان شاشة البداية",
-        splash_title_input_placeholder: "أدخل عنوانًا لـ Splash Screen",
-        splash_title_input_message:
-          "سيتم عرض هذا العنوان بحجم خط كبير.",
-        splash_message_input: "رسالة شاشة البداية",
-        splash_message_input_placeholder: "رسالة ...",
-        splash_message_input_message:
-          "سيتم عرض هذه الرسالة كصورة مصغرة أدناه.",
-
-        dark_theme: "مظهر داكن",
-        light_theme: "موضوع خفيف",
-        build: "يبني",
-        building_info:
-          "يستغرق إنشاء تطبيق على خادم سحابي من 10 ثوانٍ إلى عدة دقائق. يرجى التحلي بالصبر. سيظهر رابط ملف التنزيل هنا بمجرد أن يصبح التطبيق جاهزًا.",
-        update_mode_action: "تحديث",
-        build_mode_action: "بناء التطبيق",
-        notifications: {
-          icon_pack_not_valid_error: "الملف غير صحيح.",
-          start_building_title: "مبنى ...",
-          start_building_message:
-            "تم تقديم طلب بناء تطبيق Android.",
-          build_success_title: "تهانينا",
-          build_success:
-            "تطبيق Android الخاص بك جاهز ، ويمكنك تنزيله الآن.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8777,13 +8695,6 @@ export default {
       categories_limit_msg:
         "أدخل الحد الأقصى لعدد الفئات. تعيين الصفر لعدم وجود حد.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "تفعيل دعم النوافذ المنبثقة",
-    popup_message:
-      "من خلال تنشيط هذا الخيار ، سيظهر مفتاح الدعم في أسفل يمين متجرك.",
   },
 
   /** @see BPagePopup **/

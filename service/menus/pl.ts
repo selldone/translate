@@ -61,22 +61,41 @@ export default {
     community: "Społeczność niestandardowa",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Twój sklep online, bez kodu",
+      automation: "Przepływy pracy bez kodowania",
+      ai: "Prowadź sklep przez czat",
+      app_builder: "Własne aplikacje, tworzone z AI",
+      seo: "Google znajdzie Twój sklep",
+      marketing: "E-maile, oferty i afiliacja",
+      report: "Wizualne raporty sprzedaży",
+      domain: "Hosting w Google Cloud",
+      accounting: "Płatności lokalne i globalne",
+      logistics: "Zapasy, przewoźnicy i dostawa",
+      page_builder: "Projektuj strony wizualnie",
+      incentives: "Nagrody dla stałych klientów",
+      orders: "Od płatności pod same drzwi",
+      staff: "Profile, role i uprawnienia",
+      community: "Społeczność wokół Twojej marki",
+      pos: "Sprzedawaj stacjonarnie i online",
+    },
+
     group_build: {
       header: "Buduj",
-      subheader: "Budujemy system wokół Ciebie, aby stworzyć Twoją historię sukcesu.",
+      subheader: "Twój sklep, zaprojektowany i online.",
     },
     group_manage: {
       header: "Zarządzaj",
-      subheader: "Zarządzanie firmą będzie przyjemniejsze niż kiedykolwiek.",
+      subheader: "Pieniądze, zespół i zapasy pod kontrolą.",
     },
     group_sell: {
       header: "Sprzedawaj",
-      subheader: "Skutecznie domykaj sprzedaż, zarabiaj i ciesz się procesem.",
+      subheader: "Od pierwszego zamówienia do lojalności.",
     },
     group_grow: {
       header: "Rozwijaj",
-      subheader:
-        "Funkcje i narzędzia klasy korporacyjnej są w Twoich rękach; niebo będzie Twoją granicą.",
+      subheader: "Większy zasięg, mniej pracy.",
     },
   },
 };

@@ -1475,88 +1475,6 @@ export default {
           "इन कुंजियों का उपयोग आपके सर्वर द्वारा एक्सेस टोकन बनाने के लिए किया जाता है। ध्यान दें कि चाबियाँ गोपनीय हैं और केवल सर्वर पर इस तरह से हैं जो दूसरों को दिखाई नहीं देती हैं।",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "वेब अप्प",
-        sub_title: "अपना स्टोर वेब ऐप यहां देखें",
-        message:
-          "नोट: आप iOS ऐप में अपने iPhone और iPad पर अपनी वेबसाइट के स्वागत पृष्ठ को संपादित कर सकते हैं",
-        ios_app: "आईओएस ऐप",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "आईओएस ऐप",
-        sub_title: "आप जल्द ही अपने स्टोर के लिए आईओएस ऐप बनाने में सक्षम होंगे।",
-        message:
-          "अधिकतम फ़ाइल आकार: 512 केबी, आप आकार में 1 एमबी तक की फाइलें अपलोड कर सकते हैं, बशर्ते हमारी संपीड़न प्रणाली आकार को 512 केबी तक कम करने में सक्षम हो। अपलोड की गई छवि का बुद्धिमानी से आकार बदला जाएगा।",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "एंड्रॉइड एप्लिकेशन",
-        sub_title: "अपना खुद का Android ऐप बनाएं",
-        message:
-          "इस फॉर्म को भरें और बिल्ड की दबाएं। किसी और चीज की जरूरत नहीं पड़ेगी। आपके ऐप की बिल्ड और साइन प्रक्रिया के सभी चरण क्लाउड सर्वर पर निष्पादित होते हैं। अंतिम ऐप सभी ऐपस्टोर पर अपलोड किया जाएगा।",
-        server_un_available:
-          "प्रायोगिक तौर पर, एप्लिकेशन सर्वर इस समय कनेक्ट नहीं है।",
-        app_building_progress: "आपका ऐप बनाया जा रहा है।",
-        app_build_success: "आपका ऐप तैयार है।",
-        download_app_action: "एप्लिकेशन लें",
-        firmware_version: "फर्मवेयर संस्करण",
-        main_info: "आवेदन पैकेज",
-        package_name_input_message: "सुनिश्चित करें कि पैकेज का नाम अद्वितीय है।",
-        package_name_input_alert:
-          "यदि आप इस नाम को बदलते हैं, तो आप अपने पिछले ऐप्स को AppStore में अपडेट नहीं कर पाएंगे और एक नया इंस्टॉल नहीं कर पाएंगे। ध्यान दें कि पुराने संस्करण ऐप उपयोगकर्ता भी अपने खातों में लॉग इन नहीं कर पाएंगे।",
-        version_input: "संस्करण",
-        version_input_message:
-          "यह संख्या हमेशा अपने पिछले मान से अधिक होनी चाहिए।",
-        version_name_input: "संस्करण का नाम",
-        version_name_input_message:
-          "ऐप्लिकेशन के इस संस्करण के लिए एक अद्वितीय नाम दर्ज करें।",
-        use_selldone_key: "सेलडोन डिफ़ॉल्ट कुंजियाँ",
-        use_last_key: "सहेजी गई कुंजी",
-        use_new_key: "नई कुंजी",
-        appearance: "उपस्थिति",
-        app_name_input: "एप्लिकेशन का नाम",
-        app_name_input_message: "यह आपके ऐप का मुख्य नाम होगा।",
-        app_title_input: "ऐप का शीर्षक",
-        app_title_input_message: "यह शीर्षक ऐप में सबसे ऊपर दिखाई देता है।",
-        app_title_input_placeholder: "एक शीर्षक दर्ज करें",
-        app_icon_input: "ऐप आइकन",
-        app_icon_input_placeholder: "ऐप आइकन की ज़िप फ़ाइल चुनें।",
-        generate_icon_pack_action: "चिह्न पैक बनाएँ",
-        splash_design: "स्पलैश स्क्रीन Desgin",
-        splash_logo_input: "स्पलैश स्क्रीन लोगो",
-        splash_logo_input_placeholder: "स्प्लैश स्क्रीन के लिए एक छवि का चयन करें।",
-        splash_title_input: "स्पलैश स्क्रीन शीर्षक",
-        splash_title_input_placeholder: "स्प्लैश स्क्रीन के लिए एक शीर्षक दर्ज करें",
-        splash_title_input_message:
-          "यह शीर्षक बड़े फ़ॉन्ट आकार में प्रदर्शित होगा।",
-        splash_message_input: "स्पलैश स्क्रीन संदेश",
-        splash_message_input_placeholder: "संदेश ...",
-        splash_message_input_message:
-          "यह संदेश नीचे एक थंबनेल के रूप में प्रदर्शित होगा।",
-
-        dark_theme: "डार्क थीम",
-        light_theme: "हल्का विषय",
-        build: "निर्माण",
-        building_info:
-          "क्लाउड सर्वर पर एप्लिकेशन बनाने में 10 सेकंड से लेकर कई मिनट तक का समय लगता है। कृपया धैर्य रखें। एप्लिकेशन तैयार होने के बाद डाउनलोड फ़ाइल लिंक यहां दिखाई देगा।",
-        update_mode_action: "अपडेट करना",
-        build_mode_action: "ऐप बनाएं",
-        notifications: {
-          icon_pack_not_valid_error: "फाइल सही नहीं है।",
-          start_building_title: "इमारत ...",
-          start_building_message:
-            "Android एप्लिकेशन बनाने के लिए अनुरोध सबमिट किया गया।",
-          build_success_title: "बधाई हो",
-          build_success:
-            "आपका Android ऐप तैयार है, और आप इसे अभी डाउनलोड कर सकते हैं।",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "श्रेणियों की अधिकतम संख्या दर्ज करें। बिना किसी सीमा के शून्य सेट करें।",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "पॉपअप समर्थन सक्षम करें",
-    popup_message:
-      "इस विकल्प को एक्टिवेट करने पर आपके स्टोर के नीचे दाईं ओर सपोर्ट की दिखाई देगी।",
   },
 
   /** @see BPagePopup **/

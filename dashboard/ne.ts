@@ -1475,88 +1475,6 @@ export default {
           "यी कुञ्जीहरू तपाइँको सर्भर द्वारा पहुँच टोकन सिर्जना गर्न प्रयोग गरिन्छ। ध्यान दिनुहोस् कि कुञ्जीहरू गोप्य छन् र केवल सर्भरमा अरूलाई नदेखिने तरिकामा।",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "वेब एप",
-        sub_title: "यहाँ आफ्नो स्टोर वेब एप हेर्नुहोस्",
-        message:
-          "नोट: तपाईंले iOS एपमा आफ्नो iPhone र iPad मा आफ्नो वेबसाइट स्वागत पृष्ठ सम्पादन गर्न सक्नुहुन्छ",
-        ios_app: "iOS एप",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS एप",
-        sub_title: "तपाईं चाँडै आफ्नो स्टोरको लागि iOS एप निर्माण गर्न सक्षम हुनुहुनेछ।",
-        message:
-          "अधिकतम फाइल आकार: 512 KB, तपाईले 1MB सम्मको फाइलहरू अपलोड गर्न सक्नुहुन्छ, हाम्रो कम्प्रेसन प्रणालीले 512KB मा आकार घटाउन सक्षम छ। अपलोड गरिएको छवि बुद्धिमानी रूपमा रिसाइज गरिनेछ।",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android आवेदन",
-        sub_title: "निर्माण गर्नुहोस् वस्तु वस्तु Android एप",
-        message:
-          "यो फारम भर्नुहोस् र निर्माण कुञ्जी थिच्नुहोस्। अरु केहीको आवश्यकता पर्दैन । तपाईंको एपको निर्माण र साइन प्रक्रियाका सबै चरणहरू क्लाउड सर्भरहरूमा गरिन्छ। अन्तिम एप सबै AppStores मा अपलोड गरिनेछ।",
-        server_un_available:
-          "प्रयोगात्मक रूपमा, अनुप्रयोग सर्भर यस समयमा जडान गरिएको छैन।",
-        app_building_progress: "तपाईंको एप बनाइँदै छ।",
-        app_build_success: "तपाईंको एप तयार छ।",
-        download_app_action: "एप प्राप्त गर्नुहोस्",
-        firmware_version: "फर्मवेयर संस्करण",
-        main_info: "आवेदन प्याकेज",
-        package_name_input_message: "प्याकेजको नाम अद्वितीय छ भनी सुनिश्चित गर्नुहोस्।",
-        package_name_input_alert:
-          "यदि तपाईंले यो नाम परिवर्तन गर्नुभयो भने, तपाईंले आफ्नो अघिल्लो एपहरू AppStore मा अद्यावधिक गर्न र नयाँ स्थापना गर्न सक्षम हुनुहुने छैन। नोट गर्नुहोस् कि पुरानो संस्करण एप प्रयोगकर्ताहरूले पनि आफ्नो खातामा लग इन गर्न सक्षम हुनेछैनन्।",
-        version_input: "संस्करण",
-        version_input_message:
-          "यो संख्या सधैं यसको अघिल्लो मान भन्दा ठूलो हुनुपर्छ।",
-        version_name_input: "संस्करण नाम",
-        version_name_input_message:
-          "एपको यो संस्करणको लागि एउटा अद्वितीय नाम प्रविष्ट गर्नुहोस्।",
-        use_selldone_key: "Selldone पूर्वनिर्धारित कुञ्जी",
-        use_last_key: "बचत गरिएको कुञ्जी",
-        use_new_key: "नयाँ कुञ्जी",
-        appearance: "उपस्थिति",
-        app_name_input: "एपको नाम",
-        app_name_input_message: "यो तपाईको एपको मुख्य नाम हुनेछ।",
-        app_title_input: "एप शीर्षक",
-        app_title_input_message: "यो शीर्षक एपको शीर्षमा देखिन्छ।",
-        app_title_input_placeholder: "शीर्षक प्रविष्ट गर्नुहोस्",
-        app_icon_input: "एप आइकन",
-        app_icon_input_placeholder: "एप आइकनहरूको जिप फाइल चयन गर्नुहोस्।",
-        generate_icon_pack_action: "आइकन प्याक बनाउनुहोस्",
-        splash_design: "स्प्ल्याश स्क्रिन डिजाइन",
-        splash_logo_input: "स्प्ल्याश स्क्रिन लोगो",
-        splash_logo_input_placeholder: "स्प्ल्याश स्क्रिनको लागि छवि चयन गर्नुहोस्।",
-        splash_title_input: "स्प्ल्याश स्क्रिन शीर्षक",
-        splash_title_input_placeholder: "स्प्ल्याश स्क्रिनको लागि शीर्षक प्रविष्ट गर्नुहोस्",
-        splash_title_input_message:
-          "यो शीर्षक ठूलो फन्ट साइजमा प्रदर्शित हुनेछ।",
-        splash_message_input: "स्प्ल्याश स्क्रिन सन्देश",
-        splash_message_input_placeholder: "सन्देश...",
-        splash_message_input_message:
-          "यो सन्देश तल थम्बनेलको रूपमा प्रदर्शित हुनेछ।",
-
-        dark_theme: "गाढा विषयवस्तु",
-        light_theme: "हल्का विषयवस्तु",
-        build: "निर्माण गर्नुहोस्",
-        building_info:
-          "क्लाउड सर्भरमा एप्लिकेसन निर्माण गर्न १० सेकेन्ड देखि धेरै मिनेट लाग्छ। कृपया धैर्य गर्नुहोस्। आवेदन तयार भएपछि डाउनलोड फाइल लिङ्क यहाँ देखा पर्नेछ।",
-        update_mode_action: "अपडेट गर्नुहोस्",
-        build_mode_action: "एप बनाउनुहोस्",
-        notifications: {
-          icon_pack_not_valid_error: "फाइल सही छैन।",
-          start_building_title: "भवन...",
-          start_building_message:
-            "एन्ड्रोइड अनुप्रयोग निर्माणको लागि अनुरोध पेश गरियो।",
-          build_success_title: "बधाई छ",
-          build_success:
-            "तपाईंको एन्ड्रोइड एप तयार छ, र तपाईं यसलाई अहिले डाउनलोड गर्न सक्नुहुन्छ।",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "कोटिहरूको अधिकतम संख्या प्रविष्ट गर्नुहोस्। कुनै सीमाको लागि शून्य सेट गर्नुहोस्।",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "पपअप समर्थन सक्षम गर्नुहोस्",
-    popup_message:
-      "यो विकल्प सक्रिय गरेर, समर्थन कुञ्जी तपाईंको स्टोरको तल दायाँमा देखिनेछ।",
   },
 
   /** @see BPagePopup **/

@@ -61,22 +61,41 @@ export default {
     community: "Komunitas kustom",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Toko Anda online tanpa kode",
+      automation: "Alur kerja tanpa kode",
+      ai: "Kelola toko lewat chat",
+      app_builder: "Aplikasi Anda, dibuat dengan AI",
+      seo: "Bantu Google menemukan toko",
+      marketing: "Email, promo, dan afiliasi",
+      report: "Laporan visual penjualan Anda",
+      domain: "Dihosting di Google Cloud",
+      accounting: "Pembayaran lokal dan global",
+      logistics: "Stok, kurir, dan pengiriman",
+      page_builder: "Desain halaman secara visual",
+      incentives: "Hadiah agar pembeli kembali",
+      orders: "Dari checkout sampai ke rumah",
+      staff: "Profil, peran, dan izin",
+      community: "Ruang sosial untuk merek Anda",
+      pos: "Jual di toko dan online",
+    },
+
     group_build: {
       header: "Bangun",
-      subheader: "Kami membangun sistem di sekitar Anda untuk menciptakan kisah sukses Anda.",
+      subheader: "Toko Anda, didesain dan dihosting.",
     },
     group_manage: {
       header: "Kelola",
-      subheader: "Mengelola bisnis Anda akan lebih menyenangkan dari sebelumnya.",
+      subheader: "Uang, tim, dan stok tertata.",
     },
     group_sell: {
       header: "Jual",
-      subheader: "Selalu tuntaskan penjualan, hasilkan uang, dan nikmati prosesnya.",
+      subheader: "Dari pesanan pertama ke pelanggan setia.",
     },
     group_grow: {
       header: "Tumbuh",
-      subheader:
-        "Fitur dan alat kelas perusahaan ada di tangan Anda; langit adalah batasnya.",
+      subheader: "Jangkau lebih banyak orang, lebih ringan.",
     },
   },
 };

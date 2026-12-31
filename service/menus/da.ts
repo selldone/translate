@@ -61,22 +61,41 @@ export default {
     community: "Tilpasset fællesskab",
     pos: "Online POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Din butik online uden kode",
+      automation: "Arbejdsgange uden kode",
+      ai: "Styr din butik via chat",
+      app_builder: "Dine egne apps, bygget med AI",
+      seo: "Så Google finder din butik",
+      marketing: "E-mail, tilbud og affiliates",
+      report: "Visuelle rapporter om dit salg",
+      domain: "Hostet på Google Cloud",
+      accounting: "Lokale og globale betalinger",
+      logistics: "Lager, fragtfirmaer og levering",
+      page_builder: "Design dine sider visuelt",
+      incentives: "Belønninger til faste kunder",
+      orders: "Fra betaling til hoveddøren",
+      staff: "Profiler, roller og tilladelser",
+      community: "Et socialt rum for dit brand",
+      pos: "Sælg i butikken og online",
+    },
+
     group_build: {
       header: "Byg",
-      subheader: "Vi bygger et system omkring dig for at skabe din succeshistorie.",
+      subheader: "Din butik, designet og hostet.",
     },
     group_manage: {
       header: "Administrer",
-      subheader: "Det bliver mere behageligt end nogensinde at administrere din virksomhed.",
+      subheader: "Styr på penge, folk og lager.",
     },
     group_sell: {
       header: "Sælg",
-      subheader: "Luk salg hele tiden, tjen penge og nyd det.",
+      subheader: "Fra første ordre til loyal kunde.",
     },
     group_grow: {
       header: "Voks",
-      subheader:
-        "Funktioner og værktøjer på virksomhedsniveau er lige ved hånden; himlen bliver din grænse.",
+      subheader: "Nå flere mennesker med mindre arbejde.",
     },
   },
 };

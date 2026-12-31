@@ -61,22 +61,41 @@ export default {
     community: "Gulu lachikhalidwe",
     pos: "POS yapaintaneti",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Sitolo yanu pa intaneti popanda khodi",
+      automation: "Njira za ntchito popanda khodi",
+      ai: "Yendetsani sitolo pocheza",
+      app_builder: "Mapulogalamu anu, opangidwa ndi AI",
+      seo: "Thandizani Google kupeza sitolo",
+      marketing: "Imelo, zotsatsa ndi othandizana",
+      report: "Malipoti azithunzi a malonda",
+      domain: "Ili pa Google Cloud",
+      accounting: "Malipiro a m’dziko ndi akunja",
+      logistics: "Katundu, onyamula ndi kutumiza",
+      page_builder: "Pangani masamba mukuona",
+      incentives: "Mphotho zobweretsanso ogula",
+      orders: "Kuyambira kulipira mpaka pakhomo",
+      staff: "Mbiri, maudindo ndi zilolezo",
+      community: "Malo ochezera a mtundu wanu",
+      pos: "Gulitsani pa sitolo ndi pa intaneti",
+    },
+
     group_build: {
       header: "Manga",
-      subheader: "Timamanga dongosolo lozungulira inu kuti mupange nkhani yanu ya kupambana.",
+      subheader: "Sitolo yanu, yopangidwa ndi yosungidwa.",
     },
     group_manage: {
       header: "Samalira",
-      subheader: "Kusamalira bizinesi yanu kudzakhala kosangalatsa kuposa kale.",
+      subheader: "Ndalama, gulu ndi katundu mwadongosolo.",
     },
     group_sell: {
       header: "Gulitsa",
-      subheader: "Malizitsani malonda nthawi zonse, pezani ndalama ndipo musangalale ndi njirayi.",
+      subheader: "Kuchokera pa oda yoyamba mpaka kasitomala wokhulupirika.",
     },
     group_grow: {
       header: "Kula",
-      subheader:
-        "Zinthu ndi zida za mlingo wa kampani zili m’manja mwanu; thambo lidzakhala malire anu.",
+      subheader: "Fikirani anthu ambiri ndi ntchito yochepa.",
     },
   },
 };

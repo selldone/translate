@@ -1475,88 +1475,6 @@ export default {
           "Tombol iki digunakake kanggo nggawe Token Akses dening server sampeyan. Elinga yen kunci kasebut rahasia lan mung ana ing server kanthi cara sing ora katon dening wong liya.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplikasi Web",
-        sub_title: "Deleng aplikasi web toko sampeyan ing kene",
-        message:
-          "Cathetan: Sampeyan bisa ngowahi kaca sambutan situs web ing iPhone lan iPad ing app iOS",
-        ios_app: "aplikasi iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplikasi iOS",
-        sub_title: "Sampeyan bakal bisa nggawe app iOS kanggo toko sampeyan.",
-        message:
-          "Ukuran file maksimal: 512 KB, sampeyan bisa ngunggah file nganti ukuran 1MB, yen sistem kompresi bisa nyuda ukurane dadi 512KB. Gambar sing diunggah bakal diowahi ukurane kanthi cerdas.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikasi Android",
-        sub_title: "Mbangun app Android dhewe",
-        message:
-          "Isi formulir iki banjur pencet tombol mbangun. Ora bakal ana sing butuh apa-apa liyane. Kabeh langkah proses Mbangun lan Tandha app sampeyan ditindakake ing server maya. Aplikasi pungkasan bakal diunggah menyang kabeh AppStore.",
-        server_un_available:
-          "Secara eksperimental, server aplikasi ora nyambung ing wektu iki.",
-        app_building_progress: "Aplikasi sampeyan lagi dibangun.",
-        app_build_success: "Aplikasi sampeyan wis siyap.",
-        download_app_action: "Entuk app",
-        firmware_version: "Versi Firmware",
-        main_info: "Paket Aplikasi",
-        package_name_input_message: "Priksa manawa jeneng paket kasebut unik.",
-        package_name_input_alert:
-          "Yen sampeyan ngganti jeneng iki, sampeyan ora bakal bisa nganyari app sadurunge ing AppStore lan nginstal sing anyar. Elinga yen pangguna app versi lawas uga ora bakal bisa mlebu menyang akun.",
-        version_input: "Versi",
-        version_input_message:
-          "Nomer iki kudu luwih gedhe tinimbang nilai sadurunge.",
-        version_name_input: "jeneng versi",
-        version_name_input_message:
-          "Ketik jeneng unik kanggo versi app iki.",
-        use_selldone_key: "Selldone tombol gawan",
-        use_last_key: "Kunci sing disimpen",
-        use_new_key: "Kunci anyar",
-        appearance: "Penampilan",
-        app_name_input: "Jeneng app",
-        app_name_input_message: "Iki bakal dadi jeneng utama app sampeyan.",
-        app_title_input: "judhul app",
-        app_title_input_message: "Judhul iki katon ing sisih ndhuwur app.",
-        app_title_input_placeholder: "Ketik judhul",
-        app_icon_input: "Ikon App",
-        app_icon_input_placeholder: "Pilih file zip saka lambang app.",
-        generate_icon_pack_action: "Mbangun Paket Ikon",
-        splash_design: "Desain Layar Splash",
-        splash_logo_input: "Logo Splash Screen",
-        splash_logo_input_placeholder: "Pilih gambar kanggo Splash Screen.",
-        splash_title_input: "Judhul Layar Splash",
-        splash_title_input_placeholder: "Ketik judhul kanggo Splash Screen",
-        splash_title_input_message:
-          "Judhul iki bakal ditampilake ing ukuran font gedhe.",
-        splash_message_input: "Pesen Layar Splash",
-        splash_message_input_placeholder: "Pesen...",
-        splash_message_input_message:
-          "Pesen iki bakal ditampilake minangka gambar cilik ing ngisor iki.",
-
-        dark_theme: "Tema peteng",
-        light_theme: "tema cahya",
-        build: "Mbangun",
-        building_info:
-          "Nggawe aplikasi ing server maya mbutuhake 10 detik nganti sawetara menit. Sabar wae. Link file download bakal katon ing kene yen aplikasi wis siyap.",
-        update_mode_action: "Nganyari",
-        build_mode_action: "Mbangun app",
-        notifications: {
-          icon_pack_not_valid_error: "File ora bener.",
-          start_building_title: "Gedung...",
-          start_building_message:
-            "Panjaluk kanggo mbangun aplikasi Android diajukake.",
-          build_success_title: "sugeng rawuh",
-          build_success:
-            "Aplikasi Android sampeyan wis siyap, lan sampeyan bisa ngundhuh saiki.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8711,13 +8629,6 @@ export default {
       categories_limit_msg:
         "Ketik jumlah maksimum kategori. Setel nol tanpa watesan.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktifake dhukungan popup",
-    popup_message:
-      "Kanthi ngaktifake pilihan iki, tombol dhukungan bakal katon ing sisih tengen ngisor toko sampeyan.",
   },
 
   /** @see BPagePopup **/

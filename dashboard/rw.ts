@@ -1474,88 +1474,6 @@ export default {
           "Izi mfunguzo zikoreshwa mugukora Access Token na seriveri yawe. Menya ko urufunguzo ari ibanga kandi kuri seriveri gusa muburyo butagaragara kubandi.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Urubuga",
-        sub_title: "Reba porogaramu yububiko bwurubuga hano",
-        message:
-          "Icyitonderwa: Urashobora guhindura urubuga rwawe rwakira kuri iPhone na iPad muri porogaramu ya iOS",
-        ios_app: "porogaramu ya iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "porogaramu ya iOS",
-        sub_title: "Uzahita ubasha kubaka porogaramu ya iOS kububiko bwawe.",
-        message:
-          "Ingano ya dosiye ntarengwa: 512 KB, urashobora kohereza dosiye kugeza kuri 1MB mubunini, mugihe sisitemu yo guhunika ibasha kugabanya ubunini kuri 512KB. Ishusho yoherejwe izahindurwa muburyo bwubwenge.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Porogaramu ya Android",
-        sub_title: "Iyubake porogaramu yawe bwite ya Android",
-        message:
-          "Uzuza iyi fomu hanyuma ukande urufunguzo rwo kubaka. Nta kindi kizaba gikenewe. Intambwe zose za porogaramu yawe yo Kwubaka no Gusinya ikorerwa kuri seriveri. Porogaramu yanyuma izashyirwa kuri AppStores zose.",
-        server_un_available:
-          "Mubigeragezo, porogaramu ya seriveri ntabwo ihujwe muri iki gihe.",
-        app_building_progress: "Porogaramu yawe irimo kubakwa.",
-        app_build_success: "Porogaramu yawe iriteguye.",
-        download_app_action: "Shaka porogaramu",
-        firmware_version: "Ububiko bwa Firmware",
-        main_info: "Porogaramu",
-        package_name_input_message: "Menya neza ko izina rya paki ryihariye.",
-        package_name_input_alert:
-          "Niba uhinduye iri zina, ntuzaba ugishoboye kuvugurura porogaramu zawe zabanjirije muri AppStore hanyuma ugashyiraho irindi rishya. Menya ko abakoresha verisiyo zishaje nabo batazashobora kwinjira kuri konti zabo.",
-        version_input: "Inyandiko",
-        version_input_message:
-          "Uyu mubare ugomba guhora uruta agaciro kambere.",
-        version_name_input: "izina rya verisiyo",
-        version_name_input_message:
-          "Injiza izina ryihariye kuriyi verisiyo ya porogaramu.",
-        use_selldone_key: "Selldone urufunguzo rudasanzwe",
-        use_last_key: "Urufunguzo rwabitswe",
-        use_new_key: "Urufunguzo rushya",
-        appearance: "Kugaragara",
-        app_name_input: "Izina rya porogaramu",
-        app_name_input_message: "Iri niryo zina nyamukuru rya porogaramu yawe.",
-        app_title_input: "umutwe wa porogaramu",
-        app_title_input_message: "Uyu mutwe ugaragara hejuru ya porogaramu.",
-        app_title_input_placeholder: "Injira umutwe",
-        app_icon_input: "Agashusho",
-        app_icon_input_placeholder: "Hitamo zip dosiye yimashusho ya porogaramu.",
-        generate_icon_pack_action: "Kubaka Agashusho",
-        splash_design: "Gutandukanya Mugaragaza",
-        splash_logo_input: "Shushanya Ikirangantego",
-        splash_logo_input_placeholder: "Hitamo ishusho ya Splash Mugaragaza.",
-        splash_title_input: "Shushanya Umutwe Umutwe",
-        splash_title_input_placeholder: "Injira umutwe wa Splash Mugaragaza",
-        splash_title_input_message:
-          "Umutwe uzerekanwa mubunini bw'imyandikire.",
-        splash_message_input: "Gutandukanya Ubutumwa bwa Mugaragaza",
-        splash_message_input_placeholder: "Ubutumwa ...",
-        splash_message_input_message:
-          "Ubu butumwa buzerekanwa nkigikumwe munsi.",
-
-        dark_theme: "Insanganyamatsiko yijimye",
-        light_theme: "insanganyamatsiko yoroheje",
-        build: "Kubaka",
-        building_info:
-          "Kubaka porogaramu kuri seriveri igicu bifata amasegonda 10 kugeza kuminota mike. Nyamuneka ihangane. Gukuramo dosiye yo gukuramo bizagaragara hano porogaramu imaze gutegurwa.",
-        update_mode_action: "Kuvugurura",
-        build_mode_action: "Kubaka porogaramu",
-        notifications: {
-          icon_pack_not_valid_error: "Idosiye ntabwo ari yo.",
-          start_building_title: "Kubaka ...",
-          start_building_message:
-            "Gusaba kubaka porogaramu ya Android yatanzwe.",
-          build_success_title: "Twishimiye",
-          build_success:
-            "Porogaramu yawe ya Android iriteguye, urashobora kuyikuramo nonaha.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Injiza umubare ntarengwa wibyiciro. Shiraho zeru ntarengwa.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Gushoboza popup",
-    popup_message:
-      "Mugukoresha iyi option, urufunguzo rwo gushyigikira ruzagaragara hepfo yububiko bwawe.",
   },
 
   /** @see BPagePopup **/

@@ -1474,88 +1474,6 @@ export default {
           "Ana amfani da waɗannan maɓallan don ƙirƙirar Alamar Samun shiga ta uwar garken ku. Lura cewa maɓallan sirri ne kuma akan uwar garken kawai ta hanyar da ba ta ganuwa ga wasu.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Yanar Gizo App",
-        sub_title: "Duba kantin yanar gizon ku anan",
-        message:
-          "Lura: Kuna iya shirya shafin maraba da gidan yanar gizon ku akan iPhone da iPad a cikin app na iOS",
-        ios_app: "IOS app",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "IOS app",
-        sub_title: "Ba da daɗewa ba za ku sami damar gina ƙa'idar iOS don shagon ku.",
-        message:
-          "Matsakaicin girman fayil: 512 KB, zaku iya loda fayiloli har zuwa girman 1MB, muddin tsarin mu na matsawa zai iya rage girman zuwa 512KB. Hoton da aka ɗora za a canza girmansa cikin basira.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android applikashan",
-        sub_title: "Gina Android app na ku",
-        message:
-          "Cika wannan fom kuma danna maɓallin ginin. Ba za a buƙaci wani abu dabam ba. Dukkan matakai na tsarin Gina da Sa hannu na app ɗinku ana yin su akan sabar gajimare. Za a loda ƙa'idar ƙarshe zuwa duk AppStores.",
-        server_un_available:
-          "Gwaji, ba a haɗa uwar garken aikace-aikacen a wannan lokacin.",
-        app_building_progress: "Ana gina manhajar ku.",
-        app_build_success: "An shirya aikace-aikacen ku",
-        download_app_action: "Samu app",
-        firmware_version: "Sigar Firmware",
-        main_info: "Kunshin Aikace-aikacen",
-        package_name_input_message: "Tabbatar cewa sunan kunshin ya bambanta.",
-        package_name_input_alert:
-          "Idan kun canza wannan suna, ba za ku iya ƙara sabunta ƙa'idodin ku na baya ba a cikin AppStore da shigar da sabo. Lura cewa tsofaffin nau'ikan app masu amfani kuma ba za su sami damar shiga asusunsu ba.",
-        version_input: "Sigar",
-        version_input_message:
-          "Dole ne koyaushe wannan lamba ta kasance mafi girma fiye da ƙimar ta ta baya.",
-        version_name_input: "version sunan",
-        version_name_input_message:
-          "Shigar da suna na musamman don wannan sigar app ɗin.",
-        use_selldone_key: "Maɓallan tsoho da aka sayar",
-        use_last_key: "Maɓalli da aka ajiye",
-        use_new_key: "Sabon maɓalli",
-        appearance: "Bayyanar",
-        app_name_input: "Sunan app",
-        app_name_input_message: "Wannan zai zama babban sunan app ɗin ku.",
-        app_title_input: "taken app",
-        app_title_input_message: "Wannan take yana bayyana a saman app ɗin.",
-        app_title_input_placeholder: "Shigar da take",
-        app_icon_input: "Ikon app",
-        app_icon_input_placeholder: "Zaɓi fayil ɗin zip na gumakan app.",
-        generate_icon_pack_action: "Gina Kunshin Ikon",
-        splash_design: "splash skrin desgin",
-        splash_logo_input: "Tambarin allo Splash",
-        splash_logo_input_placeholder: "Zaɓi hoto don Fuskar allo.",
-        splash_title_input: "Taken Fuskar allo",
-        splash_title_input_placeholder: "Shigar da take don Fuskar allo",
-        splash_title_input_message:
-          "Za a nuna wannan take a cikin girman girman rubutu.",
-        splash_message_input: "Saƙon allo na Fasa",
-        splash_message_input_placeholder: "Sako...",
-        splash_message_input_message:
-          "Za a nuna wannan saƙon azaman ɗan yatsa a ƙasa.",
-
-        dark_theme: "Jigon duhu",
-        light_theme: "haske jigo",
-        build: "Gina",
-        building_info:
-          "Gina aikace-aikace akan uwar garken gajimare yana ɗaukar daƙiƙa 10 zuwa mintuna da yawa. Don Allah a yi haƙuri. Mahadar fayil ɗin zazzagewa zai bayyana nan da zarar an shirya aikace-aikacen.",
-        update_mode_action: "Sabuntawa",
-        build_mode_action: "Gina app",
-        notifications: {
-          icon_pack_not_valid_error: "Fayil ba daidai ba ne.",
-          start_building_title: "Gina...",
-          start_building_message:
-            "An ƙaddamar da buƙatar gina aikace-aikacen Android.",
-          build_success_title: "Ina taya ku murna",
-          build_success:
-            "Aikace-aikacen Android ɗinku yana shirye, kuma kuna iya zazzage shi yanzu.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Shigar da matsakaicin adadin rukunoni. Saita sifili don babu iyaka.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Kunna goyan bayan bugu",
-    popup_message:
-      "Ta kunna wannan zaɓi, za a ga maɓallin goyan baya a ƙasan dama na kantin sayar da ku.",
   },
 
   /** @see BPagePopup **/

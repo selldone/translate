@@ -1475,88 +1475,6 @@ export default {
           "এই কীগুলি আপনার সার্ভার দ্বারা অ্যাক্সেস টোকেন তৈরি করতে ব্যবহৃত হয়। নোট করুন যে কীগুলি গোপনীয় এবং শুধুমাত্র সার্ভারে এমনভাবে যা অন্যদের কাছে দৃশ্যমান নয়৷",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ওয়েব অ্যাপ",
-        sub_title: "এখানে আপনার দোকান ওয়েব অ্যাপ্লিকেশন দেখুন",
-        message:
-          "দ্রষ্টব্য: আপনি iOS অ্যাপে আপনার iPhone এবং iPad-এ আপনার ওয়েবসাইট স্বাগতম পৃষ্ঠা সম্পাদনা করতে পারেন",
-        ios_app: "iOS অ্যাপ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS অ্যাপ",
-        sub_title: "আপনি শীঘ্রই আপনার স্টোরের জন্য একটি iOS অ্যাপ তৈরি করতে সক্ষম হবেন।",
-        message:
-          "সর্বাধিক ফাইলের আকার: 512 KB, আপনি 1MB আকার পর্যন্ত ফাইল আপলোড করতে পারেন, তবে আমাদের কম্প্রেশন সিস্টেমটি আকারকে 512KB এ কমাতে সক্ষম হয়। আপলোড করা ছবি বুদ্ধিমত্তার সাথে রিসাইজ করা হবে।",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "অ্যান্ড্রয়েড অ্যাপ্লিকেশন",
-        sub_title: "আপনার নিজের Android অ্যাপ তৈরি করুন",
-        message:
-          "এই ফর্মটি পূরণ করুন এবং বিল্ড কী টিপুন। অন্য কিছুর প্রয়োজন হবে না। আপনার অ্যাপের বিল্ড এবং সাইন প্রক্রিয়ার সমস্ত ধাপ ক্লাউড সার্ভারে সম্পাদিত হয়। চূড়ান্ত অ্যাপটি সমস্ত অ্যাপস্টোরে আপলোড করা হবে।",
-        server_un_available:
-          "পরীক্ষামূলকভাবে, অ্যাপ্লিকেশন সার্ভার এই সময়ে সংযুক্ত করা হয় না.",
-        app_building_progress: "আপনার অ্যাপ তৈরি করা হচ্ছে।",
-        app_build_success: "আপনার অ্যাপ্লিকেশন প্রস্তুত.",
-        download_app_action: "অ্যাপটি পান",
-        firmware_version: "ফার্মওয়্যার সংস্করণ",
-        main_info: "আবেদন প্যাকেজ",
-        package_name_input_message: "নিশ্চিত করুন যে প্যাকেজের নামটি অনন্য।",
-        package_name_input_alert:
-          "আপনি যদি এই নামটি পরিবর্তন করেন, তাহলে আপনি আর AppStore-এ আপনার আগের অ্যাপ আপডেট করতে এবং একটি নতুন ইনস্টল করতে পারবেন না। মনে রাখবেন পুরানো সংস্করণের অ্যাপ ব্যবহারকারীরাও তাদের অ্যাকাউন্টে লগ ইন করতে পারবেন না।",
-        version_input: "সংস্করণ",
-        version_input_message:
-          "এই সংখ্যাটি অবশ্যই তার আগের মানের থেকে বেশি হতে হবে৷",
-        version_name_input: "সংস্করণের নাম",
-        version_name_input_message:
-          "অ্যাপটির এই সংস্করণের জন্য একটি অনন্য নাম লিখুন।",
-        use_selldone_key: "Selldone ডিফল্ট কীসমূহ",
-        use_last_key: "সংরক্ষিত কী",
-        use_new_key: "নতুন কী",
-        appearance: "চেহারা",
-        app_name_input: "অ্যাপ্লিকেশন নাম",
-        app_name_input_message: "এটি আপনার অ্যাপের প্রধান নাম হবে।",
-        app_title_input: "অ্যাপ শিরোনাম",
-        app_title_input_message: "এই শিরোনামটি অ্যাপের শীর্ষে প্রদর্শিত হবে।",
-        app_title_input_placeholder: "একটি শিরোনাম লিখুন",
-        app_icon_input: "অ্যাপ আইকন",
-        app_icon_input_placeholder: "অ্যাপ আইকনগুলির জিপ ফাইলটি নির্বাচন করুন।",
-        generate_icon_pack_action: "আইকন প্যাক তৈরি করুন",
-        splash_design: "স্প্ল্যাশ স্ক্রিন ডিজাইন",
-        splash_logo_input: "স্প্ল্যাশ স্ক্রিন লোগো",
-        splash_logo_input_placeholder: "স্প্ল্যাশ স্ক্রিনের জন্য একটি ছবি নির্বাচন করুন।",
-        splash_title_input: "স্প্ল্যাশ স্ক্রিন শিরোনাম",
-        splash_title_input_placeholder: "স্প্ল্যাশ স্ক্রিনের জন্য একটি শিরোনাম লিখুন",
-        splash_title_input_message:
-          "এই শিরোনামটি বড় ফন্ট আকারে প্রদর্শিত হবে।",
-        splash_message_input: "স্প্ল্যাশ স্ক্রীন বার্তা",
-        splash_message_input_placeholder: "বার্তা...",
-        splash_message_input_message:
-          "এই বার্তাটি নীচে একটি থাম্বনেইল হিসাবে প্রদর্শিত হবে৷",
-
-        dark_theme: "গাঢ় থিম",
-        light_theme: "হালকা থিম",
-        build: "নির্মাণ করুন",
-        building_info:
-          "একটি ক্লাউড সার্ভারে একটি অ্যাপ্লিকেশন তৈরি করতে 10 সেকেন্ড থেকে কয়েক মিনিট সময় লাগে। দয়া করে ধৈর্য ধরুন. অ্যাপ্লিকেশনটি প্রস্তুত হয়ে গেলে ডাউনলোড ফাইল লিঙ্কটি এখানে উপস্থিত হবে।",
-        update_mode_action: "হালনাগাদ",
-        build_mode_action: "অ্যাপ তৈরি করুন",
-        notifications: {
-          icon_pack_not_valid_error: "ফাইলটি সঠিক নয়।",
-          start_building_title: "ভবন...",
-          start_building_message:
-            "অ্যান্ড্রয়েড অ্যাপ্লিকেশন তৈরির জন্য অনুরোধ জমা দেওয়া হয়েছে।",
-          build_success_title: "অভিনন্দন",
-          build_success:
-            "আপনার Android অ্যাপ প্রস্তুত, এবং আপনি এখন এটি ডাউনলোড করতে পারেন।",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "সর্বোচ্চ সংখ্যক বিভাগ লিখুন। কোন সীমা জন্য শূন্য সেট করুন.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "পপআপ সমর্থন সক্রিয় করুন",
-    popup_message:
-      "এই বিকল্পটি সক্রিয় করার মাধ্যমে, সমর্থন কীটি আপনার দোকানের নীচে ডানদিকে দেখা যাবে।",
   },
 
   /** @see BPagePopup **/

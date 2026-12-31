@@ -1475,88 +1475,6 @@ export default {
           "Šīs atslēgas izmanto, lai jūsu serveris izveidotu Access Token. Ņemiet vērā, ka atslēgas ir konfidenciālas un atrodas tikai serverī tādā veidā, kas nav redzams citiem.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "tīmekļa Aplikāciju",
-        sub_title: "Skatiet savu veikala tīmekļa lietotni šeit",
-        message:
-          "Piezīme. Varat rediģēt savas vietnes sveiciena lapu savā iPhone un iPad ierīcē iOS lietotnē",
-        ios_app: "iOS lietotne",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS lietotne",
-        sub_title: "Drīzumā varēsiet izveidot iOS lietotni savam veikalam.",
-        message:
-          "Maksimālais faila izmērs: 512 KB, varat augšupielādēt līdz 1 MB lielus failus, ja mūsu saspiešanas sistēma spēj samazināt izmēru līdz 512 KB. Augšupielādētā attēla izmērs tiks gudri mainīts.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android lietojumprogramma",
-        sub_title: "Izveidojiet savu Android lietotni",
-        message:
-          "Aizpildiet šo veidlapu un nospiediet veidošanas taustiņu. Nekas cits nebūs vajadzīgs. Visas jūsu lietotnes izveides un parakstīšanas procesa darbības tiek veiktas mākoņa serveros. Galīgā lietotne tiks augšupielādēta visos AppStore veikalos.",
-        server_un_available:
-          "Eksperimentāli lietojumprogrammu serveris pašlaik nav savienots.",
-        app_building_progress: "Jūsu lietotne tiek veidota.",
-        app_build_success: "Jūsu lietotne ir gatava.",
-        download_app_action: "Iegūstiet lietotni",
-        firmware_version: "Programmaparatūras versija",
-        main_info: "Lietojumprogrammu pakotne",
-        package_name_input_message: "Pārliecinieties, vai pakotnes nosaukums ir unikāls.",
-        package_name_input_alert:
-          "Ja mainīsit šo nosaukumu, vairs nevarēsit atjaunināt savas iepriekšējās lietotnes pakalpojumā AppStore un instalēt jaunu. Ņemiet vērā, ka lietotņu vecākās versijas lietotāji arī nevarēs pieteikties savos kontos.",
-        version_input: "Versija",
-        version_input_message:
-          "Šim skaitlim vienmēr ir jābūt lielākam par tā iepriekšējo vērtību.",
-        version_name_input: "versijas nosaukums",
-        version_name_input_message:
-          "Ievadiet unikālu šīs lietotnes versijas nosaukumu.",
-        use_selldone_key: "Pārdotas noklusējuma atslēgas Selldone",
-        use_last_key: "Saglabāta atslēga",
-        use_new_key: "Jauna atslēga",
-        appearance: "Izskats",
-        app_name_input: "Lietotnes nosaukums",
-        app_name_input_message: "Šis būs jūsu lietotnes galvenais nosaukums.",
-        app_title_input: "lietotnes nosaukums",
-        app_title_input_message: "Šis nosaukums ir redzams lietotnes augšdaļā.",
-        app_title_input_placeholder: "Ievadiet nosaukumu",
-        app_icon_input: "Lietotnes ikona",
-        app_icon_input_placeholder: "Atlasiet lietotņu ikonu ZIP failu.",
-        generate_icon_pack_action: "Veidot ikonu pakotni",
-        splash_design: "Uzplaiksnījuma ekrāna vienums",
-        splash_logo_input: "Uzplaiksnījuma ekrāna logotips",
-        splash_logo_input_placeholder: "Izvēlieties attēlu uzplaiksnījuma ekrānam.",
-        splash_title_input: "Uzplaiksnījuma ekrāna nosaukums",
-        splash_title_input_placeholder: "Ievadiet uzplaiksnījuma ekrāna nosaukumu",
-        splash_title_input_message:
-          "Šis virsraksts tiks parādīts lielā fonta lielumā.",
-        splash_message_input: "Uzplaiksnījuma ekrāna ziņojums",
-        splash_message_input_placeholder: "Ziņa...",
-        splash_message_input_message:
-          "Šis ziņojums tiks parādīts kā sīktēls zemāk.",
-
-        dark_theme: "Tumša tēma",
-        light_theme: "viegla tēma",
-        build: "Būvēt",
-        building_info:
-          "Lietojumprogrammas izveide mākoņserverā aizņem 10 sekundes līdz vairākas minūtes. Lūdzu, esiet pacietīgi. Lejupielādes faila saite parādīsies šeit, kad lietojumprogramma būs gatava.",
-        update_mode_action: "Atjaunināt",
-        build_mode_action: "Veidot lietotni",
-        notifications: {
-          icon_pack_not_valid_error: "Fails nav pareizs.",
-          start_building_title: "Ēka ...",
-          start_building_message:
-            "Ir iesniegts pieprasījums Android lietojumprogrammas izveidei.",
-          build_success_title: "Apsveicu",
-          build_success:
-            "Jūsu Android lietotne ir gatava, un jūs varat to lejupielādēt tūlīt.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Ievadiet maksimālo kategoriju skaitu. Iestatiet nulli bez ierobežojumiem.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Iespējot uznirstošo logu atbalstu",
-    popup_message:
-      "Aktivizējot šo opciju, jūsu veikala apakšējā labajā stūrī būs redzama atbalsta atslēga.",
   },
 
   /** @see BPagePopup **/

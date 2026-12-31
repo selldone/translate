@@ -61,25 +61,41 @@ export default {
     community: "Komunitate pertsonalizatua",
     pos: "Lineako POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Zure denda sarean, koderik gabe",
+      automation: "Lan-fluxuak koderik gabe",
+      ai: "Kudeatu denda txat bidez",
+      app_builder: "Zure aplikazioak, AIrekin sortuak",
+      seo: "Lagundu Google-ri zure denda aurkitzen",
+      marketing: "Posta, eskaintzak eta afiliatuak",
+      report: "Salmenten txosten bisualak",
+      domain: "Google Cloud-en ostatatua",
+      accounting: "Tokiko eta nazioarteko ordainketak",
+      logistics: "Stocka, garraiolariak eta entrega",
+      page_builder: "Diseinatu orriak modu bisualean",
+      incentives: "Erosleak itzularazten dituzten sariak",
+      orders: "Ordainketatik etxeko ateraino",
+      staff: "Profilak, rolak eta baimenak",
+      community: "Gune soziala zure markarentzat",
+      pos: "Saldu aurrez aurre eta sarean",
+    },
+
     group_build: {
       header: "Eraiki",
-      subheader:
-        "Zure inguruan sistema bat eraikitzen dugu, zure arrakasta-istorioa sortzeko.",
+      subheader: "Zure denda, diseinatuta eta ostatatuta.",
     },
     group_manage: {
       header: "Kudeatu",
-      subheader:
-        "Zure negozioa kudeatzea inoiz baino atseginagoa izango da.",
+      subheader: "Dirua, jendea eta stocka ordenan.",
     },
     group_sell: {
       header: "Saldu",
-      subheader:
-        "Itxi salmentak etengabe, irabazi dirua eta gozatu.",
+      subheader: "Lehen eskaeratik bezero leialera.",
     },
     group_grow: {
       header: "Hazi",
-      subheader:
-        "Enpresa-mailako funtzioak eta tresnak zure esku daude; zerua izango da zure muga.",
+      subheader: "Iritsi jende gehiagorengana lan gutxiagorekin.",
     },
   },
 };

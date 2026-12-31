@@ -1475,88 +1475,6 @@ export default {
           "이 키는 서버에서 액세스 토큰을 생성하는 데 사용됩니다. 키는 기밀이며 다른 사람이 볼 수 없는 방식으로 서버에만 있습니다.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "웹 앱",
-        sub_title: "여기에서 스토어 웹 앱 보기",
-        message:
-          "iPhone 및 iPad의 iOS 앱을 통해 웹사이트 시작 페이지를 편집할 수 있습니다.",
-        ios_app: "iOS 앱",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS 앱",
-        sub_title: "곧 스토어용 iOS 앱을 구축할 수 있습니다.",
-        message:
-          "최대 파일 크기: 512KB, 압축 시스템이 크기를 512KB로 줄일 수 있는 경우 최대 1MB 크기의 파일을 업로드할 수 있습니다. 업로드된 이미지는 지능적으로 크기가 조정됩니다.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "안드로이드 애플리케이션 Android",
-        sub_title: "나만의 Android 앱 빌드",
-        message:
-          "이 양식을 작성하고 빌드 키를 누르세요. 다른 것은 필요하지 않습니다. 앱 빌드 및 서명 프로세스의 모든 단계는 클라우드 서버에서 수행됩니다. 최종 앱은 모든 AppStore에 업로드됩니다.",
-        server_un_available:
-          "실험적으로 현재 응용 프로그램 서버는 연결되어 있지 않습니다.",
-        app_building_progress: "앱을 구축 중입니다.",
-        app_build_success: "앱이 준비되었습니다.",
-        download_app_action: "앱 다운로드",
-        firmware_version: "펌웨어 버전",
-        main_info: "애플리케이션 패키지",
-        package_name_input_message: "패키지 이름이 고유한지 확인하십시오.",
-        package_name_input_alert:
-          "이 이름을 변경하면 더 이상 AppStore에서 이전 앱을 업데이트하고 새 앱을 설치할 수 없습니다. 이전 버전의 앱 사용자도 자신의 계정에 로그인할 수 없습니다.",
-        version_input: "버전",
-        version_input_message:
-          "이 숫자는 항상 이전 값보다 커야 합니다.",
-        version_name_input: "버전 이름",
-        version_name_input_message:
-          "이 버전의 앱에 대한 고유한 이름을 입력하십시오.",
-        use_selldone_key: "Selldone 기본 키",
-        use_last_key: "저장된 키",
-        use_new_key: "새 키",
-        appearance: "모습",
-        app_name_input: "앱 이름",
-        app_name_input_message: "이것은 앱의 기본 이름이 됩니다.",
-        app_title_input: "앱 제목",
-        app_title_input_message: "이 제목은 앱 상단에 나타납니다.",
-        app_title_input_placeholder: "제목을 입력하세요",
-        app_icon_input: "앱 아이콘",
-        app_icon_input_placeholder: "앱 아이콘의 zip 파일을 선택하세요.",
-        generate_icon_pack_action: "빌드 아이콘 팩",
-        splash_design: "스플래시 화면 디자인",
-        splash_logo_input: "스플래시 화면 로고",
-        splash_logo_input_placeholder: "시작 화면의 이미지를 선택합니다.",
-        splash_title_input: "시작 화면 제목",
-        splash_title_input_placeholder: "시작 화면의 제목을 입력하세요.",
-        splash_title_input_message:
-          "이 제목은 큰 글꼴 크기로 표시됩니다.",
-        splash_message_input: "스플래시 화면 메시지",
-        splash_message_input_placeholder: "메시지 ...",
-        splash_message_input_message:
-          "이 메시지는 아래에 썸네일로 표시됩니다.",
-
-        dark_theme: "어두운 테마",
-        light_theme: "밝은 테마",
-        build: "짓다",
-        building_info:
-          "클라우드 서버에서 애플리케이션을 빌드하는 데는 10초에서 몇 분이 걸립니다. 기다려주십시오. 응용 프로그램이 준비되면 다운로드 파일 링크가 여기에 나타납니다.",
-        update_mode_action: "업데이트",
-        build_mode_action: "앱 빌드",
-        notifications: {
-          icon_pack_not_valid_error: "파일이 올바르지 않습니다.",
-          start_building_title: "건물 ...",
-          start_building_message:
-            "Android 애플리케이션 빌드 요청이 제출되었습니다.",
-          build_success_title: "축하합니다",
-          build_success:
-            "Android 앱이 준비되었으며 지금 다운로드할 수 있습니다.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "최대 범주 수를 입력합니다. 제한이 없으면 0을 설정합니다.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "팝업 지원 활성화",
-    popup_message:
-      "이 옵션을 활성화하면 스토어 오른쪽 하단에 지원 키가 표시됩니다.",
   },
 
   /** @see BPagePopup **/

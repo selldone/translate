@@ -1472,88 +1472,6 @@ export default {
           "Dës Schlëssele gi benotzt fir Zougang Token vun Ärem Server ze kreéieren. Bedenkt datt d'Schlësselen vertraulech sinn an nëmmen um Server op eng Manéier déi net fir anerer sichtbar ass.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Admin - Buttek - Uwendungen - Element",
-        sub_title: "Kuckt Är Store Web App hei",
-        message:
-          "Notiz: Dir kënnt Är Websäit Wëllkomm Säit op Ärem iPhone an iPad an der iOS App änneren",
-        ios_app: "iOS App",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS App",
-        sub_title: "Dir kënnt geschwënn eng iOS App fir Äre Buttek bauen.",
-        message:
-          "Maximal Dateigréisst: 512 KB, Dir kënnt Dateien bis zu 1MB an der Gréisst eropluede, virausgesat eise Kompressiounssystem ass fäeg d'Gréisst op 512KB ze reduzéieren. Dat eropgelueden Bild gëtt intelligent ugepasst.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Applikatioun",
-        sub_title: "Baut Är eege Android App",
-        message:
-          "Fëllt dëse Formulaire aus an dréckt de Build Schlëssel. Et wäert näischt anescht ginn. All Schrëtt vum Build and Sign Prozess vun Ärer App ginn op de Cloud Server ausgefouert. Déi lescht App gëtt an all AppStore eropgelueden.",
-        server_un_available:
-          "Experimentell ass den Applikatiounsserver zu dësem Zäitpunkt net ugeschloss.",
-        app_building_progress: "Är App gëtt gebaut.",
-        app_build_success: "Är App ass prett.",
-        download_app_action: "Kritt d'App",
-        firmware_version: "Firmware Versioun",
-        main_info: "Applikatioun Package",
-        package_name_input_message: "Gitt sécher datt de Package Numm eenzegaarteg ass.",
-        package_name_input_alert:
-          "Wann Dir dësen Numm ännert, kënnt Dir Är fréier Apps am AppStore net méi aktualiséieren an eng nei installéieren. Notéiert datt eeler Versiounen App Benotzer och net kënnen op hir Konten aloggen.",
-        version_input: "Versioun",
-        version_input_message:
-          "Dës Zuel muss ëmmer méi grouss sinn wéi säi fréiere Wäert.",
-        version_name_input: "Versioun Numm",
-        version_name_input_message:
-          "Gitt en eenzegaartegen Numm fir dës Versioun vun der App un.",
-        use_selldone_key: "Selldone Standard Schlësselen",
-        use_last_key: "Gespäichert Schlëssel",
-        use_new_key: "Neie Schlëssel",
-        appearance: "Ausgesinn",
-        app_name_input: "App Numm",
-        app_name_input_message: "Dëst wäert den Haaptnumm vun Ärer App sinn.",
-        app_title_input: "App Titel",
-        app_title_input_message: "Dësen Titel erschéngt uewen op der App.",
-        app_title_input_placeholder: "Gitt en Titel un",
-        app_icon_input: "App Ikon",
-        app_icon_input_placeholder: "Wielt d'Zip Datei vun App Ikonen.",
-        generate_icon_pack_action: "Bauen Ikon Pak",
-        splash_design: "Splash Écran Element",
-        splash_logo_input: "Splash Écran Logo",
-        splash_logo_input_placeholder: "Wielt e Bild fir de Splash Screen.",
-        splash_title_input: "Splash Écran Titel",
-        splash_title_input_placeholder: "Gitt en Titel fir Splash Screen",
-        splash_title_input_message:
-          "Dësen Titel gëtt a grousser Schrëftgréisst ugewisen.",
-        splash_message_input: "Splash Écran Message...",
-        splash_message_input_placeholder: "Message...",
-        splash_message_input_message:
-          "Dëse Message gëtt als Miniatur ënnen ugewisen.",
-
-        dark_theme: "Däischter Thema",
-        light_theme: "Liicht Thema",
-        build: "Bauen",
-        building_info:
-          "Eng Applikatioun op engem Cloud Server bauen dauert 10 Sekonnen bis e puer Minutten. Sidd geduldig. Den Download Dateilink erschéngt hei eemol d'Applikatioun fäerdeg ass.",
-        update_mode_action: "aktualiséieren",
-        build_mode_action: "App bauen",
-        notifications: {
-          icon_pack_not_valid_error: "De Fichier ass net richteg.",
-          start_building_title: "Gebai ...",
-          start_building_message:
-            "Ufro fir Android Applikatioun ze bauen.",
-          build_success_title: "Gratulatioun",
-          build_success:
-            "Är Android App ass prett, an Dir kënnt se elo eroflueden.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Gitt déi maximal Unzuel u Kategorien un. Set null fir keng Limite.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktivéiert Popup Support",
-    popup_message:
-      "Andeems Dir dës Optioun aktivéiert, gëtt de Supportschlëssel um ënnen riets vun Ärem Geschäft gesi ginn.",
   },
 
   /** @see BPagePopup **/

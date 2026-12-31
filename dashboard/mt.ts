@@ -1472,88 +1472,6 @@ export default {
           "Dawn iċ-ċwievet jintużaw biex joħolqu Access Token mis-server tiegħek. Innota li ċ-ċwievet huma kunfidenzjali u biss fuq is-server b'mod li ma jkunx viżibbli għal ħaddieħor.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Web App",
-        sub_title: "Ara l-app tal-web tal-maħżen tiegħek hawn",
-        message:
-          "Nota: Tista' teditja l-paġna ta' merħba tal-websajt tiegħek fuq l-iPhone u l-iPad tiegħek fl-app tal-iOS",
-        ios_app: "App iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "App iOS",
-        sub_title: "Dalwaqt tkun tista' tibni app għall-iOS għall-maħżen tiegħek.",
-        message:
-          "Daqs massimu tal-fajl: 512 KB, tista 'ttella' fajls sa 1MB fid-daqs, sakemm is-sistema ta 'kompressjoni tagħna tkun kapaċi tnaqqas id-daqs għal 512KB. L-immaġini li tittella' se tkun ridimensjonata b'mod intelliġenti.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Applikazzjoni Android",
-        sub_title: "Ibni l-app Android tiegħek stess",
-        message:
-          "Imla din il-formola u agħfas iċ-ċavetta tal-bini. Mhux se jkun hemm bżonn ta’ xi ħaġa oħra. Il-passi kollha tal-proċess Ibni u Sinjal tal-app tiegħek jitwettqu fuq is-servers tal-cloud. L-app finali se tittella’ fl-AppStores kollha.",
-        server_un_available:
-          "B'mod esperimentali, is-server tal-applikazzjoni mhuwiex konness f'dan il-ħin.",
-        app_building_progress: "L-app tiegħek qed tinbena.",
-        app_build_success: "L-app tiegħek hija lesta.",
-        download_app_action: "Ikseb l-app",
-        firmware_version: "Verżjoni tal-Firmware",
-        main_info: "Pakkett ta' Applikazzjoni",
-        package_name_input_message: "Kun żgur li l-isem tal-pakkett huwa uniku.",
-        package_name_input_alert:
-          "Jekk tibdel dan l-isem, ma tkunx tista' taġġorna l-apps preċedenti tiegħek fl-AppStore u tinstalla waħda ġdida. Innota li l-utenti tal-app verżjonijiet anzjani lanqas se jkunu jistgħu jidħlu fil-kontijiet tagħhom.",
-        version_input: "Verżjoni",
-        version_input_message:
-          "Dan in-numru għandu dejjem ikun akbar mill-valur preċedenti tiegħu.",
-        version_name_input: "isem tal-verżjoni",
-        version_name_input_message:
-          "Daħħal isem uniku għal din il-verżjoni tal-app.",
-        use_selldone_key: "Selldone ċwievet default",
-        use_last_key: "Ċavetta salvata",
-        use_new_key: "Ċavetta ġdida",
-        appearance: "Dehra",
-        app_name_input: "Isem tal-app",
-        app_name_input_message: "Dan se jkun l-isem ewlieni tal-app tiegħek.",
-        app_title_input: "titolu tal-app",
-        app_title_input_message: "Dan it-titlu jidher fil-quċċata tal-app.",
-        app_title_input_placeholder: "Daħħal titolu",
-        app_icon_input: "Ikona tal-App",
-        app_icon_input_placeholder: "Agħżel il-fajl zip tal-ikoni tal-app.",
-        generate_icon_pack_action: "Ibni Ikona Pakkett",
-        splash_design: "Splash Screen Disin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Agħżel immaġni għall-Splash Screen.",
-        splash_title_input: "Titolu Splash Screen",
-        splash_title_input_placeholder: "Daħħal titolu għal Splash Screen",
-        splash_title_input_message:
-          "Dan it-titlu se jintwera f'daqs kbir tat-tipa.",
-        splash_message_input: "Messaġġ Splash Screen",
-        splash_message_input_placeholder: "Messaġġ...",
-        splash_message_input_message:
-          "Dan il-messaġġ se jintwera bħala thumbnail hawn taħt.",
-
-        dark_theme: "Tema skura",
-        light_theme: "tema ħafifa",
-        build: "Ibni",
-        building_info:
-          "Il-bini ta' applikazzjoni fuq cloud server jieħu minn 10 sekondi sa diversi minuti. Jekk jogħġbok kun paċenzja. Il-link tal-fajl tat-tniżżil tidher hawn ladarba l-applikazzjoni tkun lesta.",
-        update_mode_action: "Aġġornament",
-        build_mode_action: "Ibni app",
-        notifications: {
-          icon_pack_not_valid_error: "Il-fajl mhuwiex korrett.",
-          start_building_title: "Bini...",
-          start_building_message:
-            "Tressqet talba għall-bini tal-applikazzjoni tal-Android.",
-          build_success_title: "Prosit",
-          build_success:
-            "L-app Android tiegħek hija lesta, u tista 'tniżżilha issa.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Daħħal in-numru massimu ta' kategoriji. Issettja żero għall-ebda limitu.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Ippermetti l-appoġġ popup",
-    popup_message:
-      "Billi tattiva din l-għażla, iċ-ċavetta ta 'appoġġ tidher fin-naħa t'isfel tal-lemin tal-maħżen tiegħek.",
   },
 
   /** @see BPagePopup **/

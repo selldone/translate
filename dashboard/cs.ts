@@ -1474,88 +1474,6 @@ export default {
           "Tyto klíče se používají k vytvoření přístupového tokenu vaším serverem. Všimněte si, že klíče jsou důvěrné a pouze na serveru způsobem, který není viditelný pro ostatní.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Webová aplikace",
-        sub_title: "Prohlédněte si webovou aplikaci svého obchodu zde",
-        message:
-          "Poznámka: Úvodní stránku svého webu můžete upravit na svém iPhonu a iPadu v aplikaci pro iOS",
-        ios_app: "aplikace pro iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplikace pro iOS",
-        sub_title: "Brzy si budete moci vytvořit aplikaci pro iOS pro svůj obchod.",
-        message:
-          "Maximální velikost souboru: 512 KB, můžete nahrávat soubory až do velikosti 1 MB, za předpokladu, že náš kompresní systém je schopen zmenšit velikost na 512 KB. Velikost nahraného obrázku bude inteligentně změněna.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikace pro Android",
-        sub_title: "Vytvořte si vlastní aplikaci pro Android",
-        message:
-          "Vyplňte tento formulář a stiskněte tlačítko sestavení. Nic jiného nebude potřeba. Všechny kroky procesu sestavení a podpisu vaší aplikace se provádějí na cloudových serverech. Finální aplikace bude nahrána do všech AppStores.",
-        server_un_available:
-          "Experimentálně není aplikační server v tuto chvíli připojen.",
-        app_building_progress: "Vaše aplikace se vytváří.",
-        app_build_success: "Vaše aplikace je připravena.",
-        download_app_action: "Získat aplikaci",
-        firmware_version: "Verze firmwaru",
-        main_info: "Aplikační balíček",
-        package_name_input_message: "Ujistěte se, že název balíčku je jedinečný.",
-        package_name_input_alert:
-          "Pokud tento název změníte, již nebudete moci aktualizovat své předchozí aplikace v AppStore a nainstalovat novou. Upozorňujeme, že uživatelé starších verzí aplikací se také nebudou moci přihlásit ke svým účtům.",
-        version_input: "Verze",
-        version_input_message:
-          "Toto číslo musí být vždy větší než jeho předchozí hodnota.",
-        version_name_input: "název verze",
-        version_name_input_message:
-          "Zadejte jedinečný název pro tuto verzi aplikace.",
-        use_selldone_key: "Selldone výchozí klíče",
-        use_last_key: "Uložený klíč",
-        use_new_key: "Nový klíč",
-        appearance: "Vzhled",
-        app_name_input: "Název aplikace",
-        app_name_input_message: "Toto bude hlavní název vaší aplikace.",
-        app_title_input: "název aplikace",
-        app_title_input_message: "Tento název se zobrazí v horní části aplikace.",
-        app_title_input_placeholder: "Zadejte název",
-        app_icon_input: "Ikona aplikace",
-        app_icon_input_placeholder: "Vyberte soubor zip s ikonami aplikací.",
-        generate_icon_pack_action: "Sestavení sady ikon",
-        splash_design: "Návrh úvodní obrazovky",
-        splash_logo_input: "Logo úvodní obrazovky",
-        splash_logo_input_placeholder: "Vyberte obrázek pro úvodní obrazovku.",
-        splash_title_input: "Titulek úvodní obrazovky",
-        splash_title_input_placeholder: "Zadejte název úvodní obrazovky",
-        splash_title_input_message:
-          "Tento nadpis se zobrazí velkým písmem.",
-        splash_message_input: "Zpráva na úvodní obrazovce",
-        splash_message_input_placeholder: "Zpráva...",
-        splash_message_input_message:
-          "Tato zpráva se zobrazí jako miniatura níže.",
-
-        dark_theme: "Tmavé téma",
-        light_theme: "světlé téma",
-        build: "Stavět",
-        building_info:
-          "Vytvoření aplikace na cloudovém serveru trvá 10 sekund až několik minut. Prosím, buďte trpěliví. Jakmile bude aplikace připravena, zobrazí se zde odkaz na soubor ke stažení.",
-        update_mode_action: "Aktualizace",
-        build_mode_action: "Sestavit aplikaci",
-        notifications: {
-          icon_pack_not_valid_error: "Soubor není správný.",
-          start_building_title: "budova...",
-          start_building_message:
-            "Žádost o sestavení aplikace pro Android odeslána.",
-          build_success_title: "Gratulujeme",
-          build_success:
-            "Vaše aplikace pro Android je připravena a nyní si ji můžete stáhnout.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Zadejte maximální počet kategorií. Nastavte nulu pro žádný limit.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Povolit podporu vyskakovacích oken",
-    popup_message:
-      "Po aktivaci této možnosti se klíč podpory zobrazí v pravé dolní části vašeho obchodu.",
   },
 
   /** @see BPagePopup **/

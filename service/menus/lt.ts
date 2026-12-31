@@ -61,22 +61,41 @@ export default {
     community: "Tinkinta bendruomenė",
     pos: "Internetinė POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Jūsų parduotuvė internete be kodo",
+      automation: "Darbo eigos be kodo",
+      ai: "Valdykite parduotuvę pokalbiu",
+      app_builder: "Jūsų programėlės, sukurtos su DI",
+      seo: "Padėkite „Google“ rasti parduotuvę",
+      marketing: "El. paštas, pasiūlymai ir partneriai",
+      report: "Vaizdinės pardavimų ataskaitos",
+      domain: "Talpinama „Google Cloud“",
+      accounting: "Vietiniai ir pasauliniai mokėjimai",
+      logistics: "Atsargos, vežėjai ir pristatymas",
+      page_builder: "Kurkite puslapius vizualiai",
+      incentives: "Apdovanojimai, grąžinantys pirkėjus",
+      orders: "Nuo apmokėjimo iki durų",
+      staff: "Profiliai, vaidmenys ir leidimai",
+      community: "Socialinė erdvė jūsų prekių ženklui",
+      pos: "Parduokite gyvai ir internetu",
+    },
+
     group_build: {
       header: "Kurkite",
-      subheader: "Kuriame sistemą aplink jus, kad sukurtume jūsų sėkmės istoriją.",
+      subheader: "Jūsų parduotuvė, sukurta ir talpinama.",
     },
     group_manage: {
       header: "Valdykite",
-      subheader: "Valdyti savo verslą bus maloniau nei bet kada.",
+      subheader: "Pinigai, žmonės ir atsargos tvarkoje.",
     },
     group_sell: {
       header: "Parduokite",
-      subheader: "Visada užbaikite pardavimus, uždirbkite pinigų ir mėgaukitės tuo.",
+      subheader: "Nuo pirmo užsakymo iki lojalaus kliento.",
     },
     group_grow: {
       header: "Auginkite",
-      subheader:
-        "Įmonės lygio funkcijos ir įrankiai yra jūsų rankose; dangus bus jūsų riba.",
+      subheader: "Pasiekite daugiau žmonių su mažiau darbo.",
     },
   },
 };

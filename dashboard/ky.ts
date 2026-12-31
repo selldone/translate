@@ -1475,88 +1475,6 @@ export default {
           "нерсе баскычтар нерсе Колдонулган үчүн Түзүү Мүмкүнчүлүк түзүү валюта жериңизди нерсе. Эскертүү нерсе Домен баскычтар нерсе (жашыруун) жана Акыркы боюнча Домен нерсе нерсе жерге нерсе нерсе кирүү табылган нерсе үчүн нерсе.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Веб колдонмо",
-        sub_title: "Дүкөнүңүздүн веб колдонмосун бул жерден көрүңүз",
-        message:
-          "гана нерсе Түзөтүү жериңизди Вебсайт КОШ КЕЛИНИЗДЕР10 бет боюнча жериңизди нерсе жана нерсе нерсе Домен iOS Колдонмо.",
-        ios_app: "iOS колдонмосу",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS колдонмосу",
-        sub_title: "Жакында дүкөнүңүз үчүн iOS колдонмосун кура аласыз.",
-        message:
-          "Файлдын максималдуу өлчөмү: 512 КБ, биздин кысуу тутумубуз көлөмүн 512 КБ чейин азайта алган шартта, 1 МБга чейинки файлдарды жүктөй аласыз. Жүктөлгөн сүрөттүн өлчөмү акылдуу түрдө өзгөртүлөт.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android колдонмосу",
-        sub_title: "Өзүңүздүн Android колдонмоңузду түзүңүз",
-        message:
-          "нерсе нерсе нерсе форма жана нерсе Домен куруу ачкыч. нерсе нерсе мүмкүн жок Заряд активдүү нерсе нерсе. баары нерсе жакшы жериңизди нерсе куруу жана Электрондук процесси нерсе нерсе боюнча Домен нерсе нерсе. Домен нерсе Колдонмо нерсе мүмкүн төлөм үчүн баары нерсе.",
-        server_un_available:
-          "Эксперименттик түрдө, колдонмо сервери учурда туташкан эмес.",
-        app_building_progress: "Колдонмоңуз түзүлүүдө.",
-        app_build_success: "Колдонмоңуз даяр.",
-        download_app_action: "Колдонмону алыңыз",
-        firmware_version: "Микропрограмма версиясы",
-        main_info: "Колдонмо пакети",
-        package_name_input_message: "Пакеттин аталышы уникалдуу экенин текшериңиз.",
-        package_name_input_alert:
-          "нерсе гана өзгөртүү нерсе аты, гана нерсе жок нерсе мүмкүн нерсе үчүн Жаңыртуу жериңизди нерсе Колдонмолор нерсе нерсе жана Орнотуу жерге Жаңы Бир. Эскертүү нерсе нерсе Версиялар Колдонмо Колдонуучулар нерсе нерсе табылган мүмкүн нерсе үчүн нерсе нерсе үчүн нерсе Эсептер.",
-        version_input: "Версия",
-        version_input_message:
-          "Бул сан ар дайым мурунку маанисинен чоңураак болушу керек.",
-        version_name_input: "версия аты",
-        version_name_input_message:
-          "Колдонмонун бул версиясы үчүн уникалдуу ат киргизиңиз.",
-        use_selldone_key: "Сатылган демейки баскычтар Selldone",
-        use_last_key: "Сакталган ачкыч",
-        use_new_key: "Жаңы ачкыч",
-        appearance: "Көрүнүш",
-        app_name_input: "Колдонмонун аты",
-        app_name_input_message: "Бул колдонмоңуздун негизги аталышы болот.",
-        app_title_input: "колдонмонун аталышы",
-        app_title_input_message: "Бул аталыш колдонмонун жогору жагында көрүнөт.",
-        app_title_input_placeholder: "Аталышын киргизиңиз",
-        app_icon_input: "Колдонмо сөлөкөтү",
-        app_icon_input_placeholder: "Кампаниянын Домен нерсе файл жакшы Колдонмо нерсе.",
-        generate_icon_pack_action: "куруу сөлөкөтү алгылыктуу",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Кампаниянын эсебин Сүрөт активдүү Домен нерсе нерсе.",
-        splash_title_input: "Splash экран аталышы",
-        splash_title_input_placeholder: "Аталышынын жерге аталыш активдүү нерсе нерсе",
-        splash_title_input_message:
-          "Бул аталыш чоң шрифт менен көрсөтүлөт.",
-        splash_message_input: "Splash Screen Message",
-        splash_message_input_placeholder: "Билдирүү...",
-        splash_message_input_message:
-          "Бул билдирүү төмөндө эскиз катары көрсөтүлөт.",
-
-        dark_theme: "Караңгы тема",
-        light_theme: "жарык тема",
-        build: "куруу",
-        building_info:
-          "Булут серверинде тиркемени куруу 10 секунддан бир нече мүнөткө чейин созулат. Сабырдуу болуңуз. Жүктөө файлынын шилтемеси колдонмо даяр болгондон кийин бул жерде пайда болот.",
-        update_mode_action: "Жаңыртуу",
-        build_mode_action: "Колдонмо куруу",
-        notifications: {
-          icon_pack_not_valid_error: "Файл туура эмес.",
-          start_building_title: "Имарат...",
-          start_building_message:
-            "Android тиркемесин куруу өтүнүчү тапшырылды.",
-          build_success_title: "Куттуктайбыз",
-          build_success:
-            "Сиздин Android колдонмоңуз даяр, аны азыр жүктөп алсаңыз болот.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Категориялардын максималдуу санын киргизиңиз. Чексиз нөлдү коюңуз.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Калкыма терезелерди колдоону иштетүү",
-    popup_message:
-      "Бул параметрди жандыруу менен, колдоо ачкычы дүкөнүңүздүн ылдыйкы оң жагында көрүнөт.",
   },
 
   /** @see BPagePopup **/

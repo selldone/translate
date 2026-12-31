@@ -1472,88 +1472,6 @@ export default {
           "Hierdie sleutels word gebruik om Access Token deur jou bediener te skep. Let daarop dat die sleutels vertroulik is en slegs op die bediener op 'n manier wat nie vir ander sigbaar is nie.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "web app",
-        sub_title: "Bekyk jou winkelwebtoepassing hier",
-        message:
-          "Let wel: Jy kan jou webwerf-verwelkomingsbladsy op jou iPhone en iPad in die iOS-toepassing wysig",
-        ios_app: "iOS-toepassing",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-toepassing",
-        sub_title: "Jy sal binnekort 'n iOS-toepassing vir jou winkel kan bou.",
-        message:
-          "Maksimum lêergrootte: 512 KB, jy kan lêers tot 1MB groot oplaai, mits ons kompressiestelsel die grootte na 512KB kan verminder. Die grootte van die opgelaaide prent sal intelligent verander word.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Aansoek",
-        sub_title: "Bou jou eie Android-toepassing",
-        message:
-          "Vul hierdie vorm in en druk die bousleutel. Daar sal niks anders nodig wees nie. Alle stappe van jou toepassing se Bou en Teken-proses word op die wolkbedieners uitgevoer. Die finale toepassing sal na alle AppStores opgelaai word.",
-        server_un_available:
-          "Eksperimenteel is die toepassingbediener nie op hierdie tydstip gekoppel nie.",
-        app_building_progress: "Jou program word gebou.",
-        app_build_success: "Jou toepassing is gereed.",
-        download_app_action: "Kry die toep",
-        firmware_version: "Firmware weergawe",
-        main_info: "Toepassingspakket",
-        package_name_input_message: "Maak seker dat die pakketnaam uniek is.",
-        package_name_input_alert:
-          "As jy hierdie naam verander, sal jy nie meer jou vorige programme in AppStore kan opdateer en 'n nuwe een kan installeer nie. Let daarop dat ouer weergawes van toepassings ook nie by hul rekeninge sal kan aanmeld nie.",
-        version_input: "Weergawe",
-        version_input_message:
-          "Hierdie getal moet altyd groter wees as sy vorige waarde.",
-        version_name_input: "weergawe naam",
-        version_name_input_message:
-          "Voer 'n unieke naam vir hierdie weergawe van die toepassing in.",
-        use_selldone_key: "Verkoopte versteksleutels",
-        use_last_key: "Gestoorde sleutel",
-        use_new_key: "Nuwe sleutel",
-        appearance: "Voorkoms",
-        app_name_input: "Programnaam",
-        app_name_input_message: "Dit sal die hoofnaam van jou toepassing wees.",
-        app_title_input: "app titel",
-        app_title_input_message: "Hierdie titel verskyn boaan die toepassing.",
-        app_title_input_placeholder: "Voer 'n titel in",
-        app_icon_input: "App-ikoon",
-        app_icon_input_placeholder: "Kies die zip-lêer van toepassingikone.",
-        generate_icon_pack_action: "Bou ikoonpakket",
-        splash_design: "Splash Screen Ontwerp",
-        splash_logo_input: "splash skreen logo",
-        splash_logo_input_placeholder: "Kies 'n prent vir die Splash Screen.",
-        splash_title_input: "Splash Screen Titel",
-        splash_title_input_placeholder: "Voer 'n titel vir Splash Screen in",
-        splash_title_input_message:
-          "Hierdie titel sal in groot lettergrootte vertoon word.",
-        splash_message_input: "Splash Screen Boodskap",
-        splash_message_input_placeholder: "Boodskap...",
-        splash_message_input_message:
-          "Hierdie boodskap sal as 'n kleinkiekie hieronder vertoon word.",
-
-        dark_theme: "Donker tema",
-        light_theme: "ligte tema",
-        build: "Bou",
-        building_info:
-          "Die bou van 'n toepassing op 'n wolkbediener neem 10 sekondes tot 'n paar minute. Wees asseblief geduldig. Die aflaai-lêerskakel sal hier verskyn sodra die toepassing gereed is.",
-        update_mode_action: "Opdateer",
-        build_mode_action: "Bou app",
-        notifications: {
-          icon_pack_not_valid_error: "Lêer is nie korrek nie.",
-          start_building_title: "Gebou...",
-          start_building_message:
-            "Versoek vir die bou van Android-toepassing ingedien.",
-          build_success_title: "Baie geluk",
-          build_success:
-            "Jou Android-toepassing is gereed, en jy kan dit nou aflaai.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Voer die maksimum aantal kategorieë in. Stel nul vir geen limiet.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktiveer opspringondersteuning",
-    popup_message:
-      "Deur hierdie opsie te aktiveer, sal die ondersteuningsleutel regs onder in jou winkel gesien word.",
   },
 
   /** @see BPagePopup **/

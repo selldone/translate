@@ -1475,88 +1475,6 @@ export default {
           "या की तुमच्या सर्व्हरद्वारे अॅक्सेस टोकन तयार करण्यासाठी वापरल्या जातात. लक्षात ठेवा की या गोपनीय आहेत आणि फक्त सर्व्हरवर इतरांना दिसणार नाहीत अशा प्रकारे.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "वेब अॅप",
-        sub_title: "तुमचे स्टोअर वेब अॅप येथे पहा",
-        message:
-          "टीप: तुम्ही iOS अॅपमध्ये तुमच्या iPhone आणि iPad वर तुमचे वेबसाइट स्वागत पृष्ठ संपादित करू शकता",
-        ios_app: "iOS अॅप",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS अॅप",
-        sub_title: "तुम्ही लवकरच तुमच्या स्टोअरसाठी iOS अॅप तयार करण्यास सक्षम असाल.",
-        message:
-          "कमाल फाइल आकार: 512 KB, तुम्ही 1MB आकारापर्यंत फाइल अपलोड करू शकता, जर आमची कॉम्प्रेशन सिस्टम 512KB पर्यंत आकार कमी करण्यास सक्षम असेल. अपलोड केलेल्या प्रतिमेचा हुशारीने आकार बदलला जाईल.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android अनुप्रयोग",
-        sub_title: "तुमचे स्वतःचे Android अॅप तयार करा",
-        message:
-          "हा फॉर्म भरा आणि बिल्ड की दाबा. बाकी कशाचीही गरज भासणार नाही. तुमच्या अॅपच्या बिल्ड आणि साइन प्रक्रियेच्या सर्व पायऱ्या क्लाउड सर्व्हरवर केल्या जातात. अंतिम अॅप सर्व AppStores वर अपलोड केले जाईल.",
-        server_un_available:
-          "प्रायोगिकरित्या, अनुप्रयोग सर्व्हर यावेळी कनेक्ट केलेला नाही.",
-        app_building_progress: "तुमचे अॅप तयार केले जात आहे.",
-        app_build_success: "तुमचे अॅप तयार आहे.",
-        download_app_action: "अॅप मिळवा",
-        firmware_version: "फर्मवेअर आवृत्ती",
-        main_info: "अर्ज पॅकेज",
-        package_name_input_message: "पॅकेजचे नाव अद्वितीय असल्याची खात्री करा.",
-        package_name_input_alert:
-          "तुम्ही हे नाव बदलल्यास, तुम्ही यापुढे AppStore मध्ये तुमचे पूर्वीचे अॅप अपडेट करू शकणार नाही आणि नवीन इंस्टॉल करू शकणार नाही. लक्षात घ्या की जुन्या आवृत्त्यांचे अॅप वापरकर्ते त्यांच्या खात्यांमध्ये लॉग इन करू शकणार नाहीत.",
-        version_input: "आवृत्ती",
-        version_input_message:
-          "ही संख्या नेहमी त्याच्या मागील मूल्यापेक्षा मोठी असणे आवश्यक आहे.",
-        version_name_input: "आवृत्तीचे नाव",
-        version_name_input_message:
-          "अॅपच्या या आवृत्तीसाठी एक अद्वितीय नाव प्रविष्ट करा.",
-        use_selldone_key: "Selldone डीफॉल्ट की",
-        use_last_key: "जतन केलेली की",
-        use_new_key: "नवीन की",
-        appearance: "देखावा",
-        app_name_input: "अॅपचे नाव",
-        app_name_input_message: "हे तुमच्या अॅपचे मुख्य नाव असेल.",
-        app_title_input: "अॅप शीर्षक",
-        app_title_input_message: "हे शीर्षक अॅपच्या शीर्षस्थानी दिसते.",
-        app_title_input_placeholder: "शीर्षक प्रविष्ट करा",
-        app_icon_input: "अॅप चिन्ह",
-        app_icon_input_placeholder: "अॅप चिन्हांची झिप फाइल निवडा.",
-        generate_icon_pack_action: "आयकॉन पॅक तयार करा",
-        splash_design: "स्प्लॅश स्क्रीन डिझाइन",
-        splash_logo_input: "स्प्लॅश स्क्रीन लोगो",
-        splash_logo_input_placeholder: "स्प्लॅश स्क्रीनसाठी प्रतिमा निवडा.",
-        splash_title_input: "स्प्लॅश स्क्रीन शीर्षक",
-        splash_title_input_placeholder: "स्प्लॅश स्क्रीनसाठी शीर्षक प्रविष्ट करा",
-        splash_title_input_message:
-          "हे शीर्षक मोठ्या फॉन्ट आकारात प्रदर्शित केले जाईल.",
-        splash_message_input: "स्प्लॅश स्क्रीन संदेश",
-        splash_message_input_placeholder: "संदेश...",
-        splash_message_input_message:
-          "हा संदेश खाली लघुप्रतिमा म्हणून प्रदर्शित केला जाईल.",
-
-        dark_theme: "गडद थीम",
-        light_theme: "हलकी थीम",
-        build: "बांधा",
-        building_info:
-          "क्लाउड सर्व्हरवर अनुप्रयोग तयार करण्यासाठी 10 सेकंद ते अनेक मिनिटे लागतात. कृपया धीर धरा. अर्ज तयार झाल्यावर डाउनलोड फाइल लिंक येथे दिसेल.",
-        update_mode_action: "अपडेट करा",
-        build_mode_action: "अॅप तयार करा",
-        notifications: {
-          icon_pack_not_valid_error: "फाइल बरोबर नाही.",
-          start_building_title: "इमारत ...",
-          start_building_message:
-            "अँड्रॉइड ॲप्लिकेशन तयार करण्याची विनंती सबमिट केली.",
-          build_success_title: "अभिनंदन",
-          build_success:
-            "तुमचे Android अॅप तयार आहे आणि तुम्ही ते आता डाउनलोड करू शकता.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "श्रेणींची कमाल संख्या प्रविष्ट करा. मर्यादेसाठी शून्य सेट करा.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "पॉपअप समर्थन सक्षम करा",
-    popup_message:
-      "हा पर्याय सक्रिय केल्याने, सपोर्ट की तुमच्या स्टोअरच्या तळाशी उजवीकडे दिसेल.",
   },
 
   /** @see BPagePopup **/

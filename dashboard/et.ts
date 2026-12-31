@@ -1475,88 +1475,6 @@ export default {
           "Neid võtmeid kasutab teie server juurdepääsulubade loomiseks. Pange tähele, et võtmed on konfidentsiaalsed ja asuvad ainult serveris viisil, mis pole teistele nähtav.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Veebirakendus",
-        sub_title: "Vaadake oma poe veebirakendust siit",
-        message:
-          "Märkus. Saate iOS-i rakenduses muuta oma veebisaidi tervituslehte iPhone'is ja iPadis",
-        ios_app: "iOS-i rakendus",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-i rakendus",
-        sub_title: "Peagi saate oma poe jaoks luua iOS-i rakenduse.",
-        message:
-          "Maksimaalne failisuurus: 512 KB, saate üles laadida kuni 1 MB suuruseid faile, eeldusel, et meie tihendussüsteem suudab faili suurust vähendada 512 KB-ni. Üleslaaditud pildi suurust muudetakse nutikalt.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Androidi rakendus",
-        sub_title: "Looge oma Androidi rakendus",
-        message:
-          "Täitke see vorm ja vajutage ehitusklahvi. Midagi muud pole vaja. Kõik teie rakenduse loomise ja allkirjastamise protsessi etapid viiakse läbi pilveserverites. Lõplik rakendus laaditakse üles kõikidesse AppStore'idesse.",
-        server_un_available:
-          "Katseliselt pole rakendusserver praegu ühendatud.",
-        app_building_progress: "Teie rakendust luuakse.",
-        app_build_success: "Teie rakendus on valmis.",
-        download_app_action: "Hankige rakendus",
-        firmware_version: "Püsivara versioon",
-        main_info: "Rakenduspakett",
-        package_name_input_message: "Veenduge, et paketi nimi oleks kordumatu.",
-        package_name_input_alert:
-          "Kui muudate seda nime, ei saa te enam oma eelmisi rakendusi AppStore'is värskendada ega uut installida. Pange tähele, et rakenduste vanemate versioonide kasutajad ei saa ka oma kontodele sisse logida.",
-        version_input: "Versioon",
-        version_input_message:
-          "See arv peab alati olema suurem kui selle eelmine väärtus.",
-        version_name_input: "versiooni nimi",
-        version_name_input_message:
-          "Sisestage selle rakenduse versiooni jaoks kordumatu nimi.",
-        use_selldone_key: "Selldone vaikevõtmed",
-        use_last_key: "Salvestatud võti",
-        use_new_key: "Uus võti",
-        appearance: "Välimus",
-        app_name_input: "Rakenduse nimi",
-        app_name_input_message: "See on teie rakenduse peamine nimi.",
-        app_title_input: "rakenduse pealkiri",
-        app_title_input_message: "See pealkiri kuvatakse rakenduse ülaosas.",
-        app_title_input_placeholder: "Sisestage pealkiri",
-        app_icon_input: "Rakenduse ikoon",
-        app_icon_input_placeholder: "Valige rakenduse ikoonide ZIP-fail.",
-        generate_icon_pack_action: "Ehitage ikoonipakett",
-        splash_design: "üksus Kujundus",
-        splash_logo_input: "Splash Screen logo",
-        splash_logo_input_placeholder: "Valige pritskuva jaoks pilt.",
-        splash_title_input: "Käivituskuva pealkiri",
-        splash_title_input_placeholder: "Sisestage splash Screen pealkiri",
-        splash_title_input_message:
-          "See pealkiri kuvatakse suures kirjasuuruses.",
-        splash_message_input: "Käivituskuva teade",
-        splash_message_input_placeholder: "Sõnum...",
-        splash_message_input_message:
-          "See teade kuvatakse allpool pisipildina.",
-
-        dark_theme: "Tume teema",
-        light_theme: "kerge teema",
-        build: "Ehitada",
-        building_info:
-          "Rakenduse loomine pilveserveris võtab aega 10 sekundit kuni mitu minutit. Palun ole kannatlik. Allalaadimisfaili link kuvatakse siin, kui rakendus on valmis.",
-        update_mode_action: "Värskenda",
-        build_mode_action: "Ehitage rakendus",
-        notifications: {
-          icon_pack_not_valid_error: "Fail pole õige.",
-          start_building_title: "Ehitus ...",
-          start_building_message:
-            "Taotlus Androidi rakenduse loomiseks on esitatud.",
-          build_success_title: "Palju õnne",
-          build_success:
-            "Teie Androidi rakendus on valmis ja saate selle kohe alla laadida.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Sisestage maksimaalne kategooriate arv. Seadke piiranguteta null.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Luba hüpikakende tugi",
-    popup_message:
-      "Selle valiku aktiveerimisel kuvatakse tugivõti teie poe paremas alanurgas.",
   },
 
   /** @see BPagePopup **/

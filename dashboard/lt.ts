@@ -1475,88 +1475,6 @@ export default {
           "Šie raktai naudojami serverio prieigos prieigos raktui sukurti. Atkreipkite dėmesį, kad raktai yra konfidencialūs ir yra tik serveryje taip, kad jie nebūtų matomi kitiems.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Žiniatinklio programa",
-        sub_title: "Peržiūrėkite savo parduotuvės žiniatinklio programą čia",
-        message:
-          "Pastaba: „iOS“ programoje galite redaguoti svetainės pasveikinimo puslapį „iPhone“ ir „iPad“.",
-        ios_app: "iOS programa",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS programa",
-        sub_title: "Netrukus galėsite sukurti „iOS“ programą savo parduotuvei.",
-        message:
-          "Maksimalus failo dydis: 512 KB, galite įkelti failus iki 1 MB, jei mūsų glaudinimo sistema gali sumažinti dydį iki 512 KB. Įkelto vaizdo dydis bus sumaniai pakeistas.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android programa",
-        sub_title: "Sukurkite savo „Android“ programą",
-        message:
-          "Užpildykite šią formą ir paspauskite kūrimo klavišą. Daugiau nieko neprireiks. Visi programos kūrimo ir pasirašymo proceso veiksmai atliekami debesies serveriuose. Galutinė programa bus įkelta į visas „AppStore“.",
-        server_un_available:
-          "Eksperimentiškai programų serveris šiuo metu neprijungtas.",
-        app_building_progress: "Jūsų programa kuriama.",
-        app_build_success: "Jūsų programa paruošta.",
-        download_app_action: "Gaukite programą",
-        firmware_version: "Firmware versija",
-        main_info: "Programų paketas",
-        package_name_input_message: "Įsitikinkite, kad paketo pavadinimas yra unikalus.",
-        package_name_input_alert:
-          "Jei pakeisite šį pavadinimą, nebegalėsite atnaujinti ankstesnių programų parduotuvėje „AppStore“ ir įdiegti naujos. Atminkite, kad senesnių versijų programos naudotojai taip pat negalės prisijungti prie savo paskyrų.",
-        version_input: "Versija",
-        version_input_message:
-          "Šis skaičius visada turi būti didesnis už ankstesnę vertę.",
-        version_name_input: "versijos pavadinimas",
-        version_name_input_message:
-          "Įveskite unikalų šios programos versijos pavadinimą.",
-        use_selldone_key: "Parduodami numatytieji raktai Selldone",
-        use_last_key: "Išsaugotas raktas",
-        use_new_key: "Naujas raktas",
-        appearance: "Išvaizda",
-        app_name_input: "Programos pavadinimas",
-        app_name_input_message: "Tai bus pagrindinis jūsų programos pavadinimas.",
-        app_title_input: "programos pavadinimas",
-        app_title_input_message: "Šis pavadinimas rodomas programos viršuje.",
-        app_title_input_placeholder: "Įveskite pavadinimą",
-        app_icon_input: "Programos piktograma",
-        app_icon_input_placeholder: "Pasirinkite programos piktogramų ZIP failą.",
-        generate_icon_pack_action: "Sukurkite piktogramų paketą",
-        splash_design: "Splash Screen elementas",
-        splash_logo_input: "Splash Screen logotipas",
-        splash_logo_input_placeholder: "Pasirinkite atvaizdą, skirtą „Slash Screen“.",
-        splash_title_input: "Splash Screen pavadinimas",
-        splash_title_input_placeholder: "Įveskite „Splash Screen“ pavadinimą",
-        splash_title_input_message:
-          "Šis pavadinimas bus rodomas dideliu šriftu.",
-        splash_message_input: "Splash Screen pranešimas",
-        splash_message_input_placeholder: "Žinutė...",
-        splash_message_input_message:
-          "Šis pranešimas bus rodomas kaip miniatiūra žemiau.",
-
-        dark_theme: "Tamsi tema",
-        light_theme: "lengva tema",
-        build: "Sukurti",
-        building_info:
-          "Programos kūrimas debesies serveryje trunka nuo 10 sekundžių iki kelių minučių. Būkite kantrūs. Kai programa bus paruošta, čia pasirodys atsisiuntimo failo nuoroda.",
-        update_mode_action: "Atnaujinti",
-        build_mode_action: "Sukurkite programą",
-        notifications: {
-          icon_pack_not_valid_error: "Failas neteisingas.",
-          start_building_title: "Statyti...",
-          start_building_message:
-            "Pateikta užklausa sukurti „Android“ programą.",
-          build_success_title: "Sveikinu",
-          build_success:
-            "„Android“ programa paruošta ir galite ją atsisiųsti dabar.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Įveskite didžiausią kategorijų skaičių. Nustatykite nulį, kad nebūtų jokių apribojimų.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Įgalinti iššokančiųjų langų palaikymą",
-    popup_message:
-      "Suaktyvinus šią parinktį, jūsų parduotuvės apačioje dešinėje bus rodomas palaikymo raktas.",
   },
 
   /** @see BPagePopup **/

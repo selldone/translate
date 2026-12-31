@@ -1475,88 +1475,6 @@ export default {
           "మీ సర్వర్ ద్వారా యాక్సెస్ టోకెన్‌ని సృష్టించడానికి ఈ కీలు ఉపయోగించబడతాయి. కీలు గోప్యంగా ఉన్నాయని మరియు ఇతరులకు కనిపించని విధంగా సర్వర్‌లో మాత్రమే ఉన్నాయని గమనించండి.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "వెబ్ యాప్",
-        sub_title: "మీ స్టోర్ వెబ్ యాప్‌ను ఇక్కడ వీక్షించండి",
-        message:
-          "గమనిక: మీరు iOS యాప్‌లో మీ iPhone మరియు iPadలో మీ వెబ్‌సైట్ స్వాగత పేజీని సవరించవచ్చు",
-        ios_app: "iOS యాప్",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS యాప్",
-        sub_title: "మీరు త్వరలో మీ స్టోర్ కోసం iOS యాప్‌ని రూపొందించగలరు.",
-        message:
-          "గరిష్ట ఫైల్ పరిమాణం: 512 KB, మా కంప్రెషన్ సిస్టమ్ పరిమాణాన్ని 512KBకి తగ్గించగలిగితే, మీరు గరిష్టంగా 1MB పరిమాణంలో ఉన్న ఫైల్‌లను అప్‌లోడ్ చేయవచ్చు. అప్‌లోడ్ చేసిన చిత్రం తెలివిగా పరిమాణం మార్చబడుతుంది.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android అప్లికేషన్",
-        sub_title: "మీ స్వంత Android యాప్‌ను రూపొందించండి",
-        message:
-          "ఈ ఫారమ్‌ను పూరించండి మరియు బిల్డ్ కీని నొక్కండి. ఇంకేమీ అవసరం ఉండదు. మీ యాప్ బిల్డ్ మరియు సైన్ ప్రాసెస్ యొక్క అన్ని దశలు క్లౌడ్ సర్వర్‌లలో నిర్వహించబడతాయి. చివరి యాప్ అన్ని AppStoresకి అప్‌లోడ్ చేయబడుతుంది.",
-        server_un_available:
-          "ప్రయోగాత్మకంగా, ఈ సమయంలో అప్లికేషన్ సర్వర్ కనెక్ట్ కాలేదు.",
-        app_building_progress: "మీ యాప్ నిర్మించబడుతోంది.",
-        app_build_success: "మీ యాప్ సిద్ధంగా ఉంది.",
-        download_app_action: "యాప్ ని తీస్కో",
-        firmware_version: "ఫర్మ్‌వేర్ వెర్షన్",
-        main_info: "అప్లికేషన్ ప్యాకేజీ",
-        package_name_input_message: "ప్యాకేజీ పేరు ప్రత్యేకంగా ఉందని నిర్ధారించుకోండి.",
-        package_name_input_alert:
-          "మీరు ఈ పేరును మార్చినట్లయితే, మీరు ఇకపై AppStoreలో మీ మునుపటి యాప్‌లను నవీకరించలేరు మరియు కొత్తదాన్ని ఇన్‌స్టాల్ చేయలేరు. పాత సంస్కరణల యాప్ వినియోగదారులు కూడా వారి ఖాతాలకు లాగిన్ చేయలేరు.",
-        version_input: "అంశం",
-        version_input_message:
-          "ఈ సంఖ్య ఎల్లప్పుడూ దాని మునుపటి విలువ కంటే ఎక్కువగా ఉండాలి.",
-        version_name_input: "వెర్షన్ పేరు",
-        version_name_input_message:
-          "యాప్ యొక్క ఈ వెర్షన్ కోసం ప్రత్యేక పేరును నమోదు చేయండి.",
-        use_selldone_key: "Selldone డిఫాల్ట్ కీలను విక్రయించారు",
-        use_last_key: "సేవ్ చేసిన కీ",
-        use_new_key: "కొత్త కీ",
-        appearance: "స్వరూపం",
-        app_name_input: "యాప్ పేరు",
-        app_name_input_message: "ఇది మీ యాప్ యొక్క ప్రధాన పేరు.",
-        app_title_input: "యాప్ శీర్షిక",
-        app_title_input_message: "ఈ శీర్షిక యాప్ ఎగువన కనిపిస్తుంది.",
-        app_title_input_placeholder: "శీర్షికను నమోదు చేయండి",
-        app_icon_input: "యాప్ చిహ్నం",
-        app_icon_input_placeholder: "యాప్ చిహ్నాల జిప్ ఫైల్‌ను ఎంచుకోండి.",
-        generate_icon_pack_action: "ఐకాన్ ప్యాక్‌ని రూపొందించండి",
-        splash_design: "స్ప్లాష్ స్క్రీన్ డిజైన్",
-        splash_logo_input: "స్ప్లాష్ స్క్రీన్ లోగో",
-        splash_logo_input_placeholder: "స్ప్లాష్ స్క్రీన్ కోసం చిత్రాన్ని ఎంచుకోండి.",
-        splash_title_input: "స్ప్లాష్ స్క్రీన్ టైటిల్",
-        splash_title_input_placeholder: "స్ప్లాష్ స్క్రీన్ కోసం శీర్షికను నమోదు చేయండి",
-        splash_title_input_message:
-          "ఈ శీర్షిక పెద్ద ఫాంట్ పరిమాణంలో ప్రదర్శించబడుతుంది.",
-        splash_message_input: "స్ప్లాష్ స్క్రీన్ సందేశం",
-        splash_message_input_placeholder: "సందేశం...",
-        splash_message_input_message:
-          "ఈ సందేశం దిగువన థంబ్‌నెయిల్‌గా ప్రదర్శించబడుతుంది.",
-
-        dark_theme: "చీకటి థీమ్",
-        light_theme: "కాంతి థీమ్",
-        build: "నిర్మించు",
-        building_info:
-          "క్లౌడ్ సర్వర్‌లో అప్లికేషన్‌ను రూపొందించడానికి 10 సెకన్ల నుండి చాలా నిమిషాల వరకు పడుతుంది. దయచేసి ఓపిగ్గా వుండండి లేదా దయచేసి ఓపిక పట్టండి. అప్లికేషన్ సిద్ధమైన తర్వాత డౌన్‌లోడ్ ఫైల్ లింక్ ఇక్కడ కనిపిస్తుంది.",
-        update_mode_action: "నవీకరించు",
-        build_mode_action: "యాప్‌ని రూపొందించండి",
-        notifications: {
-          icon_pack_not_valid_error: "ఫైల్ సరైనది కాదు.",
-          start_building_title: "కట్టడం ...",
-          start_building_message:
-            "Android అప్లికేషన్‌ను రూపొందించడానికి అభ్యర్థన సమర్పించబడింది.",
-          build_success_title: "అభినందనలు",
-          build_success:
-            "మీ Android యాప్ సిద్ధంగా ఉంది మరియు మీరు దీన్ని ఇప్పుడే డౌన్‌లోడ్ చేసుకోవచ్చు.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "వర్గాల గరిష్ట సంఖ్యను నమోదు చేయండి. పరిమితి లేకుండా సున్నాని సెట్ చేయండి.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "పాప్అప్ మద్దతును ప్రారంభించండి",
-    popup_message:
-      "ఈ ఎంపికను సక్రియం చేయడం ద్వారా, మద్దతు కీ మీ స్టోర్ దిగువన కుడి వైపున కనిపిస్తుంది.",
   },
 
   /** @see BPagePopup **/

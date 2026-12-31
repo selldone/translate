@@ -1475,88 +1475,6 @@ export default {
           "これらのキーは、サーバーがアクセストークンを作成するために使用されます。キーは機密情報であり、他の人には見えない方法でサーバー上にのみ存在することに注意してください。",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Webアプリ",
-        sub_title: "ここでストアのWebアプリを表示します",
-        message:
-          "注：iOSアプリでiPhoneとiPadのウェブサイトのウェルカムページを編集できます",
-        ios_app: "iOSアプリ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOSアプリ",
-        sub_title: "間もなく、ストア用のiOSアプリを作成できるようになります。",
-        message:
-          "最大ファイルサイズ：512 KB、圧縮システムでサイズを512 KBに縮小できる場合は、最大1MBのファイルをアップロードできます。アップロードされた画像はインテリジェントにサイズ変更されます。",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Androidアプリケーション",
-        sub_title: "独自のAndroidアプリを作成する",
-        message:
-          "このフォームに記入して、ビルドキーを押します。他に何も必要ありません。アプリのビルドと署名のプロセスのすべてのステップは、クラウドサーバーで実行されます。最終的なアプリはすべてのAppStoreにアップロードされます。",
-        server_un_available:
-          "実験的に、この時点ではアプリケーションサーバーは接続されていません。",
-        app_building_progress: "アプリが構築されています。",
-        app_build_success: "アプリの準備ができました。",
-        download_app_action: "アプリを取得する",
-        firmware_version: "ファームウェアバージョン",
-        main_info: "アプリケーションパッケージ",
-        package_name_input_message: "パッケージ名が一意であることを確認してください。",
-        package_name_input_alert:
-          "この名前を変更すると、AppStoreで以前のアプリを更新して新しいアプリをインストールすることができなくなります。古いバージョンのアプリユーザーも自分のアカウントにログインできないことに注意してください。",
-        version_input: "バージョン",
-        version_input_message:
-          "この数値は、常に以前の値よりも大きくする必要があります。",
-        version_name_input: "バージョン名",
-        version_name_input_message:
-          "このバージョンのアプリの一意の名前を入力します。",
-        use_selldone_key: "Selldone — 販売済みのデフォルトキー",
-        use_last_key: "保存されたキー",
-        use_new_key: "新しいキー",
-        appearance: "外観",
-        app_name_input: "アプリ名",
-        app_name_input_message: "これがアプリのメイン名になります。",
-        app_title_input: "アプリのタイトル",
-        app_title_input_message: "このタイトルはアプリの上部に表示されます。",
-        app_title_input_placeholder: "タイトルを入力してください",
-        app_icon_input: "アプリアイコン",
-        app_icon_input_placeholder: "アプリアイコンのzipファイルを選択します。",
-        generate_icon_pack_action: "アイコンパックを作成する",
-        splash_design: "スプラッシュ画面の設計",
-        splash_logo_input: "スプラッシュ画面のロゴ",
-        splash_logo_input_placeholder: "スプラッシュ画面の画像を選択します。",
-        splash_title_input: "スプラッシュ画面のタイトル",
-        splash_title_input_placeholder: "スプラッシュ画面のタイトルを入力してください",
-        splash_title_input_message:
-          "このタイトルは大きなフォントサイズで表示されます。",
-        splash_message_input: "スプラッシュ画面メッセージ",
-        splash_message_input_placeholder: "メッセージ ...",
-        splash_message_input_message:
-          "このメッセージは下のサムネイルとして表示されます。",
-
-        dark_theme: "暗いテーマ",
-        light_theme: "軽いテーマ",
-        build: "建てる",
-        building_info:
-          "クラウドサーバー上でのアプリケーションの構築には、10秒から数分かかります。しばらくお待ちください。アプリケーションの準備が整うと、ダウンロードファイルのリンクがここに表示されます。",
-        update_mode_action: "アップデート",
-        build_mode_action: "アプリを作成する",
-        notifications: {
-          icon_pack_not_valid_error: "ファイルが正しくありません。",
-          start_building_title: "建物 ...",
-          start_building_message:
-            "Androidアプリケーションのビルドリクエストが送信されました。",
-          build_success_title: "おめでとう",
-          build_success:
-            "Androidアプリの準備が整い、今すぐダウンロードできます。",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "カテゴリの最大数を入力します。無制限の場合はゼロを設定します。",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ポップアップサポートを有効にする",
-    popup_message:
-      "このオプションを有効にすると、ストアの右下にサポートキーが表示されます。",
   },
 
   /** @see BPagePopup **/

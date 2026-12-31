@@ -61,22 +61,41 @@ export default {
     community: "Maxsus hamjamiyat",
     pos: "Onlayn POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Doʻkoningiz kodsiz onlayn",
+      automation: "Kodsiz ish jarayonlari",
+      ai: "Doʻkonni chat orqali boshqaring",
+      app_builder: "AI bilan oʻz ilovalaringiz",
+      seo: "Google doʻkoningizni topsin",
+      marketing: "Email, takliflar va hamkorlar",
+      report: "Savdoning koʻrgazmali hisobotlari",
+      domain: "Google Cloud’da joylashgan",
+      accounting: "Mahalliy va xalqaro toʻlovlar",
+      logistics: "Ombor, tashuvchilar, yetkazish",
+      page_builder: "Sahifalarni koʻrib dizayn qiling",
+      incentives: "Xaridorni qaytaruvchi mukofotlar",
+      orders: "Toʻlovdan ostonagacha",
+      staff: "Profillar, rollar va ruxsatlar",
+      community: "Brendingiz uchun ijtimoiy makon",
+      pos: "Doʻkonda va onlayn soting",
+    },
+
     group_build: {
       header: "Quring",
-      subheader: "Muvaffaqiyat hikoyangizni yaratish uchun atrofingizda tizim quramiz.",
+      subheader: "Doʻkoningiz: dizayni va xostingi.",
     },
     group_manage: {
       header: "Boshqaring",
-      subheader: "Biznesingizni boshqarish har qachongidan ham yoqimli bo‘ladi.",
+      subheader: "Pul, jamoa va ombor tartibda.",
     },
     group_sell: {
       header: "Soting",
-      subheader: "Savdolarni doim yakunlang, daromad qiling va bundan zavqlaning.",
+      subheader: "Ilk buyurtmadan sodiq mijozgacha.",
     },
     group_grow: {
       header: "O‘sing",
-      subheader:
-        "Korxona darajasidagi imkoniyatlar va vositalar qo‘lingizda — imkoniyatingiz chegarasiz.",
+      subheader: "Kam mehnat bilan koʻproq odamga.",
     },
   },
 };

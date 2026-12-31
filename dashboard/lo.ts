@@ -1475,88 +1475,6 @@ export default {
           "ກະແຈເຫຼົ່ານີ້ຖືກໃຊ້ເພື່ອສ້າງ Access Token ໂດຍເຊີບເວີຂອງທ່ານ. ຈົ່ງຈື່ໄວ້ວ່າກະແຈເປັນຄວາມລັບ ແລະພຽງແຕ່ຢູ່ໃນເຊີບເວີໃນແບບທີ່ຜູ້ອື່ນບໍ່ເຫັນ.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ແອັບເວັບ",
-        sub_title: "ເບິ່ງແອັບເວັບຮ້ານຄ້າຂອງທ່ານທີ່ນີ້",
-        message:
-          "ທ່ານ​ສາ​ມາດ​ແກ້​ໄຂ​ຫນ້າ​ຍິນ​ດີ​ຕ້ອນ​ຮັບ​ເວັບ​ໄຊ​ທ​໌​ຂອງ​ທ່ານ​ກ່ຽວ​ກັບ iPhone ແລະ iPad ຂອງ​ທ່ານ​ໃນ app iOS​.",
-        ios_app: "ແອັບ iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "ແອັບ iOS",
-        sub_title: "ໃນໄວໆນີ້ທ່ານຈະສາມາດສ້າງແອັບຯ iOS ສໍາລັບຮ້ານຂອງທ່ານໄດ້.",
-        message:
-          "ຂະ​ຫນາດ​ໄຟລ​໌​ສູງ​ສຸດ​: 512 KB​, ທ່ານ​ສາ​ມາດ​ອັບ​ໄຟລ​໌​ສູງ​ເຖິງ 1MB ໃນ​ຂະ​ຫນາດ​, ສະ​ຫນອງ​ໃຫ້​ລະ​ບົບ​ການ​ບີບ​ອັດ​ຂອງ​ພວກ​ເຮົາ​ສາ​ມາດ​ຫຼຸດ​ຂະ​ຫນາດ​ເປັນ 512KB​. ຮູບພາບທີ່ອັບໂຫລດຈະຖືກປັບຂະໜາດຢ່າງສະຫຼາດ.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "ແອັບພລິເຄຊັນ Android",
-        sub_title: "ສ້າງແອັບຯ Android ຂອງທ່ານເອງ",
-        message:
-          "ຕື່ມຂໍ້ມູນໃສ່ແບບຟອມນີ້ແລະກົດປຸ່ມສ້າງ. ຈະບໍ່ຈໍາເປັນຕ້ອງມີສິ່ງອື່ນໃດ. ຂັ້ນຕອນທັງໝົດຂອງຂະບວນການສ້າງ ແລະເຊັນຊື່ຂອງແອັບຯຂອງເຈົ້າແມ່ນດໍາເນີນຢູ່ໃນເຊີບເວີຄລາວ. ແອັບສຸດທ້າຍຈະຖືກອັບໂຫຼດໃສ່ AppStores ທັງໝົດ.",
-        server_un_available:
-          "ໃນການທົດລອງ, ເຄື່ອງແມ່ຂ່າຍຂອງແອັບພລິເຄຊັນບໍ່ໄດ້ເຊື່ອມຕໍ່ໃນເວລານີ້.",
-        app_building_progress: "ແອັບຂອງທ່ານກຳລັງຖືກສ້າງ.",
-        app_build_success: "ແອັບຂອງທ່ານພ້ອມແລ້ວ.",
-        download_app_action: "ເອົາແອັບ",
-        firmware_version: "ລຸ້ນເຟີມແວ",
-        main_info: "ຊຸດຄໍາຮ້ອງສະຫມັກ",
-        package_name_input_message: "ໃຫ້ແນ່ໃຈວ່າຊື່ແພັກເກດແມ່ນເປັນເອກະລັກ.",
-        package_name_input_alert:
-          "ຖ້າທ່ານປ່ຽນຊື່ນີ້, ທ່ານຈະບໍ່ສາມາດອັບເດດແອັບຯກ່ອນໜ້າຂອງທ່ານໃນ AppStore ແລະຕິດຕັ້ງອັນໃໝ່ໄດ້. ກະລຸນາຮັບຊາບວ່າຜູ້ໃຊ້ແອັບເວີຊັນເກົ່າຈະບໍ່ສາມາດເຂົ້າສູ່ລະບົບບັນຊີຂອງເຂົາເຈົ້າໄດ້.",
-        version_input: "ຮຸ່ນ",
-        version_input_message:
-          "ຕົວເລກນີ້ຈະຕ້ອງຫຼາຍກວ່າຄ່າທີ່ຜ່ານມາຂອງມັນສະເໝີ.",
-        version_name_input: "ຊື່ສະບັບ",
-        version_name_input_message:
-          "ໃສ່ຊື່ສະເພາະສຳລັບແອັບເວີຊັ່ນນີ້.",
-        use_selldone_key: "ຂາຍກະແຈເລີ່ມຕົ້ນແລ້ວ Selldone",
-        use_last_key: "ລະຫັດທີ່ບັນທຶກໄວ້",
-        use_new_key: "ກະແຈໃໝ່",
-        appearance: "ຮູບລັກສະນະ",
-        app_name_input: "ຊື່ແອັບ",
-        app_name_input_message: "ນີ້​ຈະ​ເປັນ​ຊື່​ຕົ້ນ​ຕໍ​ຂອງ app ຂອງ​ທ່ານ​.",
-        app_title_input: "ຊື່ແອັບ",
-        app_title_input_message: "ຊື່ນີ້ປາກົດຢູ່ເທິງສຸດຂອງແອັບຯ.",
-        app_title_input_placeholder: "ໃສ່ຊື່",
-        app_icon_input: "ໄອຄອນແອັບ",
-        app_icon_input_placeholder: "ເລືອກໄຟລ໌ zip ຂອງໄອຄອນແອັບ.",
-        generate_icon_pack_action: "ສ້າງຊຸດໄອຄອນ",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "ໂລໂກ້ໜ້າຈໍ Splash",
-        splash_logo_input_placeholder: "ເລືອກຮູບພາບສໍາລັບຫນ້າຈໍ Splash.",
-        splash_title_input: "ຫົວຂໍ້ Splash Screen",
-        splash_title_input_placeholder: "ໃສ່ຫົວຂໍ້ສໍາລັບ Splash Screen",
-        splash_title_input_message:
-          "ຫົວຂໍ້ນີ້ຈະຖືກສະແດງຢູ່ໃນຂະຫນາດຕົວອັກສອນຂະຫນາດໃຫຍ່.",
-        splash_message_input: "Splash ຂໍ້ຄວາມຫນ້າຈໍ",
-        splash_message_input_placeholder: "ຂໍ້ຄວາມ...",
-        splash_message_input_message:
-          "ຂໍ້ຄວາມນີ້ຈະຖືກສະແດງເປັນຮູບຕົວຢ່າງຂ້າງລຸ່ມນີ້.",
-
-        dark_theme: "ຮູບແບບສີສັນມືດ",
-        light_theme: "ຫົວຂໍ້ແສງສະຫວ່າງ",
-        build: "ກໍ່ສ້າງ",
-        building_info:
-          "ການສ້າງແອັບພລິເຄຊັນໃນເຊີບເວີຄລາວໃຊ້ເວລາ 10 ວິນາທີຫາຫຼາຍນາທີ. ກະລຸນາອົດທົນ. ລິ້ງດາວໂຫຼດຈະປາກົດຢູ່ບ່ອນນີ້ເມື່ອແອັບພລິເຄຊັນພ້ອມແລ້ວ.",
-        update_mode_action: "ອັບເດດ",
-        build_mode_action: "ສ້າງແອັບ",
-        notifications: {
-          icon_pack_not_valid_error: "ໄຟລ໌ບໍ່ຖືກຕ້ອງ.",
-          start_building_title: "ອາຄານ...",
-          start_building_message:
-            "ສົ່ງຄຳຮ້ອງຂໍສ້າງແອັບພລິເຄຊັນ Android ແລ້ວ.",
-          build_success_title: "ຊົມເຊີຍ",
-          build_success:
-            "ແອັບ Android ຂອງເຈົ້າພ້ອມແລ້ວ, ແລະເຈົ້າສາມາດດາວໂຫຼດມັນໄດ້ດຽວນີ້.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "ໃສ່ຈໍານວນສູງສຸດຂອງປະເພດ. ຕັ້ງສູນໂດຍບໍ່ຈຳກັດ.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ເປີດໃຊ້ການຮອງຮັບປັອບອັບ",
-    popup_message:
-      "ໂດຍການເປີດໃຊ້ຕົວເລືອກນີ້, ປຸ່ມຊ່ວຍເຫຼືອຈະເຫັນໄດ້ຢູ່ເບື້ອງຂວາລຸ່ມຂອງຮ້ານຂອງທ່ານ.",
   },
 
   /** @see BPagePopup **/

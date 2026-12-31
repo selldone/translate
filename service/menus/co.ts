@@ -61,22 +61,41 @@ export default {
     community: "Cumunità persunalizata",
     pos: "POS in linea",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "A vostra buttega in linea, senza codice",
+      automation: "Flussi di travagliu senza codice",
+      ai: "Gestite a buttega chjachjarendu",
+      app_builder: "E vostre applicazioni, fatte cù l’IA",
+      seo: "Aiutate Google à truvà a buttega",
+      marketing: "Mail, offerte è affiliati",
+      report: "Rapporti visuali nantu à e vendite",
+      domain: "Allughjatu nantu à Google Cloud",
+      accounting: "Pagamenti lucali è mundiali",
+      logistics: "Stock, trasportatori è cunsegna",
+      page_builder: "Cuncepite e pagine in modu visuale",
+      incentives: "Ricumpense chì facenu vultà i clienti",
+      orders: "Da u pagamentu à a porta di casa",
+      staff: "Prufili, roli è permessi",
+      community: "Un spaziu suciale per a vostra marca",
+      pos: "Vendite in persona è in linea",
+    },
+
     group_build: {
       header: "Custruì",
-      subheader: "Custruimu un sistema intornu à voi per creà a vostra storia di successu.",
+      subheader: "A vostra buttega, cuncipita è allughjata.",
     },
     group_manage: {
       header: "Gestisce",
-      subheader: "Gestisce a vostra attività serà più piacevule chè mai.",
+      subheader: "Soldi, persone è stock in ordine.",
     },
     group_sell: {
       header: "Vende",
-      subheader: "Chjudite sempre e vendite, guadagnate soldi è godevi.",
+      subheader: "Da u primu ordine à u cliente fidu.",
     },
     group_grow: {
       header: "Cresce",
-      subheader:
-        "Funzioni è arnesi di livellu impresa sò à portata di manu; u celu serà u vostru limitu.",
+      subheader: "Tuccate più ghjente cù menu travagliu.",
     },
   },
 };

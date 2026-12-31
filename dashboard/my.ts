@@ -1475,88 +1475,6 @@ export default {
           "ဤသော့များကို သင့်ဆာဗာမှ Access Token ဖန်တီးရန် အသုံးပြုပါသည်။ သော့များသည် လျှို့ဝှက်ထားပြီး အခြားသူများ မမြင်နိုင်သော နည်းလမ်းဖြင့် ဆာဗာတွင်သာ ရှိကြောင်း သတိပြုပါ။",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ဝဘ်အက်ပ်",
-        sub_title: "သင့်စတိုးဝဘ်အက်ပ်ကို ဤနေရာတွင်ကြည့်ပါ။",
-        message:
-          "မှတ်ချက်- iOS အက်ပ်တွင် သင့် iPhone နှင့် iPad ရှိ သင့်ဝဘ်ဆိုဒ်ကြိုဆိုရေးစာမျက်နှာကို တည်းဖြတ်နိုင်ပါသည်။",
-        ios_app: "iOS အက်ပ်",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS အက်ပ်",
-        sub_title: "သင့်စတိုးအတွက် iOS အက်ပ်တစ်ခုကို မကြာမီ တည်ဆောက်နိုင်တော့မည်ဖြစ်သည်။",
-        message:
-          "အများဆုံးဖိုင်အရွယ်အစား- 512 KB၊ သင်သည် ဖိုင်များကို 1MB အရွယ်အစားအထိ အပ်လုဒ်လုပ်နိုင်သည်၊ ကျွန်ုပ်တို့၏ချုံ့မှုစနစ်သည် အရွယ်အစားကို 512KB သို့ လျှော့ချနိုင်သည်ဆိုပါက၊ အပ်လုဒ်လုပ်ထားသောပုံကို ဉာဏ်ထက်မြက်မြက် အရွယ်အစားပြောင်းပါမည်။",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android အပလီကေးရှင်း",
-        sub_title: "သင့်ကိုယ်ပိုင် Android အက်ပ်ကို တည်ဆောက်ပါ။",
-        message:
-          "ဤပုံစံကိုဖြည့်ပြီး တည်ဆောက်ပါ အရာ ကိုနှိပ်ပါ။ အခြားမည်သည့်အရာမှ မလိုအပ်တော့ပါ။ သင့်အက်ပ်၏တည်ဆောက်မှုနှင့် ဆိုင်းဘုတ်လုပ်ငန်းစဉ်၏ အဆင့်အားလုံးကို အရာ ဆာဗာများပေါ်တွင် လုပ်ဆောင်သည်။ နောက်ဆုံးအက်ပ်ကို AppStores အားလုံးသို့ အပ်လုဒ်လုပ်ပါမည်။",
-        server_un_available:
-          "စမ်းသပ်မှုအရ၊ အပလီကေးရှင်းဆာဗာကို ယခုအချိန်တွင် ချိတ်ဆက်မထားပါ။",
-        app_building_progress: "သင့်အက်ပ်ကို တည်ဆောက်နေပါသည်။",
-        app_build_success: "သင့်အက်ပ်သည် အဆင်သင့်ဖြစ်ပါပြီ။",
-        download_app_action: "အက်ပ်ကို ရယူပါ။",
-        firmware_version: "အရာ ဗားရှင်း",
-        main_info: "လျှောက်လွှာ ထုပ်ပိုးမှု",
-        package_name_input_message: "ပက်ကေ့ဂျ်အမည်သည် ထူးခြားကြောင်း သေချာပါစေ။",
-        package_name_input_alert:
-          "ဤအမည်ကို ပြောင်းပါက၊ သင်သည် AppStore တွင် သင်၏ယခင်အက်ပ်များကို အပ်ဒိတ်လုပ်ပြီး အသစ်တစ်ခုကို ထည့်သွင်းနိုင်တော့မည်မဟုတ်ပါ။ ဗားရှင်းအဟောင်းအက်ပ်အသုံးပြုသူများသည် ၎င်းတို့၏အကောင့်များသို့ လော့ဂ်အင်ဝင်နိုင်မည်မဟုတ်ကြောင်း သတိပြုပါ။",
-        version_input: "ဗားရှင်း",
-        version_input_message:
-          "ဤနံပါတ်သည် ၎င်း၏ယခင်တန်ဖိုးထက် အမြဲကြီးနေရပါမည်။",
-        version_name_input: "ဗားရှင်းအမည်",
-        version_name_input_message:
-          "အက်ပ်၏ ဤဗားရှင်းအတွက် သီးသန့်အမည်ကို ထည့်သွင်းပါ။",
-        use_selldone_key: "Selldone ပုံသေ ကီး",
-        use_last_key: "သော့ကို သိမ်းထားသည်။",
-        use_new_key: "သော့အသစ်",
-        appearance: "အသွင်အပြင်",
-        app_name_input: "အက်ပ်အမည်",
-        app_name_input_message: "၎င်းသည် သင့်အက်ပ်၏ အဓိကအမည်ဖြစ်လိမ့်မည်။",
-        app_title_input: "အက်ပ်ခေါင်းစဉ်",
-        app_title_input_message: "ဤခေါင်းစဉ်သည် အက်ပ်၏ထိပ်တွင် ပေါ်လာသည်။",
-        app_title_input_placeholder: "ခေါင်းစဉ်တစ်ခုထည့်ပါ။",
-        app_icon_input: "အက်ပ်အိုင်ကွန်",
-        app_icon_input_placeholder: "အက်ပ်အိုင်ကွန်များ၏ ဇစ်ဖိုင်ကို ရွေးပါ။",
-        generate_icon_pack_action: "အိုင်ကွန် ပက်ကေ့ခ်ျ ကိုတည်ဆောက်ပါ။",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "စတင်မျက်နှာပြင် မျက်နှာပြင် အတွက် ပုံတစ်ပုံကို ရွေးပါ။",
-        splash_title_input: "စတင်မျက်နှာပြင် မျက်နှာပြင် ခေါင်းစဉ်",
-        splash_title_input_placeholder: "စတင်မျက်နှာပြင် မျက်နှာပြင် အတွက် ခေါင်းစဉ်တစ်ခု ထည့်ပါ။",
-        splash_title_input_message:
-          "ဤခေါင်းစဉ်ကို ဖောင့်အရွယ်အစားကြီးဖြင့် ပြသပါမည်။",
-        splash_message_input: "Splash Screen Message",
-        splash_message_input_placeholder: "စာတို...",
-        splash_message_input_message:
-          "ဤစာကို အောက်တွင် ပုံသေးအဖြစ် ပြပါမည်။",
-
-        dark_theme: "အမှောင် အပြင်အဆင်",
-        light_theme: "အလင်းအပြင်အဆင်",
-        build: "ဆောက်",
-        building_info:
-          "အရာ အရာ တစ်ခုပေါ်တွင် အက်ပ်လီကေးရှင်း တစ်ခုတည်ဆောက်ခြင်းသည် 10 စက္ကန့်မှမိနစ်များစွာကြာသည်။ စိတ်ရှည်ပါ။ အပလီကေးရှင်းအဆင်သင့်ဖြစ်ပါက ဒေါင်းလုဒ်ဖိုင်လင့်ခ်သည် ဤနေရာတွင် ပေါ်လာပါမည်။",
-        update_mode_action: "မွမ်းမံ",
-        build_mode_action: "အက်ပ်ကိုတည်ဆောက်ပါ။",
-        notifications: {
-          icon_pack_not_valid_error: "ဖိုင်မမှန်ပါ။",
-          start_building_title: "အဆောက်အဦ...",
-          start_building_message:
-            "Android အက်ပလီကေးရှင်း တည်ဆောက်ရန် တောင်းဆိုချက်ကို တင်ပြခဲ့သည်။",
-          build_success_title: "ဂုဏ်ယူပါတယ်။",
-          build_success:
-            "သင့် Android အက်ပ်သည် အဆင်သင့်ဖြစ်နေပြီဖြစ်ပြီး ၎င်းကို ယခုဒေါင်းလုဒ်လုပ်နိုင်ပါသည်။",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "အများဆုံး အမျိုးအစားများကို ထည့်သွင်းပါ။ အကန့်အသတ်မရှိအတွက် သုညသတ်မှတ်ပါ။",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ပေါ့ပ်အပ်ပံ့ပိုးမှုကို ဖွင့်ပါ။",
-    popup_message:
-      "ဤရွေးချယ်မှုကို အသက်သွင်းခြင်းဖြင့်၊ သင့်စတိုး၏ ညာဘက်အောက်ခြေတွင် ပံ့ပိုးရေးသော့ကို မြင်ရပါမည်။",
   },
 
   /** @see BPagePopup **/

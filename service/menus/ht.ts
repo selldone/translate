@@ -61,25 +61,41 @@ export default {
     community: "Kominote pèsonalize",
     pos: "POS sou entènèt",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Boutik ou sou entènèt san kòd",
+      automation: "Pwosesis travay san kòd",
+      ai: "Jere boutik ou nan chat",
+      app_builder: "Pwòp aplikasyon ou, fèt ak AI",
+      seo: "Ede Google jwenn boutik ou",
+      marketing: "Imèl, òf ak afilye",
+      report: "Rapò vizyèl sou vant ou yo",
+      domain: "Ebèje sou Google Cloud",
+      accounting: "Peman lokal ak entènasyonal",
+      logistics: "Estòk, transpòtè ak livrezon",
+      page_builder: "Desine paj ou yo vizyèlman",
+      incentives: "Rekonpans ki fè achtè tounen",
+      orders: "Depi peman jis devan pòt la",
+      staff: "Pwofil, wòl ak pèmisyon",
+      community: "Yon espas sosyal pou mak ou",
+      pos: "Vann an pèsòn ak sou entènèt",
+    },
+
     group_build: {
       header: "Bati",
-      subheader:
-        "Nou bati yon sistèm bò kote ou pou kreye istwa siksè ou.",
+      subheader: "Boutik ou, desine epi ebèje.",
     },
     group_manage: {
       header: "Jere",
-      subheader:
-        "Jere biznis ou ap vin pi agreyab pase tout tan.",
+      subheader: "Lajan, ekip ak estòk an lòd.",
     },
     group_sell: {
       header: "Vann",
-      subheader:
-        "Toujou fè lavant yo rive, fè lajan epi pran plezi.",
+      subheader: "Depi premye kòmand rive kliyan fidèl.",
     },
     group_grow: {
       header: "Grandi",
-      subheader:
-        "Fonksyon ak zouti nivo antrepriz yo nan men ou; syèl la se limit ou.",
+      subheader: "Rive jwenn plis moun ak mwens travay.",
     },
   },
 };

@@ -1474,88 +1474,6 @@ export default {
           "Estas chaves úsanse para crear o token de acceso polo teu servidor. Teña en conta que as claves son confidenciais e só no servidor dun xeito que non sexa visible para outros.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplicación web",
-        sub_title: "Consulta aquí a aplicación web da túa tenda",
-        message:
-          "Nota: podes editar a páxina de benvida do teu sitio web no teu iPhone e iPad na aplicación de iOS",
-        ios_app: "aplicación iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplicación iOS",
-        sub_title: "En breve poderás crear unha aplicación para iOS para a túa tenda.",
-        message:
-          "Tamaño máximo do ficheiro: 512 kB, pode cargar ficheiros de ata 1 MB de tamaño, sempre que o noso sistema de compresión poida reducir o tamaño a 512 kB. A imaxe cargada cambiarase de forma intelixente.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplicación Android",
-        sub_title: "Crea a túa propia aplicación para Android",
-        message:
-          "Encha este formulario e prema a tecla de compilación. Non haberá necesidade de nada máis. Todos os pasos do proceso de creación e asinado da túa aplicación realízanse nos servidores na nube. A aplicación final cargarase en todas as AppStores.",
-        server_un_available:
-          "De xeito experimental, o servidor de aplicacións non está conectado neste momento.",
-        app_building_progress: "A túa aplicación estase construíndo.",
-        app_build_success: "A túa aplicación está lista.",
-        download_app_action: "Obtén a aplicación",
-        firmware_version: "Versión de firmware",
-        main_info: "Paquete de aplicacións",
-        package_name_input_message: "Asegúrate de que o nome do paquete é único.",
-        package_name_input_alert:
-          "Se cambias este nome, xa non poderás actualizar as túas aplicacións anteriores na AppStore e instalar unha nova. Teña en conta que os usuarios da aplicación de versións anteriores tampouco poderán iniciar sesión nas súas contas.",
-        version_input: "Versión",
-        version_input_message:
-          "Este número debe ser sempre maior que o seu valor anterior.",
-        version_name_input: "nome da versión",
-        version_name_input_message:
-          "Introduce un nome único para esta versión da aplicación.",
-        use_selldone_key: "Selldone chaves predeterminadas",
-        use_last_key: "Chave gardada",
-        use_new_key: "Chave nova",
-        appearance: "Aparencia",
-        app_name_input: "Nome da aplicación",
-        app_name_input_message: "Este será o nome principal da túa aplicación.",
-        app_title_input: "título da aplicación",
-        app_title_input_message: "Este título aparece na parte superior da aplicación.",
-        app_title_input_placeholder: "Introduce un título",
-        app_icon_input: "Icona da aplicación",
-        app_icon_input_placeholder: "Seleccione o ficheiro zip das iconas da aplicación.",
-        generate_icon_pack_action: "Construír o paquete de iconas",
-        splash_design: "Deseño de pantalla de presentación",
-        splash_logo_input: "Logotipo da pantalla de presentación",
-        splash_logo_input_placeholder: "Seleccione unha imaxe para a pantalla de presentación.",
-        splash_title_input: "Título da pantalla de presentación",
-        splash_title_input_placeholder: "Introduce un título para a pantalla de presentación",
-        splash_title_input_message:
-          "Este título mostrarase en tamaño de letra grande.",
-        splash_message_input: "Mensaxe da pantalla de inicio",
-        splash_message_input_placeholder: "Mensaxe ...",
-        splash_message_input_message:
-          "Esta mensaxe mostrarase como unha miniatura a continuación.",
-
-        dark_theme: "Tema escuro",
-        light_theme: "tema lixeiro",
-        build: "Construír",
-        building_info:
-          "A creación dunha aplicación nun servidor na nube leva entre 10 segundos e varios minutos. Por favor, teña paciencia. A ligazón do ficheiro de descarga aparecerá aquí unha vez que a aplicación estea lista.",
-        update_mode_action: "Actualizar",
-        build_mode_action: "Crear aplicación",
-        notifications: {
-          icon_pack_not_valid_error: "O ficheiro non é correcto.",
-          start_building_title: "Edificio...",
-          start_building_message:
-            "Enviouse a solicitude para crear unha aplicación de Android.",
-          build_success_title: "Parabéns",
-          build_success:
-            "A túa aplicación para Android está lista e podes descargala agora.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Introduza o número máximo de categorías. Establece cero sen límite.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Activa o soporte de ventás emerxentes",
-    popup_message:
-      "Ao activar esta opción, verase a clave de asistencia na parte inferior dereita da túa tenda.",
   },
 
   /** @see BPagePopup **/

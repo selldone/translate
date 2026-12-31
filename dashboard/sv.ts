@@ -1473,88 +1473,6 @@ export default {
           "Dessa nycklar används för att skapa Access Token av din server. Observera att nycklarna är konfidentiella och endast på servern på ett sätt som inte är synligt för andra.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Webb-app",
-        sub_title: "Se din butikswebbapp här",
-        message:
-          "Obs: Du kan redigera din hemsidas välkomstsida på din iPhone och iPad i iOS-appen",
-        ios_app: "iOS-appen",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-appen",
-        sub_title: "Du kommer snart att kunna bygga en iOS-app för din butik.",
-        message:
-          "Maximal filstorlek: 512 KB, du kan ladda upp filer upp till 1 MB i storlek, förutsatt att vårt komprimeringssystem kan minska storleken till 512 KB. Den uppladdade bilden kommer att ändras intelligent.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android-applikation",
-        sub_title: "Bygg din egen Android-app",
-        message:
-          "Fyll i detta formulär och tryck på byggtangenten. Det kommer inte att behövas något annat. Alla steg i din apps bygg- och signeringsprocess utförs på molnservrarna. Den slutliga appen kommer att laddas upp till alla AppStores.",
-        server_un_available:
-          "Experimentellt är applikationsservern inte ansluten för närvarande.",
-        app_building_progress: "Din app håller på att byggas.",
-        app_build_success: "Din app är klar.",
-        download_app_action: "Skaffa appen",
-        firmware_version: "Firmware-version",
-        main_info: "Ansökningspaket",
-        package_name_input_message: "Se till att paketnamnet är unikt.",
-        package_name_input_alert:
-          "Om du ändrar detta namn kommer du inte längre att kunna uppdatera dina tidigare appar i AppStore och installera en ny. Observera att appanvändare av äldre versioner inte heller kommer att kunna logga in på sina konton.",
-        version_input: "objekt",
-        version_input_message:
-          "Detta nummer måste alltid vara större än dess tidigare värde.",
-        version_name_input: "versionsnamn",
-        version_name_input_message:
-          "Ange ett unikt namn för den här versionen av appen.",
-        use_selldone_key: "Selldone Sålda standardnycklar",
-        use_last_key: "Sparad nyckel",
-        use_new_key: "Ny nyckel",
-        appearance: "Utseende",
-        app_name_input: "App-namn",
-        app_name_input_message: "Detta kommer att vara huvudnamnet på din app.",
-        app_title_input: "app titel",
-        app_title_input_message: "Den här titeln visas högst upp i appen.",
-        app_title_input_placeholder: "Ange en titel",
-        app_icon_input: "App-ikon",
-        app_icon_input_placeholder: "Välj zip-filen med appikoner.",
-        generate_icon_pack_action: "Bygg ikonpaket",
-        splash_design: "Splash Screen Design",
-        splash_logo_input: "Splash Screen Logotyp",
-        splash_logo_input_placeholder: "Välj en bild för startskärmen.",
-        splash_title_input: "Splash Screen Titel",
-        splash_title_input_placeholder: "Ange en titel för Splash Screen",
-        splash_title_input_message:
-          "Den här titeln kommer att visas i stor teckenstorlek.",
-        splash_message_input: "Meddelande om startskärm",
-        splash_message_input_placeholder: "Meddelande...",
-        splash_message_input_message:
-          "Detta meddelande kommer att visas som en miniatyrbild nedan.",
-
-        dark_theme: "Mörkt tema",
-        light_theme: "ljust tema",
-        build: "Bygga",
-        building_info:
-          "Att bygga en applikation på en molnserver tar 10 sekunder till flera minuter. Var tålmodig. Länken till nedladdningsfilen visas här när applikationen är klar.",
-        update_mode_action: "Uppdatering",
-        build_mode_action: "Bygg app",
-        notifications: {
-          icon_pack_not_valid_error: "Filen är inte korrekt.",
-          start_building_title: "Byggnad ...",
-          start_building_message:
-            "Ansökan om att bygga Android har skickats.",
-          build_success_title: "Grattis",
-          build_success:
-            "Din Android-app är klar och du kan ladda ner den nu.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Ange maximalt antal kategorier. Sätt noll för ingen gräns.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktivera popup-stöd",
-    popup_message:
-      "Genom att aktivera detta alternativ kommer supportnyckeln att synas längst ner till höger i din butik.",
   },
 
   /** @see BPagePopup **/

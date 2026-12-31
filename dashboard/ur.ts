@@ -1475,88 +1475,6 @@ export default {
           "یہ چابیاں آپ کے سرور کے ذریعے رسائی ٹوکن بنانے کے لیے استعمال ہوتی ہیں۔ نوٹ کریں کہ چابیاں خفیہ ہیں اور صرف اس طرح سرور پر ہیں جو دوسروں کو نظر نہیں آتی ہیں۔",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ویب ایپ",
-        sub_title: "اپنے اسٹور ویب ایپ کو یہاں دیکھیں",
-        message:
-          "یوو کان ترمیم یوور ویب سائٹ وےلکومے پاگے ون یوور iPhone اند iPad ین تہے iOS ایپ.",
-        ios_app: "iOS ایپ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS ایپ",
-        sub_title: "یوو ویلل سوون بے ابلے کو تعمیر کریں۔ ان iOS ایپ فور یوور اسٹور.",
-        message:
-          "فائل کا زیادہ سے زیادہ سائز: 512 KB، آپ 1MB سائز تک کی فائلیں اپ لوڈ کر سکتے ہیں، بشرطیکہ ہمارا کمپریشن سسٹم سائز کو 512KB تک کم کر سکے۔ اپ لوڈ کردہ تصویر کو ذہانت سے تبدیل کیا جائے گا۔",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "اینڈرائیڈ ایپلی کیشن",
-        sub_title: "تعمیر کریں۔ یوور وون Android ایپ",
-        message:
-          "فیلل ووت تہیس فورم اند پرےسس تہے تعمیر کریں۔ کےی. تہےرے ویلل بے نہیں نےےد فور انیتہینگ ےلسے. تمام ستےپس وف یوور اپپ'س تعمیر کریں۔ اند سیگن پروکےسس ارے پےرفورمےد ون تہے کلوود سےروےرس. تہے فینال ایپ ویلل بے وپلوادےد کو تمام اپپستورےس.",
-        server_un_available:
-          "تجرباتی طور پر، ایپلیکیشن سرور اس وقت منسلک نہیں ہے۔",
-        app_building_progress: "آپ کی ایپ بنائی جا رہی ہے۔",
-        app_build_success: "آپ کی ایپ تیار ہے۔",
-        download_app_action: "اپلی کیشن حاصل",
-        firmware_version: "فرم ویئر ورژن",
-        main_info: "درخواست پیکیج",
-        package_name_input_message: "یقینی بنائیں کہ پیکیج کا نام منفرد ہے۔",
-        package_name_input_alert:
-          "یف یوو تبدیلی تہیس نام, یوو ویلل نہیں لونگےر بے ابلے کو اپ ڈیٹ یوور پرےویووس ایپس ین اپپستورے اند انسٹال کریں۔ ا نئی ونے. نوٹ تہات ولدےر ورژنز ایپ صارفین ویلل السو نوت بے ابلے کو لوگ ین کو تہےیر اکاؤنٹس. ",
-        version_input: "ورژن",
-        version_input_message:
-          "یہ نمبر ہمیشہ اس کی سابقہ قدر سے زیادہ ہونا چاہیے۔",
-        version_name_input: "ورژن کا نام",
-        version_name_input_message:
-          "ایپ کے اس ورژن کے لیے ایک منفرد نام درج کریں۔",
-        use_selldone_key: "Selldone طے شدہ کےیس",
-        use_last_key: "محفوظ کردہ کلید",
-        use_new_key: "نئی چابی",
-        appearance: "ظہور",
-        app_name_input: "ایپ کا نام",
-        app_name_input_message: "یہ آپ کی ایپ کا مرکزی نام ہوگا۔",
-        app_title_input: "ایپ کا عنوان",
-        app_title_input_message: "یہ عنوان ایپ کے اوپری حصے میں ظاہر ہوتا ہے۔",
-        app_title_input_placeholder: "ایک عنوان درج کریں۔",
-        app_icon_input: "ایپ آئیکن",
-        app_icon_input_placeholder: "ایپ شبیہیں کی زپ فائل کو منتخب کریں۔",
-        generate_icon_pack_action: "آئیکن پیک بنائیں",
-        splash_design: "سپلیش اسکرین ڈیزائن",
-        splash_logo_input: "سپلیش اسکرین لوگو",
-        splash_logo_input_placeholder: "سپلیش اسکرین کے لیے ایک تصویر منتخب کریں۔",
-        splash_title_input: "سپلیش اسکرین کا عنوان",
-        splash_title_input_placeholder: "سپلیش اسکرین کے لیے ایک عنوان درج کریں۔",
-        splash_title_input_message:
-          "یہ عنوان بڑے فونٹ سائز میں دکھایا جائے گا۔",
-        splash_message_input: "سپلیش اسکرین کا پیغام",
-        splash_message_input_placeholder: "پیغام...",
-        splash_message_input_message:
-          "یہ پیغام نیچے تھمب نیل کے طور پر دکھایا جائے گا۔",
-
-        dark_theme: "ڈارک تھیم",
-        light_theme: "ہلکی تھیم",
-        build: "تعمیر کریں۔",
-        building_info:
-          "کلاؤڈ سرور پر ایپلیکیشن بنانے میں 10 سیکنڈ سے کئی منٹ لگتے ہیں۔ برائے مہربانی صبر کریں۔ درخواست کے تیار ہونے کے بعد ڈاؤن لوڈ فائل کا لنک یہاں ظاہر ہوگا۔",
-        update_mode_action: "اپ ڈیٹ",
-        build_mode_action: "ایپ بنائیں",
-        notifications: {
-          icon_pack_not_valid_error: "فائل درست نہیں ہے۔",
-          start_building_title: "عمارت...",
-          start_building_message:
-            "اینڈرائیڈ ایپلیکیشن بنانے کی درخواست جمع کرائی گئی۔",
-          build_success_title: "مبارک ہو",
-          build_success:
-            "یوور Android ایپ یس رےادی, اند یوو کان دوونلواد یت نوو.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "زمروں کی زیادہ سے زیادہ تعداد درج کریں۔ بغیر کسی حد کے صفر مقرر کریں۔",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "پاپ اپ سپورٹ کو فعال کریں۔",
-    popup_message:
-      "اس آپشن کو فعال کرنے سے، سپورٹ کلید آپ کے اسٹور کے نیچے دائیں جانب نظر آئے گی۔",
   },
 
   /** @see BPagePopup **/

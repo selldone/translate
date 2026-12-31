@@ -1468,88 +1468,6 @@ export default {
           "Konci ieu dianggo pikeun nyiptakeun Token Aksés ku server anjeun. Catet yén konci éta rahasia sareng ngan ukur dina server dina cara anu henteu katingali ku batur.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplikasi wéb",
-        sub_title: "Tingali aplikasi wéb toko anjeun di dieu",
-        message:
-          "Catetan: Anjeun tiasa ngédit halaman wilujeng sumping halaman wéb anjeun dina iPhone sareng iPad anjeun dina aplikasi ios",
-        ios_app: "aplikasi ios",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplikasi ios",
-        sub_title: "Anjeun baris geura-giru bisa ngawangun hiji aplikasi ios pikeun toko Anjeun.",
-        message:
-          "Ukuran file maksimal: 512 KB, anjeun tiasa unggah file dugi ka ukuran 1MB, upami sistem komprési kami tiasa ngirangan ukuran ka 512KB. Gambar anu diunggah bakal dirobih sacara cerdas.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikasi Android",
-        sub_title: "Ngawangun aplikasi Android anjeun sorangan",
-        message:
-          "Eusian formulir ieu terus pencét kenop ngawangun. Moal aya kabutuhan anu sanés. Sadaya léngkah prosés Ngawangun sareng Tanda aplikasi anjeun dilakukeun dina pangladén awan. Aplikasi ahir bakal diunggah ka sadaya AppStores.",
-        server_un_available:
-          "Sacara ékspériméntal, pangladén aplikasi teu nyambung ayeuna.",
-        app_building_progress: "Aplikasi anjeun keur diwangun.",
-        app_build_success: "Aplikasi anjeun parantos siap.",
-        download_app_action: "Kéngingkeun aplikasina",
-        firmware_version: "Vérsi firmware",
-        main_info: "Paket Aplikasi",
-        package_name_input_message: "Pastikeun nami pakét unik.",
-        package_name_input_alert:
-          "Upami anjeun ngarobih nami ieu, anjeun moal tiasa deui ngapdet aplikasi sateuacana dina AppStore sareng masang anu énggal. Catet yén pangguna aplikasi versi anu langkung lami ogé moal tiasa lebet kana akunna.",
-        version_input: "Vérsi",
-        version_input_message:
-          "Jumlah ieu kudu salawasna leuwih gede ti nilai saméméhna.",
-        version_name_input: "ngaran versi",
-        version_name_input_message:
-          "Lebetkeun nami unik kanggo versi aplikasi ieu.",
-        use_selldone_key: "Selldone konci standar",
-        use_last_key: "Konci disimpen",
-        use_new_key: "konci anyar",
-        appearance: "Penampilan",
-        app_name_input: "Ngaran aplikasi",
-        app_name_input_message: "Ieu bakal janten nami utama aplikasi anjeun.",
-        app_title_input: "judul aplikasi",
-        app_title_input_message: "Judul ieu muncul di luhureun aplikasi.",
-        app_title_input_placeholder: "Lebetkeun judul",
-        app_icon_input: "Ikon aplikasi",
-        app_icon_input_placeholder: "Pilih file pos ikon aplikasi.",
-        generate_icon_pack_action: "Ngawangun Ikon Pack",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Logo Splash Screen",
-        splash_logo_input_placeholder: "Pilih gambar pikeun Splash Screen.",
-        splash_title_input: "Judul Layar Splash",
-        splash_title_input_placeholder: "Lebetkeun judul pikeun Splash Screen",
-        splash_title_input_message:
-          "Judul ieu bakal dipintonkeun dina ukuran font anu ageung.",
-        splash_message_input: "Pesen layar Santika",
-        splash_message_input_placeholder: "Pesen...",
-        splash_message_input_message:
-          "Pesen ieu bakal dipintonkeun salaku gambar leutik di handap.",
-
-        dark_theme: "Téma poék",
-        light_theme: "téma lampu",
-        build: "Ngawangun",
-        building_info:
-          "Ngawangun aplikasi dina server awan butuh 10 detik nepi ka sababaraha menit. Mangga sing sabar. Tautan file undeuran bakal muncul di dieu saatos aplikasi parantos siap.",
-        update_mode_action: "Pembaruan",
-        build_mode_action: "Ngawangun aplikasi",
-        notifications: {
-          icon_pack_not_valid_error: "File henteu leres.",
-          start_building_title: "Gedong...",
-          start_building_message:
-            "Paménta pikeun ngawangun aplikasi Android dikintunkeun.",
-          build_success_title: "ngawilujengkeun",
-          build_success:
-            "Aplikasi Android anjeun parantos siap, sareng anjeun tiasa ngaunduh ayeuna.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8701,13 +8619,6 @@ export default {
       categories_limit_msg:
         "Lebetkeun jumlah maksimum kategori. Atur nol pikeun euweuh wates.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktipkeun pangrojong popup",
-    popup_message:
-      "Ku ngaktifkeun pilihan ieu, konci dukungan bakal katingali di katuhu handap toko anjeun.",
   },
 
   /** @see BPagePopup **/

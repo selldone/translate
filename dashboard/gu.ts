@@ -1475,88 +1475,6 @@ export default {
           "આ કીનો ઉપયોગ તમારા સર્વર દ્વારા એક્સેસ ટોકન બનાવવા માટે થાય છે. નોંધ કરો કે ચાવીઓ ગોપનીય છે અને ફક્ત સર્વર પર એવી રીતે છે કે જે અન્ય લોકોને દેખાતી નથી.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "વેબ એપ્લિકેશન",
-        sub_title: "તમારી સ્ટોર વેબ એપ્લિકેશન અહીં જુઓ",
-        message:
-          "નોંધ: તમે iOS એપ્લિકેશનમાં તમારા iPhone અને iPad પર તમારી વેબસાઇટ સ્વાગત પૃષ્ઠને સંપાદિત કરી શકો છો",
-        ios_app: "iOS એપ્લિકેશન",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS એપ્લિકેશન",
-        sub_title: "તમે ટૂંક સમયમાં તમારા સ્ટોર માટે iOS એપ્લિકેશન બનાવી શકશો.",
-        message:
-          "મહત્તમ ફાઇલ કદ: 512 KB, તમે 1MB સુધીની ફાઇલો અપલોડ કરી શકો છો, જો અમારી કમ્પ્રેશન સિસ્ટમ કદને 512KB સુધી ઘટાડવામાં સક્ષમ હોય. અપલોડ કરેલી ઇમેજનું માપ બુદ્ધિપૂર્વક બદલવામાં આવશે.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "એન્ડ્રોઇડ એપ્લિકેશન",
-        sub_title: "તમારી પોતાની Android એપ્લિકેશન બનાવો",
-        message:
-          "આ ફોર્મ ભરો અને બિલ્ડ કી દબાવો. અન્ય કોઈ વસ્તુની જરૂર રહેશે નહીં. તમારી એપ્લિકેશનની બિલ્ડ અને સાઇન પ્રક્રિયાના તમામ પગલાં ક્લાઉડ સર્વર પર કરવામાં આવે છે. અંતિમ એપ્લિકેશન તમામ AppStores પર અપલોડ કરવામાં આવશે.",
-        server_un_available:
-          "પ્રાયોગિક રીતે, એપ્લિકેશન સર્વર આ સમયે કનેક્ટેડ નથી.",
-        app_building_progress: "તમારી એપ્લિકેશન બનાવવામાં આવી રહી છે.",
-        app_build_success: "તમારી એપ તૈયાર છે.",
-        download_app_action: "એપ્લિકેશન મેળવો",
-        firmware_version: "ફર્મવેર સંસ્કરણ",
-        main_info: "એપ્લિકેશન પેકેજ",
-        package_name_input_message: "ખાતરી કરો કે પેકેજ નામ અનન્ય છે.",
-        package_name_input_alert:
-          "જો તમે આ નામ બદલો છો, તો તમે AppStore માં તમારી અગાઉની એપ્સ અપડેટ કરી શકશો નહીં અને નવી ઇન્સ્ટોલ કરી શકશો નહીં. નોંધ કરો કે જૂના સંસ્કરણ એપ્લિકેશન વપરાશકર્તાઓ પણ તેમના એકાઉન્ટમાં લૉગ ઇન કરી શકશે નહીં.",
-        version_input: "સંસ્કરણ",
-        version_input_message:
-          "આ સંખ્યા હંમેશા તેના અગાઉના મૂલ્ય કરતા વધારે હોવી જોઈએ.",
-        version_name_input: "સંસ્કરણનું નામ",
-        version_name_input_message:
-          "એપ્લિકેશનના આ સંસ્કરણ માટે અનન્ય નામ દાખલ કરો.",
-        use_selldone_key: "ડિફોલ્ટ કીઓ વેચી",
-        use_last_key: "સાચવેલી કી",
-        use_new_key: "નવી કી",
-        appearance: "દેખાવ",
-        app_name_input: "એપ્લિકેશન નામ",
-        app_name_input_message: "આ તમારી એપનું મુખ્ય નામ હશે.",
-        app_title_input: "એપ્લિકેશન શીર્ષક",
-        app_title_input_message: "આ શીર્ષક એપ્લિકેશનની ટોચ પર દેખાય છે.",
-        app_title_input_placeholder: "એક શીર્ષક દાખલ કરો",
-        app_icon_input: "એપ્લિકેશન આયકન",
-        app_icon_input_placeholder: "એપ્લિકેશન ચિહ્નોની ઝિપ ફાઇલ પસંદ કરો.",
-        generate_icon_pack_action: "આઇકન પેક બનાવો",
-        splash_design: "સ્પ્લેશ સ્ક્રીન ડિઝાઇન",
-        splash_logo_input: "સ્પ્લેશ સ્ક્રીન લોગો",
-        splash_logo_input_placeholder: "સ્પ્લેશ સ્ક્રીન માટે એક છબી પસંદ કરો.",
-        splash_title_input: "સ્પ્લેશ સ્ક્રીન શીર્ષક",
-        splash_title_input_placeholder: "સ્પ્લેશ સ્ક્રીન માટે શીર્ષક દાખલ કરો",
-        splash_title_input_message:
-          "આ શીર્ષક મોટા ફોન્ટ સાઇઝમાં પ્રદર્શિત થશે.",
-        splash_message_input: "સ્પ્લેશ સ્ક્રીન સંદેશ",
-        splash_message_input_placeholder: "સંદેશ...",
-        splash_message_input_message:
-          "આ સંદેશ નીચે થંબનેલ તરીકે પ્રદર્શિત થશે.",
-
-        dark_theme: "ડાર્ક થીમ",
-        light_theme: "હળવી થીમ",
-        build: "બિલ્ડ",
-        building_info:
-          "ક્લાઉડ સર્વર પર એપ્લિકેશન બનાવવામાં 10 સેકન્ડથી લઈને ઘણી મિનિટો લાગે છે. શાંતિ જાળવો. એકવાર એપ્લિકેશન તૈયાર થઈ જાય પછી ડાઉનલોડ ફાઇલ લિંક અહીં દેખાશે.",
-        update_mode_action: "અપડેટ કરો",
-        build_mode_action: "એપ્લિકેશન બનાવો",
-        notifications: {
-          icon_pack_not_valid_error: "ફાઇલ સાચી નથી.",
-          start_building_title: "મકાન...",
-          start_building_message:
-            "એન્ડ્રોઇડ એપ્લિકેશન બનાવવા માટેની વિનંતી સબમિટ કરી.",
-          build_success_title: "અભિનંદન",
-          build_success:
-            "તમારી Android એપ્લિકેશન તૈયાર છે, અને તમે તેને હમણાં ડાઉનલોડ કરી શકો છો.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "શ્રેણીઓની મહત્તમ સંખ્યા દાખલ કરો. કોઈ મર્યાદા માટે શૂન્ય સેટ કરો.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "પોપઅપ સપોર્ટ સક્ષમ કરો",
-    popup_message:
-      "આ વિકલ્પને સક્રિય કરવાથી, સપોર્ટ કી તમારા સ્ટોરની નીચે જમણી બાજુએ દેખાશે.",
   },
 
   /** @see BPagePopup **/

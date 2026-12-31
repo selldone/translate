@@ -1475,88 +1475,6 @@ export default {
           "Gako hauek zure zerbitzariak Sarbide Tokena sortzeko erabiltzen ditu. Kontuan izan gakoak isilpekoak direla eta zerbitzarian soilik besteek ikusten ez duten moduan.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Web aplikazioa",
-        sub_title: "Ikusi zure dendaren web aplikazioa hemen",
-        message:
-          "Oharra: zure webguneko ongietorri orria edita dezakezu iPhone eta iPad-en iOS aplikazioan",
-        ios_app: "iOS aplikazioa",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS aplikazioa",
-        sub_title: "Laster iOS aplikazio bat eraiki ahal izango duzu zure dendarako.",
-        message:
-          "Fitxategien gehienezko tamaina: 512 KB, 1 MB arteko fitxategiak karga ditzakezu, baldin eta gure konpresio-sistema 512 KB-ra murrizteko gai bada. Igotako irudia modu adimentsuan aldatuko da.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android aplikazioa",
-        sub_title: "Eraiki zure Android aplikazioa",
-        message:
-          "Bete formulario hau eta sakatu eraikitzeko botoia. Ez da beste ezer egin behar. Zure aplikazioa eraikitzeko eta sinatzeko prozesuaren urrats guztiak hodeiko zerbitzarietan egiten dira. Azken aplikazioa aplikazio-denda guztietara igo ahal izango da.",
-        server_un_available:
-          "Esperimentalki, aplikazioen zerbitzaria ez dago konektatuta une honetan.",
-        app_building_progress: "Zure aplikazioa eraikitzen ari da.",
-        app_build_success: "Zure aplikazioa prest dago.",
-        download_app_action: "Eskuratu aplikazioa",
-        firmware_version: "Firmware bertsioa",
-        main_info: "Aplikazio Paketea",
-        package_name_input_message: "Ziurtatu paketearen izena bakarra dela.",
-        package_name_input_alert:
-          "Izen hau aldatzen baduzu, ezin izango dituzu zure aurreko aplikazioak AppStoren eguneratu eta berri bat instalatu. Kontuan izan bertsio zaharragoen aplikazioaren erabiltzaileek ere ezin izango dutela beren kontuetan saioa hasi.",
-        version_input: "Bertsioa",
-        version_input_message:
-          "Zenbaki honek aurreko balioa baino handiagoa izan behar du beti.",
-        version_name_input: "bertsioaren izena",
-        version_name_input_message:
-          "Idatzi izen esklusibo bat aplikazioaren bertsio honetarako.",
-        use_selldone_key: "Selldone Saldu lehenetsitako gakoak",
-        use_last_key: "Gordetako giltza",
-        use_new_key: "Giltza berria",
-        appearance: "Itxura",
-        app_name_input: "Aplikazioaren izena",
-        app_name_input_message: "Hau izango da zure aplikazioaren izen nagusia.",
-        app_title_input: "aplikazioaren izenburua",
-        app_title_input_message: "Izenburu hau aplikazioaren goialdean agertzen da.",
-        app_title_input_placeholder: "Idatzi izenburu bat",
-        app_icon_input: "Aplikazioaren ikonoa",
-        app_icon_input_placeholder: "Hautatu aplikazioen ikonoen zip fitxategia.",
-        generate_icon_pack_action: "Eraiki ikono paketea",
-        splash_design: "Splash Pantailaren Diseinua",
-        splash_logo_input: "Splash Pantailaren logotipoa",
-        splash_logo_input_placeholder: "Hautatu irudi bat Splash Pantailerako.",
-        splash_title_input: "Splash Pantailaren izenburua",
-        splash_title_input_placeholder: "Sartu izenburu bat Splash Screen-erako",
-        splash_title_input_message:
-          "Izenburu hau letra-tamaina handian bistaratuko da.",
-        splash_message_input: "Splash Pantailaren mezua",
-        splash_message_input_placeholder: "Mezua...",
-        splash_message_input_message:
-          "Mezu hau behean irudi txiki gisa bistaratuko da.",
-
-        dark_theme: "Gai iluna",
-        light_theme: "gai argia",
-        build: "Eraiki",
-        building_info:
-          "Hodeiko zerbitzari batean aplikazio bat eraikitzeak 10 segundo edo hainbat minutu behar ditu. Mesedez, izan pazientzia. Deskargatzeko fitxategiaren esteka hemen agertuko da aplikazioa prest dagoenean.",
-        update_mode_action: "Eguneratu",
-        build_mode_action: "Eraiki aplikazioa",
-        notifications: {
-          icon_pack_not_valid_error: "Fitxategia ez da zuzena.",
-          start_building_title: "Eraikin ...",
-          start_building_message:
-            "Android aplikazioa eraikitzeko eskaera aurkeztu da.",
-          build_success_title: "Zorionak",
-          build_success:
-            "Zure Android aplikazioa prest dago eta orain deskarga dezakezu.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Sartu gehienezko kategorien kopurua. Ezarri zero mugarik gabe.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Gaitu popup laguntza",
-    popup_message:
-      "Aukera hau aktibatuta, laguntza-gakoa zure dendaren beheko eskuinaldean ikusiko da.",
   },
 
   /** @see BPagePopup **/

@@ -1475,88 +1475,6 @@ export default {
           "Бу ачкычлар сезнең серверда керү токенын булдыру өчен кулланыла. Игътибар итегез, ачкычлар серле һәм серверда башкаларга күренми торган итеп.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Веб кушымтасы",
-        sub_title: "Кибетегезнең веб кушымтасын карагыз",
-        message:
-          "йоу кан Редакцияләү йоур Вебсайт велкоме паге он йоур iPhone анд iPad ин тһе iOS Кушымта.",
-        ios_app: "iOS Кушымта",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS Кушымта",
-        sub_title: "йоу вилл соон бе абле тоәр сүзнең Төзегез ан iOS Кушымта фор йоур кибет.",
-        message:
-          "Файлның максималь күләме: 512 КБ, сез кысу системасы 512КБга кадәр киметә алса, сез 1МБ зурлыктагы файлларны йөкли аласыз. Йөкләнгән рәсем акыл белән үзгәртеләчәк.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Кушымта",
-        sub_title: "Төзегез йоур овн Android Кушымта",
-        message:
-          "филл оут тһис форм анд пресс тһе Төзегез кей. тһере вилл бе юк неед фор анйтһинг елсе. барысы да степс оф йоур апп'с Төзегез анд сигн прокесс аре перформед он тһе клоуд серверс. тһе финал Кушымта вилл бе уплоадед тоәр сүзнең барысы да аппсторес.",
-        server_un_available:
-          "Эксперименталь рәвештә, кушымта серверы бу вакытта тоташмаган.",
-        app_building_progress: "Сезнең кушымта төзелә.",
-        app_build_success: "Сезнең кушымта әзер.",
-        download_app_action: "Кушымтаны алыгыз",
-        firmware_version: "Программа версиясе",
-        main_info: "Кушымта пакеты",
-        package_name_input_message: "Пакетның исеме уникаль булуына инаныгыз.",
-        package_name_input_alert:
-          "иф йоу кһанге тһис Исем, йоу вилл юк лонгер бе абле тоәр сүзнең Яңарту йоур превиоус Кушымталар ин аппсторе анд Урнаштыру а Яңа оне. Тамга тһат олдер Вариантлар Кушымта Кулланучылар вилл алсо нот бе абле тоәр сүзнең лог ин тоәр сүзнең тһеир Хисаплар. ",
-        version_input: "Вариант",
-        version_input_message:
-          "Бу сан һәрвакыт элекке кыйммәтеннән зуррак булырга тиеш.",
-        version_name_input: "версия исеме",
-        version_name_input_message:
-          "Кушымтаның бу версиясе өчен уникаль исем кертегез.",
-        use_selldone_key: "Selldone Килешү кейс",
-        use_last_key: "Сакланган ачкыч",
-        use_new_key: "Яңа ачкыч",
-        appearance: "Күренеш",
-        app_name_input: "Кушымта исеме",
-        app_name_input_message: "Бу сезнең кушымтаның төп исеме булачак.",
-        app_title_input: "кушымта исеме",
-        app_title_input_message: "Бу исем кушымта башында күренә.",
-        app_title_input_placeholder: "Титул кертегез",
-        app_icon_input: "Кушымта иконасы",
-        app_icon_input_placeholder: "Кушымта иконаларының индексын сайлагыз.",
-        generate_icon_pack_action: "Икона пакеты төзегез",
-        splash_design: "Экран дизайны",
-        splash_logo_input: "Экран логотибы",
-        splash_logo_input_placeholder: "Сплаш экран өчен рәсемне сайлагыз.",
-        splash_title_input: "Экранның исеме",
-        splash_title_input_placeholder: "Сплаш экран өчен исем кертегез",
-        splash_title_input_message:
-          "Бу исем зур шрифт зурлыгында күрсәтеләчәк.",
-        splash_message_input: "Экран хәбәре",
-        splash_message_input_placeholder: "Хәбәр ...",
-        splash_message_input_message:
-          "Бу хәбәр түбәндәге эскиз рәвешендә күрсәтеләчәк.",
-
-        dark_theme: "Караңгы тема",
-        light_theme: "җиңел тема",
-        build: "Төзегез",
-        building_info:
-          "Болыт серверында кушымта төзү 10 секундтан берничә минутка кадәр бара. Зинһар, сабыр булыгыз. Йөкләү файл сылтамасы кушымта әзер булгач монда күренәчәк.",
-        update_mode_action: "Яңарту",
-        build_mode_action: "Кушымта төзү",
-        notifications: {
-          icon_pack_not_valid_error: "Файл дөрес түгел.",
-          start_building_title: "Төзелеш ...",
-          start_building_message:
-            "рекуест фор буилдинг Android Кушымта субмиттед.",
-          build_success_title: "Котлыйбыз",
-          build_success:
-            "йоур Android Кушымта ис реадй, анд йоу кан довнлоад ит нов.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Максималь категорияләрне кертегез. Чик өчен нуль куегыз.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Калкып чыккан ярдәмне кушу",
-    popup_message:
-      "Бу вариантны активлаштырып, ярдәм ачкычы кибетегезнең уң ягында күренәчәк.",
   },
 
   /** @see BPagePopup **/

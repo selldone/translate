@@ -1473,88 +1473,6 @@ export default {
           "Disse nøklene brukes til å lage tilgangstoken av serveren din. Merk at nøklene er konfidensielle og kun på serveren på en måte som ikke er synlig for andre.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Web App",
-        sub_title: "Se butikkwebappen din her",
-        message:
-          "Merk: Du kan redigere hjemmesidens velkomstside på iPhone og iPad i iOS-appen",
-        ios_app: "iOS-appen",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-appen",
-        sub_title: "Du vil snart kunne bygge en iOS-app for butikken din.",
-        message:
-          "Maksimal filstørrelse: 512 KB, du kan laste opp filer på opptil 1 MB, forutsatt at komprimeringssystemet vårt kan redusere størrelsen til 512 KB. Det opplastede bildet vil bli intelligent endret.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android-applikasjon",
-        sub_title: "Bygg din egen Android-app",
-        message:
-          "Fyll ut dette skjemaet og trykk på bygg-tasten. Det vil ikke være behov for noe annet. Alle trinnene i appens bygge- og signeringsprosess utføres på skyserverne. Den endelige appen vil bli lastet opp til alle AppStores.",
-        server_un_available:
-          "Eksperimentelt er ikke applikasjonsserveren tilkoblet for øyeblikket.",
-        app_building_progress: "Appen din bygges.",
-        app_build_success: "Appen din er klar.",
-        download_app_action: "Skaff deg appen",
-        firmware_version: "Fastvareversjon",
-        main_info: "Søknadspakke",
-        package_name_input_message: "Sørg for at pakkenavnet er unikt.",
-        package_name_input_alert:
-          "Hvis du endrer dette navnet, vil du ikke lenger kunne oppdatere dine tidligere apper i AppStore og installere en ny. Merk at appbrukere med eldre versjoner heller ikke vil kunne logge på kontoene sine.",
-        version_input: "Versjon",
-        version_input_message:
-          "Dette tallet må alltid være større enn den forrige verdien.",
-        version_name_input: "versjonsnavn",
-        version_name_input_message:
-          "Skriv inn et unikt navn for denne versjonen av appen.",
-        use_selldone_key: "Selldone Selgede standardnøkler",
-        use_last_key: "Lagret nøkkel",
-        use_new_key: "Ny nøkkel",
-        appearance: "Utseende",
-        app_name_input: "Appnavn",
-        app_name_input_message: "Dette vil være hovednavnet på appen din.",
-        app_title_input: "apptittel",
-        app_title_input_message: "Denne tittelen vises øverst i appen.",
-        app_title_input_placeholder: "Skriv inn en tittel",
-        app_icon_input: "App-ikon",
-        app_icon_input_placeholder: "Velg zip-filen med appikoner.",
-        generate_icon_pack_action: "Bygg ikonpakke",
-        splash_design: "Splash Screen Design",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Velg et bilde for velkomstskjermen.",
-        splash_title_input: "Splash Screen Tittel",
-        splash_title_input_placeholder: "Skriv inn en tittel for Splash Screen",
-        splash_title_input_message:
-          "Denne tittelen vil vises i stor skriftstørrelse.",
-        splash_message_input: "Splash Screen Melding",
-        splash_message_input_placeholder: "Beskjed ...",
-        splash_message_input_message:
-          "Denne meldingen vil vises som et miniatyrbilde nedenfor.",
-
-        dark_theme: "Mørkt tema",
-        light_theme: "lett tema",
-        build: "Bygge",
-        building_info:
-          "Å bygge en applikasjon på en skyserver tar 10 sekunder til flere minutter. Vær tålmodig. Linken til nedlastingsfilen vises her når applikasjonen er klar.",
-        update_mode_action: "Oppdater",
-        build_mode_action: "Bygg app",
-        notifications: {
-          icon_pack_not_valid_error: "Filen er ikke riktig.",
-          start_building_title: "Bygning ...",
-          start_building_message:
-            "Forespørsel om å bygge Android-applikasjon sendt.",
-          build_success_title: "Gratulerer",
-          build_success:
-            "Android-appen din er klar, og du kan laste den ned nå.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Angi maksimalt antall kategorier. Sett null for ingen grense.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktiver popup-støtte",
-    popup_message:
-      "Ved å aktivere dette alternativet vil støttenøkkelen ses nederst til høyre i butikken din.",
   },
 
   /** @see BPagePopup **/

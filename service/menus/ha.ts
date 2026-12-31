@@ -61,25 +61,41 @@ export default {
     community: "Al’umma ta musamman",
     pos: "POS na kan layi",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Shagonka a yanar gizo ba lamba",
+      automation: "Tsarin aiki ba tare da lamba ba",
+      ai: "Gudanar da shago ta hira",
+      app_builder: "Manhajojinka, an gina da AI",
+      seo: "Taimaka Google ya gano shagonka",
+      marketing: "Imel, tayi da abokan talla",
+      report: "Rahotannin tallace-tallace a hoto",
+      domain: "Ana adanawa a Google Cloud",
+      accounting: "Biyan kuɗi na gida da na duniya",
+      logistics: "Kaya, masu jigila da isarwa",
+      page_builder: "Tsara shafuka kana gani",
+      incentives: "Lada da ke dawo da masu saye",
+      orders: "Daga biya har zuwa ƙofar gida",
+      staff: "Bayanan mutum, matsayi da izini",
+      community: "Dandalin zumunta na alamarka",
+      pos: "Sayar a shago da yanar gizo",
+    },
+
     group_build: {
       header: "Gina",
-      subheader:
-        "Muna gina tsarin da ke kewaye da ku don ƙirƙirar labarin nasarar ku.",
+      subheader: "Shagonka, an tsara kuma an adana.",
     },
     group_manage: {
       header: "Sarrafa",
-      subheader:
-        "Sarrafa kasuwancinku zai zama mafi daɗi fiye da kowane lokaci.",
+      subheader: "Kuɗi, ma’aikata da kaya cikin tsari.",
     },
     group_sell: {
       header: "Sayar",
-      subheader:
-        "Ku rika kammala ciniki, ku samu kuɗi kuma ku ji daɗi.",
+      subheader: "Daga oda ta farko zuwa amintaccen kwastoma.",
     },
     group_grow: {
       header: "Girma",
-      subheader:
-        "Fasaloli da kayan aikin matakin kamfani suna hannunku; sararin sama ne iyakarku.",
+      subheader: "Isa ga mutane da yawa da ƙaramin aiki.",
     },
   },
 };

@@ -1475,88 +1475,6 @@ export default {
           "這些密鑰用於由您的服務器創建訪問令牌。請注意，密鑰是機密的，並且僅以其他人不可見的方式在服務器上。",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "網絡應用",
-        sub_title: "在此處查看您的商店網絡應用程序",
-        message:
-          "您可以在 iPhone 和 iPad 上的 iOS 應用程式中編輯網站歡迎頁面。",
-        ios_app: "iOS 應用程序",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS 應用程序",
-        sub_title: "您很快就可以為您的商店建立 iOS 應用程式。",
-        message:
-          "最大文件大小：512 KB，您可以上傳最大 1MB 的文件，前提是我們的壓縮系統能夠將大小減小到 512KB。上傳的圖像將智能調整大小。",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "安卓應用",
-        sub_title: "建立您自己的 Android 應用程式",
-        message:
-          "填寫此表格並按建構鍵。不需要任何其他東西。應用程式建置和簽署過程的所有步驟都在雲端伺服器上執行。最終的應用程式將上傳到所有AppStore。",
-        server_un_available:
-          "實驗上，此時應用服務器沒有連接。",
-        app_building_progress: "您的應用正在構建中。",
-        app_build_success: "您的應用程序已準備就緒。",
-        download_app_action: "下載這個軟件",
-        firmware_version: "固件版本",
-        main_info: "應用程序包",
-        package_name_input_message: "確保包名是唯一的。",
-        package_name_input_alert:
-          "如果更改此名稱，您將無法再更新 AppStore 中先前的應用程式並安裝新應用程式。請注意，舊版應用程式使用者也將無法登入其帳戶。",
-        version_input: "版本",
-        version_input_message:
-          "此數字必須始終大於其先前的值。",
-        version_name_input: "版本名稱",
-        version_name_input_message:
-          "輸入此版本的應用程序的唯一名稱。",
-        use_selldone_key: "Selldone 默認 项目",
-        use_last_key: "已保存的密鑰",
-        use_new_key: "新鑰匙",
-        appearance: "外貌",
-        app_name_input: "應用名稱",
-        app_name_input_message: "這將是您的應用程序的主要名稱。",
-        app_title_input: "應用標題",
-        app_title_input_message: "此標題顯示在應用程序的頂部。",
-        app_title_input_placeholder: "輸入標題",
-        app_icon_input: "應用程序圖標",
-        app_icon_input_placeholder: "選擇應用程式圖示的 zip 檔案。",
-        generate_icon_pack_action: "構建圖標包",
-        splash_design: "啟動畫面設計",
-        splash_logo_input: "啟動畫面標誌",
-        splash_logo_input_placeholder: "選擇啟動畫面的圖像。",
-        splash_title_input: "啟動畫面標題",
-        splash_title_input_placeholder: "輸入啟動畫面的標題",
-        splash_title_input_message:
-          "此標題將以大字體顯示。",
-        splash_message_input: "啟動畫面消息",
-        splash_message_input_placeholder: "信息 ...",
-        splash_message_input_message:
-          "此消息將在下方顯示為縮略圖。",
-
-        dark_theme: "深色主題",
-        light_theme: "輕主題",
-        build: "建造",
-        building_info:
-          "在雲服務器上構建應用程序需要 10 秒到幾分鐘。請耐心等待。應用程序準備就緒後，下載文件鏈接將出現在此處。",
-        update_mode_action: "更新",
-        build_mode_action: "構建應用",
-        notifications: {
-          icon_pack_not_valid_error: "文件不正確。",
-          start_building_title: "建造 ...",
-          start_building_message:
-            "已提交建置 Android 應用程式的請求。",
-          build_success_title: "恭喜",
-          build_success:
-            "您的 Android 應用程式已準備就緒，您可以立即下載。",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "輸入最大類別數。將零設置為無限制。",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "啟用彈出支持",
-    popup_message:
-      "通過激活此選項，支持鍵將顯示在商店的右下角。",
   },
 
   /** @see BPagePopup **/

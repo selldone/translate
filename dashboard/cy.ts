@@ -1474,88 +1474,6 @@ export default {
           "Defnyddir yr allweddi hyn i greu Tocyn Mynediad gan eich gweinydd. Sylwch fod yr allweddi yn gyfrinachol a dim ond ar y gweinydd mewn ffordd nad yw'n weladwy i eraill.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Ap Gwe",
-        sub_title: "Gweld app gwe eich siop yma",
-        message:
-          "Nodyn: Gallwch chi olygu tudalen croeso eich gwefan ar eich iPhone ac iPad yn yr app iOS",
-        ios_app: "ap iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "ap iOS",
-        sub_title: "Cyn bo hir byddwch chi'n gallu adeiladu app iOS ar gyfer eich siop.",
-        message:
-          "Uchafswm maint y ffeil: 512 KB, gallwch uwchlwytho ffeiliau hyd at 1MB mewn maint, ar yr amod bod ein system cywasgu yn gallu lleihau'r maint i 512KB. Bydd maint y ddelwedd a uwchlwythir yn ddeallus.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Cais Android",
-        sub_title: "Adeiladwch eich app Android eich hun",
-        message:
-          "Llenwch y ffurflen hon a gwasgwch yr allwedd adeiladu. Ni fydd angen dim arall. Mae pob cam o broses Adeiladu ac Arwyddo eich ap yn cael eu perfformio ar weinyddion y cwmwl. Bydd yr ap terfynol yn cael ei uwchlwytho i bob AppStores.",
-        server_un_available:
-          "Yn arbrofol, nid yw gweinydd y rhaglen wedi'i gysylltu ar hyn o bryd.",
-        app_building_progress: "Mae eich app yn cael ei adeiladu.",
-        app_build_success: "Mae eich app yn barod.",
-        download_app_action: "Cael yr app",
-        firmware_version: "Fersiwn Firmware",
-        main_info: "Pecyn Cais",
-        package_name_input_message: "Sicrhewch fod enw'r pecyn yn unigryw.",
-        package_name_input_alert:
-          "Os byddwch yn newid yr enw hwn, ni fyddwch bellach yn gallu diweddaru eich apps blaenorol yn AppStore a gosod un newydd. Sylwch na fydd defnyddwyr ap fersiynau hŷn hefyd yn gallu mewngofnodi i'w cyfrifon.",
-        version_input: "Fersiwn",
-        version_input_message:
-          "Rhaid i'r rhif hwn fod bob amser yn fwy na'i werth blaenorol.",
-        version_name_input: "enw fersiwn",
-        version_name_input_message:
-          "Rhowch enw unigryw ar gyfer y fersiwn hon o'r app.",
-        use_selldone_key: "Selldone rhagosodedig allweddi",
-        use_last_key: "Allwedd wedi'i chadw",
-        use_new_key: "Allwedd newydd",
-        appearance: "Ymddangosiad",
-        app_name_input: "Enw ap",
-        app_name_input_message: "Dyma fydd prif enw eich app.",
-        app_title_input: "teitl ap",
-        app_title_input_message: "Mae'r teitl hwn yn ymddangos ar frig yr app.",
-        app_title_input_placeholder: "Rhowch deitl",
-        app_icon_input: "Eicon ap",
-        app_icon_input_placeholder: "Dewiswch y ffeil zip o eiconau app.",
-        generate_icon_pack_action: "Adeiladu Pecyn Eicon",
-        splash_design: "Sgrin Sblash Desgin",
-        splash_logo_input: "Logo Sgrin Sblash",
-        splash_logo_input_placeholder: "Dewiswch ddelwedd ar gyfer y Sgrin Sblash.",
-        splash_title_input: "Teitl Sgrin Sblash",
-        splash_title_input_placeholder: "Rhowch deitl ar gyfer Splash Screen",
-        splash_title_input_message:
-          "Bydd y teitl hwn yn cael ei arddangos mewn maint ffont mawr.",
-        splash_message_input: "Neges Sgrin Sblash",
-        splash_message_input_placeholder: "Neges...",
-        splash_message_input_message:
-          "Bydd y neges hon yn cael ei harddangos fel mân-lun isod.",
-
-        dark_theme: "Thema dywyll",
-        light_theme: "thema ysgafn",
-        build: "Adeiladu",
-        building_info:
-          "Mae adeiladu cymhwysiad ar weinydd cwmwl yn cymryd 10 eiliad i sawl munud. Byddwch yn amyneddgar os gwelwch yn dda. Bydd y ddolen ffeil llwytho i lawr yn ymddangos yma unwaith y bydd y cais yn barod.",
-        update_mode_action: "Diweddariad",
-        build_mode_action: "Adeiladu app",
-        notifications: {
-          icon_pack_not_valid_error: "Nid yw'r ffeil yn gywir.",
-          start_building_title: "Adeilad...",
-          start_building_message:
-            "Cais am adeiladu cais Android wedi'i gyflwyno.",
-          build_success_title: "Llongyfarchiadau",
-          build_success:
-            "Mae eich app Android yn barod, a gallwch ei lawrlwytho nawr.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Nodwch uchafswm nifer y categorïau. Gosod sero am ddim terfyn.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Galluogi cymorth pop-up",
-    popup_message:
-      "Trwy actifadu'r opsiwn hwn, bydd yr allwedd gefnogaeth i'w gweld ar waelod ochr dde eich siop.",
   },
 
   /** @see BPagePopup **/

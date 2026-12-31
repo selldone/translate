@@ -1471,88 +1471,6 @@ export default {
           "Ireo fanalahidy ireo dia ampiasaina hamoronana Access Token amin'ny mpizara anao. Mariho fa ny fanalahidy dia tsiambaratelo ary ao amin'ny mpizara ihany amin'ny fomba tsy hitan'ny hafa.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "singan-javatra singan-javatra",
-        sub_title: "Jereo eto ny fampiharana tranonkala fivarotanao",
-        message:
-          "Fanamarihana: Azonao atao ny manova ny pejy fandraisana ny tranokalanao amin'ny iPhone sy iPad amin'ny fampiharana iOS",
-        ios_app: "fampiharana iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "fampiharana iOS",
-        sub_title: "Tsy ho ela dia ho afaka hanangana fampiharana iOS ho an'ny fivarotanao ianao.",
-        message:
-          "Haben'ny rakitra ambony indrindra: 512 KB, azonao atao ny mampakatra rakitra hatramin'ny 1MB amin'ny habeny, raha toa ka afaka mampihena ny habeny ho 512KB ny rafitra famoretanay. Ny sary nampidirina dia havaozina amim-pahendrena.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Fampiharana Android",
-        sub_title: "Amboary ny fampiharana Android anao manokana",
-        message:
-          "Fenoy ity taratasy ity ary tsindrio ny bokotra fananganana. Tsy hisy zavatra hafa ilaina. Ny dingana rehetra amin'ny fizotran'ny Build and Sign an'ny fampiharanao dia atao amin'ny lohamilina rahona. Ny fampiharana farany dia halefa any amin'ny AppStores rehetra.",
-        server_un_available:
-          "Amin'ny andrana dia tsy mifandray ny mpizara fampiharana amin'izao fotoana izao.",
-        app_building_progress: "Atsangana ny fampiharanao.",
-        app_build_success: "Efa vonona ny fampiharanao.",
-        download_app_action: "Raiso ny app",
-        firmware_version: "singan-javatra Malagasy Bible",
-        main_info: "Fonosana fampiharana",
-        package_name_input_message: "Ataovy azo antoka fa miavaka ny anaran'ny fonosana.",
-        package_name_input_alert:
-          "Raha ovainao io anarana io dia tsy ho afaka manavao intsony ny fampiharanao teo aloha ao amin'ny AppStore ianao ary hametraka vaovao. Mariho fa tsy afaka miditra amin'ny kaontiny ihany koa ireo mpampiasa fampiharana dikan-teny taloha.",
-        version_input: "Malagasy Bible",
-        version_input_message:
-          "Ity isa ity dia tokony ho lehibe kokoa noho ny sandany teo aloha.",
-        version_name_input: "anarana version",
-        version_name_input_message:
-          "Ampidiro anarana tokana ho an'ity kinova fampiharana ity.",
-        use_selldone_key: "Selldone fanalahidy default",
-        use_last_key: "Key voatahiry",
-        use_new_key: "Fanalahidy vaovao",
-        appearance: "Bika Aman 'endrika",
-        app_name_input: "Anaran'ny fampiharana",
-        app_name_input_message: "Ity no anarana lehibe amin'ny fampiharanao.",
-        app_title_input: "lohatenin'ny fampiharana",
-        app_title_input_message: "Ity lohateny ity dia miseho eo an-tampon'ny fampiharana.",
-        app_title_input_placeholder: "Ampidiro lohateny",
-        app_icon_input: "Kisary fampiharana",
-        app_icon_input_placeholder: "Safidio ny rakitra zip an'ny kisary fampiharana.",
-        generate_icon_pack_action: "Manamboara fonosana kisary",
-        splash_design: "singan-javatra singan-javatra singan-javatra",
-        splash_logo_input: "Logo Splash Screen",
-        splash_logo_input_placeholder: "Misafidiana sary ho an'ny Splash Screen.",
-        splash_title_input: "Lohatenin'ny efijery Splash",
-        splash_title_input_placeholder: "Ampidiro lohateny ho an'ny Splash Screen",
-        splash_title_input_message:
-          "Ity lohateny ity dia haseho amin'ny haben'ny endritsoratra lehibe.",
-        splash_message_input: "Hafatra amin'ny Splash Screen",
-        splash_message_input_placeholder: "Hafatra...",
-        splash_message_input_message:
-          "Ity hafatra ity dia haseho ho toy ny thumbnail etsy ambany.",
-
-        dark_theme: "Lohahevitra maizina",
-        light_theme: "lohahevitra maivana",
-        build: "manaova",
-        building_info:
-          "Maharitra 10 segondra ka hatramin'ny minitra maromaro ny fananganana fampiharana amin'ny mpizara rahona. Mba mahareta. Ny rohy fampidinana rakitra dia hiseho eto rehefa vonona ny fampiharana.",
-        update_mode_action: "vaovao farany",
-        build_mode_action: "Manamboara fampiharana",
-        notifications: {
-          icon_pack_not_valid_error: "Tsy mety ny rakitra.",
-          start_building_title: "Trano...",
-          start_building_message:
-            "Natolotra ny fangatahana fananganana fampiharana Android.",
-          build_success_title: "Arahabaina",
-          build_success:
-            "Efa vonona ny fampiharana Android anao ary azonao alaina izao.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8704,13 +8622,6 @@ export default {
       categories_limit_msg:
         "Ampidiro ny isan'ny sokajy ambony indrindra. Mametraha aotra raha tsy misy fetra.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Alefaso ny fanohanana popup",
-    popup_message:
-      "Amin'ny fampandehanana ity safidy ity dia ho hita eo amin'ny farany ambany havanana amin'ny fivarotanao ny fanalahidin'ny fanohanana.",
   },
 
   /** @see BPagePopup **/

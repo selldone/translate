@@ -1474,88 +1474,6 @@ export default {
           "A na-eji igodo ndị a mepụta Token Access site na sava gị. Rịba ama na igodo ahụ bụ nzuzo yana naanị na sava ahụ n'ụzọ na-adịghị ahụ anya ndị ọzọ.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Ngwa Weebụ",
-        sub_title: "Lelee ngwa webụ ụlọ ahịa gị ebe a",
-        message:
-          "Cheta na: Ị nwere ike dezie gị webụsaịtị nnabata na gị iPhone na iPad na iOS ngwa",
-        ios_app: "Ngwa iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Ngwa iOS",
-        sub_title: "N'oge na-adịghị anya ị ga-enwe ike ịrụ ngwa iOS maka ụlọ ahịa gị.",
-        message:
-          "Oke faịlụ kacha: 512 KB, ị nwere ike bulite faịlụ ruru 1MB n'ogo, ma ọ bụrụhaala na usoro mkpakọ anyị nwere ike ibelata nha na 512KB. A ga-eji ọgụgụ isi gbanwee onyonyo ebugoro.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Ngwa Android",
-        sub_title: "Mepụta ngwa gam akporo gị",
-        message:
-          "Dejupụta fọm a wee pịa igodo nrụpụta. Ọ dịghị ihe ọzọ ga-adị mkpa. A na-eme usoro niile nke usoro iwulite na akara ngwa gị na sava igwe ojii. A ga-ebugo ngwa ikpeazụ na AppStore niile.",
-        server_un_available:
-          "Nnwale, anaghị ejikọta ihe nkesa ngwa n'oge a.",
-        app_building_progress: "A na-arụ ngwa gị.",
-        app_build_success: "Ngwa gị adịla njikere.",
-        download_app_action: "Nweta ngwa ahụ",
-        firmware_version: "Ụdị Firmware",
-        main_info: "Ngwa ngwugwu",
-        package_name_input_message: "Gbaa mbọ hụ na aha ngwugwu ahụ pụrụ iche.",
-        package_name_input_alert:
-          "Ọ bụrụ na ị gbanwee aha a, ị gaghị enwe ike imelite ngwa mbụ gị na AppStore wee wụnye nke ọhụrụ. Mara na ndị ọrụ ngwa ụdị ochie agaghị enwe ike ịbanye na akaụntụ ha.",
-        version_input: "Ụdị",
-        version_input_message:
-          "Ọnụọgụ a ga-adịrịrị karịa uru ya gara aga.",
-        version_name_input: "aha ụdị",
-        version_name_input_message:
-          "Tinye aha pụrụ iche maka ụdị ngwa a.",
-        use_selldone_key: "Selldone — Igodo ndabara rere ere",
-        use_last_key: "Igodo echekwara",
-        use_new_key: "Igodo ọhụrụ",
-        appearance: "Ọdịdị",
-        app_name_input: "Aha ngwa",
-        app_name_input_message: "Nke a ga-abụ isi aha ngwa gị.",
-        app_title_input: "aha ngwa",
-        app_title_input_message: "Aha a na-egosi n'elu ngwa.",
-        app_title_input_placeholder: "Tinye aha",
-        app_icon_input: "Akara ngosi ngwa",
-        app_icon_input_placeholder: "Họrọ faịlụ zip nke akara ngosi ngwa.",
-        generate_icon_pack_action: "Mepụta ngwugwu akara ngosi",
-        splash_design: "Eserese ihuenyo Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Họrọ onyonyo maka ihuenyo Splash.",
-        splash_title_input: "Aha ihuenyo splash",
-        splash_title_input_placeholder: "Tinye aha maka ihuenyo Splash",
-        splash_title_input_message:
-          "A ga-egosipụta aha a na nnukwu mkpụrụedemede.",
-        splash_message_input: "Ozi ihuenyo splash",
-        splash_message_input_placeholder: "Ozi...",
-        splash_message_input_message:
-          "A ga-egosipụta ozi a dị ka thumbnail n'okpuru.",
-
-        dark_theme: "Isiokwu gbara ọchịchịrị",
-        light_theme: "ìhè isiokwu",
-        build: "wuo",
-        building_info:
-          "Ime ngwa na sava igwe ojii na-ewe sekọn 10 ruo ọtụtụ nkeji. Biko nwee ndidi. Njikọ faịlụ nbudata ga-apụta ebe a ozugbo emechara ngwa ahụ.",
-        update_mode_action: "Mmelite",
-        build_mode_action: "Mee ngwa",
-        notifications: {
-          icon_pack_not_valid_error: "Faịlụ ezighi ezi.",
-          start_building_title: "Ụlọ...",
-          start_building_message:
-            "Arịrịọ maka iwulite ngwa gam akporo.",
-          build_success_title: "Ekele",
-          build_success:
-            "Ngwa Android gị adịla njikere, ị nwere ike budata ya ugbu a.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Tinye ọnụ ọgụgụ kachasị nke edemede. Tọọ efu maka enweghị oke.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Kwado nkwado mmapụta",
-    popup_message:
-      "Site na ịgbalite nhọrọ a, a ga-ahụ igodo nkwado na ala aka nri nke ụlọ ahịa gị.",
   },
 
   /** @see BPagePopup **/

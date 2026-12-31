@@ -61,25 +61,41 @@ export default {
     community: "Pobal saincheaptha",
     pos: "POS ar líne",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Do shiopa ar líne, gan chód",
+      automation: "Sreafaí oibre gan chód",
+      ai: "Rith do shiopa trí chomhrá",
+      app_builder: "D’aipeanna féin, tógtha le AI",
+      seo: "Cabhraigh le Google do shiopa a aimsiú",
+      marketing: "Ríomhphost, tairiscintí, cleamhnaithe",
+      report: "Tuarascálacha físiúla ar do dhíolacháin",
+      domain: "Óstáilte ar Google Cloud",
+      accounting: "Íocaíochtaí áitiúla agus domhanda",
+      logistics: "Stoc, iompróirí agus seachadadh",
+      page_builder: "Dear do leathanaigh go físiúil",
+      incentives: "Luaíochtaí do chustaiméirí dílse",
+      orders: "Ón íocaíocht go dtí an doras",
+      staff: "Próifílí, róil agus ceadanna",
+      community: "Spás sóisialta do do bhranda",
+      pos: "Díol go pearsanta agus ar líne",
+    },
+
     group_build: {
       header: "Tóg",
-      subheader:
-        "Tógaimid córas timpeall ort chun do scéal ratha a chruthú.",
+      subheader: "Do shiopa, deartha agus óstáilte.",
     },
     group_manage: {
       header: "Bainistigh",
-      subheader:
-        "Beidh sé níos taitneamhaí ná riamh do ghnó a bhainistiú.",
+      subheader: "Airgead, daoine agus stoc in ord.",
     },
     group_sell: {
       header: "Díol",
-      subheader:
-        "Dún díolacháin i gcónaí, déan airgead agus bain taitneamh as.",
+      subheader: "Ón gcéad ordú go custaiméir dílis.",
     },
     group_grow: {
       header: "Fás",
-      subheader:
-        "Tá gnéithe agus uirlisí ar leibhéal fiontair ar fáil duit; is í an spéir do theorainn.",
+      subheader: "Sroich níos mó daoine le níos lú oibre.",
     },
   },
 };

@@ -61,22 +61,41 @@ export default {
     community: "Individuelle Community",
     pos: "Online-POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Ihr Onlineshop, ohne Code",
+      automation: "Workflows ohne Code",
+      ai: "Ihren Shop per Chat steuern",
+      app_builder: "Eigene Apps, mit KI erstellt",
+      seo: "Damit Google Ihren Shop findet",
+      marketing: "E-Mails, Angebote und Affiliates",
+      report: "Umsatzberichte auf einen Blick",
+      domain: "Gehostet auf Google Cloud",
+      accounting: "Lokale und globale Zahlungen",
+      logistics: "Lager, Versand und Zustellung",
+      page_builder: "Seiten visuell gestalten",
+      incentives: "Prämien für treue Käufer",
+      orders: "Von der Kasse bis zur Haustür",
+      staff: "Profile, Rollen und Rechte",
+      community: "Ein sozialer Raum für Ihre Marke",
+      pos: "Vor Ort und online verkaufen",
+    },
+
     group_build: {
       header: "Erstellen",
-      subheader: "Wir bauen ein System um Sie herum auf, damit Sie Ihre Erfolgsgeschichte schreiben können.",
+      subheader: "Ihr Shop, gestaltet und gehostet.",
     },
     group_manage: {
       header: "Verwalten",
-      subheader: "Die Verwaltung Ihres Unternehmens wird so angenehm wie nie zuvor.",
+      subheader: "Geld, Team und Bestand im Griff.",
     },
     group_sell: {
       header: "Verkaufen",
-      subheader: "Schließen Sie kontinuierlich Verkäufe ab, verdienen Sie Geld und genießen Sie es.",
+      subheader: "Vom ersten Kauf zum Stammkunden.",
     },
     group_grow: {
       header: "Wachsen",
-      subheader:
-        "Funktionen und Werkzeuge auf Unternehmensniveau stehen Ihnen zur Verfügung; der Himmel ist Ihre Grenze.",
+      subheader: "Mehr Reichweite, weniger Aufwand.",
     },
   },
 };

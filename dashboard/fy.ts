@@ -1471,88 +1471,6 @@ export default {
           "Dizze kaaien wurde brûkt om tagong Token te meitsjen troch jo tsjinner. Tink derom dat de kaaien fertroulik binne en allinich op 'e tsjinner op in manier dy't net sichtber is foar oaren.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ûnderdiel app",
-        sub_title: "Besjoch jo winkelwebapp hjir",
-        message:
-          "Opmerking: Jo kinne jo webside wolkomside bewurkje op jo iPhone en iPad yn 'e iOS-app",
-        ios_app: "iOS-app",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-app",
-        sub_title: "Jo sille ynkoarten in iOS-app kinne bouwe foar jo winkel.",
-        message:
-          "Maksimale triemgrutte: 512 KB, jo kinne bestannen uploade oant 1MB yn grutte, op betingst dat ús kompresjesysteem de grutte kin ferminderje nei 512KB. De opladen ôfbylding sil yntelligint feroare wurde.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Applikaasje",
-        sub_title: "Bou jo eigen Android-app",
-        message:
-          "Folje dit formulier yn en druk op de boutoets. Der sil gjin ferlet fan wat oars. Alle stappen fan it Bouwe and Sign-proses fan jo app wurde útfierd op 'e wolkservers. De definitive app sil wurde opladen nei alle AppStores.",
-        server_un_available:
-          "Eksperiminteel is de applikaasjetsjinner op dit stuit net ferbûn.",
-        app_building_progress: "Jo app wurdt boud.",
-        app_build_success: "Jo app is klear.",
-        download_app_action: "Krij de app",
-        firmware_version: "Firmware Ferzje",
-        main_info: "Applikaasjepakket",
-        package_name_input_message: "Soargje derfoar dat de pakketnamme unyk is.",
-        package_name_input_alert:
-          "As jo dizze namme feroarje, kinne jo jo eardere apps yn AppStore net mear bywurkje en in nije ynstallearje. Tink derom dat app-brûkers fan âldere ferzjes ek net kinne oanmelde by har akkounts.",
-        version_input: "Ferzje",
-        version_input_message:
-          "Dit getal moat altyd grutter wêze as de foarige wearde.",
-        version_name_input: "ferzje namme",
-        version_name_input_message:
-          "Fier in unike namme yn foar dizze ferzje fan de app.",
-        use_selldone_key: "Ferkochte standert kaaien",
-        use_last_key: "Opslein kaai",
-        use_new_key: "Nije kaai",
-        appearance: "Ferskining",
-        app_name_input: "App namme",
-        app_name_input_message: "Dit sil de haadnamme fan jo app wêze.",
-        app_title_input: "app titel",
-        app_title_input_message: "Dizze titel ferskynt oan 'e boppekant fan' e app.",
-        app_title_input_placeholder: "Fier in titel yn",
-        app_icon_input: "App Ikoan",
-        app_icon_input_placeholder: "Selektearje it zip-bestân fan app-ikoanen.",
-        generate_icon_pack_action: "Bou ikoanpakket",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Selektearje in ôfbylding foar it Splash Screen.",
-        splash_title_input: "Splash Screen Titel",
-        splash_title_input_placeholder: "Fier in titel yn foar Splash Screen",
-        splash_title_input_message:
-          "Dizze titel sil werjûn wurde yn grutte lettertypegrutte.",
-        splash_message_input: "Splash Screen Berjocht",
-        splash_message_input_placeholder: "Berjocht...",
-        splash_message_input_message:
-          "Dit berjocht sil werjûn wurde as in thumbnail hjirûnder.",
-
-        dark_theme: "Dark tema",
-        light_theme: "ljocht tema",
-        build: "Bouwe",
-        building_info:
-          "It bouwen fan in applikaasje op in wolkserver duorret 10 sekonden oant ferskate minuten. Wês asjebleaft geduld. De keppeling foar downloadbestân sil hjir ferskine as de applikaasje klear is.",
-        update_mode_action: "Bywurkje",
-        build_mode_action: "Bou app",
-        notifications: {
-          icon_pack_not_valid_error: "Triem is net korrekt.",
-          start_building_title: "Bouwe...",
-          start_building_message:
-            "Fersyk foar it bouwen fan Android-applikaasje yntsjinne.",
-          build_success_title: "Lokwinske",
-          build_success:
-            "Jo Android-app is klear, en jo kinne it no downloade.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8704,13 +8622,6 @@ export default {
       categories_limit_msg:
         "Fier it maksimum oantal kategoryen yn. Stel nul foar gjin limyt.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Popup-stipe ynskeakelje",
-    popup_message:
-      "Troch dizze opsje te aktivearjen sil de stipe-kaai rjochtsûnder fan jo winkel te sjen wêze.",
   },
 
   /** @see BPagePopup **/

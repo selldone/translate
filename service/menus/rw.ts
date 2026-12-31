@@ -61,22 +61,41 @@ export default {
     community: "Umuryango wihariye",
     pos: "POS yo kuri interineti",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Iduka ryawe kuri interineti nta kode",
+      automation: "Uruhererekane rw’akazi nta kode",
+      ai: "Yobora iduka ukoresheje ikiganiro",
+      app_builder: "Porogaramu zawe, zubatswe na AI",
+      seo: "Fasha Google kubona iduka ryawe",
+      marketing: "Imeyili, impano n’abafatanyabikorwa",
+      report: "Raporo z’amashusho ku byo ugurisha",
+      domain: "Bibitse kuri Google Cloud",
+      accounting: "Kwishyura imbere no mu mahanga",
+      logistics: "Ububiko, abatwara no kugeza",
+      page_builder: "Kora impapuro uzireba",
+      incentives: "Ibihembo bigarura abaguzi",
+      orders: "Kuva ku kwishyura kugera ku muryango",
+      staff: "Imyirondoro, inshingano n’uburenganzira",
+      community: "Ahantu ho guhurira h’ikirango cyawe",
+      pos: "Gurisha mu iduka no kuri interineti",
+    },
+
     group_build: {
       header: "Kubaka",
-      subheader: "Twubaka sisitemu ikuzengurutse kugira ngo ukore inkuru yawe y’intsinzi.",
+      subheader: "Iduka ryawe, riteguye kandi ribitse.",
     },
     group_manage: {
       header: "Gucunga",
-      subheader: "Gucunga ubucuruzi bwawe bizaba bishimishije kurusha mbere hose.",
+      subheader: "Amafaranga, itsinda n’ububiko kuri gahunda.",
     },
     group_sell: {
       header: "Kugurisha",
-      subheader: "Soza buri gihe igurisha, winjize amafaranga kandi wishimire inzira.",
+      subheader: "Kuva kuri komande ya mbere kugera ku mukiriya w’indahemuka.",
     },
     group_grow: {
       header: "Gukura",
-      subheader:
-        "Ibiranga n’ibikoresho byo ku rwego rw’ibigo biri mu biganza byawe; ijuru rizaba imipaka yawe.",
+      subheader: "Gera kuri benshi ukoze bike.",
     },
   },
 };

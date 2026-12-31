@@ -1474,88 +1474,6 @@ export default {
           "Các khóa này được sử dụng để tạo Mã truy cập bởi máy chủ của bạn. Lưu ý rằng các khóa là bí mật và chỉ trên máy chủ theo cách mà người khác không nhìn thấy.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ứng dụng web",
-        sub_title: "Xem ứng dụng web cửa hàng của bạn tại đây",
-        message:
-          "Lưu ý: Bạn có thể chỉnh sửa trang chào mừng trang web của mình trên iPhone và iPad trong ứng dụng iOS",
-        ios_app: "ứng dụng iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "ứng dụng iOS",
-        sub_title: "Bạn sẽ sớm có thể tạo ứng dụng iOS cho cửa hàng của mình.",
-        message:
-          "Kích thước tệp tối đa: 512 KB, bạn có thể tải lên tệp có kích thước tối đa 1MB, miễn là hệ thống nén của chúng tôi có thể giảm kích thước xuống 512KB. Hình ảnh tải lên sẽ được thay đổi kích thước một cách thông minh.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Ứng dụng Android",
-        sub_title: "Xây dựng ứng dụng Android của riêng bạn",
-        message:
-          "Điền vào biểu mẫu này và nhấn phím xây dựng. Sẽ không cần bất cứ điều gì khác. Tất cả các bước trong quy trình Xây dựng và Đăng ký ứng dụng của bạn đều được thực hiện trên các máy chủ đám mây. Ứng dụng cuối cùng sẽ được tải lên tất cả các AppStore.",
-        server_un_available:
-          "Theo thử nghiệm, máy chủ ứng dụng không được kết nối tại thời điểm này.",
-        app_building_progress: "Ứng dụng của bạn đang được xây dựng.",
-        app_build_success: "Ứng dụng của bạn đã sẵn sàng.",
-        download_app_action: "Tải ứng dụng",
-        firmware_version: "Phiên bản phần mềm",
-        main_info: "Gói ứng dụng",
-        package_name_input_message: "Đảm bảo rằng tên gói là duy nhất.",
-        package_name_input_alert:
-          "Nếu bạn thay đổi tên này, bạn sẽ không thể cập nhật ứng dụng trước đó của mình trong AppStore và cài đặt ứng dụng mới được nữa. Lưu ý rằng người dùng ứng dụng phiên bản cũ hơn cũng sẽ không thể đăng nhập vào tài khoản của họ.",
-        version_input: "Phiên bản",
-        version_input_message:
-          "Con số này phải luôn lớn hơn giá trị trước đó của nó.",
-        version_name_input: "tên phiên bản",
-        version_name_input_message:
-          "Nhập tên duy nhất cho phiên bản này của ứng dụng.",
-        use_selldone_key: "Các phím mặc định của Selldone",
-        use_last_key: "Khóa đã lưu",
-        use_new_key: "Chìa khoá mới",
-        appearance: "Xuất hiện",
-        app_name_input: "Tên ứng dụng",
-        app_name_input_message: "Đây sẽ là tên chính của ứng dụng của bạn.",
-        app_title_input: "tiêu đề ứng dụng",
-        app_title_input_message: "Tiêu đề này xuất hiện ở đầu ứng dụng.",
-        app_title_input_placeholder: "Nhập tiêu đề",
-        app_icon_input: "Biểu tượng ứng dụng",
-        app_icon_input_placeholder: "Chọn tệp zip của các biểu tượng ứng dụng.",
-        generate_icon_pack_action: "Gói biểu tượng xây dựng",
-        splash_design: "Mô tả màn hình Splash",
-        splash_logo_input: "Biểu trưng màn hình giật gân",
-        splash_logo_input_placeholder: "Chọn một hình ảnh cho Splash Screen.",
-        splash_title_input: "Tiêu đề màn hình Splash",
-        splash_title_input_placeholder: "Nhập tiêu đề cho Splash Screen",
-        splash_title_input_message:
-          "Tiêu đề này sẽ được hiển thị ở cỡ chữ lớn.",
-        splash_message_input: "Şƥľáşħ Şçřééñ Tin nhắn",
-        splash_message_input_placeholder: "Tin nhắn ...",
-        splash_message_input_message:
-          "Thông báo này sẽ được hiển thị dưới dạng hình thu nhỏ bên dưới.",
-
-        dark_theme: "Chủ đề tối",
-        light_theme: "chủ đề ánh sáng",
-        build: "Xây dựng",
-        building_info:
-          "Việc xây dựng một ứng dụng trên máy chủ đám mây mất từ 10 giây đến vài phút. Làm ơn hãy kiên nhẫn. Liên kết tải xuống tệp sẽ xuất hiện ở đây khi ứng dụng đã sẵn sàng.",
-        update_mode_action: "Cập nhật",
-        build_mode_action: "Xây dựng ứng dụng",
-        notifications: {
-          icon_pack_not_valid_error: "Tệp không đúng.",
-          start_building_title: "Xây dựng ...",
-          start_building_message:
-            "Đã gửi yêu cầu xây dựng ứng dụng Android.",
-          build_success_title: "Xin chúc mừng",
-          build_success:
-            "Ứng dụng Android của bạn đã sẵn sàng và bạn có thể tải xuống ngay bây giờ.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Nhập số lượng danh mục tối đa. Đặt số 0 không giới hạn.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Bật hỗ trợ bật lên",
-    popup_message:
-      "Bằng cách kích hoạt tùy chọn này, khóa hỗ trợ sẽ được nhìn thấy ở dưới cùng bên phải cửa hàng của bạn.",
   },
 
   /** @see BPagePopup **/

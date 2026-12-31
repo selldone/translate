@@ -1474,88 +1474,6 @@ export default {
           "Furayaashan waxa loo istcmaalay in lagu abuuro calaamada gelitaanka serfarkaga. Ogsoonow in furayaashu ay yihiin kuwo sir ah oo keliya server-ka si aan u muuqan dadka kale.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "shay App-ka",
-        sub_title: "Halkan ka eeg dukaanka shabakadaada",
-        message:
-          "Xusuusin: Waxaad wax ka beddeli kartaa boggaaga soo dhaweynta ee iPhone iyo iPad ee ku jira abka iOS",
-        ios_app: "Appka IOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Appka IOS",
-        sub_title: "Waxaad dhawaan awoodi doontaa inaad u dhisto abka iOS dukaankaaga.",
-        message:
-          "Cabbirka faylka ugu badan: 512 KB, waxaad geli kartaa faylal gaaraya ilaa 1MB oo cabbir ah, waase haddii nidaamkayaga isku-buufintu awoodo inuu cabbirka hoos u dhigo 512KB. Sawirka la soo geliyay si caqli gal ah ayaa loo cabbiri doonaa",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Codsiga Android",
-        sub_title: "Dhis app Android adiga kuu gaar ah",
-        message:
-          "Buuxi foomkan oo taabo furaha dhismaha. Wax kale looma baahnaan doono. Dhammaan tillaabooyinka habka dhisidda iyo saxeexa abkaaga waxa lagu qabtaa adeegayaasha daruuraha. Abka kama dambaysta ah waxa lagu shubi doonaa dhammaan AppStores.",
-        server_un_available:
-          "Tijaabo ahaan, adeegaha codsigu kuma xidhna wakhtigan.",
-        app_building_progress: "Abkaaga waa la dhisayaa",
-        app_build_success: "Abkaaga waa diyaar",
-        download_app_action: "Hel abka",
-        firmware_version: "Nooca Firmware",
-        main_info: "Xidhmada Codsiga",
-        package_name_input_message: "Hubi in magaca baakidhku yahay mid gaar ah.",
-        package_name_input_alert:
-          "Haddii aad magacan bedesho, ma awoodi doontid inaad cusboonaysiiso abkaagii hore ee AppStore oo mid cusub ku shubto. Ogsoonow in isticmaalayaasha abka noocyadii hore aysan awoodi doonin inay galaan akoonadooda.",
-        version_input: "Nooca",
-        version_input_message:
-          "Tiradani waa in ay had iyo jeer ka badan tahay qiimihiisii hore.",
-        version_name_input: "nooca magaca",
-        version_name_input_message:
-          "Geli magac gaar ah nooca abka.",
-        use_selldone_key: "Furayaasha caadiga ah ee Selldone",
-        use_last_key: "Furaha la keydiyay",
-        use_new_key: "Furaha cusub",
-        appearance: "Muuqashada",
-        app_name_input: "Magaca App-ka",
-        app_name_input_message: "Kani wuxuu noqon doonaa magaca ugu weyn ee abkaaga.",
-        app_title_input: "cinwaanka app",
-        app_title_input_message: "Cinwaankani waxa uu ka muuqdaa xaga sare ee abka",
-        app_title_input_placeholder: "Geli cinwaan",
-        app_icon_input: "Astaanta App-ka",
-        app_icon_input_placeholder: "Dooro zip-ka ee astaanta abka",
-        generate_icon_pack_action: "Dhis Xidhmada Icon",
-        splash_design: "Shaashadda Daahfurka Desgin",
-        splash_logo_input: "Astaanta Shaashada Splash",
-        splash_logo_input_placeholder: "U dooro sawirka Shaashada Dabaysha.",
-        splash_title_input: "Cinwaanka Shaashada Dabaysha",
-        splash_title_input_placeholder: "Geli ciwaan loogu talagalay Shaashada Splash",
-        splash_title_input_message:
-          "Cinwaanka waxa lagu soo bandhigi doonaa cabbir far weyn.",
-        splash_message_input: "Fariinta Shaashada Daahfurka",
-        splash_message_input_placeholder: "Fariinta...",
-        splash_message_input_message:
-          "Fariintan waxaa loo soo bandhigi doonaa sida thumbnail hoose.",
-
-        dark_theme: "Dulucda madow",
-        light_theme: "mawduuc khafiif ah",
-        build: "Dhis",
-        building_info:
-          "Ku dhisitaanka codsiga server-ka daruurtu waxay qaadataa 10 ilbiriqsi ilaa dhowr daqiiqo. Fadlan samir. Isku xirka faylka la soo dejinayo ayaa halkan ka muuqan doona marka arjiga la diyaariyo.",
-        update_mode_action: "Cusbooneysii",
-        build_mode_action: "Dhis app",
-        notifications: {
-          icon_pack_not_valid_error: "Faylku sax maaha",
-          start_building_title: "Dhism...",
-          start_building_message:
-            "Codsiga dhismaha codsiga Android waa la gudbiyay.",
-          build_success_title: "Hambalyo",
-          build_success:
-            "Abkaaga Android waa diyaar, oo hadda waad soo dejisan kartaa.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Geli tirada ugu badan ee qaybaha U dhig eber xad la'aan.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Daar taageerada soo booda",
-    popup_message:
-      "Markaad dhaqaajiso doorashadan, furaha taageerada waxaa lagu arki doonaa dhanka midig ee dukaankaaga.",
   },
 
   /** @see BPagePopup **/

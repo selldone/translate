@@ -1475,88 +1475,6 @@ export default {
           "ეს გასაღებები გამოიყენება თქვენი სერვერის მიერ Access Token-ის შესაქმნელად. გაითვალისწინეთ, რომ გასაღებები კონფიდენციალურია და მხოლოდ სერვერზეა ისე, რომ სხვებისთვის არ ჩანს.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ვებ აპლიკაცია",
-        sub_title: "იხილეთ თქვენი მაღაზიის ვებ აპი აქ",
-        message:
-          "შენიშვნა: შეგიძლიათ შეცვალოთ თქვენი ვებსაიტის მისასალმებელი გვერდი თქვენს iPhone-სა და iPad-ზე iOS აპში",
-        ios_app: "iOS აპლიკაცია",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS აპლიკაცია",
-        sub_title: "თქვენ მალე შეძლებთ შექმნათ iOS აპი თქვენი მაღაზიისთვის.",
-        message:
-          "ფაილის მაქსიმალური ზომა: 512 KB, შეგიძლიათ ატვირთოთ ფაილები 1 მბ-მდე ზომის, იმ პირობით, რომ ჩვენი შეკუმშვის სისტემა შეძლებს ზომის შემცირებას 512 კბ-მდე. ატვირთული სურათი ჭკვიანურად შეიცვლება.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android აპლიკაცია",
-        sub_title: "შექმენით თქვენი საკუთარი Android აპი",
-        message:
-          "შეავსეთ ეს ფორმა და დააჭირეთ build ღილაკს. სხვა არაფრის საჭიროება არ იქნება. თქვენი აპლიკაციის შექმნისა და ხელმოწერის პროცესის ყველა ნაბიჯი შესრულებულია ღრუბლოვან სერვერებზე. საბოლოო აპი აიტვირთება ყველა AppStores-ში.",
-        server_un_available:
-          "ექსპერიმენტულად, აპლიკაციის სერვერი ამ დროს არ არის დაკავშირებული.",
-        app_building_progress: "თქვენი აპი შენდება.",
-        app_build_success: "თქვენი აპლიკაცია მზად არის.",
-        download_app_action: "Მიიღო აპლიკაცია",
-        firmware_version: "პროგრამული უზრუნველყოფის ვერსია",
-        main_info: "განაცხადის პაკეტი",
-        package_name_input_message: "დარწმუნდით, რომ პაკეტის სახელი უნიკალურია.",
-        package_name_input_alert:
-          "თუ ამ სახელს შეცვლით, ვეღარ შეძლებთ წინა აპების განახლებას AppStore-ში და ახლის ინსტალაციას. გაითვალისწინეთ, რომ ძველი ვერსიების აპლიკაციის მომხმარებლები ასევე ვერ შეძლებენ თავიანთ ანგარიშებში შესვლას.",
-        version_input: "ვერსია",
-        version_input_message:
-          "ეს რიცხვი ყოველთვის უნდა იყოს უფრო დიდი ვიდრე მისი წინა მნიშვნელობა.",
-        version_name_input: "ვერსიის სახელი",
-        version_name_input_message:
-          "შეიყვანეთ უნიკალური სახელი აპის ამ ვერსიისთვის.",
-        use_selldone_key: "Selldone — გაიყიდა ნაგულისხმევი გასაღებები",
-        use_last_key: "შენახული გასაღები",
-        use_new_key: "ახალი გასაღები",
-        appearance: "გარეგნობა",
-        app_name_input: "აპის სახელი",
-        app_name_input_message: "ეს იქნება თქვენი აპის მთავარი სახელი.",
-        app_title_input: "აპლიკაციის სათაური",
-        app_title_input_message: "ეს სათაური გამოჩნდება აპის ზედა ნაწილში.",
-        app_title_input_placeholder: "შეიყვანეთ სათაური",
-        app_icon_input: "აპის ხატულა",
-        app_icon_input_placeholder: "აირჩიეთ აპლიკაციის ხატულების zip ფაილი.",
-        generate_icon_pack_action: "ხატების პაკეტის აგება",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "აირჩიეთ სურათი Splash Screen-ისთვის.",
-        splash_title_input: "Splash Screen სათაური",
-        splash_title_input_placeholder: "შეიყვანეთ სათაური Splash Screen-ისთვის",
-        splash_title_input_message:
-          "ეს სათაური ნაჩვენები იქნება დიდი შრიფტის ზომით.",
-        splash_message_input: "Splash Screen შეტყობინება",
-        splash_message_input_placeholder: "შეტყობინება...",
-        splash_message_input_message:
-          "ეს შეტყობინება გამოჩნდება ქვემოთ მოცემულ მინიატურად.",
-
-        dark_theme: "მუქი თემა",
-        light_theme: "მსუბუქი თემა",
-        build: "აშენება",
-        building_info:
-          "ღრუბლოვან სერვერზე აპლიკაციის შექმნას 10 წამიდან რამდენიმე წუთამდე სჭირდება. გთხოვთ მოთმინება. ფაილის ჩამოტვირთვის ბმული აქ გამოჩნდება, როგორც კი აპლიკაცია მზად იქნება.",
-        update_mode_action: "განახლება",
-        build_mode_action: "აპლიკაციის აშენება",
-        notifications: {
-          icon_pack_not_valid_error: "ფაილი არ არის სწორი.",
-          start_building_title: "Შენობა ...",
-          start_building_message:
-            "გაგზავნილია მოთხოვნა Android აპლიკაციის შესაქმნელად.",
-          build_success_title: "გილოცავ",
-          build_success:
-            "თქვენი Android აპი მზად არის და შეგიძლიათ ჩამოტვირთოთ ახლავე.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "შეიყვანეთ კატეგორიების მაქსიმალური რაოდენობა. დააყენეთ ნული ლიმიტის გარეშე.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ამომხტარის მხარდაჭერის ჩართვა",
-    popup_message:
-      "ამ პარამეტრის გააქტიურებით, მხარდაჭერის გასაღები გამოჩნდება თქვენი მაღაზიის ქვედა მარჯვენა კუთხეში.",
   },
 
   /** @see BPagePopup **/

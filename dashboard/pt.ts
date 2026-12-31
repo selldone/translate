@@ -1474,88 +1474,6 @@ export default {
           "Essas chaves são usadas para criar o Token de Acesso pelo seu servidor. Observe que as chaves são confidenciais e apenas no servidor de uma forma que não é visível para outras pessoas.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "aplicativo web",
-        sub_title: "Veja o aplicativo da web da sua loja aqui",
-        message:
-          "Observação: você pode editar a página de boas-vindas do seu site no iPhone e iPad no aplicativo iOS",
-        ios_app: "aplicativo iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplicativo iOS",
-        sub_title: "Em breve, você poderá criar um aplicativo iOS para sua loja.",
-        message:
-          "Tamanho máximo do arquivo: 512 KB, você pode fazer upload de arquivos de até 1 MB, desde que nosso sistema de compactação seja capaz de reduzir o tamanho para 512 KB. A imagem carregada será redimensionada de forma inteligente.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplicativo Android",
-        sub_title: "Crie seu próprio aplicativo Android",
-        message:
-          "Preencha este formulário e pressione a tecla build. Não haverá necessidade de mais nada. Todas as etapas do processo Build and Sign do seu aplicativo são executadas nos servidores em nuvem. O aplicativo final será carregado em todas as AppStores.",
-        server_un_available:
-          "Experimentalmente, o servidor de aplicativos não está conectado neste momento.",
-        app_building_progress: "Seu aplicativo está sendo construído.",
-        app_build_success: "Seu aplicativo está pronto.",
-        download_app_action: "Obtenha o aplicativo",
-        firmware_version: "Versão do firmware",
-        main_info: "Pacote de aplicativos",
-        package_name_input_message: "Certifique-se de que o nome do pacote seja exclusivo.",
-        package_name_input_alert:
-          "Se você alterar esse nome, não poderá mais atualizar seus aplicativos anteriores na AppStore e instalar um novo. Observe que os usuários de aplicativos de versões mais antigas também não poderão fazer login em suas contas.",
-        version_input: "Versão",
-        version_input_message:
-          "Este número deve ser sempre maior que seu valor anterior.",
-        version_name_input: "nome da versão",
-        version_name_input_message:
-          "Insira um nome exclusivo para esta versão do aplicativo.",
-        use_selldone_key: "Selldone Chaves padrão vendidas",
-        use_last_key: "Chave salva",
-        use_new_key: "Nova chave",
-        appearance: "Aparência",
-        app_name_input: "Nome do aplicativo",
-        app_name_input_message: "Este será o nome principal do seu aplicativo.",
-        app_title_input: "título do aplicativo",
-        app_title_input_message: "Este título aparece na parte superior do aplicativo.",
-        app_title_input_placeholder: "Insira um título",
-        app_icon_input: "Ícone do aplicativo",
-        app_icon_input_placeholder: "Selecione o arquivo zip de ícones de aplicativos.",
-        generate_icon_pack_action: "Construir pacote de ícones",
-        splash_design: "Design de tela inicial",
-        splash_logo_input: "Logotipo da tela inicial",
-        splash_logo_input_placeholder: "Selecione uma imagem para a tela inicial.",
-        splash_title_input: "Título da tela inicial",
-        splash_title_input_placeholder: "Digite um título para a tela inicial",
-        splash_title_input_message:
-          "Este título será exibido em tamanho de fonte grande.",
-        splash_message_input: "Mensagem da tela inicial",
-        splash_message_input_placeholder: "Mensagem ...",
-        splash_message_input_message:
-          "Esta mensagem será exibida como uma miniatura abaixo.",
-
-        dark_theme: "Tema escuro",
-        light_theme: "tema leve",
-        build: "Construir",
-        building_info:
-          "Construir um aplicativo em um servidor em nuvem leva de 10 segundos a vários minutos. Por favor, seja paciente. O link do arquivo para download aparecerá aqui quando o aplicativo estiver pronto.",
-        update_mode_action: "Atualizar",
-        build_mode_action: "Criar aplicativo",
-        notifications: {
-          icon_pack_not_valid_error: "O arquivo não está correto.",
-          start_building_title: "Prédio ...",
-          start_building_message:
-            "Solicitação de criação de aplicativo Android enviada.",
-          build_success_title: "Parabéns",
-          build_success:
-            "Seu aplicativo Android está pronto e você pode baixá-lo agora.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Insira o número máximo de categorias. Defina zero para nenhum limite.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Ativar suporte a pop-ups",
-    popup_message:
-      "Ao ativar esta opção, a chave de suporte será vista no canto inferior direito da sua loja.",
   },
 
   /** @see BPagePopup **/

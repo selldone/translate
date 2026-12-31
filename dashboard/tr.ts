@@ -1474,88 +1474,6 @@ export default {
           "Bu anahtarlar, sunucunuz tarafından Erişim Simgesi oluşturmak için kullanılır. Anahtarların gizli olduğunu ve yalnızca sunucuda başkalarının göremeyeceği şekilde olduğunu unutmayın.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "internet uygulaması",
-        sub_title: "Mağaza web uygulamanızı burada görüntüleyin",
-        message:
-          "Not: Web sitenizin karşılama sayfasını iPhone ve iPad'inizde iOS uygulamasında düzenleyebilirsiniz.",
-        ios_app: "iOS uygulaması",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS uygulaması",
-        sub_title: "Yakında mağazanız için bir iOS uygulaması oluşturabileceksiniz.",
-        message:
-          "Maksimum dosya boyutu: 512 KB, sıkıştırma sistemimizin boyutu 512 KB'a indirebilmesi koşuluyla, boyutu 1 MB'a kadar olan dosyaları yükleyebilirsiniz. Yüklenen resim akıllıca yeniden boyutlandırılacaktır.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android uygulama",
-        sub_title: "Kendi Android uygulamanızı oluşturun",
-        message:
-          "Bu formu doldurun ve derleme tuşuna basın. Başka bir şeye gerek kalmayacak. Uygulamanızın Oluştur ve İmzala işleminin tüm adımları bulut sunucularında gerçekleştirilir. Son uygulama tüm AppStore'lara yüklenecektir.",
-        server_un_available:
-          "Deneysel olarak, uygulama sunucusu şu anda bağlı değil.",
-        app_building_progress: "Uygulamanız oluşturuluyor.",
-        app_build_success: "Uygulamanız hazır.",
-        download_app_action: "Uygulamayı al",
-        firmware_version: "Bellenim Sürümü",
-        main_info: "Uygulama paketi",
-        package_name_input_message: "Paket adının benzersiz olduğundan emin olun.",
-        package_name_input_alert:
-          "Bu adı değiştirirseniz, artık AppStore'daki önceki uygulamalarınızı güncelleyemez ve yeni bir tane yükleyemezsiniz. Eski sürüm uygulama kullanıcılarının da hesaplarına giriş yapamayacaklarını unutmayın.",
-        version_input: "sürüm",
-        version_input_message:
-          "Bu sayı her zaman önceki değerinden büyük olmalıdır.",
-        version_name_input: "sürüm adı",
-        version_name_input_message:
-          "Uygulamanın bu sürümü için benzersiz bir ad girin.",
-        use_selldone_key: "Selldone Varsayılan ķéýş",
-        use_last_key: "Kaydedilen anahtar",
-        use_new_key: "Yeni anahtar",
-        appearance: "Görünüm",
-        app_name_input: "Uygulama ismi",
-        app_name_input_message: "Bu, uygulamanızın ana adı olacaktır.",
-        app_title_input: "uygulama başlığı",
-        app_title_input_message: "Bu başlık, uygulamanın üst kısmında görünür.",
-        app_title_input_placeholder: "Bir başlık girin",
-        app_icon_input: "Uygulama Simgesi",
-        app_icon_input_placeholder: "Uygulama simgelerinin zip dosyasını seçin.",
-        generate_icon_pack_action: "Simge Paketi Oluştur",
-        splash_design: "Açılış Ekranı Tasarımı",
-        splash_logo_input: "Açılış Ekranı Logosu",
-        splash_logo_input_placeholder: "Açılış Ekranı için bir görüntü seçin.",
-        splash_title_input: "Açılış Ekranı Başlığı",
-        splash_title_input_placeholder: "Açılış Ekranı için bir başlık girin",
-        splash_title_input_message:
-          "Bu başlık büyük yazı tipi boyutunda görüntülenecektir.",
-        splash_message_input: "Anlık Ekran Mesajı",
-        splash_message_input_placeholder: "İleti ...",
-        splash_message_input_message:
-          "Bu mesaj aşağıda küçük resim olarak görüntülenecektir.",
-
-        dark_theme: "karanlık tema",
-        light_theme: "hafif tema",
-        build: "İnşa etmek",
-        building_info:
-          "Bir bulut sunucusunda uygulama oluşturmak 10 saniye ile birkaç dakika arasında sürer. Lütfen sabırlı olun. Uygulama hazır olduğunda indirme dosyası bağlantısı burada görünecektir.",
-        update_mode_action: "Güncelleme",
-        build_mode_action: "Uygulama oluştur",
-        notifications: {
-          icon_pack_not_valid_error: "Dosya doğru değil.",
-          start_building_title: "Bina ...",
-          start_building_message:
-            "Android uygulaması oluşturma talebi gönderildi.",
-          build_success_title: "Tebrikler",
-          build_success:
-            "Android uygulamanız hazır ve şimdi indirebilirsiniz.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Maksimum kategori sayısını girin. Limitsiz olarak sıfır ayarlayın.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Açılır pencere desteğini etkinleştir",
-    popup_message:
-      "Bu seçeneği etkinleştirdiğinizde, mağazanızın sağ alt kısmında destek anahtarı görünecektir.",
   },
 
   /** @see BPagePopup **/

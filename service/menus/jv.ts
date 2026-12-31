@@ -61,22 +61,41 @@ export default {
     community: "Komunitas kustom",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Toko sampeyan online tanpa kode",
+      automation: "Alur kerja tanpa kode",
+      ai: "Atur toko liwat chat",
+      app_builder: "Aplikasi dhewe, digawe nganggo AI",
+      seo: "Bantu Google nemokake toko",
+      marketing: "Email, promo lan afiliasi",
+      report: "Laporan visual babagan dodolan",
+      domain: "Dihosting ing Google Cloud",
+      accounting: "Pembayaran lokal lan global",
+      logistics: "Stok, kurir lan kiriman",
+      page_builder: "Desain kaca kanthi visual",
+      incentives: "Hadiah supaya pembeli bali",
+      orders: "Saka checkout nganti omah",
+      staff: "Profil, peran lan ijin",
+      community: "Papan sosial kanggo merek",
+      pos: "Dodolan ing toko lan online",
+    },
+
     group_build: {
       header: "Mbangun",
-      subheader: "Kita mbangun sistem ing sekitar sampeyan kanggo nggawe crita sukses sampeyan.",
+      subheader: "Toko sampeyan, didesain lan dihosting.",
     },
     group_manage: {
       header: "Ngatur",
-      subheader: "Ngatur bisnis sampeyan bakal luwih nyenengake tinimbang sadurunge.",
+      subheader: "Dhuwit, tim lan stok katata.",
     },
     group_sell: {
       header: "Adol",
-      subheader: "Tansah rampungake penjualan, golek dhuwit, lan nikmati.",
+      subheader: "Saka pesenan pisanan dadi langganan.",
     },
     group_grow: {
       header: "Tuwuh",
-      subheader:
-        "Fitur lan piranti kelas perusahaan ana ing tangan sampeyan; langit dadi wates sampeyan.",
+      subheader: "Luwih akeh wong, luwih entheng.",
     },
   },
 };

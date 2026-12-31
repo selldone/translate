@@ -1464,88 +1464,6 @@ export default {
           "Aya makiyi anoshandiswa kugadzira Access Token neserver yako. Ziva kuti makiyi akavanzika uye ari paseva chete nenzira isingaonekwe kune vamwe.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "chinhu app",
-        sub_title: "Wona chitoro chako chewebhu app pano",
-        message:
-          "Ongorora: Unogona kugadzirisa webhusaiti yako yekugamuchira peji pane yako iPhone uye iPad mune chirongwa che-iOS",
-        ios_app: "Apu yeiOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Apu yeiOS",
-        sub_title: "Iwe uchakurumidza kukwanisa kuvaka chirongwa che-iOS yechitoro chako.",
-        message:
-          "Saizi yepamusoro yefaira: 512 KB, unogona kurodha mafaera anosvika 1MB muhukuru, kunze kwekunge sisitimu yedu yekumanikidza ichikwanisa kuderedza saizi kusvika 512KB. Mufananidzo wakaiswa unozogadziriswa zvine hungwaru.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Anwendung",
-        sub_title: "Vaka yako Android app",
-        message:
-          "Zadza iyi fomu uye wodzvanya kiyi yekuvaka. Pachange pasisina chimwe chinhu chinodiwa. Matanho ese eApp's Build and Sign process anoitwa pamaseva egore. Iyo yekupedzisira app ichaiswa kune ese maAppStores.",
-        server_un_available:
-          "Nekuedza, sevha yekushandisa haina kubatana panguva ino.",
-        app_building_progress: "App yako iri kugadzirwa.",
-        app_build_success: "App yako yagadzirira.",
-        download_app_action: "Wana app",
-        firmware_version: "chinhu chinhu",
-        main_info: "application pasuru",
-        package_name_input_message: "Ita shuwa kuti zita repasuru rakasiyana.",
-        package_name_input_alert:
-          "Kana ukashandura zita iri, hauchakwanisa kuvandudza mapurogiramu ako ekare muAppStore uye kuisa imwe itsva. Ziva kuti ekare vhezheni vashandisi veapp havazokwanisewo kupinda mumaakaundi avo.",
-        version_input: "chinhu",
-        version_input_message:
-          "Nhamba iyi inofanira kugara yakakura kudarika kukosha kwayo kwekare.",
-        version_name_input: "zita reshanduro",
-        version_name_input_message:
-          "Isa zita rakasiyana neshanduro iyi yeapp.",
-        use_selldone_key: "Selldone default kiyi",
-        use_last_key: "Saved kiyi",
-        use_new_key: "Kiyi itsva",
-        appearance: "Chitarisiko",
-        app_name_input: "Zita reApp",
-        app_name_input_message: "Iri richava iro zita guru reapp yako.",
-        app_title_input: "app musoro",
-        app_title_input_message: "Iri zita rinowanikwa pamusoro peapp.",
-        app_title_input_placeholder: "Isa zita",
-        app_icon_input: "Icon yeapp",
-        app_icon_input_placeholder: "Sarudza zip faira yeapp icons.",
-        generate_icon_pack_action: "Vaka Icon Pack",
-        splash_design: "Splash Screen Dhizaini",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Sarudza mufananidzo weSplash Screen.",
-        splash_title_input: "Splash Screen Title",
-        splash_title_input_placeholder: "Isa zita reSplash Screen",
-        splash_title_input_message:
-          "Iri zita richaratidzwa muhukuru hwefonti.",
-        splash_message_input: "Splash Screen Mharidzo",
-        splash_message_input_placeholder: "Message...",
-        splash_message_input_message:
-          "Iyi meseji icharatidzwa sechigunwe pazasi.",
-
-        dark_theme: "Dingindira rakasviba",
-        light_theme: "chinhu chinhu",
-        build: "Vaka",
-        building_info:
-          "Kuvaka application pane cloud server kunotora masekonzi gumi kusvika maminetsi akati wandei. Ndapota tsungirira. Iyo yekudhawunirodha faira link ichaonekwa pano kana application yagadzirira.",
-        update_mode_action: "Gadziridza",
-        build_mode_action: "Vaka app",
-        notifications: {
-          icon_pack_not_valid_error: "Faira haina kunaka.",
-          start_building_title: "Kuvaka ...",
-          start_building_message:
-            "Chikumbiro chekuvaka Android application chakatumirwa.",
-          build_success_title: "Makorokoto",
-          build_success:
-            "Yako Android app yagadzirira, uye unogona kuidhaunirodha izvozvi.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8697,13 +8615,6 @@ export default {
       categories_limit_msg:
         "Isa huwandu hwehuwandu hwezvikamu. Seta zero pasina muganhu.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Vhura rutsigiro rwezvinobuda",
-    popup_message:
-      "Nekuita iyi sarudzo, kiyi yekutsigira inozoonekwa pazasi chaipo pechitoro chako.",
   },
 
   /** @see BPagePopup **/

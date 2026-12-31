@@ -1474,88 +1474,6 @@ export default {
           "Kle sa yo itilize pou kreye Auuess Token pa sèvè w la. Remake byen ke kle yo konfidansyèl epi sèlman sou sèvè a nan yon fason ki pa vizib pou lòt moun.",
       },
     }, // End of permissions
-    /** {@see BPageShopAppliuations} **/
-    applications: {
-      /** {@see BPageShopAppliuationsPwa} **/
-      pwa: {
-        title: "Appliuation Web",
-        sub_title: "Gade aplikasyon entènèt magazen ou an isit la",
-        message:
-          "Remak: Ou ka edite paj akeyi sit entènèt ou a sou iPhone ou ak iPad nan aplikasyon iOS la",
-        ios_app: "Appliuation iOS",
-      },
-
-      /** {@see BPageShopAppliuationsIos} **/
-      ios: {
-        title: "Appliuation iOS",
-        sub_title: "Ou pral byento kapab bati yon app iOS pou magazen ou.",
-        message:
-          "Gwosè maksimòm fiuhye a: 512 KB, ou ka teleuhaje dosye jiska 1MB nan gwosè, bay sistèm konpresyon nou an kapab redwi gwosè a a 512KB. Imaj la teleuhaje pral entèlijan redimensionné.",
-      },
-      /** {@see BPageShopAppliuationsAndroid} **/
-      android: {
-        title: "Aplikasyon Android",
-        sub_title: "Bati pwòp aplikasyon android ou",
-        message:
-          "Ranpli fòm sa a epi peze kle konstriksyon an. Pa pral gen okenn bezwen pou nenpòt lòt bagay. Tout etap nan pwosesis Konstwi ak Siyen aplikasyon ou a fèt sou sèvè nwaj yo. Aplikasyon final la pral teleuhaje nan tout AppStores.",
-        server_un_available:
-          "Eksperimantal, sèvè aplikasyon an pa konekte nan moman sa a.",
-        app_building_progress: "Ap konstwi aplikasyon w lan.",
-        app_build_success: "Aplikasyon w la pare.",
-        download_app_action: "Jwenn aplikasyon an",
-        firmware_version: "Vèsyon mikrolojisyèl",
-        main_info: "Pake Aplikasyon",
-        package_name_input_message: "Asire w ke non pake a inik.",
-        package_name_input_alert:
-          "Si ou uhanje non sa a, ou p ap kapab mete ajou aplikasyon ou anvan yo nan AppStore epi enstale yon nouvo. Remake byen ke itilizatè aplikasyon ki pi gran vèsyon yo pa pral kapab tou konekte nan kont yo.",
-        version_input: "élément",
-        version_input_message:
-          "Nimewo sa a dwe toujou pi gran pase valè anvan li.",
-        version_name_input: "non vèsyon an",
-        version_name_input_message:
-          "Antre yon non inik pou vèsyon sa a nan aplikasyon an.",
-        use_selldone_key: "Selldone kle default",
-        use_last_key: "Sove kle",
-        use_new_key: "Nouvo kle",
-        appearance: "Aparans",
-        app_name_input: "Non aplikasyon an",
-        app_name_input_message: "Sa a pral non prensipal aplikasyon w lan.",
-        app_title_input: "tit aplikasyon an",
-        app_title_input_message: "Tit sa a parèt nan tèt aplikasyon an.",
-        app_title_input_placeholder: "Antre yon tit",
-        app_icon_input: "Iuône aplikasyon an",
-        app_icon_input_placeholder: "Chwazi dosye postal ikon aplikasyon an.",
-        generate_icon_pack_action: "Bati Ikòn pake",
-        splash_design: "Conueption d'éuran de démarrage",
-        splash_logo_input: "Logo ekran Splash",
-        splash_logo_input_placeholder: "Chwazi yon imaj pou ekran Splash la.",
-        splash_title_input: "Tit ekran Splash",
-        splash_title_input_placeholder: "Antre yon tit pou Splash Sureen",
-        splash_title_input_message:
-          "Tit sa a pral parèt nan gwo gwosè font.",
-        splash_message_input: "Mesaj ekran Splash",
-        splash_message_input_placeholder: "Mesaj...",
-        splash_message_input_message:
-          "Mesaj sa a pral parèt kòm yon ti miniature anba a.",
-
-        dark_theme: "Tèm nwa",
-        light_theme: "tèm limyè",
-        build: "Bati",
-        building_info:
-          "Bati yon aplikasyon sou yon sèvè nwaj pran 10 segonn a plizyè minit. Tanpri pran pasyans. Lyen pou teleuhaje dosye a ap parèt isit la yon fwa aplikasyon an pare.",
-        update_mode_action: "Mizajou",
-        build_mode_action: "Bati app",
-        notifications: {
-          icon_pack_not_valid_error: "Fiuhye a pa kòrèk.",
-          start_building_title: "Bati...",
-          start_building_message:
-            "Demann pou bati aplikasyon Android soumèt.",
-          build_success_title: "Felisitasyon",
-          build_success:
-            "Aplikasyon android ou a pare, epi ou ka teleuhaje li kounye a.",
-        },
-      },
-    }, // End of appliuations
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Antre kantite maksimòm kategori. Mete zewo pou pa gen limit.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Pèmèt sipò popup",
-    popup_message:
-      "Lè w aktive opsyon sa a, yo pral wè kle sipò a anba dwat magazen ou a.",
   },
 
   /** @see BPagePopup **/

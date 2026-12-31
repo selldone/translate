@@ -61,22 +61,41 @@ export default {
     community: "Agbegbe àdáṣe",
     pos: "POS orí ayélujára",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Ilé ìtajà rẹ lórí ayélujára láìsí kóòdù",
+      automation: "Ìlànà iṣẹ́ láìsí kóòdù",
+      ai: "Darí ilé ìtajà rẹ nípa ìjíròrò",
+      app_builder: "Àwọn áàpù tìrẹ, tí a fi AI kọ́",
+      seo: "Jẹ́ kí Google rí ilé ìtajà rẹ",
+      marketing: "Ímeèlì, ẹ̀dínwó àti alábàáṣepọ̀",
+      report: "Ìròyìn aláwòrán nípa títà rẹ",
+      domain: "Ó wà lórí Google Cloud",
+      accounting: "Ìsanwó ní ilé àti lágbàáyé",
+      logistics: "Ọjà, agbẹ́rù àti ìfijíṣẹ́",
+      page_builder: "Ṣe ojú ìwé rẹ bí o ṣe ń wò ó",
+      incentives: "Èrè tó ń mú oníbàárà padà",
+      orders: "Láti ìsanwó dé ẹnu ọ̀nà",
+      staff: "Profáìlì, ipa àti ìyọ̀ǹda",
+      community: "Ibi ìbáṣepọ̀ fún àmì ọjà rẹ",
+      pos: "Tà ní ilé ìtajà àti lórí ayélujára",
+    },
+
     group_build: {
       header: "Kọ́",
-      subheader: "A kọ́ eto kan yí ọ ká láti ṣẹ̀dá ìtàn àṣeyọrí rẹ.",
+      subheader: "Ilé ìtajà rẹ, a ṣe é, a sì gbé e síta.",
     },
     group_manage: {
       header: "Ṣàkóso",
-      subheader: "Ṣíṣe ìṣàkóso iṣowo rẹ yóò dùn ju ti iṣáájú lọ.",
+      subheader: "Owó, ẹgbẹ́ àti ọjà létòlétò.",
     },
     group_sell: {
       header: "Tà",
-      subheader: "Máa pari tita nigbagbogbo, jẹ́ kí owó wọlé, kí o sì gbádùn rẹ.",
+      subheader: "Láti ìbéèrè àkọ́kọ́ sí oníbàárà olóòótọ́.",
     },
     group_grow: {
       header: "Dàgbà",
-      subheader:
-        "Àwọn ẹya àti irinṣẹ́ ipele ilé-iṣẹ́ ń bẹ lọ́wọ́ rẹ; ọ̀run ni yóò jẹ́ ààlà rẹ.",
+      subheader: "Dé ọ̀dọ̀ ènìyàn púpọ̀ pẹ̀lú iṣẹ́ díẹ̀.",
     },
   },
 };

@@ -425,10 +425,6 @@ export default {
     officer: "Officer",
 
     ticket: "Ticket",
-    ticket_url: "Ticket url",
-    closed_at: "Closed at",
-    close_ticket: "Close ticket",
-    reopen_ticket: "Reopen ticket",
     require: "Require*",
     search: "Search...",
     language: "Language",
@@ -2500,6 +2496,7 @@ export default {
   /** {@see SDiscountCodeInput} **/
   discount_input: {
     limit: "{percent}% discount up to {limit} {currency}",
+    no_limit: "{percent}% discount",
     action: "Add Discount Code",
     code_input: "Discount code",
     notifications: {
@@ -3106,6 +3103,36 @@ export default {
       just_release_has_some_sales:"✨ Just released! Be one of the first to get it."
 
     }
+  },
+
+  /** The posts of a membership in the store, and their preview in the dashboard. */
+  membership: {
+    posts: "{count} post | {count} posts",
+    weekly: "{posts}, a new one every week",
+    member: "You are a member",
+    start: "Start here",
+    newest: "Newest",
+    free: "Free to read",
+    none: "The first post is on its way.",
+    nothing: "Nothing found",
+    more: "Show more",
+    all: "All posts",
+    join: "Join",
+    join_from: "Join from {price}",
+    for_members: "For members of {club}",
+    for_plans: "For members on {plans}",
+    rate: "Did you like it?",
+    thanks: "Thanks for your rating",
+    play: "Play the video",
+    gone: "This post is not here any more.",
+    per: {
+      Daily: "{price} a day",
+      Weekly: "{price} a week",
+      Monthly: "{price} a month",
+      Every3Months: "{price} every 3 months",
+      Every6Months: "{price} every 6 months",
+      Yearly: "{price} a year",
+    },
   },
 
   data_sheet: {

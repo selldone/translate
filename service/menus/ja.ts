@@ -61,22 +61,41 @@ export default {
     community: "カスタムコミュニティ",
     pos: "オンラインPOS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "コード不要でネットショップ公開",
+      automation: "コード不要のワークフロー",
+      ai: "チャットでストアを運営",
+      app_builder: "AIで作る自分だけのアプリ",
+      seo: "Googleで見つかるストアに",
+      marketing: "メール、特典、アフィリエイト",
+      report: "売上が見てわかるレポート",
+      domain: "Google Cloudでホスティング",
+      accounting: "国内・海外の決済に対応",
+      logistics: "在庫、配送業者、配達を管理",
+      page_builder: "見たままでページをデザイン",
+      incentives: "リピーターを増やす特典",
+      orders: "購入からお届けまで",
+      staff: "プロフィール、役割、権限",
+      community: "ブランドのための交流の場",
+      pos: "店頭でもオンラインでも販売",
+    },
+
     group_build: {
       header: "構築",
-      subheader: "あなたの成功ストーリーを作るために、あなたを中心としたシステムを構築します。",
+      subheader: "ストアのデザインと公開を。",
     },
     group_manage: {
       header: "管理",
-      subheader: "ビジネス管理がこれまで以上に楽しくなります。",
+      subheader: "お金、チーム、在庫を整理。",
     },
     group_sell: {
       header: "販売",
-      subheader: "常に販売を成立させ、収益を上げ、その成果を楽しみましょう。",
+      subheader: "初回注文からリピーターへ。",
     },
     group_grow: {
       header: "成長",
-      subheader:
-        "エンタープライズ級の機能とツールが手元にあり、可能性は無限に広がります。",
+      subheader: "少ない手間で、より多くの人へ。",
     },
   },
 };

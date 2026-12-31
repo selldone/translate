@@ -1475,88 +1475,6 @@ export default {
           "دا کیلي ستاسو د سرور لخوا د لاسرسي ټوکن رامینځته کولو لپاره کارول کیږي. په یاد ولرئ چې کیلي محرم دي او یوازې په سرور کې په داسې طریقه چې نورو ته نه لیدل کیږي.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ویب اپلیکیشن",
-        sub_title: "دلته د خپل پلورنځي ویب ایپ وګورئ",
-        message:
-          "یادونه: تاسو کولی شئ په iOS ایپ کې ستاسو په آی فون او آی پیډ کې د خپلې ویب پاڼې ښه راغلاست پاڼه ایډیټ کړئ iPhone iPad",
-        ios_app: "iOS اپلیکیشن",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS اپلیکیشن",
-        sub_title: "تاسو به ډیر ژر وکولی شئ د خپل پلورنځي لپاره د iOS ایپ جوړ کړئ.",
-        message:
-          "د فایل اعظمي اندازه: 512 KB، تاسو کولی شئ فایلونه تر 1MB پورې اپلوډ کړئ، په دې شرط چې زموږ د کمپریشن سیسټم د دې توان ولري چې اندازه 512KB ته راټیټ کړي. اپلوډ شوی عکس به په هوښیارۍ سره بیا تنظیم شي.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "د Android اپلیکیشن",
-        sub_title: "خپل د Android اپلیکیشن جوړ کړئ",
-        message:
-          "دا فورمه ډکه کړئ او د جوړونې کیلي فشار ورکړئ. بل څه ته به اړتیا نه وي. ستاسو د اپلیکیشن جوړونې او لاسلیک پروسې ټول مرحلې په کلاوډ سرورونو کې ترسره کیږي. وروستی اپلیکیشن به ټولو AppStores ته پورته شي.",
-        server_un_available:
-          "په تجربوي توګه، د غوښتنلیک سرور دا وخت وصل نه دی.",
-        app_building_progress: "ستاسو اپلیکیشن جوړیږي.",
-        app_build_success: "ستاسو اپلیکیشن چمتو دی.",
-        download_app_action: "اپلیکیشن ترلاسه کړئ",
-        firmware_version: "د فرم ویئر نسخه",
-        main_info: "د غوښتنلیک بسته",
-        package_name_input_message: "ډاډ ترلاسه کړئ چې د کڅوړې نوم ځانګړی دی.",
-        package_name_input_alert:
-          "که تاسو دا نوم بدل کړئ، نو تاسو به نور نشئ کولی خپل پخواني ایپسونه په AppStore کې تازه کړئ او یو نوی نصب کړئ. په یاد ولرئ چې د زړو نسخو ایپ کارونکي به ونشي کولی خپلو حسابونو ته ننوځي.",
-        version_input: "نسخه",
-        version_input_message:
-          "دا شمیره باید تل د خپل پخواني ارزښت څخه لوړه وي.",
-        version_name_input: "نسخه نوم",
-        version_name_input_message:
-          "د دې اپلیکیشن نسخې لپاره یو ځانګړی نوم دننه کړئ.",
-        use_selldone_key: "Selldone پلورل شوي ډیفالټ کیلي",
-        use_last_key: "خوندي شوی کیلي",
-        use_new_key: "نوې کیلي",
-        appearance: "بڼه",
-        app_name_input: "د اپلیکیشن نوم",
-        app_name_input_message: "دا به ستاسو د اپلیکیشن اصلي نوم وي.",
-        app_title_input: "د اپلیکیشن سرلیک",
-        app_title_input_message: "دا سرلیک د اپلیکیشن په سر کې ښکاري.",
-        app_title_input_placeholder: "سرلیک دننه کړئ",
-        app_icon_input: "د اپلیکیشن آیکون",
-        app_icon_input_placeholder: "د اپلیکیشن شبیانو زپ فایل غوره کړئ.",
-        generate_icon_pack_action: "د آیکون کڅوړه جوړه کړئ",
-        splash_design: "د سپلاش سکرین ډیزاین",
-        splash_logo_input: "د سپلاش سکرین لوګو",
-        splash_logo_input_placeholder: "د سپلاش سکرین لپاره یو انځور غوره کړئ.",
-        splash_title_input: "د سپلاش سکرین سرلیک",
-        splash_title_input_placeholder: "د سپلاش سکرین لپاره سرلیک دننه کړئ",
-        splash_title_input_message:
-          "دا سرلیک به په لوی فونټ اندازه کې ښودل شي.",
-        splash_message_input: "د سپلاش سکرین پیغام",
-        splash_message_input_placeholder: "پیغام...",
-        splash_message_input_message:
-          "دا پیغام به لاندې د تمبیل په توګه ښکاره شي.",
-
-        dark_theme: "تیاره موضوع",
-        light_theme: "رڼا موضوع",
-        build: "جوړول",
-        building_info:
-          "په کلاوډ سرور کې د غوښتنلیک جوړول له 10 ثانیو څخه څو دقیقو پورې وخت نیسي. مهرباني وکړئ صبر وکړئ. د ډاونلوډ فایل لینک به دلته څرګند شي کله چې غوښتنلیک چمتو شي.",
-        update_mode_action: "تازه کول",
-        build_mode_action: "اپلیکیشن جوړ کړئ",
-        notifications: {
-          icon_pack_not_valid_error: "دوتنه سمه نه ده.",
-          start_building_title: "ودانۍ...",
-          start_building_message:
-            "د Android غوښتنلیک جوړولو لپاره غوښتنه سپارل شوې.",
-          build_success_title: "مبارک شه",
-          build_success:
-            "ستاسو د Android اپلیکیشن چمتو دی، او تاسو کولی شئ دا اوس ډاونلوډ کړئ.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "د کټګوریو اعظمي شمیر داخل کړئ. د هیڅ حد لپاره صفر وټاکئ.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "د پاپ اپ ملاتړ فعال کړئ",
-    popup_message:
-      "د دې اختیار په فعالولو سره، د ملاتړ کیلي به ستاسو د پلورنځي په ښي خوا کې لیدل کیږي.",
   },
 
   /** @see BPagePopup **/

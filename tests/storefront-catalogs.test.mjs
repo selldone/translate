@@ -18,7 +18,7 @@ const STOREFRONT_GLOBAL_SECTIONS = [
   "basket_delivery_state", "basket_return_request_view", "return_request_list", "sort",
   "search_box", "payment_form", "discount_input", "gift_card", "need_login", "cookie",
   "basket_item_message", "faq", "map_view", "wheel_fortune", "variant_filter", "service",
-  "buyer_rating_statement", "ProductExternal", "product_section_incentivise",
+  "buyer_rating_statement", "ProductExternal", "product_section_incentivise", "membership",
 ];
 
 function load(file) {

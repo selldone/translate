@@ -61,22 +61,41 @@ export default {
     community: "Uluntu olulungiselelweyo",
     pos: "POS ye-intanethi",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Ivenkile ye-intanethi, akukho khowudi",
+      automation: "Umsebenzi ngaphandle kwekhowudi",
+      ai: "Lawula ivenkile ngencoko",
+      app_builder: "Ii-app zakho, ezakhiwe nge-AI",
+      seo: "Nceda uGoogle afumane ivenkile",
+      marketing: "I-imeyile, izibonelelo namahlakani",
+      report: "Iingxelo ezibonakalayo zentengiso",
+      domain: "Igcinwe kwi-Google Cloud",
+      accounting: "Iintlawulo zalapha nezehlabathi",
+      logistics: "Isitokhwe, abathuthi nokuhanjiswa",
+      page_builder: "Yila amaphepha akho uwabona",
+      incentives: "Imivuzo ebuyisa abathengi",
+      orders: "Ukusuka kwintlawulo ukuya emnyango",
+      staff: "Iiprofayile, iindima neemvume",
+      community: "Indawo yentlalo yophawu lwakho",
+      pos: "Thengisa evenkileni nakwi-intanethi",
+    },
+
     group_build: {
       header: "Yakha",
-      subheader: "Sakha inkqubo ekujikelezileyo ukuze wenze ibali lakho lempumelelo.",
+      subheader: "Ivenkile yakho, iyiliwe yaza yagcinwa.",
     },
     group_manage: {
       header: "Lawula",
-      subheader: "Ukulawula ishishini lakho kuya kuba mnandi ngakumbi kunangaphambili.",
+      subheader: "Imali, iqela nesitokhwe ngocwangco.",
     },
     group_sell: {
       header: "Thengisa",
-      subheader: "Soloko ugqibezela intengiso, wenze imali kwaye uyonwabele.",
+      subheader: "Ukusuka kwi-odolo yokuqala ukuya kumthengi othembekileyo.",
     },
     group_grow: {
       header: "Khulisa",
-      subheader:
-        "Iimpawu nezixhobo zenqanaba leshishini zisesandleni sakho; akukho mda kwizinto onokuziphumeza.",
+      subheader: "Fikelela kubantu abaninzi ngomsebenzi omncinci.",
     },
   },
 };

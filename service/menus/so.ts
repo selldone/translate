@@ -61,22 +61,41 @@ export default {
     community: "Bulsho la habeeyay",
     pos: "POS onlayn ah",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Dukaankaaga oo online ah, kood la’aan",
+      automation: "Hawl socodka kood la’aan",
+      ai: "Dukaanka ku maamul wada sheekaysi",
+      app_builder: "Abkaaga gaarka ah, AI lagu dhisay",
+      seo: "Google ha helo dukaankaaga",
+      marketing: "Email, dalabyo iyo la-hawlgalayaal",
+      report: "Warbixinno muuqda oo iibka ah",
+      domain: "Waxaa martigeliya Google Cloud",
+      accounting: "Lacag bixin gudaha iyo dibadda",
+      logistics: "Kayd, xamuul iyo gaarsiin",
+      page_builder: "Bogagga u naqshadee si muuqda",
+      incentives: "Abaalmarinno soo celiya iibsadaha",
+      orders: "Lacag bixinta ilaa albaabka",
+      staff: "Astaamo, doorar iyo oggolaansho",
+      community: "Goob bulsho oo astaantaada ah",
+      pos: "Ka iibi dukaanka iyo online",
+    },
+
     group_build: {
       header: "Dhis",
-      subheader: "Waxaan kugu hareeraynaynaa nidaam si aad u abuurto sheekadaada guusha.",
+      subheader: "Dukaankaaga, naqshad iyo martigelin.",
     },
     group_manage: {
       header: "Maamul",
-      subheader: "Maareynta ganacsigaagu waxay noqon doontaa mid ka raaxo badan waligeed.",
+      subheader: "Lacag, koox iyo kayd habaysan.",
     },
     group_sell: {
       header: "Iibi",
-      subheader: "Had iyo jeer xir heshiisyada, lacag samee oo ku raaxayso.",
+      subheader: "Dalabka koowaad ilaa macmiil daacad ah.",
     },
     group_grow: {
       header: "Kor",
-      subheader:
-        "Astaamo iyo qalab heer shirkadeed ah ayaa gacantaada ku jira; cirka ayaa noqon doona xadkaaga.",
+      subheader: "Dad badan ku gaadh shaqo yar.",
     },
   },
 };

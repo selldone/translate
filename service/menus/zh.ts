@@ -61,22 +61,41 @@ export default {
     community: "自定义社区",
     pos: "在线 POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "无需代码，店铺即刻上线",
+      automation: "无需代码的工作流程",
+      ai: "用聊天管理你的店铺",
+      app_builder: "用 AI 打造你自己的应用",
+      seo: "让 Google 找到你的店铺",
+      marketing: "邮件、优惠与联盟推广",
+      report: "直观的销售报表",
+      domain: "托管于 Google Cloud",
+      accounting: "本地与全球支付",
+      logistics: "库存、承运商与配送",
+      page_builder: "可视化设计你的页面",
+      incentives: "让买家再次光顾的奖励",
+      orders: "从结账到送货上门",
+      staff: "资料、角色与权限",
+      community: "属于你品牌的社交空间",
+      pos: "线下线上一起卖",
+    },
+
     group_build: {
       header: "构建",
-      subheader: "我们围绕你构建系统，帮助你打造自己的成功故事。",
+      subheader: "你的店铺，设计与托管都搞定。",
     },
     group_manage: {
       header: "管理",
-      subheader: "管理你的业务将比以往任何时候都更轻松愉快。",
+      subheader: "资金、团队与库存井井有条。",
     },
     group_sell: {
       header: "销售",
-      subheader: "持续完成交易、赚取收入并享受其中。",
+      subheader: "从首个订单到忠实客户。",
     },
     group_grow: {
       header: "成长",
-      subheader:
-        "企业级功能和工具尽在手中，天空才是你的极限。",
+      subheader: "更少的工作，触达更多人。",
     },
   },
 };

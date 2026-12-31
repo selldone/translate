@@ -1472,88 +1472,6 @@ export default {
           "Sti chjavi sò usati per creà Access Token da u vostru servitore. Nota chì i chjavi sò cunfidenziale è solu nantu à u servitore in una manera chì ùn hè micca visibile à l'altri.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "App Web",
-        sub_title: "Vede l'app web di a vostra tenda quì",
-        message:
-          "Nota: Pudete edità a pagina di benvenuta di u vostru situ web in u vostru iPhone è iPad in l'app iOS",
-        ios_app: "app iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "app iOS",
-        sub_title: "Puderete prestu custruisce una app iOS per a vostra tenda.",
-        message:
-          "Dimensione massima di u schedariu: 512 KB, pudete caricate fugliali finu à 1MB di dimensione, basta chì u nostru sistema di cumpressione hè capaci di riduce a dimensione à 512KB. L'imagine caricata serà ridimensionata in modu intelligente.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Applicazione Android",
-        sub_title: "Custruite a vostra propria app Android",
-        message:
-          "Complete stu furmulariu è appughjà a chjave di creazione. Ùn ci sarà bisognu di nunda altru. Tutti i passi di u prucessu di Creazione è Firma di a vostra app sò realizati nantu à i servitori di nuvola. L'app finale serà caricata in tutti l'AppStores.",
-        server_un_available:
-          "Sperimentalmente, u servitore di l'applicazione ùn hè micca cunnessu à questu tempu.",
-        app_building_progress: "A vostra app hè stata custruita.",
-        app_build_success: "A vostra app hè pronta.",
-        download_app_action: "Pigliate l'app",
-        firmware_version: "Versione di u firmware",
-        main_info: "Pacchettu Applicazioni",
-        package_name_input_message: "Assicuratevi chì u nome di u pacchettu hè unicu.",
-        package_name_input_alert:
-          "Se cambiassi stu nome, ùn puderà più aghjurnà e vostre app precedenti in AppStore è installate una nova. Nutate chì l'utilizatori di l'app di versioni più vechje ùn puderanu micca accede à i so cunti.",
-        version_input: "Versione",
-        version_input_message:
-          "Stu numeru deve esse sempre più grande di u so valore precedente.",
-        version_name_input: "nome di a versione",
-        version_name_input_message:
-          "Inserite un nome unicu per questa versione di l'app.",
-        use_selldone_key: "Selldone chjave predefinitu",
-        use_last_key: "Chjave salvata",
-        use_new_key: "Chjave nova",
-        appearance: "Apparizione",
-        app_name_input: "Nome di l'app",
-        app_name_input_message: "Questu serà u nome principale di a vostra app.",
-        app_title_input: "titulu di l'app",
-        app_title_input_message: "Stu titulu appare in cima di l'app.",
-        app_title_input_placeholder: "Inserite un titulu",
-        app_icon_input: "Icona App",
-        app_icon_input_placeholder: "Selezziunate u schedariu zip di l'icone di l'app.",
-        generate_icon_pack_action: "Custruite Icon Pack",
-        splash_design: "Disegnu di u Splash Screen",
-        splash_logo_input: "Logo Splash Screen",
-        splash_logo_input_placeholder: "Sceglite una maghjina per u Splash Screen.",
-        splash_title_input: "Titulu di u Splash Screen",
-        splash_title_input_placeholder: "Inserite un titulu per Splash Screen",
-        splash_title_input_message:
-          "Stu tìtulu serà affissatu in grande dimensione di font.",
-        splash_message_input: "Missaghju Splash Screen",
-        splash_message_input_placeholder: "Missaghju...",
-        splash_message_input_message:
-          "Stu missaghju serà visualizatu cum'è una miniatura sottu.",
-
-        dark_theme: "Tema scuru",
-        light_theme: "tema luminoso",
-        build: "Custruì",
-        building_info:
-          "Custruì una applicazione nantu à un servitore nuvola dura da 10 seconde à parechji minuti. Per piacè sia paziente. U ligame di u schedariu di scaricamentu apparirà quì una volta chì l'applicazione hè pronta.",
-        update_mode_action: "Actualizazione",
-        build_mode_action: "Custruisce l'app",
-        notifications: {
-          icon_pack_not_valid_error: "U schedariu ùn hè micca currettu.",
-          start_building_title: "Custruzzione...",
-          start_building_message:
-            "Richiesta per a creazione di l'applicazione Android sottumessa.",
-          build_success_title: "Felicitazioni",
-          build_success:
-            "A vostra app Android hè pronta, è pudete scaricà avà.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Inserite u numeru massimu di categurie. Pone zero per senza limite.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Attivà u supportu popup",
-    popup_message:
-      "Attivendu sta opzione, a chjave di supportu serà veduta in u fondu à diritta di a vostra tenda.",
   },
 
   /** @see BPagePopup **/

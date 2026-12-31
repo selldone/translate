@@ -1475,88 +1475,6 @@ export default {
           "Úsáideann do fhreastalaí na heochracha seo chun Comhartha Rochtana a chruthú. Tabhair faoi deara go bhfuil na heochracha faoi rún agus ar an bhfreastalaí amháin ar bhealach nach bhfuil le feiceáil ag daoine eile.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "App Gréasáin",
-        sub_title: "Féach ar aip gréasáin do stór anseo",
-        message:
-          "Nóta: Is féidir leat leathanach fáilte do shuíomh Gréasáin a chur in eagar ar do iPhone agus iPad san aip iOS",
-        ios_app: "app iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "app iOS",
-        sub_title: "Is gearr go mbeidh tú in ann aip iOS a thógáil do do stór.",
-        message:
-          "Uasmhéid comhaid: 512 KB, is féidir leat comhaid a uaslódáil suas go dtí 1MB, ar choinníoll go bhfuil ár gcóras comhbhrú in ann an méid a laghdú go 512KB. Déanfar méid an íomhá uaslódáilte a athrú go cliste.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Feidhmchlár Android",
-        sub_title: "Cruthaigh do app Android féin",
-        message:
-          "Comhlánaigh an fhoirm seo agus brúigh an eochair tógála. Ní bheidh aon ghá le rud ar bith eile. Déantar gach céim de phróiseas Tógála agus Sínigh d’aip ar na freastalaithe néil. Déanfar an aip dheireanach a uaslódáil chuig gach AppStores.",
-        server_un_available:
-          "Go turgnamhach, níl an freastalaí feidhmchlár ceangailte faoi láthair.",
-        app_building_progress: "Tá d'aip á tógáil.",
-        app_build_success: "Tá d'aip réidh.",
-        download_app_action: "Faigh an app",
-        firmware_version: "Leagan Firmware",
-        main_info: "Pacáiste Iarratais",
-        package_name_input_message: "Déan cinnte go bhfuil ainm an phacáiste uathúil.",
-        package_name_input_alert:
-          "Má athraíonn tú an t-ainm seo, ní bheidh tú in ann na haipeanna roimhe seo a nuashonrú in AppStore agus ceann nua a shuiteáil. Tabhair faoi deara nach mbeidh úsáideoirí aip leaganacha níos sine in ann logáil isteach ar a gcuntais freisin.",
-        version_input: "Leagan",
-        version_input_message:
-          "Caithfidh an uimhir seo a bheith níos mó i gcónaí ná a luach roimhe seo.",
-        version_name_input: "ainm leagan",
-        version_name_input_message:
-          "Cuir isteach ainm uathúil don leagan seo den aip.",
-        use_selldone_key: "Eochracha réamhshocraithe Díolta",
-        use_last_key: "Eochair shábháil",
-        use_new_key: "Eochair nua",
-        appearance: "Dealramh",
-        app_name_input: "Ainm app",
-        app_name_input_message: "Beidh sé seo mar phríomhainm do app.",
-        app_title_input: "teideal na haipe",
-        app_title_input_message: "Tá an teideal seo le feiceáil ag barr na haipe.",
-        app_title_input_placeholder: "Cuir isteach teideal",
-        app_icon_input: "Deilbhín App",
-        app_icon_input_placeholder: "Roghnaigh an comhad zip na deilbhíní app.",
-        generate_icon_pack_action: "Tóg Pacáiste Deilbhín",
-        splash_design: "Scáileán Splash Desgin",
-        splash_logo_input: "Lógó Scáileán Splash",
-        splash_logo_input_placeholder: "Roghnaigh íomhá don Splash Screen.",
-        splash_title_input: "Teideal an Scáileáin Splash",
-        splash_title_input_placeholder: "Cuir isteach teideal don Scáileán Splash",
-        splash_title_input_message:
-          "Taispeánfar an teideal seo i gcló mór.",
-        splash_message_input: "Teachtaireacht Scáileán Splash",
-        splash_message_input_placeholder: "Teachtaireacht...",
-        splash_message_input_message:
-          "Taispeánfar an teachtaireacht seo mar mhionsamhail thíos.",
-
-        dark_theme: "Téama dorcha",
-        light_theme: "téama éadrom",
-        build: "Tógáil",
-        building_info:
-          "Tógann sé 10 soicind go cúpla nóiméad chun feidhmchlár a thógáil ar néalfhreastalaí. Bí foighneach le do thoil. Beidh nasc an chomhaid íoslódála le feiceáil anseo nuair a bheidh an feidhmchlár réidh.",
-        update_mode_action: "Nuashonrú",
-        build_mode_action: "Tógáil app",
-        notifications: {
-          icon_pack_not_valid_error: "Níl an comhad ceart.",
-          start_building_title: "Ag tógáil...",
-          start_building_message:
-            "Iarratas ar thógáil Android iarratas isteach.",
-          build_success_title: "Comhghairdeachas",
-          build_success:
-            "Tá do app Android réidh, agus is féidir leat é a íoslódáil anois.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Cuir isteach uaslíon na gcatagóirí. Socraigh nialas gan teorainn.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Cumasaigh tacaíocht aníos",
-    popup_message:
-      "Tríd an rogha seo a ghníomhachtú, feicfear an eochair thacaíochta ag bun ar dheis do stór.",
   },
 
   /** @see BPagePopup **/

@@ -1471,88 +1471,6 @@ export default {
           "Disse nøgler bruges til at oprette adgangstoken af din server. Bemærk, at nøglerne er fortrolige og kun på serveren på en måde, der ikke er synlig for andre.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Titel",
-        sub_title: "Se din butiks webapp her",
-        message:
-          "Bemærk: Du kan redigere din hjemmesides velkomstside på din iPhone og iPad i iOS-appen",
-        ios_app: "iOS App",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS App",
-        sub_title: "Du vil snart være i stand til at bygge en iOS-app til din butik.",
-        message:
-          "Maksimal filstørrelse: 512 KB, du kan uploade filer på op til 1 MB, forudsat at vores komprimeringssystem er i stand til at reducere størrelsen til 512 KB. Det uploadede billede vil blive ændret på intelligent vis.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android applikation",
-        sub_title: "Byg din egen Android-app",
-        message:
-          "Udfyld denne formular og tryk på build-tasten. Der vil ikke være behov for andet. Alle trin i din apps Build and Sign-proces udføres på cloud-serverne. Den endelige app vil blive uploadet til alle AppStores.",
-        server_un_available:
-          "Eksperimentelt er applikationsserveren ikke forbundet på nuværende tidspunkt.",
-        app_building_progress: "Din app er ved at blive bygget.",
-        app_build_success: "Din app er klar.",
-        download_app_action: "Hent appen",
-        firmware_version: "Firmware version",
-        main_info: "Ansøgningspakke",
-        package_name_input_message: "Sørg for, at pakkenavnet er unikt.",
-        package_name_input_alert:
-          "Hvis du ændrer dette navn, vil du ikke længere være i stand til at opdatere dine tidligere apps i AppStore og installere en ny. Bemærk, at ældre versioner af appbrugere heller ikke vil være i stand til at logge ind på deres konti.",
-        version_input: "Version",
-        version_input_message:
-          "Dette tal skal altid være større end dets tidligere værdi.",
-        version_name_input: "versionsnavn",
-        version_name_input_message:
-          "Indtast et unikt navn for denne version af appen.",
-        use_selldone_key: "Selldone Sælgede standardnøgler",
-        use_last_key: "Gemt nøgle",
-        use_new_key: "Ny nøgle",
-        appearance: "Udseende",
-        app_name_input: "App navn",
-        app_name_input_message: "Dette vil være hovednavnet på din app.",
-        app_title_input: "app titel",
-        app_title_input_message: "Denne titel vises øverst i appen.",
-        app_title_input_placeholder: "Indtast en titel",
-        app_icon_input: "App ikon",
-        app_icon_input_placeholder: "Vælg zip-filen med appikoner.",
-        generate_icon_pack_action: "Byg ikonpakke",
-        splash_design: "Splash Screen Design",
-        splash_logo_input: "Indstilling",
-        splash_logo_input_placeholder: "Vælg et billede til startskærmen.",
-        splash_title_input: "Splash Screen Titel",
-        splash_title_input_placeholder: "Indtast en titel for Splash Screen",
-        splash_title_input_message:
-          "Denne titel vil blive vist i stor skriftstørrelse.",
-        splash_message_input: "Splash Screen-meddelelse",
-        splash_message_input_placeholder: "Besked...",
-        splash_message_input_message:
-          "Denne meddelelse vil blive vist som et miniaturebillede nedenfor.",
-
-        dark_theme: "Mørkt tema",
-        light_theme: "let tema",
-        build: "Byg",
-        building_info:
-          "Det tager 10 sekunder til flere minutter at bygge en applikation på en cloud-server. Vær tålmodig. Linket til downloadfilen vises her, når applikationen er klar.",
-        update_mode_action: "Opdatering",
-        build_mode_action: "Byg app",
-        notifications: {
-          icon_pack_not_valid_error: "Filen er ikke korrekt.",
-          start_building_title: "Bygning...",
-          start_building_message:
-            "Anmodning om at bygge Android-applikation indsendt.",
-          build_success_title: "Tillykke",
-          build_success:
-            "Din Android-app er klar, og du kan downloade den nu.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8704,13 +8622,6 @@ export default {
       categories_limit_msg:
         "Indtast det maksimale antal kategorier. Indstil nul for ingen grænse.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktiver popup-understøttelse",
-    popup_message:
-      "Ved at aktivere denne mulighed vil supportnøglen ses nederst til højre i din butik.",
   },
 
   /** @see BPagePopup **/

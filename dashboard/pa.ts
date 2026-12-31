@@ -1475,88 +1475,6 @@ export default {
           "ਇਹ ਕੁੰਜੀਆਂ ਤੁਹਾਡੇ ਸਰਵਰ ਦੁਆਰਾ ਐਕਸੈਸ ਟੋਕਨ ਬਣਾਉਣ ਲਈ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਨੋਟ ਕਰੋ ਕਿ ਕੁੰਜੀਆਂ ਗੁਪਤ ਹਨ ਅਤੇ ਸਿਰਫ਼ ਸਰਵਰ 'ਤੇ ਅਜਿਹੇ ਤਰੀਕੇ ਨਾਲ ਹਨ ਜੋ ਦੂਜਿਆਂ ਨੂੰ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀਆਂ।",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ਵੈੱਬ ਐਪ",
-        sub_title: "ਆਪਣੇ ਸਟੋਰ ਵੈੱਬ ਐਪ ਨੂੰ ਇੱਥੇ ਦੇਖੋ",
-        message:
-          "ਨੋਟ: ਤੁਸੀਂ iOS ਐਪ ਵਿੱਚ ਆਪਣੇ iPhone ਅਤੇ iPad 'ਤੇ ਆਪਣੀ ਵੈੱਬਸਾਈਟ ਦੇ ਸੁਆਗਤ ਪੰਨੇ ਨੂੰ ਸੰਪਾਦਿਤ ਕਰ ਸਕਦੇ ਹੋ",
-        ios_app: "iOS ਐਪ",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS ਐਪ",
-        sub_title: "ਤੁਸੀਂ ਜਲਦੀ ਹੀ ਆਪਣੇ ਸਟੋਰ ਲਈ ਇੱਕ iOS ਐਪ ਬਣਾਉਣ ਦੇ ਯੋਗ ਹੋਵੋਗੇ।",
-        message:
-          "ਅਧਿਕਤਮ ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: 512 KB, ਤੁਸੀਂ 1MB ਆਕਾਰ ਤੱਕ ਫ਼ਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰ ਸਕਦੇ ਹੋ, ਬਸ਼ਰਤੇ ਸਾਡਾ ਕੰਪਰੈਸ਼ਨ ਸਿਸਟਮ ਆਕਾਰ ਨੂੰ 512KB ਤੱਕ ਘਟਾਉਣ ਦੇ ਯੋਗ ਹੋਵੇ। ਅਪਲੋਡ ਕੀਤੀ ਤਸਵੀਰ ਨੂੰ ਸਮਝਦਾਰੀ ਨਾਲ ਮੁੜ ਆਕਾਰ ਦਿੱਤਾ ਜਾਵੇਗਾ।",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "ਐਂਡਰੌਇਡ ਐਪਲੀਕੇਸ਼ਨ Android",
-        sub_title: "ਆਪਣੀ ਖੁਦ ਦੀ Android ਐਪ ਬਣਾਓ",
-        message:
-          "ਇਸ ਫਾਰਮ ਨੂੰ ਭਰੋ ਅਤੇ ਬਿਲਡ ਕੁੰਜੀ ਦਬਾਓ। ਹੋਰ ਕਿਸੇ ਚੀਜ਼ ਦੀ ਲੋੜ ਨਹੀਂ ਪਵੇਗੀ। ਤੁਹਾਡੀ ਐਪ ਦੀ ਬਿਲਡ ਅਤੇ ਸਾਈਨ ਪ੍ਰਕਿਰਿਆ ਦੇ ਸਾਰੇ ਪੜਾਅ ਕਲਾਉਡ ਸਰਵਰਾਂ 'ਤੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ। ਅੰਤਿਮ ਐਪ ਨੂੰ ਸਾਰੇ ਐਪਸਟੋਰਾਂ 'ਤੇ ਅੱਪਲੋਡ ਕੀਤਾ ਜਾਵੇਗਾ।",
-        server_un_available:
-          "ਪ੍ਰਯੋਗਾਤਮਕ ਤੌਰ 'ਤੇ, ਐਪਲੀਕੇਸ਼ਨ ਸਰਵਰ ਇਸ ਸਮੇਂ ਕਨੈਕਟ ਨਹੀਂ ਹੈ।",
-        app_building_progress: "ਤੁਹਾਡੀ ਐਪ ਬਣਾਈ ਜਾ ਰਹੀ ਹੈ।",
-        app_build_success: "ਤੁਹਾਡੀ ਐਪ ਤਿਆਰ ਹੈ।",
-        download_app_action: "ਐਪ ਪ੍ਰਾਪਤ ਕਰੋ",
-        firmware_version: "ਫਰਮਵੇਅਰ ਸੰਸਕਰਣ",
-        main_info: "ਐਪਲੀਕੇਸ਼ਨ ਪੈਕੇਜ",
-        package_name_input_message: "ਯਕੀਨੀ ਬਣਾਓ ਕਿ ਪੈਕੇਜ ਦਾ ਨਾਮ ਵਿਲੱਖਣ ਹੈ।",
-        package_name_input_alert:
-          "ਜੇਕਰ ਤੁਸੀਂ ਇਸ ਨਾਮ ਨੂੰ ਬਦਲਦੇ ਹੋ, ਤਾਂ ਤੁਸੀਂ ਹੁਣ AppStore ਵਿੱਚ ਆਪਣੀਆਂ ਪਿਛਲੀਆਂ ਐਪਾਂ ਨੂੰ ਅੱਪਡੇਟ ਕਰਨ ਅਤੇ ਇੱਕ ਨਵੀਂ ਸਥਾਪਤ ਕਰਨ ਦੇ ਯੋਗ ਨਹੀਂ ਹੋਵੋਗੇ। ਨੋਟ ਕਰੋ ਕਿ ਪੁਰਾਣੇ ਸੰਸਕਰਣ ਐਪ ਉਪਭੋਗਤਾ ਵੀ ਆਪਣੇ ਖਾਤਿਆਂ ਵਿੱਚ ਲੌਗਇਨ ਨਹੀਂ ਕਰ ਸਕਣਗੇ।",
-        version_input: "ਸੰਸਕਰਣ",
-        version_input_message:
-          "ਇਹ ਸੰਖਿਆ ਹਮੇਸ਼ਾਂ ਇਸਦੇ ਪਿਛਲੇ ਮੁੱਲ ਤੋਂ ਵੱਧ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।",
-        version_name_input: "ਸੰਸਕਰਣ ਦਾ ਨਾਮ",
-        version_name_input_message:
-          "ਐਪ ਦੇ ਇਸ ਸੰਸਕਰਣ ਲਈ ਇੱਕ ਵਿਲੱਖਣ ਨਾਮ ਦਾਖਲ ਕਰੋ।",
-        use_selldone_key: "Selldone ਡਿਫੌਲਟ ਕੁੰਜੀਆਂ ਵੇਚੀਆਂ",
-        use_last_key: "ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਕੁੰਜੀ",
-        use_new_key: "ਨਵੀਂ ਕੁੰਜੀ",
-        appearance: "ਦਿੱਖ",
-        app_name_input: "ਐਪ ਦਾ ਨਾਮ",
-        app_name_input_message: "ਇਹ ਤੁਹਾਡੀ ਐਪ ਦਾ ਮੁੱਖ ਨਾਮ ਹੋਵੇਗਾ।",
-        app_title_input: "ਐਪ ਦਾ ਸਿਰਲੇਖ",
-        app_title_input_message: "ਇਹ ਸਿਰਲੇਖ ਐਪ ਦੇ ਸਿਖਰ 'ਤੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।",
-        app_title_input_placeholder: "ਇੱਕ ਸਿਰਲੇਖ ਦਰਜ ਕਰੋ",
-        app_icon_input: "ਐਪ ਆਈਕਨ",
-        app_icon_input_placeholder: "ਐਪ ਆਈਕਨਾਂ ਦੀ ਜ਼ਿਪ ਫਾਈਲ ਚੁਣੋ।",
-        generate_icon_pack_action: "ਆਈਕਨ ਪੈਕ ਬਣਾਓ",
-        splash_design: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਡਿਜ਼ਾਈਨ",
-        splash_logo_input: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਲੋਗੋ",
-        splash_logo_input_placeholder: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਲਈ ਇੱਕ ਚਿੱਤਰ ਚੁਣੋ।",
-        splash_title_input: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਟਾਈਟਲ",
-        splash_title_input_placeholder: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਲਈ ਇੱਕ ਸਿਰਲੇਖ ਦਰਜ ਕਰੋ",
-        splash_title_input_message:
-          "ਇਹ ਸਿਰਲੇਖ ਵੱਡੇ ਫੌਂਟ ਆਕਾਰ ਵਿੱਚ ਪ੍ਰਦਰਸ਼ਿਤ ਹੋਵੇਗਾ।",
-        splash_message_input: "ਸਪਲੈਸ਼ ਸਕ੍ਰੀਨ ਸੁਨੇਹਾ",
-        splash_message_input_placeholder: "ਸੁਨੇਹਾ...",
-        splash_message_input_message:
-          "ਇਹ ਸੁਨੇਹਾ ਹੇਠਾਂ ਥੰਬਨੇਲ ਦੇ ਰੂਪ ਵਿੱਚ ਪ੍ਰਦਰਸ਼ਿਤ ਹੋਵੇਗਾ।",
-
-        dark_theme: "ਗੂੜ੍ਹਾ ਥੀਮ",
-        light_theme: "ਹਲਕਾ ਥੀਮ",
-        build: "ਬਣਾਓ",
-        building_info:
-          "ਕਲਾਉਡ ਸਰਵਰ 'ਤੇ ਇੱਕ ਐਪਲੀਕੇਸ਼ਨ ਬਣਾਉਣ ਵਿੱਚ 10 ਸਕਿੰਟ ਤੋਂ ਕਈ ਮਿੰਟ ਲੱਗਦੇ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਸਬਰ ਰੱਖੋ। ਐਪਲੀਕੇਸ਼ਨ ਤਿਆਰ ਹੋਣ 'ਤੇ ਡਾਊਨਲੋਡ ਫਾਈਲ ਲਿੰਕ ਇੱਥੇ ਦਿਖਾਈ ਦੇਵੇਗਾ।",
-        update_mode_action: "ਅੱਪਡੇਟ ਕਰੋ",
-        build_mode_action: "ਐਪ ਬਣਾਓ",
-        notifications: {
-          icon_pack_not_valid_error: "ਫਾਈਲ ਸਹੀ ਨਹੀਂ ਹੈ।",
-          start_building_title: "ਇਮਾਰਤ...",
-          start_building_message:
-            "ਐਂਡਰੌਇਡ ਐਪਲੀਕੇਸ਼ਨ ਬਣਾਉਣ ਲਈ ਬੇਨਤੀ ਸਪੁਰਦ ਕੀਤੀ ਗਈ। Android",
-          build_success_title: "ਵਧਾਈਆਂ",
-          build_success:
-            "ਤੁਹਾਡੀ Android ਐਪ ਤਿਆਰ ਹੈ, ਅਤੇ ਤੁਸੀਂ ਇਸਨੂੰ ਹੁਣੇ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੇ ਹੋ।",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "ਸ਼੍ਰੇਣੀਆਂ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਦਾਖਲ ਕਰੋ। ਬਿਨਾਂ ਸੀਮਾ ਲਈ ਜ਼ੀਰੋ ਸੈੱਟ ਕਰੋ।",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "ਪੌਪਅੱਪ ਸਹਾਇਤਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ",
-    popup_message:
-      "ਇਸ ਵਿਕਲਪ ਨੂੰ ਕਿਰਿਆਸ਼ੀਲ ਕਰਨ ਨਾਲ, ਸਹਾਇਤਾ ਕੁੰਜੀ ਤੁਹਾਡੇ ਸਟੋਰ ਦੇ ਹੇਠਾਂ ਸੱਜੇ ਪਾਸੇ ਦਿਖਾਈ ਦੇਵੇਗੀ।",
   },
 
   /** @see BPagePopup **/

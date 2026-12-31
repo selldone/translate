@@ -61,25 +61,41 @@ export default {
     community: "Mukautettu yhteisö",
     pos: "Verkko-POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Verkkokauppasi ilman koodia",
+      automation: "Työnkulut ilman koodia",
+      ai: "Hoida kauppaasi chatissa",
+      app_builder: "Omat sovellukset tekoälyllä",
+      seo: "Google löytää kauppasi",
+      marketing: "Sähköposti, edut ja kumppanit",
+      report: "Visuaaliset raportit myynnistä",
+      domain: "Isännöinti Google Cloudissa",
+      accounting: "Maksut kotimaasta ja ulkomailta",
+      logistics: "Varasto, kuljetus ja toimitus",
+      page_builder: "Suunnittele sivut visuaalisesti",
+      incentives: "Palkinnot tuovat ostajat takaisin",
+      orders: "Kassalta kotiovelle",
+      staff: "Profiilit, roolit ja oikeudet",
+      community: "Yhteisöllinen tila brändillesi",
+      pos: "Myy paikan päällä ja verkossa",
+    },
+
     group_build: {
       header: "Rakenna",
-      subheader:
-        "Rakennamme ympärillesi järjestelmän, jolla luot menestystarinasi.",
+      subheader: "Kauppasi, suunniteltuna ja verkossa.",
     },
     group_manage: {
       header: "Hallitse",
-      subheader:
-        "Yrityksesi hallinnasta tulee miellyttävämpää kuin koskaan.",
+      subheader: "Raha, ihmiset ja varasto järjestyksessä.",
     },
     group_sell: {
       header: "Myy",
-      subheader:
-        "Päätä kauppoja jatkuvasti, ansaitse rahaa ja nauti siitä.",
+      subheader: "Ensitilauksesta uskolliseksi asiakkaaksi.",
     },
     group_grow: {
       header: "Kasva",
-      subheader:
-        "Yritystason ominaisuudet ja työkalut ovat käsissäsi — vain taivas on rajana.",
+      subheader: "Enemmän ihmisiä, vähemmän työtä.",
     },
   },
 };

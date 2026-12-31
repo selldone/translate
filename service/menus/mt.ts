@@ -61,22 +61,41 @@ export default {
     community: "Komunità personalizzata",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Ħanut online mingħajr kodiċi",
+      automation: "Flussi tax-xogħol mingħajr kodiċi",
+      ai: "Mexxi l-ħanut tiegħek biċ-chat",
+      app_builder: "L-apps tiegħek, mibnija bl-IA",
+      seo: "Għin lil Google isib il-ħanut tiegħek",
+      marketing: "Email, offerti u affiljati",
+      report: "Rapporti viżwali dwar il-bejgħ",
+      domain: "Ospitat fuq Google Cloud",
+      accounting: "Pagamenti lokali u globali",
+      logistics: "Stokk, trasportaturi u kunsinna",
+      page_builder: "Iddisinja l-paġni viżwalment",
+      incentives: "Premjijiet li jreġġgħu lura x-xerrejja",
+      orders: "Mill-ħlas sal-bieb tad-dar",
+      staff: "Profili, rwoli u permessi",
+      community: "Spazju soċjali għall-marka tiegħek",
+      pos: "Bigħ wiċċ imb wiċċ u online",
+    },
+
     group_build: {
       header: "Ibni",
-      subheader: "Nibnu sistema madwarek biex noħolqu l-istorja tas-suċċess tiegħek.",
+      subheader: "Il-ħanut tiegħek, iddisinjat u ospitat.",
     },
     group_manage: {
       header: "Ġestixxi",
-      subheader: "Il-ġestjoni tan-negozju tiegħek se tkun aktar pjaċevoli minn qatt qabel.",
+      subheader: "Flus, nies u stokk fl-ordni.",
     },
     group_sell: {
       header: "Biegħ",
-      subheader: "Agħlaq il-bejgħ b’mod konsistenti, aqla’ l-flus u gawdi l-proċess.",
+      subheader: "Mill-ewwel ordni sa klijent leali.",
     },
     group_grow: {
       header: "Kabbar",
-      subheader:
-        "Karatteristiċi u għodod ta’ livell intrapriża jinsabu f’idejk; is-sema jkun il-limitu tiegħek.",
+      subheader: "Ilħaq aktar nies b’inqas xogħol.",
     },
   },
 };

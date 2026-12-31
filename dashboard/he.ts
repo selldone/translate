@@ -1475,88 +1475,6 @@ export default {
           "טהאסא מפתחות ארא וסאד טו צור גישה טוקאנ בי יוור סארואר. הערה טהאט טהא מפתחות ארא קונפידאנטיאל אנד רק ונ טהא סארואר ינ a ואי טהאט יס לא ויסיבלא טו וטהארס. ",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "אפליקציית אינטרנט",
-        sub_title: "הצג את אפליקציית האינטרנט של החנות שלך כאן",
-        message:
-          "הערה: אתה יכול לערוך את דף הפתיחה של האתר שלך באייפון ובאייפד באפליקציית iOS",
-        ios_app: "אפליקציית iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "אפליקציית iOS",
-        sub_title: "בקרוב תוכל לבנות אפליקציית iOS עבור החנות שלך.",
-        message:
-          "גודל קובץ מקסימלי: 512 KB, ניתן להעלות קבצים בגודל של עד 1MB, בתנאי שמערכת הדחיסה שלנו מסוגלת להקטין את הגודל ל-512KB. התמונה שהועלתה תשתנה בצורה חכמה.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "אפליקציית אנדרואיד",
-        sub_title: "בנה אפליקציית אנדרואיד משלך",
-        message:
-          "מלא טופס זה והקש על מקש הבנייה. לא יהיה צורך בשום דבר אחר. כל השלבים בתהליך הבנייה והחתימה של האפליקציה שלך מבוצעים בשרתי הענן. האפליקציה הסופית תועלה לכל AppStores.",
-        server_un_available:
-          "באופן ניסיוני, שרת היישומים אינו מחובר בשלב זה.",
-        app_building_progress: "האפליקציה שלך נבנית.",
-        app_build_success: "האפליקציה שלך מוכנה.",
-        download_app_action: "הורד את האפליקציה",
-        firmware_version: "גרסת קושחה",
-        main_info: "חבילת יישומים",
-        package_name_input_message: "ודא ששם החבילה הוא ייחודי.",
-        package_name_input_alert:
-          "אם תשנה את השם הזה, לא תוכל עוד לעדכן את האפליקציות הקודמות שלך ב-AppStore ולהתקין אחת חדשה. שימו לב שגם משתמשי אפליקציה בגרסאות ישנות לא יוכלו להיכנס לחשבונות שלהם.",
-        version_input: "גִרְסָה",
-        version_input_message:
-          "מספר זה חייב להיות תמיד גדול מהערך הקודם שלו.",
-        version_name_input: "שם הגרסה",
-        version_name_input_message:
-          "הזן שם ייחודי עבור גרסה זו של האפליקציה.",
-        use_selldone_key: "מקשי ברירת מחדל נמכרים",
-        use_last_key: "מפתח שמור",
-        use_new_key: "מפתח חדש",
-        appearance: "מראה חיצוני",
-        app_name_input: "שם האפליקציה",
-        app_name_input_message: "זה יהיה השם הראשי של האפליקציה שלך.",
-        app_title_input: "כותרת האפליקציה",
-        app_title_input_message: "כותרת זו מופיעה בחלק העליון של האפליקציה.",
-        app_title_input_placeholder: "הזן כותרת",
-        app_icon_input: "סמל אפליקציה",
-        app_icon_input_placeholder: "בחר את קובץ ה-zip של סמלי האפליקציה.",
-        generate_icon_pack_action: "בניית חבילת אייקונים",
-        splash_design: "עיצוב מסך Splash",
-        splash_logo_input: "לוגו מסך הפתיחה",
-        splash_logo_input_placeholder: "בחר תמונה עבור מסך הפתיחה.",
-        splash_title_input: "כותרת מסך הפתיחה",
-        splash_title_input_placeholder: "אנטאר a כותרת פור ספלאסה סקראאנ",
-        splash_title_input_message:
-          "כותרת זו תוצג בגודל גופן גדול.",
-        splash_message_input: "ספלאסה סקראאנ הודעה",
-        splash_message_input_placeholder: "הודעה...",
-        splash_message_input_message:
-          "הודעה זו תוצג כתמונה ממוזערת למטה.",
-
-        dark_theme: "ערכת נושא כהה",
-        light_theme: "נושא קל",
-        build: "לִבנוֹת",
-        building_info:
-          "בניית אפליקציה בשרת ענן אורכת 10 שניות עד מספר דקות. אנא התאזר בסבלנות. קישור הקובץ להורדה יופיע כאן ברגע שהאפליקציה תהיה מוכנה.",
-        update_mode_action: "עדכון",
-        build_mode_action: "בניית אפליקציה",
-        notifications: {
-          icon_pack_not_valid_error: "הקובץ לא תקין.",
-          start_building_title: "בניין...",
-          start_building_message:
-            "הוגשה בקשה לבניית אפליקציית אנדרואיד.",
-          build_success_title: "מזל טוב",
-          build_success:
-            "אפליקציית Android שלך מוכנה, ותוכל להוריד אותה כעת.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "הזן את המספר המרבי של קטגוריות. הגדר אפס ללא הגבלה.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "אפשר תמיכה בחלונות קופצים",
-    popup_message:
-      "על ידי הפעלת אפשרות זו, מפתח התמיכה יראה בפינה השמאלית התחתונה של החנות שלך.",
   },
 
   /** @see BPagePopup **/

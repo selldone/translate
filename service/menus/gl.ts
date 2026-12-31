@@ -61,25 +61,41 @@ export default {
     community: "Comunidade personalizada",
     pos: "POS en liña",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "A túa tenda en liña, sen código",
+      automation: "Fluxos de traballo sen código",
+      ai: "Xestiona a tenda conversando",
+      app_builder: "As túas propias apps, creadas con IA",
+      seo: "Axuda a Google a atopar a tenda",
+      marketing: "Correo, ofertas e afiliados",
+      report: "Informes visuais das túas vendas",
+      domain: "Aloxado en Google Cloud",
+      accounting: "Pagamentos locais e internacionais",
+      logistics: "Existencias, transporte e entrega",
+      page_builder: "Deseña as páxinas visualmente",
+      incentives: "Recompensas que fan volver",
+      orders: "Do pagamento á porta da casa",
+      staff: "Perfís, roles e permisos",
+      community: "Un espazo social para a túa marca",
+      pos: "Vende en persoa e en liña",
+    },
+
     group_build: {
       header: "Construír",
-      subheader:
-        "Construímos un sistema arredor de ti para crear a túa historia de éxito.",
+      subheader: "A túa tenda, deseñada e aloxada.",
     },
     group_manage: {
       header: "Xestionar",
-      subheader:
-        "Xestionar o teu negocio será máis agradable ca nunca.",
+      subheader: "Diñeiro, equipo e existencias en orde.",
     },
     group_sell: {
       header: "Vender",
-      subheader:
-        "Pecha sempre vendas, gaña diñeiro e goza do proceso.",
+      subheader: "Do primeiro pedido ao cliente fiel.",
     },
     group_grow: {
       header: "Medrar",
-      subheader:
-        "Tes ao teu alcance funcións e ferramentas de nivel empresarial; o ceo será o teu límite.",
+      subheader: "Chega a máis xente con menos traballo.",
     },
   },
 };

@@ -1475,88 +1475,6 @@ export default {
           "Þessir lyklar eru notaðir til að búa til Access Token af þjóninum þínum. Athugið að lyklarnir eru trúnaðarmál og aðeins á þjóninum á þann hátt sem öðrum er ekki sýnilegur.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Vefforrit",
-        sub_title: "Skoðaðu verslunarforritið þitt hér",
-        message:
-          "Athugið: Þú getur breytt opnunarsíðu vefsíðu þinnar á iPhone og iPad í iOS appinu",
-        ios_app: "iOS atriði",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS atriði",
-        sub_title: "Þú munt fljótlega geta smíðað iOS app fyrir verslunina þína.",
-        message:
-          "Hámarksskráarstærð: 512 KB, þú getur hlaðið upp skrám allt að 1MB að stærð, að því gefnu að þjöppunarkerfið okkar geti minnkað stærðina í 512KB. Myndin sem hlaðið er upp verður breytt á skynsamlegan hátt.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android forrit",
-        sub_title: "Búðu til þitt eigið Android app",
-        message:
-          "Fylltu út þetta eyðublað og ýttu á build takkann. Það mun ekki þurfa neitt annað. Öll skref í smíða- og undirritunarferli appsins þíns eru framkvæmd á skýjaþjónunum. Lokaappinu verður hlaðið upp í allar AppStores.",
-        server_un_available:
-          "Í tilraunaskyni er forritaþjónninn ekki tengdur eins og er.",
-        app_building_progress: "Verið er að smíða forritið þitt.",
-        app_build_success: "Forritið þitt er tilbúið.",
-        download_app_action: "Sæktu appið",
-        firmware_version: "Fastbúnaðarútgáfa",
-        main_info: "Umsóknarpakki",
-        package_name_input_message: "Gakktu úr skugga um að nafn pakkans sé einstakt.",
-        package_name_input_alert:
-          "Ef þú breytir þessu nafni muntu ekki lengur geta uppfært fyrri öpp í AppStore og sett upp nýtt. Athugaðu að notendur appa í eldri útgáfum munu heldur ekki geta skráð sig inn á reikninga sína.",
-        version_input: "Útgáfa",
-        version_input_message:
-          "Þessi tala verður alltaf að vera hærri en fyrra gildi hennar.",
-        version_name_input: "nafn útgáfu",
-        version_name_input_message:
-          "Sláðu inn einstakt nafn fyrir þessa útgáfu af forritinu.",
-        use_selldone_key: "Selldone — Seldir sjálfgefnir lyklar",
-        use_last_key: "Vistaður lykill",
-        use_new_key: "Nýr lykill",
-        appearance: "Útlit",
-        app_name_input: "Nafn apps",
-        app_name_input_message: "Þetta verður aðalnafn appsins þíns.",
-        app_title_input: "titill apps",
-        app_title_input_message: "Þessi titill birtist efst í appinu.",
-        app_title_input_placeholder: "Sláðu inn titil",
-        app_icon_input: "App Tákn",
-        app_icon_input_placeholder: "Veldu zip skrá af forritatáknum.",
-        generate_icon_pack_action: "Byggja táknpakka",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Veldu mynd fyrir Splash Screen.",
-        splash_title_input: "Splash Screen Titill",
-        splash_title_input_placeholder: "Sláðu inn titil fyrir Splash Screen",
-        splash_title_input_message:
-          "Þessi titill mun birtast í stórri leturstærð.",
-        splash_message_input: "Splash Screen Skilaboð",
-        splash_message_input_placeholder: "Skilaboð...",
-        splash_message_input_message:
-          "Þessi skilaboð munu birtast sem smámynd hér að neðan.",
-
-        dark_theme: "Dökkt þema",
-        light_theme: "létt þema",
-        build: "Byggja",
-        building_info:
-          "Að byggja upp forrit á skýjaþjóni tekur 10 sekúndur til nokkrar mínútur. Vinsamlegast vertu þolinmóður. Hlekkur niðurhalsskráar mun birtast hér þegar forritið er tilbúið.",
-        update_mode_action: "Uppfærsla",
-        build_mode_action: "Byggja app",
-        notifications: {
-          icon_pack_not_valid_error: "Skráin er ekki rétt.",
-          start_building_title: "Bygging...",
-          start_building_message:
-            "Beiðni um byggingu Android umsókn lögð fram.",
-          build_success_title: "Til hamingju",
-          build_success:
-            "Android appið þitt er tilbúið og þú getur halað því niður núna.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Sláðu inn hámarksfjölda flokka. Stilltu núll fyrir engin takmörk.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Virkja sprettigluggastuðning",
-    popup_message:
-      "Með því að virkja þennan möguleika mun stuðningslykillinn sjást neðst til hægri í versluninni þinni.",
   },
 
   /** @see BPagePopup **/

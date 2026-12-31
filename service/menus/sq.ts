@@ -61,22 +61,41 @@ export default {
     community: "Komunitet i personalizuar",
     pos: "POS online",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Dyqani juaj online, pa kod",
+      automation: "Rrjedha pune pa kod",
+      ai: "Drejtoni dyqanin me bisedë",
+      app_builder: "Aplikacionet tuaja, të krijuara me AI",
+      seo: "Ndihmoni Google të gjejë dyqanin",
+      marketing: "Email, oferta dhe partnerë",
+      report: "Raporte vizuale për shitjet",
+      domain: "I strehuar në Google Cloud",
+      accounting: "Pagesa vendore dhe globale",
+      logistics: "Stoku, transportuesit dhe dorëzimi",
+      page_builder: "Dizajnoni faqet vizualisht",
+      incentives: "Shpërblime që i kthejnë blerësit",
+      orders: "Nga pagesa deri te dera",
+      staff: "Profile, role dhe leje",
+      community: "Një hapësirë sociale për markën tuaj",
+      pos: "Shisni në dyqan dhe online",
+    },
+
     group_build: {
       header: "Ndërtoni",
-      subheader: "Ne ndërtojmë një sistem rreth jush për të krijuar historinë tuaj të suksesit.",
+      subheader: "Dyqani juaj, i dizajnuar dhe i strehuar.",
     },
     group_manage: {
       header: "Menaxhoni",
-      subheader: "Menaxhimi i biznesit tuaj do të jetë më i këndshëm se kurrë.",
+      subheader: "Paratë, njerëzit dhe stoku në rregull.",
     },
     group_sell: {
       header: "Shisni",
-      subheader: "Mbyllni gjithmonë marrëveshje, fitoni para dhe shijojeni.",
+      subheader: "Nga porosia e parë te klienti besnik.",
     },
     group_grow: {
       header: "Rrituni",
-      subheader:
-        "Funksione dhe mjete të nivelit të ndërmarrjes janë në dorën tuaj; qielli do të jetë kufiri juaj.",
+      subheader: "Arrini më shumë njerëz me më pak punë.",
     },
   },
 };

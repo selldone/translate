@@ -61,22 +61,41 @@ export default {
     community: "Komuniti tersuai",
     pos: "POS dalam talian",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Kedai dalam talian tanpa kod",
+      automation: "Aliran kerja tanpa kod",
+      ai: "Urus kedai melalui sembang",
+      app_builder: "Aplikasi anda, dibina dengan AI",
+      seo: "Bantu Google mencari kedai",
+      marketing: "E-mel, tawaran dan afiliasi",
+      report: "Laporan visual jualan anda",
+      domain: "Dihoskan di Google Cloud",
+      accounting: "Bayaran tempatan dan global",
+      logistics: "Stok, kurier dan penghantaran",
+      page_builder: "Reka halaman secara visual",
+      incentives: "Ganjaran agar pembeli kembali",
+      orders: "Dari bayaran ke pintu rumah",
+      staff: "Profil, peranan dan kebenaran",
+      community: "Ruang sosial untuk jenama anda",
+      pos: "Jual di kedai dan dalam talian",
+    },
+
     group_build: {
       header: "Bina",
-      subheader: "Kami membina sistem di sekeliling anda untuk mencipta kisah kejayaan anda.",
+      subheader: "Kedai anda, direka dan dihoskan.",
     },
     group_manage: {
       header: "Urus",
-      subheader: "Mengurus perniagaan anda akan menjadi lebih menyeronokkan berbanding sebelum ini.",
+      subheader: "Wang, pasukan dan stok teratur.",
     },
     group_sell: {
       header: "Jual",
-      subheader: "Tutup jualan secara konsisten, jana pendapatan dan nikmati prosesnya.",
+      subheader: "Dari pesanan pertama ke pelanggan setia.",
     },
     group_grow: {
       header: "Kembang",
-      subheader:
-        "Ciri dan alat bertaraf perusahaan berada di tangan anda; langit ialah had anda.",
+      subheader: "Capai lebih ramai dengan kurang kerja.",
     },
   },
 };

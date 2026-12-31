@@ -1474,88 +1474,6 @@ export default {
           "Bu düwmeler serweriňiz tarapyndan “Access Token” döretmek üçin ulanylýar. Düwmeleriň gizlin we diňe serwerde beýlekiler üçin görünmeýän görnüşde bolmagyny unutmaň.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Web programmasy",
-        sub_title: "Dükanyňyzyň web programmasyny şu ýerden görüň",
-        message:
-          "Bellik: IOS programmasynda iPhone we iPad-da web sahypaňyzy garşylamak sahypasyny redaktirläp bilersiňiz",
-        ios_app: "iOS programmasy",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS programmasy",
-        sub_title: "Soonakyn wagtda dükanyňyz üçin iOS programmasyny gurup bilersiňiz.",
-        message:
-          "Faýlyň iň uly ululygy: 512 KB, gysyş ulgamymyzyň ululygyny 512KB çenli azaltmagy şerti bilen 1MB ululykdaky faýllary ýükläp bilersiňiz. Uploadüklenen surat akyl taýdan üýtgediler.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android programmasy",
-        sub_title: "Öz Android programmaňyzy guruň",
-        message:
-          "Bu formany dolduryň we gurmak düwmesini basyň. Başga bir zada zerurlyk bolmaz. Programmaňyzy gurmak we gol çekmek prosesiniň ähli ädimleri bulut serwerlerinde ýerine ýetirilýär. Iň soňky programma ähli AppStores-a ýüklener.",
-        server_un_available:
-          "Tejribe taýdan bu wagt programma serweri birikdirilmeýär.",
-        app_building_progress: "Programmaňyz gurulýar.",
-        app_build_success: "Programmaňyz taýýar.",
-        download_app_action: "Programmany alyň",
-        firmware_version: "Programma üpjünçiligi wersiýasy",
-        main_info: "Programma bukjasy",
-        package_name_input_message: "Bukjanyň adynyň özboluşlydygyna göz ýetiriň.",
-        package_name_input_alert:
-          "Bu ady üýtgetseňiz, indi AppStore-daky öňki programmalaryňyzy täzeläp, täzesini gurup bilmersiňiz. Köne wersiýalar programma ulanyjylarynyň hem hasaplaryna girip bilmejekdiklerine üns beriň.",
-        version_input: "Wersiýa",
-        version_input_message:
-          "Bu san hemişe öňki bahasyndan uly bolmalydyr.",
-        version_name_input: "wersiýanyň ady",
-        version_name_input_message:
-          "Programmanyň bu wersiýasy üçin özboluşly bir at giriziň.",
-        use_selldone_key: "Selldone deslapky düwmeler",
-        use_last_key: "Saklanan açar",
-        use_new_key: "Täze açar",
-        appearance: "Daş görnüşi",
-        app_name_input: "Programmanyň ady",
-        app_name_input_message: "Bu programmaňyzyň esasy ady bolar.",
-        app_title_input: "programma ady",
-        app_title_input_message: "Bu at programmanyň ýokarsynda peýda bolýar.",
-        app_title_input_placeholder: "Ady giriziň",
-        app_icon_input: "Programma nyşany",
-        app_icon_input_placeholder: "Programma nyşanlarynyň zip faýlyny saýlaň.",
-        generate_icon_pack_action: "Nyşan paketini guruň",
-        splash_design: "Ekranyň çyzgysy",
-        splash_logo_input: "Ekranyň nyşany",
-        splash_logo_input_placeholder: "“Splash Screen” üçin surat saýlaň.",
-        splash_title_input: "Ekranyň ady",
-        splash_title_input_placeholder: "“Splash Screen” üçin at giriziň",
-        splash_title_input_message:
-          "Bu at uly şrift ölçeginde görkeziler.",
-        splash_message_input: "Ekranyň habary",
-        splash_message_input_placeholder: "Habar ...",
-        splash_message_input_message:
-          "Bu habar aşakda kiçijik surat hökmünde görkeziler.",
-
-        dark_theme: "Garaňky tema",
-        light_theme: "ýeňil tema",
-        build: "Gurmak",
-        building_info:
-          "Bulut serwerinde programma gurmak 10 sekuntdan birnäçe minuta çenli dowam edýär. Sabyr ediň. Göçürip almak faýly baglanyşygy, programma taýýar bolansoň bu ýerde peýda bolar.",
-        update_mode_action: "Täzelen",
-        build_mode_action: "Programma gurmak",
-        notifications: {
-          icon_pack_not_valid_error: "Faýl dogry däl",
-          start_building_title: "Gurluşyk ...",
-          start_building_message:
-            "“Android” programmasyny gurmak üçin haýyş.",
-          build_success_title: "Gutlaýarys",
-          build_success:
-            "“Android” programmaňyz taýýar, indi göçürip alyp bilersiňiz.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Iň köp kategoriýany giriziň. Çäklendirme noly belläň.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Açylýan goldawy işjeňleşdiriň",
-    popup_message:
-      "Bu opsiýany işjeňleşdirmek bilen, dükanyň aşaky sag tarapynda goldaw açary görüner.",
   },
 
   /** @see BPagePopup **/

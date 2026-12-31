@@ -1474,88 +1474,6 @@ export default {
           "Këta çelësa përdoren për të krijuar Access Token nga serveri juaj. Vini re se çelësat janë konfidencialë dhe vetëm në server në një mënyrë që nuk është e dukshme për të tjerët.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplikacioni ueb",
-        sub_title: "Shikoni aplikacionin tuaj të internetit të dyqanit këtu",
-        message:
-          "Shënim: Mund ta modifikoni faqen tuaj të mirëseardhjes së faqes në internet në iPhone dhe iPad në aplikacionin iOS",
-        ios_app: "Aplikacioni iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Aplikacioni iOS",
-        sub_title: "Së shpejti do të jeni në gjendje të ndërtoni një aplikacion iOS për dyqanin tuaj.",
-        message:
-          "Madhësia maksimale e skedarit: 512 KB, mund të ngarkoni skedarë deri në 1 MB, me kusht që sistemi ynë i kompresimit të jetë në gjendje të zvogëlojë madhësinë në 512 KB. Imazhi i ngarkuar do të ndryshohet në mënyrë inteligjente.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplikacioni Android",
-        sub_title: "Ndërtoni aplikacionin tuaj Android",
-        message:
-          "Plotësoni këtë formular dhe shtypni tastin e ndërtimit. Nuk do të ketë nevojë për asgjë tjetër. Të gjithë hapat e procesit të ndërtimit dhe nënshkrimit të aplikacionit tuaj kryhen në serverët cloud. Aplikacioni përfundimtar do të ngarkohet në të gjitha AppStores.",
-        server_un_available:
-          "Eksperimentalisht, serveri i aplikacionit nuk është i lidhur në këtë moment.",
-        app_building_progress: "Aplikacioni juaj po ndërtohet.",
-        app_build_success: "Aplikacioni juaj është gati.",
-        download_app_action: "Merr aplikacionin",
-        firmware_version: "Versioni i firmuerit",
-        main_info: "Paketa e Aplikimit",
-        package_name_input_message: "Sigurohuni që emri i paketës të jetë unik.",
-        package_name_input_alert:
-          "Nëse e ndryshoni këtë emër, nuk do të jeni më në gjendje të përditësoni aplikacionet tuaja të mëparshme në AppStore dhe të instaloni një të ri. Vini re se përdoruesit e aplikacioneve të versioneve më të vjetra gjithashtu nuk do të jenë në gjendje të identifikohen në llogaritë e tyre.",
-        version_input: "artikull",
-        version_input_message:
-          "Ky numër duhet të jetë gjithmonë më i madh se vlera e tij e mëparshme.",
-        version_name_input: "emri i versionit",
-        version_name_input_message:
-          "Fut një emër unik për këtë version të aplikacionit.",
-        use_selldone_key: "Selldone Shiten çelësat e paracaktuar",
-        use_last_key: "Çelësi i ruajtur",
-        use_new_key: "Çelës i ri",
-        appearance: "Pamja e jashtme",
-        app_name_input: "Emri i aplikacionit",
-        app_name_input_message: "Ky do të jetë emri kryesor i aplikacionit tuaj.",
-        app_title_input: "titulli i aplikacionit",
-        app_title_input_message: "Ky titull shfaqet në krye të aplikacionit.",
-        app_title_input_placeholder: "Fut një titull",
-        app_icon_input: "Ikona e aplikacionit",
-        app_icon_input_placeholder: "Zgjidhni skedarin zip të ikonave të aplikacionit.",
-        generate_icon_pack_action: "Ndërtimi i paketës së ikonave",
-        splash_design: "Dizajnimi i ekranit me spërkatje",
-        splash_logo_input: "Logoja e ekranit me spërkatje",
-        splash_logo_input_placeholder: "Zgjidhni një imazh për Splash Screen.",
-        splash_title_input: "Titulli i ekranit me spërkatje",
-        splash_title_input_placeholder: "Futni një titull për Splash Screen",
-        splash_title_input_message:
-          "Ky titull do të shfaqet në madhësi të madhe të shkronjave.",
-        splash_message_input: "Mesazh në ekran me spërkatje",
-        splash_message_input_placeholder: "Mesazh...",
-        splash_message_input_message:
-          "Ky mesazh do të shfaqet si një miniaturë më poshtë.",
-
-        dark_theme: "Tema e errët",
-        light_theme: "temë e lehtë",
-        build: "Ndërtoni",
-        building_info:
-          "Ndërtimi i një aplikacioni në një server cloud zgjat nga 10 sekonda deri në disa minuta. Ju lutemi të jeni të durueshëm. Lidhja e skedarit të shkarkimit do të shfaqet këtu sapo aplikacioni të jetë gati.",
-        update_mode_action: "Përditëso",
-        build_mode_action: "Ndërtoni aplikacionin",
-        notifications: {
-          icon_pack_not_valid_error: "Skedari nuk është i saktë.",
-          start_building_title: "Ndërtesa...",
-          start_building_message:
-            "Kërkesa për ndërtimin e aplikacionit Android u dorëzua.",
-          build_success_title: "urime",
-          build_success:
-            "Aplikacioni juaj Android është gati dhe mund ta shkarkoni tani.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Futni numrin maksimal të kategorive. Vendos zero pa kufi.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Aktivizo mbështetjen e dritareve kërcyese",
-    popup_message:
-      "Duke aktivizuar këtë opsion, çelësi i mbështetjes do të shihet në fund të djathtë të dyqanit tuaj.",
   },
 
   /** @see BPagePopup **/

@@ -61,22 +61,41 @@ export default {
     community: "Vlastní komunita",
     pos: "Online POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Váš obchod online, bez kódu",
+      automation: "Pracovní postupy bez kódování",
+      ai: "Řiďte obchod pomocí chatu",
+      app_builder: "Vlastní aplikace vytvořené s AI",
+      seo: "Google najde váš obchod",
+      marketing: "E-maily, nabídky a partneři",
+      report: "Vizuální přehledy prodejů",
+      domain: "Hosting na Google Cloud",
+      accounting: "Místní i mezinárodní platby",
+      logistics: "Zásoby, dopravci a doručení",
+      page_builder: "Navrhujte stránky vizuálně",
+      incentives: "Odměny, které vracejí zákazníky",
+      orders: "Od platby až ke dveřím",
+      staff: "Profily, role a oprávnění",
+      community: "Komunita kolem vaší značky",
+      pos: "Prodávejte osobně i online",
+    },
+
     group_build: {
       header: "Vytvářejte",
-      subheader: "Vybudujeme kolem vás systém, který vytvoří váš úspěšný příběh.",
+      subheader: "Váš obchod, navržený a online.",
     },
     group_manage: {
       header: "Spravujte",
-      subheader: "Správa vašeho podnikání bude příjemnější než kdy dřív.",
+      subheader: "Peníze, lidé a zásoby v pořádku.",
     },
     group_sell: {
       header: "Prodávejte",
-      subheader: "Neustále uzavírejte prodeje, vydělávejte peníze a užívejte si to.",
+      subheader: "Od první objednávky k věrnosti.",
     },
     group_grow: {
       header: "Rostěte",
-      subheader:
-        "Funkce a nástroje podnikové úrovně máte po ruce; obloha bude vaším limitem.",
+      subheader: "Oslovte víc lidí s menší námahou.",
     },
   },
 };

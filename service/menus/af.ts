@@ -61,22 +61,41 @@ export default {
     community: "Pasgemaakte gemeenskap",
     pos: "Aanlyn POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Jou winkel aanlyn, sonder kode",
+      automation: "Werkvloeie sonder kode",
+      ai: "Bestuur jou winkel deur te gesels",
+      app_builder: "Jou eie toepassings, gebou met KI",
+      seo: "Help Google om jou winkel te vind",
+      marketing: "E-pos, aanbiedinge en affiliasies",
+      report: "Visuele verslae oor jou verkope",
+      domain: "Gehuisves op Google Cloud",
+      accounting: "Plaaslike en wêreldwye betalings",
+      logistics: "Voorraad, koeriers en aflewering",
+      page_builder: "Ontwerp jou bladsye visueel",
+      incentives: "Belonings wat kopers terugbring",
+      orders: "Van betaling tot by die voordeur",
+      staff: "Profiele, rolle en toestemmings",
+      community: "’n Sosiale ruimte vir jou handelsmerk",
+      pos: "Verkoop in persoon en aanlyn",
+    },
+
     group_build: {
       header: "Bou",
-      subheader: "Ons bou 'n stelsel rondom jou om jou suksesverhaal te skep.",
+      subheader: "Jou winkel, ontwerp en gehuisves.",
     },
     group_manage: {
       header: "Bestuur",
-      subheader: "Die bestuur van jou besigheid sal aangenamer as ooit wees.",
+      subheader: "Geld, mense en voorraad in orde.",
     },
     group_sell: {
       header: "Verkoop",
-      subheader: "Hou aan verkoop, verdien geld en geniet dit.",
+      subheader: "Van eerste bestelling tot lojale klant.",
     },
     group_grow: {
       header: "Groei",
-      subheader:
-        "Ondernemingsgraadse kenmerke en gereedskap is binne jou bereik; die lug is jou limiet.",
+      subheader: "Bereik meer mense met minder werk.",
     },
   },
 };

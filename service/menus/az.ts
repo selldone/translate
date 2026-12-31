@@ -61,22 +61,41 @@ export default {
     community: "Fərdi icma",
     pos: "Onlayn POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Mağazanız kodsuz onlayn olur",
+      automation: "Kodsuz iş axınları",
+      ai: "Mağazanı çatla idarə edin",
+      app_builder: "Süni intellektlə öz tətbiqləriniz",
+      seo: "Google mağazanızı tapsın",
+      marketing: "E-poçt, təkliflər və tərəfdaşlar",
+      report: "Satışlarınızın vizual hesabatları",
+      domain: "Google Cloud üzərində yerləşir",
+      accounting: "Yerli və beynəlxalq ödənişlər",
+      logistics: "Anbar, daşıyıcılar və çatdırılma",
+      page_builder: "Səhifələri vizual dizayn edin",
+      incentives: "Alıcıları geri gətirən mükafatlar",
+      orders: "Ödənişdən qapıya qədər",
+      staff: "Profillər, rollar və icazələr",
+      community: "Brendiniz üçün sosial məkan",
+      pos: "Mağazada və onlayn satın",
+    },
+
     group_build: {
       header: "Qur",
-      subheader: "Uğur hekayənizi yaratmaq üçün ətrafınızda bir sistem qururuq.",
+      subheader: "Mağazanız: dizayn və hostinq.",
     },
     group_manage: {
       header: "İdarə et",
-      subheader: "Biznesinizi idarə etmək həmişəkindən daha xoş olacaq.",
+      subheader: "Pul, komanda və anbar nizamda.",
     },
     group_sell: {
       header: "Sat",
-      subheader: "Satışları daim bağlayın, pul qazanın və bundan zövq alın.",
+      subheader: "İlk sifarişdən sadiq müştəriyə.",
     },
     group_grow: {
       header: "Böyüt",
-      subheader:
-        "Müəssisə səviyyəli funksiyalar və alətlər əlinizin altındadır; göy üzünün özü sizin həddiniz olacaq.",
+      subheader: "Az işlə daha çox insana çatın.",
     },
   },
 };

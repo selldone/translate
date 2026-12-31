@@ -61,25 +61,41 @@ export default {
     community: "Prilagođena zajednica",
     pos: "Mrežni POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Vaša trgovina online, bez koda",
+      automation: "Radni procesi bez kodiranja",
+      ai: "Vodite trgovinu kroz razgovor",
+      app_builder: "Vaše aplikacije, izrađene uz AI",
+      seo: "Neka vas Google pronađe",
+      marketing: "E-pošta, ponude i partneri",
+      report: "Vizualna izvješća o prodaji",
+      domain: "Hosting na Google Cloudu",
+      accounting: "Lokalna i globalna plaćanja",
+      logistics: "Zalihe, prijevoznici i dostava",
+      page_builder: "Vizualno dizajnirajte stranice",
+      incentives: "Nagrade koje vraćaju kupce",
+      orders: "Od plaćanja do kućnog praga",
+      staff: "Profili, uloge i dozvole",
+      community: "Društveni prostor za vaš brend",
+      pos: "Prodaja uživo i online",
+    },
+
     group_build: {
       header: "Izgradnja",
-      subheader:
-        "Gradimo sustav oko vas kako bismo stvorili vašu priču o uspjehu.",
+      subheader: "Vaša trgovina, dizajnirana i online.",
     },
     group_manage: {
       header: "Upravljanje",
-      subheader:
-        "Upravljanje vašim poslovanjem bit će ugodnije nego ikad.",
+      subheader: "Novac, ljudi i zalihe u redu.",
     },
     group_sell: {
       header: "Prodaja",
-      subheader:
-        "Uvijek zaključujte prodaje, zarađujte i uživajte.",
+      subheader: "Od prve narudžbe do vjernog kupca.",
     },
     group_grow: {
       header: "Rast",
-      subheader:
-        "Značajke i alati poslovne razine na dohvat su vam ruke — nebo je granica.",
+      subheader: "Dosegnite više ljudi uz manje posla.",
     },
   },
 };

@@ -61,22 +61,41 @@ export default {
     community: "Umphakathi owenziwe ngokwezifiso",
     pos: "POS eku-inthanethi",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Isitolo se-inthanethi, ayikho ikhodi",
+      automation: "Umsebenzi ngaphandle kwekhodi",
+      ai: "Phatha isitolo ngengxoxo",
+      app_builder: "Izinhlelo zakho, ezakhiwe nge-AI",
+      seo: "Siza i-Google ithole isitolo sakho",
+      marketing: "I-imeyili, amaphromoshini nozakwethu",
+      report: "Imibiko ebonakalayo yokuthengisa",
+      domain: "Kusingathwe ku-Google Cloud",
+      accounting: "Izinkokhelo zasekhaya nezomhlaba",
+      logistics: "Isitoko, abathuthi nokulethwa",
+      page_builder: "Klama amakhasi akho uwabona",
+      incentives: "Imiklomelo ebuyisa abathengi",
+      orders: "Kusukela ekukhokheni kuya emnyango",
+      staff: "Amaphrofayela, izindima nezimvume",
+      community: "Indawo yomphakathi yomkhiqizo wakho",
+      pos: "Thengisa esitolo naku-inthanethi",
+    },
+
     group_build: {
       header: "Yakha",
-      subheader: "Sakha uhlelo olukuzungezile ukuze sakhe indaba yakho yempumelelo.",
+      subheader: "Isitolo sakho, siklanyiwe futhi sisingathiwe.",
     },
     group_manage: {
       header: "Phatha",
-      subheader: "Ukuphatha ibhizinisi lakho kuzoba mnandi kakhulu kunakuqala.",
+      subheader: "Imali, ithimba nesitoko ngokuhleleka.",
     },
     group_sell: {
       header: "Thengisa",
-      subheader: "Qhubeka uvala ukuthengisa, wenze imali futhi ukujabulele.",
+      subheader: "Kusukela ku-oda lokuqala kuya kukhasimende elithembekile.",
     },
     group_grow: {
       header: "Khula",
-      subheader:
-        "Izici namathuluzi asezingeni lebhizinisi asesandleni sakho; isibhakabhaka sizoba umkhawulo wakho.",
+      subheader: "Finyelela abantu abaningi ngomsebenzi omncane.",
     },
   },
 };

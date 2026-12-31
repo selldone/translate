@@ -61,22 +61,41 @@ export default {
     community: "Personaliséiert Gemeinschaft",
     pos: "Online POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Äre Buttek online, ouni Code",
+      automation: "Workflows ouni Code",
+      ai: "Äre Buttek per Chat geréieren",
+      app_builder: "Är eege Appen, mat KI gebaut",
+      seo: "Hëlleft Google, Äre Buttek ze fannen",
+      marketing: "E-Mail, Offeren an Affiliéen",
+      report: "Visuell Rapporten iwwer Är Verkeef",
+      domain: "Gehost op Google Cloud",
+      accounting: "Lokal a weltwäit Bezuelungen",
+      logistics: "Stock, Transporteuren a Liwwerung",
+      page_builder: "Gestalt Är Säite visuell",
+      incentives: "Belounungen, déi Cliente zréckbréngen",
+      orders: "Vun der Keess bis bei d’Dier",
+      staff: "Profiler, Rollen a Rechter",
+      community: "E soziale Raum fir Är Mark",
+      pos: "Am Geschäft an online verkafen",
+    },
+
     group_build: {
       header: "Bauen",
-      subheader: "Mir bauen e System ronderëm Iech, fir Är Erfollegsgeschicht ze schafen.",
+      subheader: "Äre Buttek, designt a gehost.",
     },
     group_manage: {
       header: "Verwalten",
-      subheader: "D’Gestioun vun Ärem Geschäft wäert méi agreabel sinn wéi jee.",
+      subheader: "Geld, Leit a Stock an der Rei.",
     },
     group_sell: {
       header: "Verkafen",
-      subheader: "Schléisst ëmmer Ofschlëss of, verdéngt Suen a genéisst et.",
+      subheader: "Vun der éischter Bestellung zum treie Client.",
     },
     group_grow: {
       header: "Wuessen",
-      subheader:
-        "Funktiounen an Tools op Entrepriseniveau stinn Iech zur Verfügung; den Himmel ass Är Limit.",
+      subheader: "Méi Leit erreeche mat manner Aarbecht.",
     },
   },
 };

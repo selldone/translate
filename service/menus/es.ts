@@ -61,25 +61,41 @@ export default {
     community: "Comunidad personalizada",
     pos: "POS en línea",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Tu tienda en línea, sin código",
+      automation: "Flujos de trabajo sin código",
+      ai: "Gestiona tu tienda chateando",
+      app_builder: "Tus propias apps, con IA",
+      seo: "Que Google encuentre tu tienda",
+      marketing: "Correo, ofertas y afiliados",
+      report: "Informes visuales de tus ventas",
+      domain: "Alojado en Google Cloud",
+      accounting: "Pagos locales e internacionales",
+      logistics: "Stock, transportistas y entrega",
+      page_builder: "Diseña tus páginas visualmente",
+      incentives: "Recompensas que hacen volver",
+      orders: "Del pago a la puerta de casa",
+      staff: "Perfiles, roles y permisos",
+      community: "Un espacio social para tu marca",
+      pos: "Vende en persona y en línea",
+    },
+
     group_build: {
       header: "Construir",
-      subheader:
-        "Construimos un sistema a tu alrededor para crear tu historia de éxito.",
+      subheader: "Tu tienda, diseñada y alojada.",
     },
     group_manage: {
       header: "Gestionar",
-      subheader:
-        "Gestionar tu negocio será más agradable que nunca.",
+      subheader: "Dinero, equipo y stock en orden.",
     },
     group_sell: {
       header: "Vender",
-      subheader:
-        "Cierra ventas constantemente, gana dinero y disfrútalo.",
+      subheader: "Del primer pedido al cliente fiel.",
     },
     group_grow: {
       header: "Crecer",
-      subheader:
-        "Funciones y herramientas de nivel empresarial al alcance de tu mano; el cielo será tu límite.",
+      subheader: "Llega a más gente con menos trabajo.",
     },
   },
 };

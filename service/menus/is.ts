@@ -61,22 +61,41 @@ export default {
     community: "Sérsniðið samfélag",
     pos: "POS á netinu",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Verslunin þín á netinu, án kóða",
+      automation: "Verkflæði án kóða",
+      ai: "Stjórnaðu versluninni með spjalli",
+      app_builder: "Þín eigin öpp, smíðuð með gervigreind",
+      seo: "Hjálpaðu Google að finna verslunina",
+      marketing: "Tölvupóstur, tilboð og samstarfsaðilar",
+      report: "Myndrænar skýrslur um söluna",
+      domain: "Hýst á Google Cloud",
+      accounting: "Innlendar og erlendar greiðslur",
+      logistics: "Birgðir, flutningsaðilar og afhending",
+      page_builder: "Hannaðu síðurnar sjónrænt",
+      incentives: "Umbun sem fær kaupendur aftur",
+      orders: "Frá greiðslu heim að dyrum",
+      staff: "Prófílar, hlutverk og heimildir",
+      community: "Samfélagsrými fyrir vörumerkið þitt",
+      pos: "Seldu á staðnum og á netinu",
+    },
+
     group_build: {
       header: "Byggja",
-      subheader: "Við byggjum kerfi í kringum þig til að skapa þína árangurssögu.",
+      subheader: "Verslunin þín, hönnuð og hýst.",
     },
     group_manage: {
       header: "Stjórna",
-      subheader: "Það verður ánægjulegra en nokkru sinni fyrr að stjórna fyrirtækinu þínu.",
+      subheader: "Peningar, fólk og birgðir í röð og reglu.",
     },
     group_sell: {
       header: "Selja",
-      subheader: "Lokaðu alltaf sölum, aflaðu tekna og njóttu þess.",
+      subheader: "Frá fyrstu pöntun til tryggs viðskiptavinar.",
     },
     group_grow: {
       header: "Vaxa",
-      subheader:
-        "Fyrirtækjamiðaðir eiginleikar og verkfæri eru þér innan handar; himinninn er takmarkið.",
+      subheader: "Náðu til fleiri með minni vinnu.",
     },
   },
 };

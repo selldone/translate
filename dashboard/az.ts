@@ -1475,88 +1475,6 @@ export default {
           "Bu açarlar serveriniz tərəfindən Access Token yaratmaq üçün istifadə olunur. Qeyd edək ki, açarlar məxfidir və yalnız serverdə başqalarına görünməyən şəkildə.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Veb Tətbiqi",
-        sub_title: "Mağaza veb proqramına burada baxın",
-        message:
-          "Qeyd: Siz iOS proqramında iPhone və iPad-də vebsaytınızın salamlama səhifəsini redaktə edə bilərsiniz",
-        ios_app: "iOS proqramı",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS proqramı",
-        sub_title: "Tezliklə mağazanız üçün iOS proqramı yarada biləcəksiniz.",
-        message:
-          "Maksimum fayl ölçüsü: 512 KB, sıxılma sistemimizin ölçüsünü 512 KB-a qədər azaltmaq iqtidarında olması şərti ilə 1MB-a qədər faylları yükləyə bilərsiniz. Yüklənmiş şəklin ölçüsü ağıllı şəkildə dəyişdiriləcək.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android Tətbiqi",
-        sub_title: "Öz Android proqramınızı yaradın",
-        message:
-          "Bu formanı doldurun və qurmaq düyməsini basın. Başqa heç nəyə ehtiyac qalmayacaq. Proqramınızın Quraşdırma və İmzalama prosesinin bütün addımları bulud serverlərində yerinə yetirilir. Son proqram bütün AppStores-a yüklənəcək.",
-        server_un_available:
-          "Eksperimental olaraq, proqram serveri hazırda bağlı deyil.",
-        app_building_progress: "Tətbiqiniz hazırlanır.",
-        app_build_success: "Tətbiqiniz hazırdır.",
-        download_app_action: "Proqramı əldə edin",
-        firmware_version: "Mikroproqram versiyası",
-        main_info: "Tətbiq Paketi",
-        package_name_input_message: "Paket adının unikal olduğundan əmin olun.",
-        package_name_input_alert:
-          "Bu adı dəyişdirsəniz, siz artıq AppStore-da əvvəlki proqramlarınızı yeniləyə və yenisini quraşdıra bilməyəcəksiniz. Qeyd edək ki, tətbiqin köhnə versiyaları istifadəçiləri də öz hesablarına daxil ola bilməyəcəklər.",
-        version_input: "Versiya",
-        version_input_message:
-          "Bu rəqəm həmişə əvvəlki dəyərindən böyük olmalıdır.",
-        version_name_input: "versiya adı",
-        version_name_input_message:
-          "Proqramın bu versiyası üçün unikal ad daxil edin.",
-        use_selldone_key: "Selldone standart açarları",
-        use_last_key: "Yadda saxlanan açar",
-        use_new_key: "Yeni açar",
-        appearance: "Görünüş",
-        app_name_input: "Proqram adı",
-        app_name_input_message: "Bu, tətbiqinizin əsas adı olacaq.",
-        app_title_input: "proqram başlığı",
-        app_title_input_message: "Bu başlıq proqramın yuxarı hissəsində görünür.",
-        app_title_input_placeholder: "Başlıq daxil edin",
-        app_icon_input: "Tətbiq İkonası",
-        app_icon_input_placeholder: "Proqram nişanlarının zip faylını seçin.",
-        generate_icon_pack_action: "Icon Pack yaradın",
-        splash_design: "Splash Ekran Dizaynı",
-        splash_logo_input: "Splash Screen Loqo",
-        splash_logo_input_placeholder: "Splash Screen üçün şəkil seçin.",
-        splash_title_input: "Ekran Başlığı",
-        splash_title_input_placeholder: "Splash Screen üçün başlıq daxil edin",
-        splash_title_input_message:
-          "Bu başlıq böyük şrift ölçüsündə göstəriləcək.",
-        splash_message_input: "Ekran Mesajı",
-        splash_message_input_placeholder: "Mesaj ...",
-        splash_message_input_message:
-          "Bu mesaj aşağıda kiçik şəkil kimi göstəriləcək.",
-
-        dark_theme: "Qaranlıq mövzu",
-        light_theme: "yüngül mövzu",
-        build: "qurmaq",
-        building_info:
-          "Bulud serverində proqram qurmaq 10 saniyədən bir neçə dəqiqəyə qədər çəkir. Səbr edin. Proqram hazır olduqdan sonra yükləmə faylı linki burada görünəcək.",
-        update_mode_action: "Yeniləyin",
-        build_mode_action: "Proqram qurun",
-        notifications: {
-          icon_pack_not_valid_error: "Fayl düzgün deyil.",
-          start_building_title: "Bina ...",
-          start_building_message:
-            "Android tətbiqi yaratmaq üçün sorğu göndərildi.",
-          build_success_title: "Təbrik edirik",
-          build_success:
-            "Android tətbiqiniz hazırdır və onu indi endirə bilərsiniz.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Kateqoriyaların maksimum sayını daxil edin. Limitsiz sıfır təyin edin.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Popup dəstəyini aktivləşdirin",
-    popup_message:
-      "Bu seçimi aktivləşdirməklə dəstək açarı mağazanızın aşağı sağ hissəsində görünəcək.",
   },
 
   /** @see BPagePopup **/

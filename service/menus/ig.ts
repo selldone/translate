@@ -61,22 +61,41 @@ export default {
     community: "Obodo ahaziri",
     pos: "POS n'ịntanetị",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Ụlọ ahịa gị n’ịntanetị, enweghị koodu",
+      automation: "Usoro ọrụ na-enweghị koodu",
+      ai: "Jiri nkata jikwaa ụlọ ahịa gị",
+      app_builder: "Ngwa nke gị, ejiri AI wuo",
+      seo: "Nyere Google aka ịhụ ụlọ ahịa gị",
+      marketing: "Ozi-e, onyinye na ndị mmekọ",
+      report: "Akụkọ ahịa gị n’onyonyo",
+      domain: "Ọ dị na Google Cloud",
+      accounting: "Ịkwụ ụgwọ n’obodo na mba ụwa",
+      logistics: "Ngwongwo, ndị ebu na nnyefe",
+      page_builder: "Hazie ibe gị ka ị na-ahụ ya",
+      incentives: "Ụgwọ ọrụ na-akpọghachi ndị ahịa",
+      orders: "Site n’ịkwụ ụgwọ ruo n’ọnụ ụzọ",
+      staff: "Profaịlụ, ọrụ na ikike",
+      community: "Ebe mmekọrịta maka akara gị",
+      pos: "Ree n’ụlọ ahịa na n’ịntanetị",
+    },
+
     group_build: {
       header: "Wuo",
-      subheader: "Anyị na-ewu usoro gburugburu gị iji mepụta akụkọ ịga nke ọma gị.",
+      subheader: "Ụlọ ahịa gị, ahaziri ma kwado ya.",
     },
     group_manage: {
       header: "Jikwaa",
-      subheader: "Ijikwa azụmahịa gị ga-atọ ụtọ karịa mgbe ọ bụla.",
+      subheader: "Ego, ndị ọrụ na ngwongwo n’usoro.",
     },
     group_sell: {
       header: "Ree",
-      subheader: "Mechie ire ahịa mgbe niile, nweta ego, ma nwee anụrị.",
+      subheader: "Site n’ọda mbụ ruo onye ahịa kwesịrị ntụkwasị obi.",
     },
     group_grow: {
       header: "Too",
-      subheader:
-        "Njirimara na ngwa ọkwa ụlọ ọrụ dị gị n’aka; mbara igwe ga-abụ oke gị.",
+      subheader: "Ruo ọtụtụ mmadụ na obere ọrụ.",
     },
   },
 };

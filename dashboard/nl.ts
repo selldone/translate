@@ -1473,88 +1473,6 @@ export default {
           "Deze sleutels worden gebruikt om toegangstoken te maken door uw server. Houd er rekening mee dat de sleutels vertrouwelijk zijn en alleen op de server staan op een manier die niet zichtbaar is voor anderen.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "web applicatie",
-        sub_title: "Bekijk hier uw winkelwebapp",
-        message:
-          "Opmerking: u kunt de welkomstpagina van uw website op uw iPhone en iPad bewerken in de iOS-app",
-        ios_app: "iOS-app",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS-app",
-        sub_title: "Binnenkort kun je een iOS-app voor je winkel bouwen.",
-        message:
-          "Maximale bestandsgrootte: 512 KB, u kunt bestanden tot 1 MB uploaden, op voorwaarde dat ons compressiesysteem de grootte kan verkleinen tot 512 KB. De geüploade afbeelding wordt op intelligente wijze verkleind.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android-applicatie",
-        sub_title: "Bouw je eigen Android-app",
-        message:
-          "Vul dit formulier in en druk op de bouwtoets. Er zal niets anders nodig zijn. Alle stappen van het bouw- en ondertekeningsproces van uw app worden uitgevoerd op de cloudservers. De uiteindelijke app wordt geüpload naar alle AppStores.",
-        server_un_available:
-          "Experimenteel is de applicatieserver op dit moment niet verbonden.",
-        app_building_progress: "Je app wordt gebouwd.",
-        app_build_success: "Je app is klaar.",
-        download_app_action: "Download de app",
-        firmware_version: "Firmware versie",
-        main_info: "Toepassingspakket:",
-        package_name_input_message: "Zorg ervoor dat de pakketnaam uniek is.",
-        package_name_input_alert:
-          "Als u deze naam wijzigt, kunt u uw vorige apps in de AppStore niet meer bijwerken en een nieuwe installeren. Houd er rekening mee dat app-gebruikers van oudere versies zich ook niet kunnen aanmelden bij hun accounts.",
-        version_input: "Versie",
-        version_input_message:
-          "Dit getal moet altijd groter zijn dan de vorige waarde.",
-        version_name_input: "versie naam",
-        version_name_input_message:
-          "Voer een unieke naam in voor deze versie van de app.",
-        use_selldone_key: "Selldone standaardsleutels",
-        use_last_key: "Opgeslagen sleutel",
-        use_new_key: "Nieuwe sleutel",
-        appearance: "Verschijning",
-        app_name_input: "Applicatie naam",
-        app_name_input_message: "Dit wordt de hoofdnaam van uw app.",
-        app_title_input: "app-titel",
-        app_title_input_message: "Deze titel verschijnt bovenaan de app.",
-        app_title_input_placeholder: "Voer een titel in",
-        app_icon_input: "App-pictogram",
-        app_icon_input_placeholder: "Selecteer het zipbestand van app-pictogrammen.",
-        generate_icon_pack_action: "Pictogrampakket samenstellen",
-        splash_design: "Ontwerp van opstartscherm",
-        splash_logo_input: "Logo van het welkomstscherm",
-        splash_logo_input_placeholder: "Selecteer een afbeelding voor het welkomstscherm.",
-        splash_title_input: "Titel startscherm",
-        splash_title_input_placeholder: "Voer een titel in voor Splash Screen",
-        splash_title_input_message:
-          "Deze titel wordt weergegeven in grote lettergrootte.",
-        splash_message_input: "Bericht op welkomstscherm",
-        splash_message_input_placeholder: "Bericht ...",
-        splash_message_input_message:
-          "Dit bericht wordt hieronder als miniatuur weergegeven.",
-
-        dark_theme: "Donker thema",
-        light_theme: "licht thema",
-        build: "Bouwen",
-        building_info:
-          "Het bouwen van een applicatie op een cloudserver duurt 10 seconden tot enkele minuten. Wees alstublieft geduldig. De downloadbestandslink zal hier verschijnen zodra de applicatie gereed is.",
-        update_mode_action: "Bijwerken",
-        build_mode_action: "App bouwen",
-        notifications: {
-          icon_pack_not_valid_error: "Bestand is niet correct.",
-          start_building_title: "Het opbouwen van ...",
-          start_building_message:
-            "Verzoek voor het bouwen van Android-applicatie ingediend.",
-          build_success_title: "Gefeliciteerd",
-          build_success:
-            "Uw Android-app is klaar en u kunt deze nu downloaden.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8706,13 +8624,6 @@ export default {
       categories_limit_msg:
         "Vul het maximum aantal categorieën in. Stel nul in voor geen limiet.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Pop-upondersteuning inschakelen",
-    popup_message:
-      "Door deze optie te activeren, wordt de ondersteuningssleutel rechtsonder in uw winkel weergegeven.",
   },
 
   /** @see BPagePopup **/

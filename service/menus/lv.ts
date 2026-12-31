@@ -61,22 +61,41 @@ export default {
     community: "Pielāgota kopiena",
     pos: "Tiešsaistes POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Jūsu veikals tiešsaistē bez koda",
+      automation: "Darbplūsmas bez koda",
+      ai: "Vadiet veikalu ar tērzēšanu",
+      app_builder: "Jūsu lietotnes, veidotas ar MI",
+      seo: "Palīdziet Google atrast veikalu",
+      marketing: "E-pasts, piedāvājumi un partneri",
+      report: "Vizuāli pārskati par pārdošanu",
+      domain: "Mitināts pakalpojumā Google Cloud",
+      accounting: "Vietējie un starptautiskie maksājumi",
+      logistics: "Krājumi, pārvadātāji un piegāde",
+      page_builder: "Veidojiet lapas vizuāli",
+      incentives: "Balvas, kas atgriež pircējus",
+      orders: "No apmaksas līdz durvīm",
+      staff: "Profili, lomas un atļaujas",
+      community: "Sociālā telpa jūsu zīmolam",
+      pos: "Pārdodiet klātienē un tiešsaistē",
+    },
+
     group_build: {
       header: "Veidojiet",
-      subheader: "Mēs veidojam sistēmu ap jums, lai radītu jūsu veiksmes stāstu.",
+      subheader: "Jūsu veikals, izveidots un mitināts.",
     },
     group_manage: {
       header: "Pārvaldiet",
-      subheader: "Uzņēmuma pārvaldība būs patīkamāka nekā jebkad agrāk.",
+      subheader: "Nauda, cilvēki un krājumi kārtībā.",
     },
     group_sell: {
       header: "Pārdodiet",
-      subheader: "Vienmēr noslēdziet pārdošanu, pelniet naudu un izbaudiet to.",
+      subheader: "No pirmā pasūtījuma līdz lojālam klientam.",
     },
     group_grow: {
       header: "Augiet",
-      subheader:
-        "Uzņēmuma līmeņa funkcijas un rīki ir jūsu rokās; debesis būs jūsu robeža.",
+      subheader: "Sasniedziet vairāk cilvēku ar mazāk darba.",
     },
   },
 };

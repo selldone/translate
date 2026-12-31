@@ -1474,88 +1474,6 @@ export default {
           "Linotlolo tsena li sebelisoa ho theha Letšoao la ho fihlella ka seva sa hau. Hlokomela hore linotlolo ke lekunutu 'me li ho seva feela ka tsela e sa bonahaleng ho ba bang.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "ntho app",
-        sub_title: "Sheba sesebelisoa sa hau sa marang-rang sa lebenkele mona",
-        message:
-          "Ela hloko: O ka fetola sebaka sa hau sa kamohelo ea sebaka sa marang-rang ho iPhone le iPad ho sesebelisoa sa iOS",
-        ios_app: "Sesebelisoa sa iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "Sesebelisoa sa iOS",
-        sub_title: "Haufinyane u tla khona ho haha app ea iOS bakeng sa lebenkele la hau.",
-        message:
-          "Boholo ba saese ea faele: 512 KB, o ka kenya lifaele ho fihla ho 1MB ka boholo, ha feela sistimi ea rona ea compression e khona ho fokotsa boholo ho fihla ho 512KB. Setšoantšo se kentsoeng se tla fetoloa boholo ka bohlale.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Sesebelisoa sa Android",
-        sub_title: "Iketsetse sesebelisoa sa hau sa Android",
-        message:
-          "Tlatsa foromo ena ebe o tobetsa konopo ea ho aha. Ho ke ke ha hlokahala letho le leng. Mehato eohle ea ho Aha le ho Saena ea sesebelisoa sa hau e etsoa ho li-server tsa cloud. Sesebelisoa sa ho qetela se tla romelloa ho li-AppStores tsohle.",
-        server_un_available:
-          "Ka liteko, seva ea ts'ebeliso ha e so hoketsoe hajoale.",
-        app_building_progress: "Sesebelisoa sa hau se ntse se etsoa.",
-        app_build_success: "Sesebelisoa sa hau se lokile.",
-        download_app_action: "Fumana app",
-        firmware_version: "ntho Phetolelo",
-        main_info: "Sephutheloana sa Kopo",
-        package_name_input_message: "Etsa bonnete ba hore lebitso la sephutheloana le ikhethile.",
-        package_name_input_alert:
-          "Haeba u fetola lebitso lena, u ke ke ua hlola u khona ho ntlafatsa lisebelisoa tsa hau tsa nakong e fetileng ho AppStore le ho kenya e ncha. Hlokomela hore basebelisi ba li-app tsa mefuta ea khale le bona ba ke ke ba khona ho kena li-account tsa bona.",
-        version_input: "Phetolelo",
-        version_input_message:
-          "Nomoro ena e tlameha ho lula e le kholo ho feta boleng ba eona ba pele.",
-        version_name_input: "lebitso la phetolelo",
-        version_name_input_message:
-          "Kenya lebitso le ikhethileng bakeng sa mofuta ona oa sesebelisoa.",
-        use_selldone_key: "Selldone linotlolo tsa kamehla",
-        use_last_key: "Senotlolo se bolokiloeng",
-        use_new_key: "Senotlolo se secha",
-        appearance: "Ponahalo",
-        app_name_input: "Lebitso la app",
-        app_name_input_message: "Lena e tla ba lebitso la mantlha la sesebelisoa sa hau.",
-        app_title_input: "sehlooho sa app",
-        app_title_input_message: "Sehlooho sena se hlaha hodimo ho app.",
-        app_title_input_placeholder: "Kenya sehlooho",
-        app_icon_input: "Letšoao la App",
-        app_icon_input_placeholder: "Khetha faele ea zip ea litšoantšo tsa app.",
-        generate_icon_pack_action: "Haha Icon Pack",
-        splash_design: "Moralo oa skrini oa Splash",
-        splash_logo_input: "Letšoao la skrineng sa Splash",
-        splash_logo_input_placeholder: "Khetha setšoantšo bakeng sa Splash Screen.",
-        splash_title_input: "Sehlooho sa Splash Screen",
-        splash_title_input_placeholder: "Kenya sehlooho bakeng sa Splash Screen",
-        splash_title_input_message:
-          "Sehlooho sena se tla hlahisoa ka boholo ba fonte e kholo.",
-        splash_message_input: "Molaetsa oa Splash Screen",
-        splash_message_input_placeholder: "Molaetsa...",
-        splash_message_input_message:
-          "Molaetsa ona o tla hlahisoa joalo ka sets'oants'o se ka tlase.",
-
-        dark_theme: "Tema e lefifi",
-        light_theme: "tema e bobebe",
-        build: "Haha",
-        building_info:
-          "Ho aha sesebelisoa ho seva sa leru ho nka metsotsoana e 10 ho isa metsotsong e mengata. Ke kopa o se fele pelo. Sehokelo sa faele sa ho jarolla se tla hlaha mona hang ha sesebelisoa se se se lokile.",
-        update_mode_action: "Nchafatso",
-        build_mode_action: "Haha app",
-        notifications: {
-          icon_pack_not_valid_error: "Faele e fosahetse.",
-          start_building_title: "Kaho...",
-          start_building_message:
-            "Kopo ea ho aha kopo ea Android e kentsoe.",
-          build_success_title: "Mahlohonolo",
-          build_success:
-            "Sesebelisoa sa hau sa Android se se se lokile, 'me u ka se khoasolla hona joale.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Kenya palo e kholo ea lihlopha. Beha zero ho se na moeli.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Lumella tšehetso ea popup",
-    popup_message:
-      "Ka ho kenya tšebetsong khetho ena, senotlolo sa tšehetso se tla bonoa ka tlase letsohong le letona la lebenkele la hau.",
   },
 
   /** @see BPagePopup **/

@@ -61,25 +61,41 @@ export default {
     community: "Oanpaste mienskip",
     pos: "POS op it web",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Dyn winkel online, sûnder koade",
+      automation: "Workflows sûnder koade",
+      ai: "Behear dyn winkel fia petear",
+      app_builder: "Dyn eigen apps, makke mei AI",
+      seo: "Help Google om dyn winkel te finen",
+      marketing: "E-mail, oanbiedingen en affiliates",
+      report: "Fisuele rapporten oer dyn ferkeap",
+      domain: "Hoste op Google Cloud",
+      accounting: "Lokale en wrâldwide betellingen",
+      logistics: "Foarrie, ferfierders en besoarging",
+      page_builder: "Untwerp dyn siden fisueel",
+      incentives: "Beleanningen dy’t keapers werombringe",
+      orders: "Fan betelling oant foardoar",
+      staff: "Profilen, rollen en rjochten",
+      community: "In sosjale romte foar dyn merk",
+      pos: "Ferkeapje yn de winkel en online",
+    },
+
     group_build: {
       header: "Bouwe",
-      subheader:
-        "Wy bouwe in systeem om dy hinne om dyn suksesferhaal te meitsjen.",
+      subheader: "Dyn winkel, ûntwurpen en online.",
     },
     group_manage: {
       header: "Beheare",
-      subheader:
-        "It behearen fan dyn bedriuw wurdt nofliker as ea.",
+      subheader: "Jild, minsken en foarrie op oarder.",
     },
     group_sell: {
       header: "Ferkeapje",
-      subheader:
-        "Slút hieltyd deals, fertsjinje jild en genietsje derfan.",
+      subheader: "Fan earste oarder nei trouwe klant.",
     },
     group_grow: {
       header: "Groeie",
-      subheader:
-        "Funksjes en ark op ûndernimmingsnivo binne binnen hânberik; de loft is dyn limyt.",
+      subheader: "Berik mear minsken mei minder wurk.",
     },
   },
 };

@@ -61,22 +61,41 @@ export default {
     community: "Egyedi közösség",
     pos: "Online POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Webáruháza kódolás nélkül",
+      automation: "Munkafolyamatok kód nélkül",
+      ai: "Irányítsa üzletét csevegéssel",
+      app_builder: "Saját alkalmazások AI-val",
+      seo: "Segít, hogy a Google megtalálja",
+      marketing: "E-mail, ajánlatok és partnerek",
+      report: "Látványos eladási jelentések",
+      domain: "Google Cloud tárhelyen",
+      accounting: "Helyi és nemzetközi fizetések",
+      logistics: "Készlet, futárok és kiszállítás",
+      page_builder: "Tervezze oldalait vizuálisan",
+      incentives: "Jutalmak a hűséges vevőknek",
+      orders: "A fizetéstől a bejárati ajtóig",
+      staff: "Profilok, szerepek, jogok",
+      community: "Közösségi tér a márkájának",
+      pos: "Értékesítés helyben és online",
+    },
+
     group_build: {
       header: "Építés",
-      subheader: "Rendszert építünk Ön köré, hogy megteremtsük a sikertörténetét.",
+      subheader: "Az Ön üzlete, megtervezve és online.",
     },
     group_manage: {
       header: "Kezelés",
-      subheader: "Vállalkozása irányítása élvezetesebb lesz, mint valaha.",
+      subheader: "Pénz, csapat és készlet rendben.",
     },
     group_sell: {
       header: "Értékesítés",
-      subheader: "Zárja le folyamatosan az üzleteket, keressen pénzt, és élvezze.",
+      subheader: "Az első rendeléstől a hűséges vevőig.",
     },
     group_grow: {
       header: "Növekedés",
-      subheader:
-        "Vállalati szintű funkciók és eszközök állnak rendelkezésére; az ég a határ.",
+      subheader: "Érjen el több embert kevesebb munkával.",
     },
   },
 };

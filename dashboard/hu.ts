@@ -1474,88 +1474,6 @@ export default {
           "Ezeket a kulcsokat használja a kiszolgáló hozzáférési token létrehozásához. Ne feledje, hogy a kulcsok bizalmasak, és csak a szerveren vannak, mások számára nem látható módon.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Webes alkalmazás",
-        sub_title: "Itt tekintheti meg webáruházát",
-        message:
-          "Megjegyzés: Az iOS alkalmazásban szerkesztheti webhelyének üdvözlőoldalát iPhone és iPad készülékén",
-        ios_app: "iOS alkalmazás",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS alkalmazás",
-        sub_title: "Hamarosan iOS-alkalmazást is készíthet boltja számára.",
-        message:
-          "Maximális fájlméret: 512 KB, legfeljebb 1 MB méretű fájlokat tölthet fel, feltéve, hogy tömörítő rendszerünk képes 512 KB-ra csökkenteni a méretet. A feltöltött kép intelligensen át lesz méretezve.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android alkalmazás",
-        sub_title: "Készítse el saját Android-alkalmazását",
-        message:
-          "Töltse ki ezt az űrlapot, és nyomja meg a build gombot. Nem lesz szükség másra. Az alkalmazás összeállítási és aláírási folyamatának minden lépése a felhőkiszolgálókon történik. A végső alkalmazást az összes AppStore-ba feltöltjük.",
-        server_un_available:
-          "Kísérletileg az alkalmazásszerver jelenleg nem csatlakozik.",
-        app_building_progress: "Az alkalmazás fejlesztés alatt áll.",
-        app_build_success: "Az alkalmazás készen áll.",
-        download_app_action: "Szerezd meg az alkalmazást",
-        firmware_version: "Firmware verzió",
-        main_info: "Alkalmazási csomag",
-        package_name_input_message: "Győződjön meg arról, hogy a csomag neve egyedi.",
-        package_name_input_alert:
-          "Ha megváltoztatja ezt a nevet, többé nem tudja frissíteni korábbi alkalmazásait az AppStore-ban, és újat telepíteni. Vegye figyelembe, hogy a régebbi verziójú alkalmazások felhasználói szintén nem tudnak bejelentkezni a fiókjukba.",
-        version_input: "Változat",
-        version_input_message:
-          "Ennek a számnak mindig nagyobbnak kell lennie az előző értékénél.",
-        version_name_input: "verzió neve",
-        version_name_input_message:
-          "Adjon meg egy egyedi nevet az alkalmazás ezen verziójához.",
-        use_selldone_key: "Selldone — Eladó alapértelmezett kulcsok",
-        use_last_key: "Mentett kulcs",
-        use_new_key: "Új kulcs",
-        appearance: "Kinézet",
-        app_name_input: "App név",
-        app_name_input_message: "Ez lesz az alkalmazás fő neve.",
-        app_title_input: "alkalmazás címe",
-        app_title_input_message: "Ez a cím az alkalmazás tetején jelenik meg.",
-        app_title_input_placeholder: "Adjon meg egy címet",
-        app_icon_input: "Alkalmazásikon",
-        app_icon_input_placeholder: "Válassza ki az alkalmazásikonok zip-fájlját.",
-        generate_icon_pack_action: "Építsd meg az ikoncsomagot",
-        splash_design: "Splash Screen Desgin",
-        splash_logo_input: "Splash Screen logó",
-        splash_logo_input_placeholder: "Válasszon ki egy képet a Splash Screen számára.",
-        splash_title_input: "Splash Screen Cím",
-        splash_title_input_placeholder: "Adja meg a Splash Screen címét",
-        splash_title_input_message:
-          "Ez a cím nagy betűmérettel jelenik meg.",
-        splash_message_input: "Splash Screen üzenet",
-        splash_message_input_placeholder: "Üzenet...",
-        splash_message_input_message:
-          "Ez az üzenet miniatűrként jelenik meg alább.",
-
-        dark_theme: "Sötét téma",
-        light_theme: "könnyű téma",
-        build: "Épít",
-        building_info:
-          "Egy alkalmazás felhőkiszolgálón történő felépítése 10 másodperctől néhány percig tart. Kérjük várjon. A letöltési fájl linkje megjelenik itt, ha az alkalmazás készen áll.",
-        update_mode_action: "Frissítés",
-        build_mode_action: "Alkalmazás létrehozása",
-        notifications: {
-          icon_pack_not_valid_error: "A fájl nem megfelelő.",
-          start_building_title: "Épület...",
-          start_building_message:
-            "Android-alkalmazás felépítésére vonatkozó kérelem benyújtva.",
-          build_success_title: "Gratulálunk",
-          build_success:
-            "Android-alkalmazása készen áll, és most letöltheti.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8707,13 +8625,6 @@ export default {
       categories_limit_msg:
         "Adja meg a kategóriák maximális számát. Állítson nullát a korlátozás nélkül.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Felugró ablakok támogatásának engedélyezése",
-    popup_message:
-      "Ha aktiválja ezt az opciót, a támogatási kulcs megjelenik az üzlete jobb alsó sarkában.",
   },
 
   /** @see BPagePopup **/

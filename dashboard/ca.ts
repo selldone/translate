@@ -1475,88 +1475,6 @@ export default {
           "Aquestes claus s'utilitzen per crear el testimoni d'accés pel vostre servidor. Tingueu en compte que les claus són confidencials i només al servidor d'una manera que no sigui visible per als altres.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Aplicació web",
-        sub_title: "Consulteu l'aplicació web de la vostra botiga aquí",
-        message:
-          "Nota: podeu editar la pàgina de benvinguda del vostre lloc web al vostre iPhone i iPad a l'aplicació iOS",
-        ios_app: "aplicació iOS",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "aplicació iOS",
-        sub_title: "Aviat podreu crear una aplicació per a iOS per a la vostra botiga.",
-        message:
-          "Mida màxima del fitxer: 512 KB, podeu carregar fitxers de fins a 1 MB de mida, sempre que el nostre sistema de compressió sigui capaç de reduir la mida a 512 KB. La mida de la imatge penjada es canviarà de manera intel·ligent.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Aplicació d'Android",
-        sub_title: "Creeu la vostra pròpia aplicació per a Android",
-        message:
-          "Ompliu aquest formulari i premeu la tecla de creació. No caldrà res més. Tots els passos del procés de creació i signatura de la vostra aplicació es realitzen als servidors del núvol. L'aplicació final es penjarà a totes les AppStores.",
-        server_un_available:
-          "Experimentalment, el servidor d'aplicacions no està connectat en aquest moment.",
-        app_building_progress: "La teva aplicació s'està creant.",
-        app_build_success: "La teva aplicació està preparada.",
-        download_app_action: "Obtenir l'aplicació",
-        firmware_version: "Versió de firmware",
-        main_info: "Paquet d'aplicacions",
-        package_name_input_message: "Assegureu-vos que el nom del paquet sigui únic.",
-        package_name_input_alert:
-          "Si canvieu aquest nom, ja no podreu actualitzar les vostres aplicacions anteriors a l'AppStore i instal·lar-ne una de nova. Tingueu en compte que els usuaris d'aplicacions de versions anteriors tampoc no podran iniciar sessió als seus comptes.",
-        version_input: "Versió",
-        version_input_message:
-          "Aquest nombre ha de ser sempre superior al seu valor anterior.",
-        version_name_input: "nom de la versió",
-        version_name_input_message:
-          "Introduïu un nom únic per a aquesta versió de l'aplicació.",
-        use_selldone_key: "Selldone predeterminat claus",
-        use_last_key: "Clau desada",
-        use_new_key: "Nova clau",
-        appearance: "Aparença",
-        app_name_input: "Nom de l'aplicació",
-        app_name_input_message: "Aquest serà el nom principal de la vostra aplicació.",
-        app_title_input: "títol de l'aplicació",
-        app_title_input_message: "Aquest títol apareix a la part superior de l'aplicació.",
-        app_title_input_placeholder: "Introduïu un títol",
-        app_icon_input: "Icona de l'aplicació",
-        app_icon_input_placeholder: "Seleccioneu el fitxer zip de les icones de l'aplicació.",
-        generate_icon_pack_action: "Crea un paquet d'icones",
-        splash_design: "Disseny de pantalla inicial",
-        splash_logo_input: "Logotip de la pantalla de presentació",
-        splash_logo_input_placeholder: "Seleccioneu una imatge per a la pantalla de presentació.",
-        splash_title_input: "Títol de la pantalla inicial",
-        splash_title_input_placeholder: "Introduïu un títol per a la pantalla de presentació",
-        splash_title_input_message:
-          "Aquest títol es mostrarà amb una mida de lletra gran.",
-        splash_message_input: "Missatge de la pantalla inicial",
-        splash_message_input_placeholder: "Missatge...",
-        splash_message_input_message:
-          "Aquest missatge es mostrarà com a miniatura a continuació.",
-
-        dark_theme: "Tema fosc",
-        light_theme: "tema lleuger",
-        build: "Construir",
-        building_info:
-          "La creació d'una aplicació en un servidor al núvol triga de 10 segons a uns quants minuts. Si us plau sigui pacient. L'enllaç del fitxer de descàrrega apareixerà aquí un cop l'aplicació estigui preparada.",
-        update_mode_action: "Actualització",
-        build_mode_action: "Crea una aplicació",
-        notifications: {
-          icon_pack_not_valid_error: "El fitxer no és correcte.",
-          start_building_title: "Edifici...",
-          start_building_message:
-            "S'ha enviat una sol·licitud per crear una aplicació per a Android.",
-          build_success_title: "Felicitats",
-          build_success:
-            "La teva aplicació per a Android està preparada i pots baixar-la ara.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8708,13 +8626,6 @@ export default {
       categories_limit_msg:
         "Introduïu el nombre màxim de categories. Posa zero sense límit.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Activa el suport de finestres emergents",
-    popup_message:
-      "En activar aquesta opció, la clau d'assistència es veurà a la part inferior dreta de la teva botiga.",
   },
 
   /** @see BPagePopup **/

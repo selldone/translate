@@ -61,22 +61,41 @@ export default {
     community: "Vondrom-piarahamonina namboarina",
     pos: "POS an-tserasera",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "Fivarotana an-tserasera tsy misy kaody",
+      automation: "Fizotran’asa tsy misy kaody",
+      ai: "Tantano amin’ny resaka ny fivarotana",
+      app_builder: "Ny appli anao, vita amin’ny AI",
+      seo: "Ampio i Google hahita anao",
+      marketing: "Mailaka, tolotra ary mpiara-miasa",
+      report: "Tatitra an-tsary momba ny varotra",
+      domain: "Ampiantranoin’ny Google Cloud",
+      accounting: "Fandoavam-bola eto sy any ivelany",
+      logistics: "Tahiry, mpitatitra ary fanaterana",
+      page_builder: "Amboary an-tsary ny pejinao",
+      incentives: "Valisoa mampiverina mpividy",
+      orders: "Avy amin’ny fandoavana ho any an-trano",
+      staff: "Mombamomba, andraikitra, alalana",
+      community: "Toerana sosialy ho an’ny marikao",
+      pos: "Mivarota eny an-toerana sy an-tserasera",
+    },
+
     group_build: {
       header: "Manangana",
-      subheader: "Manangana rafitra manodidina anao izahay mba hamoronana ny tantaram-pahombiazanao.",
+      subheader: "Ny fivarotanao, voaendrika sy voatahiry.",
     },
     group_manage: {
       header: "Mitantana",
-      subheader: "Hahafinaritra kokoa noho ny hatramin’izay ny fitantanana ny orinasanao.",
+      subheader: "Vola, ekipa ary tahiry milamina.",
     },
     group_sell: {
       header: "Mivarotra",
-      subheader: "Farano hatrany ny varotra, mahazoa vola ary ankafizo izany.",
+      subheader: "Avy amin’ny kaomandy voalohany ho mpanjifa mahatoky.",
     },
     group_grow: {
       header: "Mitombo",
-      subheader:
-        "Eo am-pelatananao ny endri-javatra sy fitaovana haavon’ny orinasa; ny lanitra no ho fetranao.",
+      subheader: "Olona maro kokoa, asa vitsy kokoa.",
     },
   },
 };

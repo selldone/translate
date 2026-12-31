@@ -1472,88 +1472,6 @@ export default {
           "Ovi ključevi se koriste za kreiranje Access Tokena od strane vašeg servera. Imajte na umu da su ključevi povjerljivi i samo na serveru na način koji nije vidljiv drugima.",
       },
     }, // End of permissions
-    /** {@see BPageShopApplications} **/
-    applications: {
-      /** {@see BPageShopApplicationsPwa} **/
-      pwa: {
-        title: "Web App",
-        sub_title: "Ovdje pogledajte web aplikaciju svoje trgovine",
-        message:
-          "Napomena: stranicu dobrodošlice web stranice možete urediti na svom iPhoneu i iPadu u iOS aplikaciji",
-        ios_app: "iOS aplikacija",
-      },
-
-      /** {@see BPageShopApplicationsIos} **/
-      ios: {
-        title: "iOS aplikacija",
-        sub_title: "Uskoro ćete moći da napravite iOS aplikaciju za svoju trgovinu.",
-        message:
-          "Maksimalna veličina datoteke: 512 KB, možete otpremati datoteke do 1MB veličine, pod uslovom da naš sistem kompresije može smanjiti veličinu na 512 KB. Učitanoj slici će se inteligentno promijeniti veličina.",
-      },
-      /** {@see BPageShopApplicationsAndroid} **/
-      android: {
-        title: "Android aplikacija",
-        sub_title: "Napravite vlastitu Android aplikaciju",
-        message:
-          "Popunite ovaj obrazac i pritisnite tipku za izgradnju. Neće biti potrebe ni za čim drugim. Svi koraci procesa izgradnje i potpisivanja vaše aplikacije izvode se na serverima u oblaku. Konačna aplikacija će biti postavljena na sve AppStore.",
-        server_un_available:
-          "Eksperimentalno, server aplikacija trenutno nije povezan.",
-        app_building_progress: "Vaša aplikacija je u izradi.",
-        app_build_success: "Vaša aplikacija je spremna.",
-        download_app_action: "Preuzmite aplikaciju",
-        firmware_version: "Verzija firmvera",
-        main_info: "Paket aplikacija",
-        package_name_input_message: "Provjerite je li naziv paketa jedinstven.",
-        package_name_input_alert:
-          "Ako promijenite ovo ime, više nećete moći ažurirati svoje prethodne aplikacije u AppStoreu i instalirati novu. Imajte na umu da se korisnici starijih verzija aplikacije također neće moći prijaviti na svoje račune.",
-        version_input: "Verzija",
-        version_input_message:
-          "Ovaj broj uvijek mora biti veći od prethodne vrijednosti.",
-        version_name_input: "naziv verzije",
-        version_name_input_message:
-          "Unesite jedinstveni naziv za ovu verziju aplikacije.",
-        use_selldone_key: "Selldone zadano ključevi",
-        use_last_key: "Sačuvan ključ",
-        use_new_key: "Novi ključ",
-        appearance: "Izgled",
-        app_name_input: "Naziv aplikacije",
-        app_name_input_message: "Ovo će biti glavni naziv vaše aplikacije.",
-        app_title_input: "naslov aplikacije",
-        app_title_input_message: "Ovaj naslov se pojavljuje na vrhu aplikacije.",
-        app_title_input_placeholder: "Unesite naslov",
-        app_icon_input: "Ikona aplikacije",
-        app_icon_input_placeholder: "Odaberite zip datoteku ikona aplikacija.",
-        generate_icon_pack_action: "Napravite paket ikona",
-        splash_design: "Dizajn početnog ekrana",
-        splash_logo_input: "Splash Screen Logo",
-        splash_logo_input_placeholder: "Odaberite sliku za početni ekran.",
-        splash_title_input: "Naslov početnog ekrana",
-        splash_title_input_placeholder: "Unesite naslov za Splash Screen",
-        splash_title_input_message:
-          "Ovaj naslov će biti prikazan u velikoj veličini fonta.",
-        splash_message_input: "Splash Screen poruka",
-        splash_message_input_placeholder: "Poruka...",
-        splash_message_input_message:
-          "Ova poruka će biti prikazana kao sličica ispod.",
-
-        dark_theme: "Mračna tema",
-        light_theme: "lagana tema",
-        build: "pojam",
-        building_info:
-          "Izgradnja aplikacije na cloud serveru traje od 10 sekundi do nekoliko minuta. Molimo budite strpljivi. Link za preuzimanje će se pojaviti ovdje kada aplikacija bude spremna.",
-        update_mode_action: "Ažuriraj",
-        build_mode_action: "Napravi aplikaciju",
-        notifications: {
-          icon_pack_not_valid_error: "Fajl nije tačan.",
-          start_building_title: "Zgrada...",
-          start_building_message:
-            "Predan zahtjev za izradu Android aplikacije.",
-          build_success_title: "Čestitam",
-          build_success:
-            "Vaša Android aplikacija je spremna i sada je možete preuzeti.",
-        },
-      },
-    }, // End of applications
 
     /** {@see ShopAutomation} **/
     automation: {
@@ -8705,13 +8623,6 @@ export default {
       categories_limit_msg:
         "Unesite maksimalan broj kategorija. Postavite nulu bez ograničenja.",
     },
-  },
-
-  /** @see BPageShopCrmChat **/
-  shop_contacts: {
-    popup: "Omogućite podršku za iskačuće prozore",
-    popup_message:
-      "Aktiviranjem ove opcije, ključ za podršku će se vidjeti u donjem desnom kutu vaše trgovine.",
   },
 
   /** @see BPagePopup **/

@@ -61,22 +61,41 @@ export default {
     community: "ብጁ ማህበረሰብ",
     pos: "የመስመር ላይ POS",
 
+    // One short line under each feature in the desktop menu
+    desc: {
+      ecommerce: "ያለ ኮድ የእርስዎ የመስመር ላይ መደብር",
+      automation: "ያለ ኮድ የሥራ ሂደቶች",
+      ai: "መደብርዎን በውይይት ያስተዳድሩ",
+      app_builder: "በAI የተሠሩ የራስዎ መተግበሪያዎች",
+      seo: "Google መደብርዎን እንዲያገኝ ያግዙ",
+      marketing: "ኢሜይል፣ ቅናሾች እና አጋሮች",
+      report: "የሽያጭዎ ምስላዊ ሪፖርቶች",
+      domain: "በGoogle Cloud ላይ የተስተናገደ",
+      accounting: "የአገር ውስጥ እና ዓለም አቀፍ ክፍያ",
+      logistics: "ክምችት፣ አጓጓዦች እና ማድረስ",
+      page_builder: "ገጾችዎን እያዩ ይንደፉ",
+      incentives: "ገዢዎችን የሚመልሱ ሽልማቶች",
+      orders: "ከክፍያ እስከ በር ድረስ",
+      staff: "መገለጫዎች፣ ሚናዎች እና ፈቃዶች",
+      community: "ለብራንድዎ ማኅበራዊ ቦታ",
+      pos: "በሱቅ እና በመስመር ላይ ይሽጡ",
+    },
+
     group_build: {
       header: "ገንባ",
-      subheader: "የስኬት ታሪክዎን ለመፍጠር በዙሪያዎ ስርዓት እንገነባለን።",
+      subheader: "መደብርዎ፣ ተነድፎ እና ተስተናግዶ።",
     },
     group_manage: {
       header: "አስተዳድር",
-      subheader: "ንግድዎን ማስተዳደር ከመቼውም ጊዜ በላይ ደስ የሚል ይሆናል።",
+      subheader: "ገንዘብ፣ ቡድን እና ክምችት በሥርዓት።",
     },
     group_sell: {
       header: "ሽጥ",
-      subheader: "ሁል ጊዜ ሽያጭን ያጠናቅቁ፣ ገንዘብ ያግኙ እና ይደሰቱ።",
+      subheader: "ከመጀመሪያ ትዕዛዝ እስከ ታማኝ ደንበኛ።",
     },
     group_grow: {
       header: "አሳድግ",
-      subheader:
-        "የድርጅት ደረጃ ባህሪያት እና መሳሪያዎች በእጅዎ ናቸው፤ ሰማዩ ገደብዎ ይሆናል።",
+      subheader: "በአነስተኛ ሥራ ብዙ ሰዎችን ይድረሱ።",
     },
   },
 };
