@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% тахфиф то {limit} {currency}",
+    "no_limit": "{percent}% тахфиф",
     "action": "Рамзи тахфифро илова кунед",
     "code_input": "Рамзи тахфиф",
     "notifications": {

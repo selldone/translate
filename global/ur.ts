@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{limit} {currency} تک {percent}% رعایت",
+    "no_limit": "{percent}% رعایت",
     "action": "ڈسکاؤنٹ کوڈ شامل کریں۔",
     "code_input": "رعایتی کوڈ",
     "notifications": {

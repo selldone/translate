@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% de descompte fins a {limit} {currency}",
+    "no_limit": "{percent} % de descompte",
     "action": "Afegeix el codi de descompte",
     "code_input": "Codi de descompte",
     "notifications": {

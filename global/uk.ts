@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% знижки до {limit} {currency}",
+    "no_limit": "Знижка {percent}%",
     "action": "Додайте код знижки",
     "code_input": "Код на знижку",
     "notifications": {

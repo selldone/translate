@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% զեղչ մինչև {limit} {currency}",
+    "no_limit": "{percent}% զեղչ",
     "action": "Ավելացնել զեղչի կոդը",
     "code_input": "Զեղչի կոդը",
     "notifications": {

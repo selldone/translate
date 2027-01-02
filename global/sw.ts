@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% punguzo hadi {limit} {currency}",
+    "no_limit": "Punguzo la {percent}%",
     "action": "Ongeza Msimbo wa Punguzo",
     "code_input": "Msimbo wa Punguzo",
     "notifications": {

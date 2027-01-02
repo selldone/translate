@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "ការបញ្ចុះតម្លៃ {percent}% រហូតដល់ {limit} {currency}",
+    "no_limit": "បញ្ចុះតម្លៃ {percent}%",
     "action": "បន្ថែមលេខកូដបញ្ចុះតម្លៃ",
     "code_input": "លេខ​កូដ​បញ្ចុះតម្លៃ",
     "notifications": {

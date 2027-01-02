@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% rabè jiska {limit} {currency}",
+    "no_limit": "{percent}% rabè",
     "action": "Ajoute Kòd Rabè",
     "code_input": "Kòd rabè",
     "notifications": {

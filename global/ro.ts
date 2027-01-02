@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "Reducere de {percent}% până la {limit} {currency}",
+    "no_limit": "Reducere de {percent}%",
     "action": "Adăugați codul de reducere",
     "code_input": "Cod de reducere",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% kuchotsera mpaka {limit} {currency}",
+    "no_limit": "Kuchotsera {percent}%",
     "action": "Onjezani Khodi Yochotsera",
     "code_input": "Kodi Kuchotsera",
     "notifications": {

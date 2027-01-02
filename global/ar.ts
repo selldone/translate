@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}٪ خصم يصل إلى {limit} {currency}",
+    "no_limit": "خصم {percent}٪",
     "action": "أضف كود الخصم",
     "code_input": "رمز التخفيض",
     "notifications": {

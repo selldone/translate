@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% endirim {limit} {currency} qədər",
+    "no_limit": "{percent}% endirim",
     "action": "Endirim Kodu əlavə edin",
     "code_input": "Endirim kodu",
     "notifications": {

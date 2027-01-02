@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "Lascaine {percent}% suas go dtí {limit} {currency}",
+    "no_limit": "Lascaine {percent}%",
     "action": "Cuir Cód Lascaine leis",
     "code_input": "Cód Lascaine",
     "notifications": {

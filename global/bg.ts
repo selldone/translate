@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% отстъпка до {limit} {currency}",
+    "no_limit": "{percent}% отстъпка",
     "action": "Добавете ПРОМО КОД",
     "code_input": "ПРОМО КОД",
     "notifications": {

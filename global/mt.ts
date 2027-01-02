@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% skont sa {limit} {currency}",
+    "no_limit": "Skont ta’ {percent}%",
     "action": "Żid Kodiċi ta' Skont",
     "code_input": "Kodiċi ta' Skont",
     "notifications": {

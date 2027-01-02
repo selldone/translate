@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ছাড় {limit} {currency} পর্যন্ত",
+    "no_limit": "{percent}% ছাড়",
     "action": "ডিসকাউন্ট কোড যোগ করুন",
     "code_input": "মূল্যহ্রাসের কোড",
     "notifications": {

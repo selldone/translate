@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% kedvezmény legfeljebb {limit} {currency} értékig",
+    "no_limit": "{percent}% kedvezmény",
     "action": "Adjon hozzá kedvezménykódot",
     "code_input": "Kedvezményes kód",
     "notifications": {

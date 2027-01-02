@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{currency} {limit} gacha {percent}% chegirma",
+    "no_limit": "{percent}% chegirma",
     "action": "Chegirma kodini qo'shing",
     "code_input": "Chegirma kodi",
     "notifications": {

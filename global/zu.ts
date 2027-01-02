@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% isaphulelo sifika ku-{limit} {currency}",
+    "no_limit": "Isaphulelo sika-{percent}%",
     "action": "Engeza Ikhodi Yesaphulelo",
     "code_input": "Ikhodi yesaphulelo",
     "notifications": {

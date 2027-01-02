@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% fihenam-bidy hatramin'ny {limit} {currency}",
+    "no_limit": "Fihenam-bidy {percent}%",
     "action": "Ampio ny kaody fihenam-bidy",
     "code_input": "Kaody fihenam-bidy",
     "notifications": {

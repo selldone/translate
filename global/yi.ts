@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% אַראָפּרעכענען אַרויף צו {limit} {currency}",
+    "no_limit": "{percent}% אַראָפּרעכענען",
     "action": "לייג אַראָפּרעכענען קאָד",
     "code_input": "אַראָפּרעכענען קאָד",
     "notifications": {

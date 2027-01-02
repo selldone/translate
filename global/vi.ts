@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "Giảm giá {percent}% lên đến {limit} {currency}",
+    "no_limit": "Giảm {percent}%",
     "action": "Thêm mã giảm giá",
     "code_input": "Mã giảm giá",
     "notifications": {

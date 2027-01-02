@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% diskon nepi ka {limit} {currency}",
+    "no_limit": "Diskon {percent}%",
     "action": "Tambahkeun Kodeu diskon",
     "code_input": "Kode diskon",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% 折扣高達 {limit} {currency}",
+    "no_limit": "現折 {percent}%",
     "action": "添加折扣碼",
     "code_input": "優惠碼",
     "notifications": {

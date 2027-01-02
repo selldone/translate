@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "gostyngiad o {percent}% hyd at {limit} {currency}",
+    "no_limit": "Gostyngiad o {percent}%",
     "action": "Ychwanegu Cod Disgownt",
     "code_input": "Cod Disgownt",
     "notifications": {

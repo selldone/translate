@@ -1949,6 +1949,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% korting tot {limit} {currency}",
+    "no_limit": "{percent}% korting",
     "action": "Kortingscode toevoegen",
     "code_input": "Kortingscode",
     "notifications": {

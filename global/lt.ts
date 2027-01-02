@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent} % nuolaida iki {limit} {currency}",
+    "no_limit": "{percent} % nuolaida",
     "action": "Pridėti nuolaidos kodą",
     "code_input": "Nuolaidos kodas",
     "notifications": {

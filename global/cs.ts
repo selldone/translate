@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% sleva až do {limit} {currency}",
+    "no_limit": "Sleva {percent} %",
     "action": "Přidejte slevový kód",
     "code_input": "Slevový kód",
     "notifications": {

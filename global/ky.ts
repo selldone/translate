@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% арзандатуу {limit} {currency} чейин",
+    "no_limit": "{percent}% арзандатуу",
     "action": "Арзандатуу кодун кошуу",
     "code_input": "Арзандатуу коду",
     "notifications": {

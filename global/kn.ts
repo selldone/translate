@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ರಿಯಾಯಿತಿ {limit} {currency} ವರೆಗೆ",
+    "no_limit": "{percent}% ರಿಯಾಯಿತಿ",
     "action": "ರಿಯಾಯಿತಿ ಕೋಡ್ ಸೇರಿಸಿ",
     "code_input": "ರಿಯಾಯಿತಿ ಸಂಕೇತ",
     "notifications": {

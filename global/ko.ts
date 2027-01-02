@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% 할인 최대 {limit} {currency}",
+    "no_limit": "{percent}% 할인",
     "action": "할인 코드 추가",
     "code_input": "할인 코드",
     "notifications": {

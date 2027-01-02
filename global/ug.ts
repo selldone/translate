@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ئېتىبار {limit} {currency}",
+    "no_limit": "{percent}% ئېتىبار",
     "action": "ئېتىبار كودى قوشۇڭ",
     "code_input": "ئېتىبار كودى",
     "notifications": {

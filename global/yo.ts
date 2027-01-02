@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "ẹdinwo {percent}% titi di {limit} {currency}",
+    "no_limit": "Ẹ̀dínwó {percent}%",
     "action": "Fi eni koodu",
     "code_input": "Eni koodu",
     "notifications": {

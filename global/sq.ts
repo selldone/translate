@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% zbritje deri në {limit} {currency}",
+    "no_limit": "{percent}% zbritje",
     "action": "Shtoni kodin e zbritjes",
     "code_input": "Kodi i zbritjes",
     "notifications": {

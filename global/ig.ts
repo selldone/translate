@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% mbelata ruo {limit} {currency}",
+    "no_limit": "Mbelata ọnụahịa {percent}%",
     "action": "Tinye koodu nkwụnye ego",
     "code_input": "Koodu nkwụnye ego",
     "notifications": {

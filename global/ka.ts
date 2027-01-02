@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ფასდაკლება {limit}-მდე {currency}",
+    "no_limit": "{percent}% ფასდაკლება",
     "action": "დაამატეთ ფასდაკლების კოდი",
     "code_input": "Ფასდაკლების კოდი",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "% {percent} deskontua gehienez {limit} {currency}",
+    "no_limit": "% {percent} deskontua",
     "action": "Gehitu deskontu kodea",
     "code_input": "Deskontu kodea",
     "notifications": {

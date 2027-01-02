@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% Remise bis zu {limit} {currency}",
+    "no_limit": "{percent} % Remise",
     "action": "Dobäizemaachen Remise Code",
     "code_input": "Remise Code",
     "notifications": {

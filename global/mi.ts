@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% hekenga ki te {limit} {currency}",
+    "no_limit": "Hekenga utu {percent}%",
     "action": "Tāpiri Waehere hekenga",
     "code_input": "Waehere hekenga",
     "notifications": {

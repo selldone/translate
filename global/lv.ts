@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% atlaide līdz {limit} {currency}",
+    "no_limit": "{percent} % atlaide",
     "action": "Pievienojiet atlaides kodu",
     "code_input": "Atlaides kods",
     "notifications": {

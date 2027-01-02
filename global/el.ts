@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "έκπτωση {percent}% έως {limit} {currency}",
+    "no_limit": "Έκπτωση {percent}%",
     "action": "Προσθήκη κωδικού έκπτωσης",
     "code_input": "Κωδικός έκπτωσης",
     "notifications": {

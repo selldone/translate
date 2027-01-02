@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{limit} {currency} дейін {percent}% жеңілдік",
+    "no_limit": "{percent}% жеңілдік",
     "action": "Жеңілдік кодын қосыңыз",
     "code_input": "Жеңілдік коды",
     "notifications": {

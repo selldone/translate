@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "ສ່ວນຫຼຸດ {percent}% ເຖິງ {limit} {currency}",
+    "no_limit": "ສ່ວນຫຼຸດ {percent}%",
     "action": "ເພີ່ມລະຫັດສ່ວນຫຼຸດ",
     "code_input": "ລະຫັດສ່ວນຫຼຸດ",
     "notifications": {

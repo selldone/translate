@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ቅናሽ እስከ {limit} {currency}",
+    "no_limit": "{percent}% ቅናሽ",
     "action": "የቅናሽ ኮድ ያክሉ",
     "code_input": "የቅናሽ ኮድ",
     "notifications": {

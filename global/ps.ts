@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% تخفیف تر {limit} {currency} پورې",
+    "no_limit": "{percent}% تخفیف",
     "action": "د تخفیف کوډ اضافه کړئ",
     "code_input": "د تخفیف کوډ",
     "notifications": {

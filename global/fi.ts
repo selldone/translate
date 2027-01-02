@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% alennus enintään {limit} {currency}",
+    "no_limit": "{percent} % alennus",
     "action": "Lisää alennuskoodi",
     "code_input": "Alennuskoodi",
     "notifications": {

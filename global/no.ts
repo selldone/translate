@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent} % rabatt opptil {limit} {currency}",
+    "no_limit": "{percent} % rabatt",
     "action": "Legg til rabattkode",
     "code_input": "Rabattkode",
     "notifications": {

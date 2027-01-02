@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% dhimis ilaa {limit} {currency}",
+    "no_limit": "Qiimo-dhimis {percent}%",
     "action": "Kudar Koodhka Dhimista",
     "code_input": "Koodhka dhimista",
     "notifications": {

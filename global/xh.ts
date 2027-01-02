@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% isaphulelo ukuya kuthi ga kwi {limit} {currency}",
+    "no_limit": "Isaphulelo se-{percent}%",
     "action": "Yongeza iKhowudi yesaphulelo",
     "code_input": "Ikhowudi yesaphulelo",
     "notifications": {

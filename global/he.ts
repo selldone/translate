@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% הנחה עד {limit} {currency}",
+    "no_limit": "{percent}% הנחה",
     "action": "הוסף קוד הנחה",
     "code_input": "קוד הנחה",
     "notifications": {

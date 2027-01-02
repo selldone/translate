@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% ରିହାତି {limit} {currency} ପର୍ଯ୍ୟନ୍ତ",
+    "no_limit": "{percent}% ରିହାତି",
     "action": "ରିହାତି କୋଡ୍ ଯୋଡନ୍ତୁ {'|'}",
     "code_input": "ରିହାତି କୋଡ୍ {'|'}",
     "notifications": {

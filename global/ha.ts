@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% rangwame har zuwa {limit} {currency}",
+    "no_limit": "Rangwamen {percent}%",
     "action": "Ƙara lambar rangwame",
     "code_input": "Lambar rangwame",
     "notifications": {

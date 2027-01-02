@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}最大{limit} {currency}までの％割引",
+    "no_limit": "{percent}%割引",
     "action": "割引コードを追加する",
     "code_input": "ディスカウントコード",
     "notifications": {

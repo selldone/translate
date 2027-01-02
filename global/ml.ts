@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% {limit} {currency} വരെ കിഴിവ്",
+    "no_limit": "{percent}% കിഴിവ്",
     "action": "ഡിസ്കൗണ്ട് കോഡ് ചേർക്കുക",
     "code_input": "ഇളവ് കോഡ്",
     "notifications": {

@@ -1949,6 +1949,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% koarting oant {limit} {currency}",
+    "no_limit": "{percent}% koarting",
     "action": "Foegje koartingskoade ta",
     "code_input": "Koartingskoade",
     "notifications": {

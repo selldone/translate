@@ -1949,6 +1949,7 @@ export default {
   },
   "discount_input": {
     "limit": "最高 {percent}% 折扣，限额 {limit} {currency}",
+    "no_limit": "优惠 {percent}%",
     "action": "添加折扣码",
     "code_input": "折扣码",
     "notifications": {

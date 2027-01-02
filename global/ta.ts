@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% தள்ளுபடி {limit} {currency} வரை",
+    "no_limit": "{percent}% தள்ளுபடி",
     "action": "தள்ளுபடி குறியீட்டைச் சேர்க்கவும்",
     "code_input": "தள்ளுபடி குறியீடு",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{limit} {currency} सम्म {percent}% छुट",
+    "no_limit": "{percent}% छुट",
     "action": "छुट कोड थप्नुहोस्",
     "code_input": "छुट कोड",
     "notifications": {

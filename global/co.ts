@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% di scontu finu à {limit} {currency}",
+    "no_limit": "{percent}% di scontu",
     "action": "Aggiungi codice di sconto",
     "code_input": "Codice di sconto",
     "notifications": {

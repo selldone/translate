@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% afsláttur allt að {limit} {currency}",
+    "no_limit": "{percent}% afsláttur",
     "action": "Bæta við afsláttarkóða",
     "code_input": "Afsláttarkóði",
     "notifications": {

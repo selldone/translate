@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% allahindlus kuni {limit} {currency}",
+    "no_limit": "{percent}% allahindlus",
     "action": "Lisa sooduskood",
     "code_input": "Sooduskood",
     "notifications": {

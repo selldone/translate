@@ -1949,6 +1949,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% kuderedzwa kusvika {limit} {currency}",
+    "no_limit": "Kuderedzwa kwemutengo ne{percent}%",
     "action": "Wedzera Discount Code",
     "code_input": "Discount Code",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% {limit} {currency} အထိ လျှော့စျေး",
+    "no_limit": "{percent}% လျှော့ဈေး",
     "action": "လျှော့စျေးကုဒ်ထည့်ပါ။",
     "code_input": "စျေးလျှော့ပေးသောနံပါတ်",
     "notifications": {

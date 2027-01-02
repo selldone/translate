@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% discount up to {limit} {currency}",
+    "no_limit": "{percent}% arzanladyş",
     "action": "Arzanladyş koduny goşuň",
     "code_input": "Arzanladyş kody",
     "notifications": {

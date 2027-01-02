@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% {limit} {currency} දක්වා වට්ටමක්",
+    "no_limit": "{percent}% වට්ටමක්",
     "action": "වට්ටම් කේතය එකතු කරන්න",
     "code_input": "වට්ටම් කේතය",
     "notifications": {

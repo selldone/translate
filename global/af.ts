@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% afslag tot en met {limit} {currency}",
+    "no_limit": "{percent}% afslag",
     "action": "Voeg afslagkode by",
     "code_input": "Afslagkode",
     "notifications": {

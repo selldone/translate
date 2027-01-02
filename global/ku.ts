@@ -1949,6 +1949,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% erzanî heta {limit} {currency}",
+    "no_limit": "{percent}% erzanî",
     "action": "Koda Discountê zêde bikin",
     "code_input": "Code Discount",
     "notifications": {

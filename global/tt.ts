@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% discount up to {limit} {currency}",
+    "no_limit": "{percent}% ташлама",
     "action": "Ташлама коды өстәргә",
     "code_input": "Ташлама коды",
     "notifications": {

@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% kugabanywa kugeza {limit} {currency}",
+    "no_limit": "Igabanyirizwa rya {percent}%",
     "action": "Ongeraho Kode yo Kugabanuka",
     "code_input": "Kode yo kugabanya",
     "notifications": {

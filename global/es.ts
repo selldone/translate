@@ -1885,6 +1885,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% de descuento hasta {limit} {currency}",
+    "no_limit": "{percent} % de descuento",
     "action": "Añadir código de descuento",
     "code_input": "Código de descuento",
     "notifications": {

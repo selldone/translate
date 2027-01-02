@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "ส่วนลด {percent}% สูงสุด {limit} {currency}",
+    "no_limit": "ส่วนลด {percent}%",
     "action": "เพิ่มรหัสส่วนลด",
     "code_input": "รหัสส่วนลด",
     "notifications": {

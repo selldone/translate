@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{limit} {currency} değerine kadar %{percent} indirim",
+    "no_limit": "%{percent} indirim",
     "action": "İndirim Kodu Ekle",
     "code_input": "İndirim kodu",
     "notifications": {

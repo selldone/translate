@@ -1950,6 +1950,7 @@ export default {
   },
   "discount_input": {
     "limit": "{percent}% theolelo ho fihla ho {limit} {currency}",
+    "no_limit": "Theolelo ea {percent}%",
     "action": "Kenya Khoutu ea Theolelo",
     "code_input": "Khoutu ea theolelo",
     "notifications": {
